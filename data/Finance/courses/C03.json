@@ -1,0 +1,2947 @@
+{
+ "_meta": {
+  "type": "usul_course",
+  "contract": "C03",
+  "built": "2026-11-29",
+  "built_by": "Factory Code window",
+  "from": "research-drops/usul-master-lectures/murabahah/lecture-murabahah.md",
+  "edition": 4,
+  "qa": "Independent QA v1-v4 (QA-REPORT-20261129-murabahah-*); v4 PASS WITH MINOR, 0 MAJOR (QA-REPORT-20261129-murabahah-v4*.md); Adam: plug in all that are ready, 29 Nov 2026",
+  "words": 24309
+ },
+ "contract": "C03",
+ "title": "Murabahah: A Teacher's Manual",
+ "subtitle": [
+  "From the classical trust sale to the governance rules. Master course, edition 4 (2026).",
+  "One of the core contracts of Islamic finance."
+ ],
+ "blocks": [
+  {
+   "t": "h",
+   "l": 2,
+   "x": "How to use this manual",
+   "id": "crs-1"
+  },
+  {
+   "t": "p",
+   "x": "**Who it is for.** A teacher who will explain murabahah (sale at cost plus a disclosed profit) to people who work in finance but know no Arabic and nothing of Islamic law. The manual assumes no prior knowledge. Every Arabic word is explained where it is introduced and is listed in the glossary (Part 8)."
+  },
+  {
+   "t": "p",
+   "x": "**How it is built.** Eight parts, each building on the last:"
+  },
+  {
+   "t": "ol",
+   "i": [
+    "The word and the idea",
+    "Murabahah in academic terms: what kind of contract it is, and why it is allowed",
+    "The rules of the classical trust sale, with every school's position",
+    "Murabahah in practice: how banks use it today",
+    "Governance: what the regulators and standard-setters say",
+    "Teaching aids: worked cases, review questions, common mistakes",
+    "The scholars and works quoted",
+    "Glossary"
+   ]
+  },
+  {
+   "t": "p",
+   "x": "**How sources are shown.** Every rule carries its source in brackets: the author and the page, or the standard and the clause. For example \"(Usmani, p. 71)\" or \"(AAOIFI SS 8, 3/1/1)\". **Hadith** (reports of what the Prophet Muhammad said, did or approved) and the reports of the Shia Imams are cited by collection and report number. Quotations from al-Kafi, *Man la yahduruh al-faqih*, *al-Muwatta* and *Tanwir al-Miqbas* are from existing English translations: al-Kafi vol. 5 in the translation of Muhammad Sarwar, and *al-Faqih* vol. 3 in the English edition of Bab Ul Qaim Publications. The translators of the English *al-Muwatta* and *Tanwir al-Miqbas* quoted here are not named. *Al-Kafi* is cited by volume, book, chapter and the number of the report within its chapter (2.3.4). Where that English is loose, the manual gives its own translation of the Arabic and says so. Where a report's grade is given, the grader is named. Quotations from Arabic books with no English edition named are this manual's own translations. Where the scholars or schools disagree, every view is given with the name of the person or school who holds it. No view is presented as \"the\" answer. Where an author gives his own opinion, it is marked as his."
+  },
+  {
+   "t": "p",
+   "x": "**Words used throughout.** *Shari'ah* is Islamic law as a whole; *fiqh* is that law as the jurists work it out. The *Sunnah* is the Prophet's example, known through hadith. The *Companions* are the people who knew the Prophet and followed him. *Sunni* and *Shia* are the two branches of Islam named in this manual. In the Shia branch, an *Imam* is one of the leaders from the Prophet's family whose reports carry authority. A *dirham* was a silver coin and a *dinar* a gold coin. Dates are given in the common era (CE) unless marked **AH**: years of the Islamic lunar calendar, counted from the Prophet's emigration to Medina in 622 CE."
+  },
+  {
+   "t": "p",
+   "x": "**The schools named in this manual.** Islamic law has several schools (*madhhab*, plural *madhahib*). Four are Sunni: the **Hanafi** (Abu Hanifah, d. 767), **Maliki** (Malik ibn Anas, d. 795), **Shafi'i** (al-Shafi'i, d. 820) and **Hanbali** (Ahmad ibn Hanbal, d. 855). The Shia school named here is the **Ja'fari** or **Imami** school, named after Ja'far al-Sadiq (d. 765)."
+  },
+  {
+   "t": "p",
+   "x": "**Suggested teaching plan.** Five sessions of about 90 minutes:"
+  },
+  {
+   "t": "table",
+   "h": [
+    "Session",
+    "Parts",
+    "Goal"
+   ],
+   "r": [
+    [
+     "1",
+     "1 and 2",
+     "The idea, the trust sales, the evidence"
+    ],
+    [
+     "2",
+     "3",
+     "Disclosure: what the cost is, what must be told, what happens if the seller lies"
+    ],
+    [
+     "3",
+     "4.1-4.5",
+     "The bank's murabahah: the promise, the stages, ownership and risk"
+    ],
+    [
+     "4",
+     "4.6-4.12",
+     "Security, late payment, rebate, rescheduling, benchmarks, accounting, capital"
+    ],
+    [
+     "5",
+     "5 and 6",
+     "The frameworks; cases and review"
+    ]
+   ]
+  },
+  {
+   "t": "p",
+   "x": "**By the end of the course a learner should be able to:**"
+  },
+  {
+   "t": "ul",
+   "i": [
+    "define murabahah in one sentence and tell it apart from a sale without reference to cost (*musawamah*);",
+    "explain why the seller must own the goods and carry their risk before he sells them;",
+    "state at least five questions on which the schools disagree, with who holds which view;",
+    "describe the five stages of a bank murabahah and the role of the customer's promise;",
+    "explain the different rules on late payment, rebate and rescheduling in the frameworks;",
+    "name the main murabahah rules in each framework that has them (AAOIFI, IFSB, Bank Negara Malaysia, the Securities Commission Malaysia)."
+   ]
+  },
+  {
+   "t": "p",
+   "x": "**What Part 5 covers.** Six frameworks. AAOIFI's murabahah standard, the murabahah sections of IFSB-23 and Bank Negara Malaysia's murabahah policy document are covered clause by clause. Other texts by these bodies on related contracts (for example the IFSB's guidance note on commodity murabahah, which IFSB-23 cites, and Bank Negara Malaysia's documents on tawarruq and on wa'd) are not covered. The Securities Commission Malaysia is covered for the murabahah rules in its sukuk guidelines. The Central Bank of the UAE and the Saudi Central Bank are covered for their Shari'ah governance texts, which have no murabahah-specific rules."
+  },
+  {
+   "t": "hr"
+  },
+  {
+   "t": "h",
+   "l": 1,
+   "x": "Part 1. The word and the idea",
+   "id": "crs-2"
+  },
+  {
+   "t": "h",
+   "l": 2,
+   "x": "1.1 What murabahah is",
+   "id": "crs-3"
+  },
+  {
+   "t": "p",
+   "x": "Usmani: \"If a seller agrees with his purchaser to provide him a specific commodity on a certain profit added to his cost, it is called a murabahah transaction. The basic ingredient of murabahah is that the seller discloses the actual cost he has incurred in acquiring the commodity, and then adds some profit thereon. This profit may be in lump sum or may be based on a percentage\" (Usmani, p. 65)."
+  },
+  {
+   "t": "p",
+   "x": "Two points follow at once:"
+  },
+  {
+   "t": "ul",
+   "i": [
+    "**It is a sale, not a loan.** \"Murabahah, in its original Islamic connotation, is simply a sale. The only feature distinguishing it from other kinds of sale is that the seller in murabahah expressly tells the purchaser how much cost he has incurred and how much profit he is going to charge in addition to the cost\" (Usmani, p. 65).",
+    "**Payment need not be deferred.** \"The payment in the case of murabahah may be at spot, and may be on a subsequent date agreed upon by the parties. Therefore, murabahah does not necessarily imply the concept of deferred payment\" (Usmani, p. 65)."
+   ]
+  },
+  {
+   "t": "p",
+   "x": "If a seller states a lump-sum price without reference to his cost, the sale is not murabahah but *musawamah* (a bargained sale), \"even though he is earning some profit on his cost\" (Usmani, p. 66)."
+  },
+  {
+   "t": "h",
+   "l": 2,
+   "x": "1.2 The names",
+   "id": "crs-4"
+  },
+  {
+   "t": "ul",
+   "i": [
+    "**Murabahah.** From *ribh*, profit: \"sale with profit\". Ibn Qudamah (Hanbali, d. 1223): \"the meaning of the murabahah sale is the sale at the capital (cost) and a known profit\" (*al-Mughni* 4:136, this manual's translation). Al-Kasani (Hanafi, d. 1191): \"a sale at the like of the first price with an addition of profit\" (*Bada'i'* 5:220, this manual's translation).",
+    "**Ra's al-mal** (\"capital\"): in these books, the seller's cost, the \"first price\" (*al-thaman al-awwal*).",
+    "**The sister sales.** Al-Kasani treats four sales together, all of which need \"the first price\" to be known: **murabahah** (cost plus profit), **tawliyah** (resale at cost), **ishrak** (selling a share at its share of the cost) and **wadi'ah** (resale at a stated loss) (*Bada'i'* 5:220). The books say these sales are built on trust: murabahah is \"a contract built on trust\", because the buyer relies on the seller's word about his cost (*Bada'i'* 5:225, this manual's translation; *al-Mughni* 4:139). Bank Negara Malaysia calls murabahah a \"trust sale\" (BNM 1.3).",
+    "**Bay' mu'ajjal** (sale on deferred payment): a sale \"in which the parties agree that the payment of price shall be deferred\" (Usmani, p. 70). A bank murabahah is usually also a *bay' mu'ajjal*.",
+    "**Murabahah to the purchase orderer**: the bank's version, in which a customer asks the bank to buy goods and promises to buy them from it at cost plus profit (AAOIFI SS 8, App. D; BNM 15.1). Abbreviated **MPO** in the Malaysian and IFSB texts."
+   ]
+  },
+  {
+   "t": "h",
+   "l": 2,
+   "x": "1.3 The people in a murabahah",
+   "id": "crs-5"
+  },
+  {
+   "t": "table",
+   "h": [
+    "Role",
+    "Who",
+    "Source"
+   ],
+   "r": [
+    [
+     "**Seller**",
+     "In a bank murabahah, the bank, which must first own and possess the goods",
+     "AAOIFI SS 8, 3/1/1; BNM 13.1"
+    ],
+    [
+     "**Purchaser** (the purchase orderer)",
+     "The customer, who usually promised beforehand to buy",
+     "AAOIFI SS 8, 2/3; BNM 15.1"
+    ],
+    [
+     "**Supplier**",
+     "The third party from whom the bank buys; it may not be the customer or his agent",
+     "AAOIFI SS 8, 2/2/3; Usmani, p. 75"
+    ],
+    [
+     "**Agent** (*wakil*)",
+     "Sometimes the customer, appointed to buy the goods for the bank",
+     "Usmani, p. 74; AAOIFI SS 8, 3/1/3; BNM 16.1"
+    ],
+    [
+     "**Guarantor** (*kafil*)",
+     "A third party who guarantees the price",
+     "Usmani, p. 90; AAOIFI SS 8, 5/2; BNM 17.2-17.3"
+    ]
+   ]
+  },
+  {
+   "t": "h",
+   "l": 2,
+   "x": "1.4 Definitions side by side",
+   "id": "crs-6"
+  },
+  {
+   "t": "table",
+   "h": [
+    "Source",
+    "Definition (in English)"
+   ],
+   "r": [
+    [
+     "Ibn Qudamah, Hanbali, d. 1223",
+     "\"the sale at the capital (cost) and a known profit\" (*al-Mughni* 4:136)"
+    ],
+    [
+     "Al-Kasani, Hanafi, d. 1191",
+     "\"a sale at the like of the first price with an addition of profit\" (*Bada'i'* 5:220)"
+    ],
+    [
+     "Usmani",
+     "\"a particular kind of sale where the seller expressly mentions the cost of the sold commodity he has incurred, and sells it to another person by adding some profit or mark-up thereon\" (Usmani, p. 71)"
+    ],
+    [
+     "AAOIFI",
+     "\"selling a commodity as per the purchasing price with a defined and agreed profit mark-up\" (AAOIFI SS 8, App. D)"
+    ],
+    [
+     "Bank Negara Malaysia, 2013",
+     "\"a sale and purchase of an asset where the acquisition cost and the mark-up are disclosed to the purchaser\" (BNM 10.1)"
+    ]
+   ]
+  },
+  {
+   "t": "p",
+   "x": "**What they share:** the seller tells the buyer what the goods cost him and adds a known profit. The classical definitions stop there; the modern texts add rules for the bank's three-party version (Part 4)."
+  },
+  {
+   "t": "h",
+   "l": 2,
+   "x": "1.5 A simple picture",
+   "id": "crs-7"
+  },
+  {
+   "t": "q",
+   "x": "A bank buys a printing machine for 200,000, takes delivery, and sells it to Lina's print shop for 230,000, payable in twelve monthly instalments. The contract states the cost (200,000) and the profit (30,000). - Before the sale, the machine is the bank's: if it is damaged in the bank's warehouse, the loss is the bank's. - After the sale, the machine is Lina's, and she owes a debt of 230,000. - If Lina pays late, the debt stays 230,000; see 4.7 for what the frameworks allow."
+  },
+  {
+   "t": "p",
+   "x": "*(The names and numbers are an illustration made for this manual. The rules they show are set out with their sources in Parts 3 and 4.)*"
+  },
+  {
+   "t": "hr"
+  },
+  {
+   "t": "h",
+   "l": 1,
+   "x": "Part 2. Murabahah in academic terms",
+   "id": "crs-8"
+  },
+  {
+   "t": "h",
+   "l": 2,
+   "x": "2.1 A kind of sale: all the rules of sale apply",
+   "id": "crs-9"
+  },
+  {
+   "t": "p",
+   "x": "Usmani: \"murabahah is a sale with all its implications, and that all the basic ingredients of a valid sale should be present in murabahah also\" (Usmani, p. 66). He sums up the rules of sale most relevant to murabahah (Usmani, pp. 66-70):"
+  },
+  {
+   "t": "table",
+   "h": [
+    "Rule",
+    "In brief"
+   ],
+   "r": [
+    [
+     "1",
+     "The thing sold must exist at the time of sale"
+    ],
+    [
+     "2",
+     "It must be owned by the seller"
+    ],
+    [
+     "3",
+     "It must be in the seller's physical or \"constructive\" possession: under his control and at his risk, \"including the risk of its destruction\""
+    ],
+    [
+     "4",
+     "The sale must be \"instant and absolute\": not dated to the future, not contingent on a future event"
+    ],
+    [
+     "5-6",
+     "The thing must have value, and not be a thing used only for a forbidden purpose"
+    ],
+    [
+     "7-8",
+     "It must be specifically identified, and its delivery certain"
+    ],
+    [
+     "9",
+     "The price must be certain"
+    ],
+    [
+     "10",
+     "The sale must be unconditional, unless the condition is a recognised part of the trade"
+    ]
+   ]
+  },
+  {
+   "t": "p",
+   "x": "He stresses the difference between a sale and a promise: one may *promise* to sell what one does not yet own, but \"the actual sale will have to be effected after the commodity comes into the possession of the seller\" (Usmani, p. 68)."
+  },
+  {
+   "t": "h",
+   "l": 2,
+   "x": "2.2 A trust sale",
+   "id": "crs-10"
+  },
+  {
+   "t": "table",
+   "h": [
+    "Feature",
+    "What follows",
+    "Source"
+   ],
+   "r": [
+    [
+     "**Built on trust**",
+     "The buyer relies on the seller's word about the cost, so any concealment is a breach of trust",
+     "*Bada'i'* 5:225; *al-Mughni* 4:139, 4:142; BNM 11.2"
+    ],
+    [
+     "**The first price must be known**",
+     "Otherwise the sale is defective until the buyer learns it in the session and chooses",
+     "*Bada'i'* 5:220"
+    ],
+    [
+     "**Binding**",
+     "Neither party may end it alone",
+     "BNM 11.1"
+    ],
+    [
+     "**Transfers ownership**",
+     "Ownership passes to the buyer, who takes on the asset's risk; the price becomes a debt",
+     "BNM 11.2, 13.5 (ownership), 13.7 (risk); AAOIFI SS 8, 4/8"
+    ]
+   ]
+  },
+  {
+   "t": "p",
+   "x": "*(The table is this manual's summary of the cited sources.)*"
+  },
+  {
+   "t": "h",
+   "l": 2,
+   "x": "2.3 Why it is allowed: the evidence",
+   "id": "crs-11"
+  },
+  {
+   "t": "h",
+   "l": 3,
+   "x": "2.3.1 The Qur'an",
+   "id": "crs-12"
+  },
+  {
+   "t": "p",
+   "x": "There is no verse that names murabahah. The sources rest it on the verses on trade:"
+  },
+  {
+   "t": "table",
+   "h": [
+    "Verse",
+    "What it says",
+    "Who cites it"
+   ],
+   "r": [
+    [
+     "**2:275**",
+     "\"Allah has permitted trade\" (in AAOIFI's English); the verse goes on to forbid usury (*riba*)",
+     "AAOIFI SS 8, App. D"
+    ],
+    [
+     "**2:198**",
+     "\"It is no crime for you to seek the bounty of your Lord\" (in AAOIFI's English): some scholars read \"bounty\" as profit",
+     "AAOIFI SS 8, App. D; *Bada'i'* 5:220"
+    ],
+    [
+     "**62:10**",
+     "\"seek of the bounty of God\" (this manual's translation of the verse as al-Kasani cites it)",
+     "*Bada'i'* 5:220"
+    ]
+   ]
+  },
+  {
+   "t": "p",
+   "x": "Al-Kasani: \"murabahah is a seeking of bounty from sale, by the text\" (*Bada'i'* 5:220, this manual's translation)."
+  },
+  {
+   "t": "p",
+   "x": "*Tanwir al-Miqbas*, a commentary on the Qur'an attributed to Ibn Abbas, explains 2:275 in a way that touches every deferred-price sale. (The attribution is not certain: the text comes through Muhammad ibn Marwan al-Suddi from al-Kalbi from Abu Salih from Ibn Abbas; the Quranpedia note on the book says al-Suddi's transmission is worthless and al-Kalbi is accused of lying, and that the book may well be al-Kalbi's own; Quranpedia lists the book under Majd al-Din al-Firuzabadi, d. 817 AH.) The deniers said \"Trade is just like usury\": in its words, \"increase at the end of selling, once the term is due, is like the increase at the beginning of a transaction when the sale is deferred; (whereas Allah permitteth trading) the former increase (and forbideth usury) the latter increase\" (*Tanwir al-Miqbas*, on 2:275, English, as printed). In the English, \"the former increase\" is the increase at the beginning of the transaction and \"the latter increase\" the one at the end: the Arabic says \"the first increase\" and \"the last increase\" (this manual's translation). On this reading, a higher price fixed at the start of a deferred sale is trade; an increase added when the debt falls due is usury."
+  },
+  {
+   "t": "h",
+   "l": 3,
+   "x": "2.3.2 The Prophet and the Companions",
+   "id": "crs-13"
+  },
+  {
+   "t": "table",
+   "h": [
+    "Report",
+    "What it says",
+    "Source"
+   ],
+   "r": [
+    [
+     "The camel on the emigration",
+     "Abu Bakr bought two camels; the Prophet asked for one; Abu Bakr offered it free; the Prophet said: \"not without a price\". Al-Kasani reads this as asking for *tawliyah* (resale at cost), which shows it is allowed",
+     "*Bada'i'* 5:220 (this manual's translation). AAOIFI gives the Prophet's words as \"I will preferably take it at the acquisition price\" (SS 8, App. D)"
+    ],
+    [
+     "Bilal",
+     "Abu Bakr bought Bilal and freed him; the Prophet said \"partnership, Abu Bakr\" (*ishrak*), which shows that sale of a share at cost is allowed",
+     "*Bada'i'* 5:220"
+    ],
+    [
+     "Practice",
+     "\"People inherited these sales in every age without objection, and that is a consensus on their permission\"",
+     "*Bada'i'* 5:220 (this manual's translation)"
+    ]
+   ]
+  },
+  {
+   "t": "h",
+   "l": 3,
+   "x": "2.3.3 Consensus, and those who disliked a form of it",
+   "id": "crs-14"
+  },
+  {
+   "t": "ul",
+   "i": [
+    "Ibn Qudamah: a sale stated as \"my cost is a hundred, I sell it to you at that and a profit of ten\" is valid \"without disagreement, and we know of no one who dislikes it\" (*al-Mughni* 4:136, this manual's translation).",
+    "**A profit stated as a ratio** (\"a dirham on every ten\", or *dah yazdah*, which the English al-Kafi keeps as \"dah, yaz dah\"; the Arabic equivalent, \"ten for eleven\", appears in another report):",
+    "**Disliked**: Ahmad; reported from Ibn Umar, Ibn Abbas, Masruq, al-Hasan, Ikrimah, Sa'id ibn Jubayr and Ata' ibn Yasar. Ibn Qudamah says the dislike is \"a dislike of preference\" (*karahat tanzih*) and the sale is valid.",
+    "**Not allowed**: Ishaq, \"because the price is unknown at the time of the contract\".",
+    "**Allowed**: Sa'id ibn al-Musayyib, Ibn Sirin, Shurayh, al-Nakha'i, al-Thawri, al-Shafi'i, \"the people of opinion\" (*ashab al-ra'y*; Ibn Qudamah does not list them) and Ibn al-Mundhir (*al-Mughni* 4:136).",
+    "**A Hanafi limit**: where the first price was paid in goods that have no like (such as cloth), al-Kasani does not allow the profit to be set as *dah yazdah* of that price, because the profit would then be a share of goods whose value is only guessed (*Bada'i'* 5:221).",
+    "**The Ja'fari reports: disliked, and the Imam sold by *musawamah***. Three reports in al-Kafi are set out in 2.3.4 (\"Murabahah\" chapter, nos. 2, 3, 4).",
+    "Ahmad, reported by Ibn Qudamah: \"*musawamah* is easier in my view than murabahah\"; Ibn Qudamah explains why: murabahah calls for trust and full disclosure and its seller is at risk of error (*al-Mughni* 4:141, this manual's translation).",
+    "AAOIFI: \"The majority of scholars agreed, in principle, on the permissibility of Murabahah\" (AAOIFI SS 8, App. D)."
+   ]
+  },
+  {
+   "t": "p",
+   "x": "**For the teacher:** the modern texts allow a profit fixed as a percentage of cost (AAOIFI SS 8, 4/7; BNM 14.3; Usmani, p. 71). The classical dispute over *dah yazdah* is about how the price is stated, not whether cost-plus is allowed."
+  },
+  {
+   "t": "h",
+   "l": 3,
+   "x": "2.3.4 The Shia (Ja'fari) reports",
+   "id": "crs-15"
+  },
+  {
+   "t": "p",
+   "x": "Al-Kafi, vol. 5, the Book of Commerce, has a chapter \"Selling for Capital with an Additional Certain Percentage Profit (Murabahah) or a Certain Amount of Profit with Mention of Percentage Ratio\" (cited here as the \"Murabahah\" chapter), with eight reports, nos. 1-8. Its reports, with the grades of al-Majlisi (*Mir'at al-'Uqul*) and al-Behbudi (*Sahih al-Kafi*):"
+  },
+  {
+   "t": "ul",
+   "i": [
+    "**No. 1.** From Imam abu Ja'far (the report gives only this name). Asked about a man who buys goods together for one price, then values each piece at what it is worth until the whole of his capital is covered, whether he may sell it on murabahah, the Imam said: \"No, not until he makes clear to him that he only valued it (himself)\" (al-Kafi 5, Commerce, \"Murabahah\", no. 1, this manual's translation of the Arabic *la hatta yubayyina lahu annama qawwamahu*). The existing English reads \"until he makes it clear that the item has a fixed price\", which does not match the Arabic; this manual follows the Arabic. Al-Majlisi grades it **sahih** (sound) \"apparently\" (*Mir'at al-'Uqul* 9/215); it is not in al-Behbudi's *Sahih al-Kafi*.",
+    "**No. 2.** Abu Abdullah (the report gives only this name) says that goods came from Egypt for his father; the merchants offered to buy at *dah dawazdah* (\"two thousand on every ten thousand\"); his father said \"I sell this to you for twelve thousand\" and \"sold it to them in the form of Musawamah\" (al-Kafi 5, Commerce, \"Murabahah\", no. 2). Al-Majlisi: **hasan** (good); not in al-Behbudi's *Sahih al-Kafi*.",
+    "**No. 3.** Abu Abdullah: \"I do not like the sale in the form of dah, yaz dah, and dah dawazdah but I sell for so and so (fixed price)\" (al-Kafi 5, Commerce, \"Murabahah\", no. 3). Al-Majlisi: **majhul** (a narrator unknown); al-Behbudi: **sahih** (*Sahih al-Kafi* 2/334).",
+    "**No. 4.** Abu Abdullah: \"I do not like the sale of ten for eleven and ten for twelve and so on. I sell for so and so (fixed price) in the form of Musawamah\"; when goods came to him from Egypt, \"I disliked selling it in that way\" and sold by *musawamah* (al-Kafi 5, Commerce, \"Murabahah\", no. 4). Al-Majlisi: **da'if** (weak) \"by the common view\" (9/216); not in al-Behbudi's *Sahih al-Kafi*.",
+    "**No. 5.** The asker said that when they sell goods bought with dirhams that carry an exchange cost, they must mention that cost in murabahah, and asked: \"does that suffice us?\" Abu Abdullah said: \"No, rather, if it is murabahah, tell him that; and if it is *musawamah*, there is no harm\" (al-Kafi 5, Commerce, \"Murabahah\", no. 5, this manual's translation). Al-Majlisi: **da'if** (9/216); not in al-Behbudi's *Sahih al-Kafi*.",
+    "**No. 6.** Asked about a man who says \"buy this cloth and this animal for me\", naming them, \"and I will give you such-and-such profit on them\", Abu Abdullah said: \"There is no harm in that\"; let him buy them, \"and do not bind him to the sale before he takes it on, or before you buy it\" (al-Kafi 5, Commerce, \"Murabahah\", no. 6, this manual's translation; the last clause can also be read \"before he has bought it\"). Al-Majlisi: **sahih** (9/217); not in al-Behbudi's *Sahih al-Kafi*. See 4.3.",
+    "**No. 7.** The report of Muyassir the cloth seller, given next from *Man la yahduruh al-faqih*. In al-Kafi: al-Majlisi **majhul** (9/217); al-Behbudi **sahih** (*Sahih al-Kafi* 2/335).",
+    "**No. 8.** Asked whether, after a buyer took ninety of a bale of a hundred mixed cloths at a profit of a dirham each, the seller may sell the rest the same way, Abu Abdullah said: \"No, unless he buys the cloth alone\" (al-Kafi 5, Commerce, \"Murabahah\", no. 8, this manual's translation). Al-Majlisi: **da'if** \"by the common view\" (9/218); not in al-Behbudi's *Sahih al-Kafi*."
+   ]
+  },
+  {
+   "t": "p",
+   "x": "In *Man la yahduruh al-faqih*:"
+  },
+  {
+   "t": "ul",
+   "i": [
+    "From Abu Abdullah, to Muyassir the cloth seller (the English translation spells the name \"Maysir\"), who bought on credit and sold on profit: \"If you sell it on a profit basis (Murabaha), then he is entitled to the same credit period as you.\" When Muyassir said this would ruin him, the Imam told him: \"Say, 'It cost me such and such, and I sell it to you for such and such,' and do not mention the word 'profit' (Ribh)\" (*Man la yahduruh al-faqih* 3, no. 3794, English). Al-Behbudi grades it **sahih** (*Sahih al-Faqih*, p. 223); no other grader is given for it. The same report in al-Kafi (\"Murabahah\" chapter, no. 7) has a mixed grade: al-Majlisi majhul, al-Behbudi sahih. Its English there reads: \"he has a share in the value of deferred payment also just as you have\"."
+   ]
+  },
+  {
+   "t": "p",
+   "x": "In another chapter of the same book, \"Merchandise Sold on Credit Is Purchased Back for Cash at a Lower Price Called ('Aynah)\", no. 2, Isma'il ibn 'Abd al-Khaliq asks Abu al-Hasan (the report gives only this name) about *'inah*, saying that most of their merchants practise it, and describes how it is done (al-Kafi 5, Commerce, \"'Aynah\", no. 2; this manual's translation of the Arabic throughout, since the existing English differs from it in several places, for example \"wants merchandise\" where the Arabic says \"wants money\"):"
+  },
+  {
+   "t": "ul",
+   "i": [
+    "A man comes to bargain who \"wants money\"; \"we have no goods\". He says \"I give you a profit of *dah yazdah*\" and the merchant says *dah dawazdah*; they bargain until they agree, and the merchant asks which goods he should buy for him. He says silk, \"because we find nothing that loses less in value\". The merchant goes, having agreed with him \"without a sale\". The Imam asks: \"Is it not so that if you wished you would not give it to him, and if he wished he would not take it from you?\" He says yes.",
+    "The merchant buys the silk, bargaining as hard as he can, brings it to his house and sells it to him: sometimes for a little more than agreed, sometimes as agreed, and sometimes they cannot agree and there is no sale.",
+    "\"When he has bought from me, he finds no one who pays more for it than the man I bought it from, so he sells it to him\"; that man comes and takes the dirhams and pays them to him; and sometimes he comes to refer him to the merchant for payment. The Imam said: \"Do not pay them except to the owner of the silk.\"",
+    "Sometimes the sale between the merchant and the customer does not come about, and the merchant asks the silk seller, who takes the silk back. The Imam asks: \"Is it not so that if he wished he would not do it, and if you wished you would not return it?\" He says: \"Yes; if it perished, it would be from my property.\"",
+    "The Imam said: \"There is no harm in this; if you do not go beyond this, there is no harm in it.\""
+   ]
+  },
+  {
+   "t": "p",
+   "x": "Grades: al-Majlisi **sahih** (*Mir'at* 19/223); al-Behbudi **sahih** (*Sahih al-Kafi* 2/337-338). The report does not state whether the customer's purchase from the merchant was on credit. See 4.3 and 4.12."
+  },
+  {
+   "t": "p",
+   "x": "**For the teacher:** the Ja'fari reports dislike stating the profit as a ratio of the cost and show the Imams preferring *musawamah*. The 'Aynah report is a cash-raising case: a customer who wants money agrees a profit stated as a ratio, the merchant then buys silk and sells it to him, and the customer sells it on to the man the merchant bought it from. The Imam asks whether each side is free to back out, the merchant says loss before the sale is his, and the Imam says there is no harm in it if the merchant does not go beyond this. The grades differ from report to report. The Muyassir report shows the line between murabahah and *musawamah*: once the seller speaks of \"profit\" on his cost, the trust rules apply to him, including the credit he himself received."
+  },
+  {
+   "t": "hr"
+  },
+  {
+   "t": "h",
+   "l": 1,
+   "x": "Part 3. The rules of the trust sale, with every school's position",
+   "id": "crs-16"
+  },
+  {
+   "t": "p",
+   "x": "This part takes the rules one question at a time. Where the sources agree, the rule is stated once with its sources. Where they differ, each view is given with its holders. The summary table in 3.10 collects the differences."
+  },
+  {
+   "t": "h",
+   "l": 2,
+   "x": "3.1 The first price must be known",
+   "id": "crs-17"
+  },
+  {
+   "t": "ul",
+   "i": [
+    "Al-Kasani: the first price must be known to the second buyer; if it is not, \"the sale is defective until he learns it in the session\": then he may take it, and the sale stands, or leave it, and it is void. If they part before he learns it, the contract is void. He adds that the reports of the Hanafi school word this kind of sale in two ways: in some it is \"defective\", in others \"suspended\" on his approval once he learns the price (*Bada'i'* 5:220, this manual's translation).",
+    "Al-Kasani: the first contract must be valid; if it was defective (*fasid*), the goods may not be resold by murabahah (*Bada'i'* 5:222).",
+    "Usmani: \"Murabahah is valid only where the exact cost of a commodity can be ascertained. If the exact cost cannot be ascertained, the commodity cannot be sold on murabahah basis\", but on *musawamah* (Usmani, pp. 71-72).",
+    "AAOIFI: \"both the price of the item and the Institution's profit on the Murabahah transaction be fixed and known to both parties on the signature [of] the contract of sale\" (AAOIFI SS 8, 4/6); \"the mere mention of the total selling price is not sufficient\" (4/7).",
+    "Bank Negara Malaysia: the price and currency are agreed at the contract (BNM 14.1); the price is \"based on the disclosed acquisition cost and added mark-up\" (14.2)."
+   ]
+  },
+  {
+   "t": "h",
+   "l": 3,
+   "x": "3.1.1 The sister sales: a share at cost (*ishrak*) and resale at a loss (*wadi'ah*)",
+   "id": "crs-18"
+  },
+  {
+   "t": "p",
+   "x": "Al-Kasani applies the same condition to all four sales: the first price must be known in murabahah, *tawliyah*, *ishrak* and *wadi'ah*. *Ishrak* is \"a *tawliyah* of part of the goods for part of the price\", and *wadi'ah* is a sale \"at the like of the first price with a known amount taken off it\", so the first price must be known to know what is taken off (*Bada'i'* 5:220, this manual's translation)."
+  },
+  {
+   "t": "p",
+   "x": "**Ishrak.** Al-Kasani: its rule is the rule of *tawliyah*; it is not a true *tawliyah* \"but a *tawliyah* of part of the goods for part of the price\" (*Bada'i'* 5:226, this manual's translation). His rules (5:226):"
+  },
+  {
+   "t": "ul",
+   "i": [
+    "A stated share (a half, a third, a quarter): the partner has that share.",
+    "No share stated (\"I make you a partner in this measure of grain\"): he has half, \"because an unqualified partnership requires equality\".",
+    "Half made over, and half the goods perish before he takes them: he may take half of what is left (a quarter of the whole) or leave it, because the deal has been split on him. The same holds for a sale of half.",
+    "Half the goods turn out to belong to someone else: in a sale, the remaining half is the buyer's alone; in *ishrak*, it is shared between the two.",
+    "A buyer of a slave makes one man a partner, then a second: if the second knew of the first partner, he has a quarter, the buyer a quarter and the first partner half; if not, he has half, the first partner half, and the buyer nothing."
+   ]
+  },
+  {
+   "t": "p",
+   "x": "**Wadi'ah (*muwada'ah*).** The positions:"
+  },
+  {
+   "t": "table",
+   "h": [
+    "Point",
+    "Position",
+    "Holder",
+    "Source"
+   ],
+   "r": [
+    [
+     "Allowed: he states his capital and says \"I sell you this at it and take so much off for you\"",
+     "Allowed",
+     "Ibn Qudamah",
+     "*al-Mughni* 4:143"
+    ],
+    [
+     "\"With a reduction of a dirham from every ten\"",
+     "Disliked, as in murabahah, and valid; a dirham is taken off each ten, so on a cost of 100 he owes 90",
+     "Ibn Qudamah",
+     "*al-Mughni* 4:143"
+    ],
+    [
+     "The same words",
+     "The reduction is one dirham of each eleven (he owes 90 and 10/11)",
+     "\"Some people\" (*qawm*), as Ibn Qudamah reports them; he calls this a mistake",
+     "*al-Mughni* 4:143"
+    ],
+    [
+     "\"With a reduction of a dirham for every ten\"",
+     "The reduction is one of each eleven: he owes 90 and 10/11",
+     "Abu Hanifah and al-Shafi'i, per Ibn Qudamah",
+     "*al-Mughni* 4:143"
+    ],
+    [
+     "The same words",
+     "The reduction is ten, as in the first case",
+     "Reported from Abu Thawr; Ibn Qudamah: \"not correct\"",
+     "*al-Mughni* 4:143"
+    ],
+    [
+     "The first price was goods without a like, sold to the one who holds those goods",
+     "A reduction stated as a separate amount (dirhams): not allowed, since it must come off a capital that is unknown; a reduction stated as a ratio (*dah yazdah*): allowed, at ten-elevenths of the capital (the reverse of murabahah)",
+     "Al-Kasani",
+     "*Bada'i'* 5:221"
+    ],
+    [
+     "The first price was *ribawi* goods paid for their own kind",
+     "Not allowed, as murabahah is not allowed (3.6); *tawliyah* and *ishrak* are allowed",
+     "Al-Kasani",
+     "*Bada'i'* 5:221"
+    ]
+   ]
+  },
+  {
+   "t": "p",
+   "x": "All quotations in this section are this manual's translations."
+  },
+  {
+   "t": "h",
+   "l": 2,
+   "x": "3.2 What may be counted in the cost",
+   "id": "crs-19"
+  },
+  {
+   "t": "table",
+   "h": [
+    "Holder",
+    "What may be added to the cost",
+    "Source"
+   ],
+   "r": [
+    [
+     "Malik (in al-Muwatta the rule is put for an agent selling for an investor)",
+     "Transport of the goods is part of the basic price, but earns no profit unless disclosed; bleaching, tailoring and dyeing count like the goods and earn profit; no allowance is made for an agent's wage, ironing, folding, straightening, expenses or house rent. If the items that earn no profit were not disclosed and the goods are gone, transport is reimbursed without profit; if the goods are still there, the sale is void unless the two agree afresh",
+     "*al-Muwatta* 1425 (English)"
+    ],
+    [
+     "Al-Kasani (Hanafi)",
+     "\"There is no harm\" in adding the wages of the bleacher, dyer, washer, twister, tailor and broker, the drover of sheep, freight, the keep of slaves and the fodder of animals, \"by custom\", because traders add these costs; but he says \"it stood me at so much\", not \"I bought it for so much\". Not added: the wages of a herdsman, physician, cupper, circumciser or farrier, a reward for returning a runaway, a ransom paid for a slave's offence, the cost of teaching a slave a craft, the Qur'an or poetry, and what he spent on himself, because traders do not add these",
+     "*Bada'i'* 5:223 (this manual's translation)"
+    ],
+    [
+     "Ibn Qudamah (Hanbali)",
+     "Work done on the goods (fulling, mending, improving, sewing) must be disclosed \"as it is\", whether he did it himself or hired someone: Ahmad's apparent view, with al-Hasan, Ibn Sirin, Ibn al-Musayyib, Tawus, al-Nakha'i, al-Awza'i and Abu Thawr. A second possibility: he may add a hired worker's wage to the price and say \"it stood me at so much\", because he is truthful: al-Sha'bi, al-Hakam and al-Shafi'i. Medicine, keep, clothing, and his own work on the goods or another's work done for him without pay, are never added",
+     "*al-Mughni* 4:137-138"
+    ],
+    [
+     "Usmani",
+     "Freight, customs duty and other costs of acquisition are included; recurring business costs (staff salaries, rent) are not; \"the profit claimed over the cost takes care of these expenses\"",
+     "Usmani, p. 71"
+    ],
+    [
+     "AAOIFI",
+     "Only \"direct expenses that are paid to a third party\"; not, for example, its own staff's pay; undisclosed expenses only if customary (transport, storage, letter-of-credit fees, insurance)",
+     "AAOIFI SS 8, 4/3-4/4"
+    ],
+    [
+     "Bank Negara Malaysia",
+     "Direct expenses to acquire and deliver the asset, by custom; not premise rent, utilities, staff wages or labour; installation may be added; expenses after the contract are the purchaser's",
+     "BNM 14.5-14.8"
+    ]
+   ]
+  },
+  {
+   "t": "p",
+   "x": "**For the teacher:** the sources agree that the business's overheads are not cost; they differ on how far work on the goods may be folded into the price, and on whether it must be named."
+  },
+  {
+   "t": "h",
+   "l": 2,
+   "x": "3.3 What must be disclosed",
+   "id": "crs-20"
+  },
+  {
+   "t": "h",
+   "l": 3,
+   "x": "3.3.1 Buying on credit",
+   "id": "crs-21"
+  },
+  {
+   "t": "p",
+   "x": "**He must disclose it.** Ibn Qudamah: if he bought for a deferred price, he may not sell on murabahah \"until he makes that clear\" (*al-Mughni* 4:139). Al-Kasani: he may not sell on murabahah without saying so, because the term has \"a semblance of being sold\": a price is often raised for the sake of the term (*Bada'i'* 5:224, this manual's translation). AAOIFI: when the institution bought the asset for a deferred price, it \"is obliged to disclose\" this to the customer (AAOIFI SS 8, 4/3)."
+  },
+  {
+   "t": "p",
+   "x": "**If he did not, what may the buyer do?**"
+  },
+  {
+   "t": "table",
+   "h": [
+    "View",
+    "Holders",
+    "Source"
+   ],
+   "r": [
+    [
+     "The buyer may take the goods at the agreed price paid now, or cancel",
+     "One narration from Ahmad; Abu Hanifah and al-Shafi'i",
+     "*al-Mughni* 4:141"
+    ],
+    [
+     "The buyer may take or return the goods (\"by consensus\", for the Hanafis)",
+     "Al-Kasani",
+     "*Bada'i'* 5:225"
+    ],
+    [
+     "If the goods are still there, the buyer keeps them on the same deferred term, or cancels; if they are used up, he holds back the price for the length of the term",
+     "Ahmad, as Ibn al-Mundhir reports him; Shurayh; Ibn Qudamah argues for this view",
+     "*al-Mughni* 4:141"
+    ],
+    [
+     "The buyer is \"entitled to the same credit period as you\" (the English of *al-Faqih*); \"he has a share in the value of deferred payment also just as you have\" (the English of al-Kafi)",
+     "The Ja'fari report of Muyassir",
+     "*Man la yahduruh al-faqih* 3, no. 3794; al-Kafi 5, Commerce, \"Murabahah\", no. 7"
+    ]
+   ]
+  },
+  {
+   "t": "h",
+   "l": 3,
+   "x": "3.3.2 Buying from a relative",
+   "id": "crs-22"
+  },
+  {
+   "t": "table",
+   "h": [
+    "View",
+    "Holders",
+    "Source"
+   ],
+   "r": [
+    [
+     "**Must disclose** if he bought from his father, son, or anyone whose testimony for him is not accepted",
+     "Ibn Qudamah (Hanbali); \"Abu Hanifah holds this\"",
+     "*al-Mughni* 4:139; *Bada'i'* 5:225 (Abu Hanifah)"
+    ],
+    [
+     "**No need to disclose**",
+     "Al-Shafi'i, Abu Yusuf and Muhammad, because it was a valid purchase",
+     "*al-Mughni* 4:139; *Bada'i'* 5:225 (Abu Yusuf and Muhammad)"
+    ],
+    [
+     "**Must disclose** if bought from his own *mukatab* (a slave buying his freedom) or his licensed slave (*ma'dhun*)",
+     "\"We know of no disagreement\" (Ibn Qudamah, for the *mukatab*); \"by consensus\" (al-Kasani, for both)",
+     "*al-Mughni* 4:139; *Bada'i'* 5:225"
+    ],
+    [
+     "Bought for 1,000 and then bought from one whose testimony for him is not accepted for 1,500: sells on murabahah on the lower price; on the higher only with disclosure",
+     "Abu Hanifah",
+     "*Bada'i'* 5:225"
+    ],
+    [
+     "The same: may sell on 1,500 without disclosure",
+     "Abu Yusuf; Muhammad",
+     "*Bada'i'* 5:225"
+    ],
+    [
+     "A mudarib and the owner of the capital who buy from each other: allowed by *istihsan*, and the goods are sold on murabahah on the lower of the two costs (with the mudarib's share of any profit)",
+     "The Hanafis, as al-Kasani gives it",
+     "*Bada'i'* 5:225"
+    ],
+    [
+     "Such a sale between them is not allowed, \"and this is the analogy\"",
+     "Zufar",
+     "*Bada'i'* 5:225 (this manual's translation)"
+    ]
+   ]
+  },
+  {
+   "t": "p",
+   "x": "If he sold goods to the free boy who works in his shop and then bought them back for more: al-Qadi says he may not sell on murabahah until he discloses it; Abu al-Khattab says it is forbidden only if done as a trick, which Ibn Qudamah calls more correct, adding that any such trick is forbidden (*al-Mughni* 4:139-140)."
+  },
+  {
+   "t": "p",
+   "x": "AAOIFI's rule on relatives concerns a different case: a **supplier** who is a relative or spouse of the **customer**. The bank must check that the sale is not fictitious and not a device for *'inah* (SS 8, 2/2/4; see 4.5)."
+  },
+  {
+   "t": "h",
+   "l": 3,
+   "x": "3.3.3 One price for several items",
+   "id": "crs-23"
+  },
+  {
+   "t": "table",
+   "h": [
+    "View",
+    "Holders",
+    "Source"
+   ],
+   "r": [
+    [
+     "**Not without disclosure** where the items differ in value (cloths, animals, a fruit tree), because sharing out the price is guesswork and \"the murabahah sale is a trust\". Ahmad's own text: of goods a group bought and then divided, \"none of them sells on murabahah unless he says: we bought it as a group\"",
+     "Ibn Qudamah, as the school's rule, reasoned by him (\"the murabahah sale is a trust\"); Ahmad (stated, in the partners' case); al-Thawri, Ishaq and the people of opinion",
+     "*al-Mughni* 4:138-139 (this manual's translation)"
+    ],
+    [
+     "**Allowed at its share of the price**, because the price is divided over the goods by their value",
+     "Al-Shafi'i",
+     "*al-Mughni* 4:138"
+    ],
+    [
+     "**Allowed for partners** who divided a thing they bought together, at what each paid",
+     "A second narration from Ahmad, reported by Ibn Abi Musa",
+     "*al-Mughni* 4:139"
+    ],
+    [
+     "**Allowed for like goods** divisible by measure (wheat, barley)",
+     "Abu Thawr and the people of opinion; \"we know no disagreement in it\" (Ibn Qudamah)",
+     "*al-Mughni* 4:139"
+    ],
+    [
+     "Partners who divide **like** goods may each sell their share on murabahah; partners who divide goods **without** a like may not",
+     "Al-Kasani",
+     "*Bada'i'* 5:220-221"
+    ],
+    [
+     "Two like garments received in a salam, with no share of the price stated for each: one may not be sold on murabahah at half the price (Abu Hanifah); it may (Abu Yusuf and Muhammad)",
+     "Hanafi school",
+     "*Bada'i'* 5:221"
+    ]
+   ]
+  },
+  {
+   "t": "ul",
+   "i": [
+    "Usmani: a man who bought a suit and a pair of shoes together for one price may sell both on murabahah, but \"he cannot sell the shoes separately on murabahah, because the individual cost of the shoes is unknown\" (Usmani, p. 72).",
+    "The Ja'fari reports give the same answer: no murabahah on a piece priced out of a lot \"until he makes clear to him that he only valued it\" (al-Kafi 5, Commerce, \"Murabahah\", no. 1, this manual's translation); and a seller who sold ninety of a bale of mixed cloths at a profit of a dirham each may not sell the rest the same way, \"unless he buys the cloth alone\" (al-Kafi 5, Commerce, \"Murabahah\", no. 8, this manual's translation; graded weak by al-Majlisi, 2.3.4)."
+   ]
+  },
+  {
+   "t": "h",
+   "l": 3,
+   "x": "3.3.4 Changes in the goods or the market",
+   "id": "crs-24"
+  },
+  {
+   "t": "ul",
+   "i": [
+    "**Growth** (young, fruit, earnings): he states the price without adding it (Ibn Qudamah); Ibn al-Mundhir reports from Ahmad that he must disclose all of it, which is Ishaq's view; the people of opinion: no need to disclose earnings, but he must disclose young and fruit (*al-Mughni* 4:137). Al-Kasani gives the Hanafi rule the same way: young, fruit, wool, milk and the like must be disclosed, because they count as part of what was sold; rent and other earnings need not be (*Bada'i'* 5:223-224).",
+    "**Loss or damage**:",
+    "Ibn Qudamah: he must disclose it \"as it is\", \"we know no disagreement in it\" (*al-Mughni* 4:138, this manual's translation).",
+    "Al-Kasani reports a disagreement. If a defect came about by a natural cause (\"a heavenly blight\"), he may sell on murabahah at the full price without disclosing it, \"in our view\" (the Hanafis); Zufar and al-Shafi'i say he may not sell on murabahah until he discloses it. If it came about by his own act or another's, he must disclose it \"by consensus\" (*Bada'i'* 5:223, this manual's translation).",
+    "**Compensation received**: for a defect, al-Qadi says he discloses it; Abu al-Khattab says he deducts it from the price; for an injury, there are two views in the school (the page names no holder): deduct it, or not, like growth; al-Shafi'i says he deducts both kinds of compensation and says \"it stood me at so much\"; Ibn Qudamah prefers full disclosure. A ransom he paid for an offence by the goods (a slave) is neither added nor mentioned, \"without disagreement that we know\" (*al-Mughni* 4:138, this manual's translation).",
+    "**The market price falls**: Ahmad said he need not tell; Ibn Qudamah gives a possible view that he must, because hiding it misleads the buyer (*al-Mughni* 4:137)."
+   ]
+  },
+  {
+   "t": "h",
+   "l": 3,
+   "x": "3.3.5 Discounts after the sale",
+   "id": "crs-25"
+  },
+  {
+   "t": "table",
+   "h": [
+    "View",
+    "Holders",
+    "Source"
+   ],
+   "r": [
+    [
+     "A discount the seller's supplier gives after the first contract has become binding is a gift; the seller states the first price",
+     "Ibn Qudamah; \"al-Shafi'i holds this\"; al-Kasani gives this as the view of Zufar and al-Shafi'i",
+     "*al-Mughni* 4:137; *Bada'i'* 5:223"
+    ],
+    [
+     "The discount joins the contract and is stated in the murabahah",
+     "Abu Hanifah (Ibn Qudamah); \"our three companions\", as al-Kasani words the Hanafi rule",
+     "*al-Mughni* 4:137; *Bada'i'* 5:222"
+    ],
+    [
+     "A discount within the option period joins the contract",
+     "Al-Shafi'i and Abu Hanifah, \"and I know of no one who differs\" (Ibn Qudamah)",
+     "*al-Mughni* 4:137"
+    ],
+    [
+     "A discount the first seller gives **after the resale** is passed on to the second buyer \"with its share of the profit\" (in murabahah; not in *musawamah*)",
+     "Hanafi school (al-Kasani)",
+     "*Bada'i'* 5:222 (this manual's translation)"
+    ],
+    [
+     "A discount received from the supplier even after the murabahah contract benefits the customer, by a proportionate cut in the price",
+     "AAOIFI",
+     "SS 8, 4/5"
+    ],
+    [
+     "A discount received on the cost after the sale reduces the cost of sales; if passed on, it is a deduction from revenue; if not passed on, it goes to income (cash murabahah) or to deferred profit (deferred murabahah)",
+     "AAOIFI accounting",
+     "FAS 28, paras. 32-34"
+    ]
+   ]
+  },
+  {
+   "t": "p",
+   "x": "Bank Negara Malaysia's rule is about a discount **at purchase**: \"Any discount on the acquisition cost obtained upon purchase by the seller shall be reflected as a reduction in the acquisition cost\" (BNM 14.9). It gives no separate rule for a discount received after the murabahah contract; for the documents, it defines the total acquisition cost as the purchase price plus direct expenses \"minus any discount received from the supplier\" (BNM 23.6(b), note 7)."
+  },
+  {
+   "t": "p",
+   "x": "FAS 28 para. 34 allows for a discount that is not passed on; AAOIFI SS 8, 4/5 says a later discount benefits the customer. The two texts are given as they stand."
+  },
+  {
+   "t": "h",
+   "l": 3,
+   "x": "3.3.6 Other points of disclosure",
+   "id": "crs-26"
+  },
+  {
+   "t": "table",
+   "h": [
+    "Point",
+    "Views (holders)",
+    "Source"
+   ],
+   "r": [
+    [
+     "He bought for ten, sold for fifteen, then bought it back for ten",
+     "May state ten without disclosure (al-Shafi'i, Abu Yusuf and Muhammad; Ibn Qudamah, who calls disclosure recommended); takes the earlier profit off and states five (Ibn Sirin, whose view Ahmad liked); may not sell on murabahah unless he discloses it or states five (Abu Hanifah; al-Qadi and his followers)",
+     "*al-Mughni* 4:140; *Bada'i'* 5:224"
+    ],
+    [
+     "He bought for ten, sold for twenty, then bought it back for ten",
+     "No murabahah at all (Abu Hanifah); murabahah on ten (Abu Yusuf and Muhammad)",
+     "*Bada'i'* 5:224"
+    ],
+    [
+     "He made a loss (bought for fifteen, sold for ten, then bought it again)",
+     "States the price of the last purchase; may not add the loss to it, \"without disagreement that we know\"",
+     "*al-Mughni* 4:140 (this manual's translation)"
+    ],
+    [
+     "He took goods in settlement (*sulh*) of a debt",
+     "Must disclose it; but if he bought goods against a debt owed to him, he need not (Hanafi rule)",
+     "*Bada'i'* 5:224"
+    ],
+    [
+     "Sale by the price written on the goods (*raqm*)",
+     "Allowed if both know it (Ahmad; \"the view of the generality of jurists\"); disliked by Tawus. Al-Kasani allows murabahah on the *raqm* if it and the profit are known, provided he does not say \"I bought it for\"; Abu Yusuf: not without disclosure if the buyer does not know traders' custom",
+     "*al-Mughni* 4:141; *Bada'i'* 5:224"
+    ],
+    [
+     "One of two partners buys the other's half after an offer was made for the whole",
+     "He states his actual total (Ahmad; al-Nakha'i); al-Sha'bi first held otherwise, then followed al-Nakha'i",
+     "*al-Mughni* 4:141"
+    ],
+    [
+     "He bought for dinars and said dirhams, or for goods and said a price (or the reverse)",
+     "The buyer may cancel and recover the price, or accept at the price agreed",
+     "*al-Mughni* 4:141"
+    ],
+    [
+     "Anything else he had to disclose and did not",
+     "The sale stands; the buyer may keep or return (except an overstated cost, 3.4)",
+     "*al-Mughni* 4:141"
+    ]
+   ]
+  },
+  {
+   "t": "h",
+   "l": 2,
+   "x": "3.4 If the seller overstated his cost (*khiyanah*, breach of trust)",
+   "id": "crs-27"
+  },
+  {
+   "t": "p",
+   "x": "The seller said \"my cost is ten, and I sell at ten for eleven\", and it turns out his cost was nine."
+  },
+  {
+   "t": "table",
+   "h": [
+    "View",
+    "Holders",
+    "Source"
+   ],
+   "r": [
+    [
+     "**The sale stands; the excess and its share of the profit are taken off**",
+     "Ibn Qudamah (the Hanbalis); al-Thawri and Ibn Abi Layla; one of al-Shafi'i's two views",
+     "*al-Mughni* 4:136"
+    ],
+    [
+     "**Does the buyer also get an option to cancel?** Yes, in Ahmad's text (Hanbal's narration), also reported as a view of al-Shafi'i; no, on al-Khiraqi's apparent words, also reported as a view of al-Shafi'i",
+     "The Hanbalis (Ahmad, al-Khiraqi) and the two reported Shafi'i views",
+     "*al-Mughni* 4:136"
+    ],
+    [
+     "**The buyer may take it at the full price or leave it** (no deduction)",
+     "Abu Hanifah, by analogy with a defect (for murabahah)",
+     "*al-Mughni* 4:136; *Bada'i'* 5:226"
+    ],
+    [
+     "**The buyer may take it at the full price or leave it** (for murabahah and *tawliyah*)",
+     "Muhammad",
+     "*Bada'i'* 5:226"
+    ],
+    [
+     "**No option; the excess is taken off**",
+     "Abu Yusuf (for both murabahah and *tawliyah*); Abu Hanifah for *tawliyah*",
+     "*Bada'i'* 5:226"
+    ],
+    [
+     "**If the goods have gone**, the price is fixed by value: the English reads \"the seller has a choice\" between \"the price of the goods on the day they were taken from him\" (but not more than the price agreed, 110 in Malik's example) and \"the capital plus the profit, which is ninety-nine dinars\"",
+     "Malik",
+     "*al-Muwatta* 1425 (English, as printed)"
+    ],
+    [
+     "**A breach in the kind of price** (he bought on credit and did not say so): the buyer has the option to keep or return",
+     "\"By consensus\" (al-Kasani)",
+     "*Bada'i'* 5:225"
+    ]
+   ]
+  },
+  {
+   "t": "p",
+   "x": "Al-Kasani adds: if the goods perished, or something happened that prevents returning them, the option lapses and the full price is due (*Bada'i'* 5:226)."
+  },
+  {
+   "t": "p",
+   "x": "**If the seller understated his cost** and then says he made a mistake:"
+  },
+  {
+   "t": "table",
+   "h": [
+    "View",
+    "Holders",
+    "Source"
+   ],
+   "r": [
+    [
+     "Not accepted without proof (evidence)",
+     "Ibn al-Mundhir, reporting Ahmad and Ishaq",
+     "*al-Mughni* 4:142"
+    ],
+    [
+     "Accepted if he is known to be truthful",
+     "Abu Talib's narration from Ahmad",
+     "*al-Mughni* 4:142"
+    ],
+    [
+     "Accepted on his oath, because the buyer trusted him",
+     "Al-Qadi's reading of al-Khiraqi",
+     "*al-Mughni* 4:142"
+    ],
+    [
+     "Not accepted even with proof, until the buyer confirms him",
+     "A third narration from Ahmad; al-Thawri and al-Shafi'i",
+     "*al-Mughni* 4:142"
+    ],
+    [
+     "The buyer is given the choice: pay the value of the goods on the day he took them, or the true cost with its profit, but not less than the price he agreed",
+     "Malik",
+     "*al-Muwatta* 1425 (English)"
+    ]
+   ]
+  },
+  {
+   "t": "p",
+   "x": "Where the mistake is shown, al-Khiraqi's text gives the buyer the choice to return the goods or pay the amount of the mistake (*al-Mughni* 4:142). Ibn Qudamah answers two of the views: that the buyer trusted the seller \"does not make his claim of a mistake accepted\" (against al-Qadi's reading), and the seller's proof is accepted, because \"it is just proof\" (against the third narration) (*al-Mughni* 4:142, this manual's translation)."
+  },
+  {
+   "t": "p",
+   "x": "**The oaths.**"
+  },
+  {
+   "t": "table",
+   "h": [
+    "View",
+    "Holders",
+    "Source"
+   ],
+   "r": [
+    [
+     "The buyer \"may make him swear that, when he sold it, he did not know that its purchase was for more\"; if he refuses to swear, judgment is given against him",
+     "Al-Khiraqi; Ibn Qudamah agrees (\"this is correct\")",
+     "*al-Mughni* 4:142 (this manual's translation)"
+    ],
+    [
+     "If the seller claims the buyer knew of the mistake and the buyer denies it: no oath is due from the buyer",
+     "Al-Qadi",
+     "*al-Mughni* 4:142"
+    ],
+    [
+     "The same: the buyer must swear that he did not know it (\"the correct view\")",
+     "Ibn Qudamah",
+     "*al-Mughni* 4:142 (this manual's translation)"
+    ]
+   ]
+  },
+  {
+   "t": "h",
+   "l": 2,
+   "x": "3.5 Cash price and credit price",
+   "id": "crs-28"
+  },
+  {
+   "t": "p",
+   "x": "May the seller name one price for cash and a higher one for credit?"
+  },
+  {
+   "t": "ul",
+   "i": [
+    "Ibn Qudamah: to say \"I sell this to you for ten in cash or fifteen on credit\" is one meaning of \"two sales in one\", as Malik, al-Thawri and Ishaq explain it, and is void, \"and this is the view of the majority\", because no single sale is fixed and the price is unknown. Tawus, al-Hakam and Hammad said there is no harm in it if the buyer goes away on one of the two; Ibn Qudamah reads this as a case where the buyer then accepts one price, so that a single contract is made. He also weighs a report from Ahmad that a tailor told \"if you sew it today you have a dirham, and tomorrow half a dirham\" makes a valid contract: it might yield a view that the double price is valid, or it might be set apart as a *ju'alah* (a reward for a task), where some uncertainty is allowed (*al-Mughni* 4:177, this manual's translation).",
+    "Usmani: a higher credit price is allowed \"by all the four schools of Islamic law and the majority of the Muslim jurists\", \"The only condition is that at the time of actual sale, one of the two options must be determined\" (Usmani, p. 80). A schedule of prices for different maturities, with the buyer choosing later, is not valid; a late-payment charge added to a cash price is \"totally prohibited\" (Usmani, p. 81).",
+    "Usmani's reason, marked as his: once the price is fixed, \"it relates to the commodity, and not to the time. That is why if the purchaser fails to pay at the stipulated time, the price will remain the same and can never be increased by the seller\" (Usmani, p. 79)."
+   ]
+  },
+  {
+   "t": "p",
+   "x": "**For the teacher (this manual's reading, not a source's):** both Ibn Qudamah's reading of Tawus, al-Hakam and Hammad and Usmani's condition turn on one price being settled when the sale is made; but Ibn Qudamah reports the majority as holding the double offer void, while Usmani reports the four schools as allowing a credit price fixed at the sale. The two are listed as differing in 3.10."
+  },
+  {
+   "t": "h",
+   "l": 2,
+   "x": "3.6 What may be sold on murabahah",
+   "id": "crs-29"
+  },
+  {
+   "t": "ul",
+   "i": [
+    "**Anything that may be sold for profit** (Usmani, p. 102).",
+    "**Not currencies, gold or silver on deferred terms.** Usmani: murabahah \"is not possible in exchange of currencies\" (Usmani, p. 102). AAOIFI: \"It is not permitted to carry out a Murabahah on deferred payment terms where the asset involved is gold, silver or currencies\" (AAOIFI SS 8, 2/2/6). Bank Negara Malaysia bars murabahah on *ribawi* assets (assets subject to the rules of usury) of the same type and category, and on deferred terms within the same category of a different type (BNM 13.4).",
+    "**Not ribawi goods bought for their own kind.** Al-Kasani: if the first price was goods subject to the rules of usury, paid for goods of the same kind (measure for measure), they may not be resold on murabahah, because the increase would be usury, not profit; *tawliyah* (resale at cost) and partnership are allowed. Where the kinds differ, murabahah is allowed: a dinar bought for ten dirhams may be resold for a profit of a dirham or a named garment. Resold for a profit of two *qirat* of gold: allowed for Muhammad, not for Abu Yusuf. A sword with a silver ornament bought for silver may not be resold on murabahah for any profit, since part of the profit falls on the ornament (*Bada'i'* 5:221-222).",
+    "**Not debts.** Usmani: papers representing a debt cannot be sold except at par (Usmani, p. 103). AAOIFI: no negotiable sukuk on murabahah receivables alone (SS 8, 2/2/7). BNM: no asset \"which is debt in nature\" (13.3(b)).",
+    "**Not an asset to be built.** BNM: no asset \"to be constructed or asset under construction\" (13.3(a)); such goods are for *istisna'* (Usmani, p. 68).",
+    "**Tangible or intangible**: BNM allows both (BNM 13.2)."
+   ]
+  },
+  {
+   "t": "h",
+   "l": 2,
+   "x": "3.7 The currency of the sale",
+   "id": "crs-30"
+  },
+  {
+   "t": "ul",
+   "i": [
+    "Malik: where goods were bought for dirhams and sold for dinars (or the reverse) at the day's rate, and the goods have not gone, there is a choice to accept or leave; if they have been sold, the price paid stands and the profit is reckoned on it (*al-Muwatta* 1425).",
+    "Al-Kasani: the cost is what the first contract made due, in its own currency, not what he later paid in place of it; if he states the profit without tying it to the cost, the cost is due in the first currency and the profit in the local money; if he ties the profit to the cost (\"a profit on the ten\", *dah yazdah*), both are in the first currency (*Bada'i'* 5:222).",
+    "The Ja'fari report: a difference in the exchange rate of the dirhams used to buy must be told in murabahah, not in *musawamah* (al-Kafi 5, Commerce, \"Murabahah\", no. 5; graded weak by al-Majlisi, 2.3.4).",
+    "Usmani: the murabahah should be in the currency in which the seller bought, or, if the buyer agrees and the law allows, in the foreign currency; or the seller's actual cost in local money may be taken as the cost (Usmani, pp. 100-101). A price left open until the bank pays its supplier later is invalid, \"because it leads to uncertainty of the price at the time of sale\" (Usmani, pp. 101-102).",
+    "AAOIFI: the seller must disclose the amount and the currency of the cost price (SS 8, App. D).",
+    "Bank Negara Malaysia: the asset may be sold in another agreed currency if the seller discloses the currency he bought in (14.10); instalments may be paid in another currency at the agreed rate on the payment date (14.12).",
+    "AAOIFI: payment in another currency is allowed \"with the agreement of the Institution at the time of payment\", if the amount is paid in full; \"This currency exchange may not be stipulated in the contract of Murabahah\" (SS 8, 5/10). Usmani: the purchaser may pay in a different currency with the seller's consent \"on the basis of the exchange rate of that day (i.e. the day of payment)\" (Usmani, p. 103)."
+   ]
+  },
+  {
+   "t": "p",
+   "x": "**For the teacher:** BNM lets the parties agree a different currency; AAOIFI allows it only by agreement at the time of payment, not as a term of the contract."
+  },
+  {
+   "t": "h",
+   "l": 2,
+   "x": "3.8 Defects",
+   "id": "crs-31"
+  },
+  {
+   "t": "ul",
+   "i": [
+    "Bank Negara Malaysia: a defect the buyer knew and accepted gives no option; a defect from before the contract found afterwards gives the defect option (*khiyar al-'ayb*): he may end the contract, or continue as it is or with agreed changes (13.13-13.15). The parties may agree a period for the option, or a waiver of liability for defects (13.16-13.17).",
+    "AAOIFI: the institution may sell \"as is\" (*bay' al-bara'ah*), free of liability for defects, but not for \"destruction caused before the possession of the customer or diminution of quantity sold\"; it is preferable that it assigns to the customer its right of recourse against the supplier (SS 8, 4/9). Unless it stipulates otherwise, it is \"responsible for pre-existing hidden defects which appear after the conclusion of the contract\", but not for new defects after the contract and delivery (SS 8, 4/10)."
+   ]
+  },
+  {
+   "t": "h",
+   "l": 2,
+   "x": "3.9 Ending the contract",
+   "id": "crs-32"
+  },
+  {
+   "t": "p",
+   "x": "A murabahah is binding (BNM 11.1). Bank Negara Malaysia lists when it is dissolved: an *'urbun* not followed up; the defect option; an agreed option to end; breach of terms; or mutual agreement (BNM 20.1). On dissolution the asset goes back and payments are returned, except a forfeited *'urbun* (20.2), and only if the asset can be returned (20.3)."
+  },
+  {
+   "t": "h",
+   "l": 2,
+   "x": "3.10 Summary: where the sources differ",
+   "id": "crs-33"
+  },
+  {
+   "t": "table",
+   "h": [
+    "Question",
+    "Main positions (holders)",
+    "See"
+   ],
+   "r": [
+    [
+     "Must the first price be known, and what if it is not?",
+     "Defective until he learns it in the session, then take or leave (al-Kasani); the Hanafi reports word it \"defective\" in some places and \"suspended\" in others (as al-Kasani gives them); the first contract must be valid (al-Kasani)",
+     "3.1"
+    ],
+    [
+     "*Ishrak* and *wadi'ah*",
+     "*Ishrak* follows *tawliyah*; an unstated share is half; loss before receipt gives the partner a choice (al-Kasani). *Wadi'ah* allowed; \"a dirham from every ten\" taken off each ten, disliked but valid (Ibn Qudamah), one of each eleven (\"some people\"); \"a dirham for every ten\": one of each eleven (Abu Hanifah, al-Shafi'i, per Ibn Qudamah), ten (reported from Abu Thawr); not on *ribawi* goods bought for their own kind (al-Kasani)",
+     "3.1.1"
+    ],
+    [
+     "Profit stated as a ratio (*dah yazdah*)",
+     "Disliked (Ahmad; reported from Ibn Umar, Ibn Abbas, Masruq, al-Hasan, Ikrimah, Sa'id ibn Jubayr, Ata' ibn Yasar); not allowed (Ishaq); allowed (Sa'id ibn al-Musayyib, Ibn Sirin, Shurayh, al-Nakha'i, al-Thawri, al-Shafi'i, *ashab al-ra'y*, Ibn al-Mundhir), per Ibn Qudamah; not allowed where the first price was goods without a like (al-Kasani); disliked, the Imam selling by *musawamah* (Ja'fari reports, al-Kafi \"Murabahah\" chapter, nos. 2-4); a customer who wants money agrees a ratio, the merchant buys silk and sells it to him, and he sells it on to its first seller, each side free to back out and the loss before the sale on the merchant: no harm \"if you do not go beyond this\" (a Ja'fari report, al-Kafi \"'Aynah\" chapter, no. 2). Usmani (p. 65) and the modern standards allow a profit as a lump sum or a percentage",
+     "2.3.3, 2.3.4"
+    ],
+    [
+     "Work done on the goods",
+     "Earns profit, transport does not unless disclosed (Malik); may be added by custom (al-Kasani); must be disclosed (Ahmad's apparent view; al-Hasan, Ibn Sirin, Sa'id ibn al-Musayyib, Tawus, al-Nakha'i, al-Awza'i, Abu Thawr); a hired worker's wage may be added (al-Sha'bi, al-Hakam, al-Shafi'i); direct costs only, not overheads (Usmani; AAOIFI; BNM)",
+     "3.2"
+    ],
+    [
+     "Disclosing a credit purchase",
+     "Must disclose (Ibn Qudamah; al-Kasani; AAOIFI 4/3)",
+     "3.3.1"
+    ],
+    [
+     "If a credit purchase was hidden",
+     "Take at the price paid now, or cancel (a narration from Ahmad; Abu Hanifah; al-Shafi'i); take or return (al-Kasani, by consensus); keep on the same term, or cancel (Ahmad per Ibn al-Mundhir; Shurayh; argued for by Ibn Qudamah); the same credit period (the Ja'fari report)",
+     "3.3.1"
+    ],
+    [
+     "Buying from a relative",
+     "Must disclose (Ibn Qudamah; Abu Hanifah); need not (al-Shafi'i, Abu Yusuf, Muhammad). From one whose testimony is not accepted, at a higher price: the lower price, or the higher only with disclosure (Abu Hanifah), the higher without disclosure (Abu Yusuf, Muhammad). From one's *mukatab* or licensed slave: disclose (no known disagreement; by consensus). Between mudarib and capital owner: allowed by *istihsan*, on the lower cost (the Hanafis); not allowed, by analogy (Zufar)",
+     "3.3.2"
+    ],
+    [
+     "Selling to the free boy who works in the shop and buying back for more",
+     "Disclose before murabahah (al-Qadi); forbidden only if done as a trick (Abu al-Khattab; Ibn Qudamah calls this more correct)",
+     "3.3.2"
+    ],
+    [
+     "Selling one of several items at a share of the price",
+     "Not without disclosure (Ahmad's text; al-Thawri, Ishaq, *ashab al-ra'y*; Ibn Qudamah; Usmani; al-Kafi \"Murabahah\" chapter, no. 1, not until he makes clear that the prices are his own valuation, and no. 8); allowed at its share (al-Shafi'i); allowed for partners (a narration from Ahmad, per Ibn Abi Musa); allowed for like goods (Abu Thawr, *ashab al-ra'y*; no known disagreement); partners dividing like goods yes, goods without a like no (al-Kasani); salam garments: no (Abu Hanifah), yes (Abu Yusuf, Muhammad)",
+     "3.3.3"
+    ],
+    [
+     "Growth of the goods",
+     "Need not disclose (Ibn Qudamah); must (Ahmad per Ibn al-Mundhir; Ishaq); earnings no, young and fruit yes (*ashab al-ra'y*; al-Kasani)",
+     "3.3.4"
+    ],
+    [
+     "Natural damage to the goods",
+     "Must disclose, no known disagreement (Ibn Qudamah); need not, may sell at the full price (the Hanafis, per al-Kasani); must (Zufar, al-Shafi'i)",
+     "3.3.4"
+    ],
+    [
+     "Compensation received for a defect or injury",
+     "Disclose it (al-Qadi; Ibn Qudamah's preference); deduct it (Abu al-Khattab; two views for injury); deduct both and say \"it stood me at so much\" (al-Shafi'i)",
+     "3.3.4"
+    ],
+    [
+     "The market price falls",
+     "Need not tell (Ahmad's text); must tell (a possible view, per Ibn Qudamah)",
+     "3.3.4"
+    ],
+    [
+     "A later discount from the supplier",
+     "A gift, not stated (Ibn Qudamah; al-Shafi'i; Zufar); joins the contract (Abu Hanifah; \"our three companions\", per al-Kasani); after the resale, passed on with its profit (Hanafi rule); passed to the customer (AAOIFI 4/5); may or may not be passed on (FAS 28, 33-34). BNM 14.9 covers a discount at purchase only",
+     "3.3.5"
+    ],
+    [
+     "Buying back after selling at a profit",
+     "State the last price (al-Shafi'i, Abu Yusuf, Muhammad; Ibn Qudamah); take off the earlier profit (Ibn Sirin, liked by Ahmad; Abu Hanifah; al-Qadi). If the earlier profit covers the whole price (bought for ten, sold for twenty, bought back for ten): no murabahah at all (Abu Hanifah), murabahah on ten (Abu Yusuf, Muhammad). A loss is not added to the price (no known disagreement, per Ibn Qudamah)",
+     "3.3.6"
+    ],
+    [
+     "Sale by the price tag (*raqm*)",
+     "Allowed if known (Ahmad; most jurists; al-Kasani); disliked (Tawus); disclosure needed if the buyer does not know the custom (Abu Yusuf)",
+     "3.3.6"
+    ],
+    [
+     "Overstated cost",
+     "Deduct (Hanbalis, with no option on al-Khiraqi's apparent words; al-Thawri, Ibn Abi Layla; one Shafi'i view; Abu Yusuf; Abu Hanifah for *tawliyah*); deduct plus an option (Ahmad's text in Hanbal's narration; reported for al-Shafi'i); take at full price or leave (Abu Hanifah for murabahah; Muhammad); if the goods are gone, value or true cost plus profit (Malik)",
+     "3.4"
+    ],
+    [
+     "Understated cost, then \"I made a mistake\"",
+     "Not accepted without proof (Ahmad and Ishaq, per Ibn al-Mundhir); accepted if he is known to be truthful (Abu Talib's narration); accepted on oath (al-Qadi's reading of al-Khiraqi); not accepted even with proof unless the buyer confirms (a third narration from Ahmad; al-Thawri, al-Shafi'i); buyer chooses value or price, not below what he agreed (Malik). Oaths: the seller swears he did not know at the sale (al-Khiraqi; Ibn Qudamah); if the seller says the buyer knew, no oath from the buyer (al-Qadi), the buyer swears (Ibn Qudamah)",
+     "3.4"
+    ],
+    [
+     "Cash and credit prices offered together",
+     "Void as \"two sales in one\" (Malik, al-Thawri, Ishaq's explanation; the majority, per Ibn Qudamah); no harm if one is chosen (Tawus, al-Hakam, Hammad); a possible view of validity from Ahmad's report on the tailor, or set apart as a *ju'alah* (Ibn Qudamah, weighing both); allowed if one is fixed at the sale (Usmani, for the four schools)",
+     "3.5"
+    ],
+    [
+     "Ribawi goods bought for their own kind",
+     "No murabahah, only *tawliyah* or partnership (al-Kasani); a dinar bought for dirhams, resold for a profit in gold: allowed (Muhammad), not allowed (Abu Yusuf); gold, silver or currencies on deferred terms: not allowed (Usmani; AAOIFI 2/2/6; BNM 13.4)",
+     "3.6"
+    ],
+    [
+     "The currency of the sale and of payment",
+     "A choice to accept or leave if the goods have not gone (Malik); the cost in the first currency, the profit in local money unless tied to the cost (al-Kasani); an exchange-rate difference must be told (al-Kafi \"Murabahah\" chapter, no. 5); the bank's currency of purchase, or the buyer's agreed currency (Usmani, pp. 100-101); disclose the currency of the cost (AAOIFI App. D); another agreed currency (BNM 14.10, 14.12); payment in another currency only by agreement at the time of payment, not stipulated (AAOIFI 5/10; Usmani, p. 103)",
+     "3.7"
+    ]
+   ]
+  },
+  {
+   "t": "hr"
+  },
+  {
+   "t": "h",
+   "l": 1,
+   "x": "Part 4. Murabahah in practice",
+   "id": "crs-34"
+  },
+  {
+   "t": "h",
+   "l": 2,
+   "x": "4.1 Why banks use murabahah, and Usmani's warning",
+   "id": "crs-35"
+  },
+  {
+   "t": "p",
+   "x": "Usmani: \"Originally, murabahah is a particular type of sale and not a mode of financing. The ideal mode of financing according to Shari'ah is mudarabah or musharakah\". Because of \"practical difficulties\" with those modes in some areas, \"the contemporary Shari'ah experts have allowed, subject to certain conditions, the use of the murabahah on deferred payment basis as a mode of financing\" (Usmani, p. 72). He sets two points beside this, as his own view:"
+  },
+  {
+   "t": "ol",
+   "i": [
+    "\"It is only a device to escape from 'interest' and not an ideal instrument for carrying out the real economic objectives of Islam. Therefore, this instrument should be used as a transitory step taken in the process of the Islamization of the economy, and its use should be restricted only to those cases where mudarabah or musharakah are not practicable\" (Usmani, p. 72).",
+    "\"the murabahah transaction does not come into existence by merely replacing the word of 'interest' by the words of 'profit' or 'mark-up'\" (Usmani, p. 72). \"In fact, it is the observance of these conditions which can draw a clear line of distinction between an interest-bearing loan and a transaction of murabahah\" (Usmani, p. 73)."
+   ]
+  },
+  {
+   "t": "p",
+   "x": "Earlier in the book he writes that leasing and murabahah \"are not ideal modes of financing and they should be used only in cases of need with full observation of the conditions prescribed by Shari'ah\", while they are still \"fully backed by assets\" (Usmani, pp. 12-13)."
+  },
+  {
+   "t": "h",
+   "l": 2,
+   "x": "4.2 The basic features of murabahah financing",
+   "id": "crs-36"
+  },
+  {
+   "t": "p",
+   "x": "Usmani lists them (Usmani, pp. 73-75, in part):"
+  },
+  {
+   "t": "ol",
+   "i": [
+    "It is \"the sale of a commodity for a deferred price which includes an agreed profit added to the cost\", not a loan.",
+    "It must meet all the conditions of a valid sale.",
+    "It can be used only \"where the client needs funds to actually purchase some commodities\", not to pay for goods he has already bought, utility bills or salaries.",
+    "The financier must own the goods before he sells them.",
+    "They must be in his possession, physical or constructive, \"in the sense that the commodity must be in his risk, though for a short period\".",
+    "Preferably, the financier buys the goods himself or through a third-party agent; only \"in exceptional cases\" may the customer be his agent.",
+    "The seller may promise to sell before he owns the goods; the sale itself comes later."
+   ]
+  },
+  {
+   "t": "h",
+   "l": 2,
+   "x": "4.3 The customer's promise to buy",
+   "id": "crs-37"
+  },
+  {
+   "t": "p",
+   "x": "The bank will not buy goods it cannot sell, so it asks the customer to promise to buy them once bought. Is such a promise binding?"
+  },
+  {
+   "t": "p",
+   "x": "**The classical texts.**"
+  },
+  {
+   "t": "ul",
+   "i": [
+    "Al-Shafi'i: if a man shows another goods and says \"buy this, and I will give you a profit of so much on it\", and the other buys it, \"the purchase is valid, and the one who said 'I will give you a profit' has the option: if he wishes he makes a new sale in it, and if he wishes he leaves it\". The same holds if he described the goods, or said \"any goods you wish\". \"If they made the sale on the basis that they bound themselves to the first matter, it is annulled for two reasons: one, that they made the sale before the seller owned it; and the second, that it is a hazard (*mukhatarah*)\" (al-Shafi'i, *al-Umm* 3:39, this manual's translation).",
+    "Usmani sets out the jurists' views on promises (Usmani, pp. 84-85): many hold that keeping a promise is noble but neither obligatory nor enforceable in court, a view \"attributed to Imam Abu Hanifah, Imam al-Shafi'i, Imam Ahmad and to some Maliki\" jurists; others hold that a promise is binding and enforceable. He adds that the Maliki and Hanafi jurists allowed *bay' bil-wafa'* (a sale with a promise to resell) on the basis of a binding promise, so the binding view is not limited to gifts.",
+    "The Ja'fari report: asked about a man who says \"buy this cloth and this animal for me, and I will give you such-and-such profit on them\", Abu Abdullah said \"There is no harm in that\", but the sale must not be made binding before the goods are bought (al-Kafi 5, Commerce, \"Murabahah\", no. 6, this manual's translation; al-Majlisi: sahih; see 2.3.4). In a second report, on *'inah*, a customer who wants money agrees a profit with a merchant who has no goods, \"without a sale\"; the merchant then buys silk and sells it to him, and the customer sells it on to the man the merchant bought it from. The Imam asks whether either side could still back out, and says there is no harm in it \"if you do not go beyond this\" (al-Kafi 5, Commerce, \"'Aynah\", no. 2, this manual's translation; al-Majlisi and al-Behbudi: sahih; see 2.3.4 and 4.12)."
+   ]
+  },
+  {
+   "t": "p",
+   "x": "**The modern texts.**"
+  },
+  {
+   "t": "ul",
+   "i": [
+    "Usmani reports that the Islamic Fiqh Academy (Jeddah) made promises in commercial dealings binding on four conditions: the promise is one-sided; it has caused the promisee to incur liabilities; if it is a promise to buy, the sale itself takes place later by offer and acceptance; and if the promisor backs out, a court may make him buy or pay \"actual damages\", which, in Usmani's words, \"will not include the opportunity cost\" (Usmani, p. 87, citing Resolutions 2 and 3 of the Fifth Session, Kuwait, 1409 AH).",
+    "The Academy's own text (Resolutions 40-41 (2/5 and 3/5), fifth session, Kuwait, 1-6 Jumada al-Ula 1409 AH, 10-15 December 1988): murabahah to the purchase orderer \"is permissible on goods that are already in the physical possession of the seller\", with the seller carrying the risk of loss before delivery and of a return for hidden defects (clause First); a one-sided promise \"is morally binding on the promisor, unless there is a valid excuse\"; \"It is however legally binding if made conditional upon the fulfillment of an obligation\" and the promisee has already incurred expenses on it; then \"it should be either fulfilled or a compensation be paid for damages\". A mutual promise is allowed in murabahah only if one or both parties have an option (IIFA Resolutions 40-41).",
+    "AAOIFI: the customer's promise document may not contain \"a bilateral promise which is binding on both parties\" (SS 8, 2/3/1); a bilateral promise is allowed only with an option to cancel for one or both (2/3/3). Its basis cites a resolution of the International Fiqh Academy \"endorsing a unilateral binding promise\" (App. D, citing Resolutions 40-41 (2/5 and 3/5)).",
+    "Bank Negara Malaysia: the promise (*wa'd*) \"shall be binding on the purchase orderer when the seller has taken an action to acquire the asset\" (BNM 15.2), and \"shall be executed separately from, and before entering into the murabahah contract\" (15.3)."
+   ]
+  },
+  {
+   "t": "p",
+   "x": "**For the teacher:** al-Shafi'i allows the arrangement but keeps both sides free, and holds it void if they bound themselves; the Ja'fari report likewise forbids binding the buyer before the goods are bought, and another allows the arrangement while both are free to back out; Usmani reports that many classical jurists held a promise not enforceable; the Fiqh Academy calls a one-sided promise morally binding, and legally binding where the promisee has incurred expenses on it; AAOIFI and Bank Negara Malaysia make the customer's promise binding (BNM: once the seller has acted to acquire the asset, 15.2). Learners should see all of these."
+  },
+  {
+   "t": "p",
+   "x": "**If the customer breaks his promise.**"
+  },
+  {
+   "t": "table",
+   "h": [
+    "Source",
+    "What the bank may recover"
+   ],
+   "r": [
+    [
+     "Usmani",
+     "Actual damages, not the opportunity cost (p. 87)"
+    ],
+    [
+     "AAOIFI",
+     "The difference between its cost and the price it gets from a third party (SS 8, 4/2); from a security deposit (*hamish jiddiyyah*), only that actual damage, which \"may not include the loss of its mark-up\" (2/5/4)"
+    ],
+    [
+     "Bank Negara Malaysia",
+     "Actual costs of acquiring and disposing of the asset, and any shortfall on the disposal price (15.6); a security deposit may cover actual loss, and the excess is returned (17.10-17.12)"
+    ],
+    [
+     "IFSB",
+     "Recourse to the deposit \"within the limits of the actual loss\" (IFSB-23, para. 429, note 170); the bank \"would be obliged to refund to the customer any amount of the HJ in excess of the loss\" (para. 425)"
+    ]
+   ]
+  },
+  {
+   "t": "p",
+   "x": "**Before the sale: other rules on the promise.** The terms of the promise may be revised before the sale only by mutual consent (AAOIFI SS 8, 2/3/4). The bank may buy from the supplier on \"sale or return\" (an option to return within a period), so that it can return the goods if the customer does not buy (2/3/5; compare IFSB-23, para. 438). If the customer has named a supplier, the bank may decline if he refuses offers from other sources \"that are more suitable for the Institution\" (AAOIFI 2/1/2); Bank Negara Malaysia lets the bank decline \"for whatever reason deemed reasonable\" as long as the asset meets the specifications (BNM 15.9). The sale is not concluded automatically when the bank takes possession, and the customer may not be forced to take delivery if he refuses to conclude it (AAOIFI 4/1)."
+  },
+  {
+   "t": "p",
+   "x": "**What happens to the security deposit when the customer does buy.** AAOIFI: the bank must refund it, or may agree with the customer to deduct it from the price (SS 8, 2/5/5). BNM: it may be treated as part payment; otherwise it is returned (BNM 17.13-17.14). The IFSB: it may be treated as part of the payment (IFSB-23, para. 425)."
+  },
+  {
+   "t": "p",
+   "x": "**Earnest money (*'arboun*, *'urbun*).**"
+  },
+  {
+   "t": "p",
+   "x": "*The classical positions.* Ibn Qudamah: 'arboun is that the buyer pays the seller a dirham or more, to count towards the price if he takes the goods and to belong to the seller if he does not. Allowed: Ahmad (\"there is no harm in it\"), done by 'Umar, reported allowed by Ibn 'Umar, and Ibn Sirin; Sa'id ibn al-Musayyib and Ibn Sirin also saw no harm in a buyer who dislikes the goods returning them with something added. Not valid: chosen by Abu al-Khattab, \"and it is the view of Malik, al-Shafi'i and the people of opinion\", and reported from Ibn 'Abbas and al-Hasan, citing the report that the Prophet \"forbade the 'arboun sale\" (from Ibn Majah), and because it is a condition for the seller without a counter-value, like an option with no term. Ibn Qudamah says this is the analogy, and that Ahmad followed the report of 'Umar's purchase (*al-Mughni* 4:175-176, this manual's translation)."
+  },
+  {
+   "t": "p",
+   "x": "*The modern rules.*"
+  },
+  {
+   "t": "table",
+   "h": [
+    "Source",
+    "When it may be taken",
+    "If the customer does not go ahead"
+   ],
+   "r": [
+    [
+     "AAOIFI",
+     "Only \"upon conclusion\" of the murabahah sale, not at the promise stage (SS 8, 2/5/6)",
+     "\"it is preferable that the Institution, after deducting the actual damage it incurs, refunds the remaining amount of 'Arboun to the customer\" (2/5/6). The definitions appendix says that the Institution \"may retain the whole amount\" (App. E). AAOIFI bases 'arboun on the practice of 'Umar ibn al-Khattab, permitted by Ahmad, and a Fiqh Academy resolution (App. D, citing Resolution No. 72 (3/8))"
+    ],
+    [
+     "Bank Negara Malaysia",
+     "\"Upon entering into the murabahah contract\", with a set time to continue or end it (BNM 17.15)",
+     "\"the murabahah contract is terminated and seller shall be entitled to the earnest money\" (17.17); if he continues, it is part payment (17.16)"
+    ],
+    [
+     "IFSB",
+     "As one option, \"Depending on the Sharīʻah rulings that are applicable\": \"Alternatively, the IIFS may take a down-payment (urbūn) from the purchase orderer when signing the contract\"",
+     "It \"is owned by the IIFS if the purchase orderer fails to execute the contract\" (IFSB-23, para. 425)"
+    ],
+    [
+     "International Islamic Fiqh Academy",
+     "\"at the stage of selling subsequent to the contract\", not at the stage of mutual promises in murabahah to the purchase orderer; allowed \"if the time frame of the contract is set\"",
+     "\"if he dropped it then the down-payment would be the seller's\" (Resolution No. 72 (3/8), eighth session, Bandar Seri Begawan, 1-7 Muharram 1414 AH, 21-27 June 1993)"
+    ]
+   ]
+  },
+  {
+   "t": "p",
+   "x": "FAS 28 treats a deposit or advance payment as a liability of the seller, and its forfeiture follows the Shari'ah rules and the contract (FAS 28, paras. 35-36)."
+  },
+  {
+   "t": "h",
+   "l": 2,
+   "x": "4.4 The five stages",
+   "id": "crs-38"
+  },
+  {
+   "t": "p",
+   "x": "Usmani sets out the procedure (Usmani, pp. 74-75):"
+  },
+  {
+   "t": "ol",
+   "i": [
+    "The client and the bank sign an overall agreement: the bank promises to sell and the client to buy, from time to time, at an agreed profit over cost.",
+    "When the client needs a specific commodity, the bank appoints him its agent to buy it.",
+    "The client buys it on the bank's behalf and takes possession as its agent.",
+    "The client tells the bank he has bought it, and offers to buy it from the bank.",
+    "The bank accepts; the sale is made, and ownership and risk pass to the client."
+   ]
+  },
+  {
+   "t": "p",
+   "x": "\"The most essential element of the transaction is that the commodity must remain in the risk of the institution during the period between the third and the fifth stage. This is the only feature of murabahah which can distinguish it from an interest-based transaction\" (Usmani, p. 75). If the bank buys directly from the supplier (which he calls \"preferable\"), stage 2 drops out (Usmani, p. 74)."
+  },
+  {
+   "t": "p",
+   "x": "The relations change at each stage: promisor and promisee; principal and agent; buyer and seller (bank and supplier); then seller and buyer, and creditor and debtor (bank and client). \"These different capacities should never be mixed up or confused with each other\" (Usmani, p. 75). AAOIFI's appendices give model forms for the agent's notice and offer and for the bank's acceptance (SS 8, Apps. A-B)."
+  },
+  {
+   "t": "h",
+   "l": 2,
+   "x": "4.5 Ownership and risk before the sale",
+   "id": "crs-39"
+  },
+  {
+   "t": "table",
+   "h": [
+    "Rule",
+    "AAOIFI SS 8",
+    "Bank Negara Malaysia"
+   ],
+   "r": [
+    [
+     "No murabahah before the bank buys and possesses the asset",
+     "3/1/1 (\"The Institution shall not sell any item in a Murabahah transaction before it acquires such item\"); possession may be actual or constructive, such as a bill of lading or a reliable warehouse certificate (3/2/3-3/2/5)",
+     "The asset must be \"owned by the seller\" (13.1(b)); no murabahah \"prior to the purchase\" (15.7); ownership secured and documented first (23.17); possession is physical or constructive (13.8)"
+    ],
+    [
+     "The customer as buying agent",
+     "Only \"in case of a dire need\"; preferably a third party (3/1/3); the bank pays the supplier itself where possible and gets the supplier's sale documents (3/1/4); the two liabilities of risk must be separated by an interval in time (3/1/5)",
+     "Allowed (16.1), in a separate document (16.2); the bank stays liable for the asset (16.10)"
+    ],
+    [
+     "Documents in whose name",
+     "In principle in the bank's name (3/1/6); the agent may act without disclosing the agency, though disclosure is preferable (3/1/7)",
+     "The principal's name may be disclosed (16.4), or only the agent's, by agreement (16.5)"
+    ],
+    [
+     "Possession means taking on risk",
+     "\"the Institution must assume the risk of the item it intends to sell\" (3/2/2)",
+     "The bank bears the ownership risk from acquisition until the sale (15.10, 15.17); it bears loss before handing over (13.10)"
+    ],
+    [
+     "Insurance before the sale",
+     "The bank insures, and any recovery is the bank's; \"The Institution is entitled to include the expenses of insurance in the Murabahah cost price\"; \"Insurance must be on the basis of Takaful whenever possible\" (3/2/6); agency in obtaining the insurance cover at the acquisition stage \"is permitted\", but \"it is obligatory that the Institution should bear the cost of insurance\" (3/2/7; the text does not say who the agent is)",
+     "The bank may take takaful and add the contribution to the acquisition cost (15.11); or the parties may agree to leave it out of the cost and \"the purchaser may agree to absorb the takaful cost\" before the contract (17.5)"
+    ],
+    [
+     "Takaful required from the customer at the acquisition stage",
+     "(no rule found in SS 8)",
+     "Not allowed \"to ensure the payment of the price by the seller to the supplier\" (15.12)"
+    ],
+    [
+     "The asset handed to the customer before the sale",
+     "(no rule found in SS 8)",
+     "It may be delivered to the purchase orderer \"to be held as a trust\" before the contract; loss through his negligence is his (15.13-15.14)"
+    ],
+    [
+     "A guarantee by the customer",
+     "He may guarantee the supplier's good performance \"in his personal capacity\", where he suggested the supplier (2/5/1); he may not be made to guarantee hazards such as \"damage and destruction during a period of shipment or storage\" (2/5/2)",
+     "He may act as guarantor (*kafil*) of the supplier's safe delivery to the bank, and bears losses from late delivery, but not damage after delivery (15.15-15.16)"
+    ],
+    [
+     "Buying from the customer himself",
+     "Not allowed: the supplier must be \"a third party other than customer or his agent\", and may not be owned more than 50% by the customer (2/2/3); if the customer has already accepted the supplier's offer, the bank may not do a murabahah on that item (2/2/1); any prior contract between customer and supplier must be genuinely excluded (2/2/2)",
+     "If the customer has already bought the asset, the bank must end that purchase and buy afresh from the supplier, or acquire ownership by another compliant means (15.8)"
+    ],
+    [
+     "Several murabahah contracts on one asset",
+     "(no rule found in SS 8)",
+     "Not \"simultaneously on the same asset\" (13.11)"
+    ]
+   ]
+  },
+  {
+   "t": "p",
+   "x": "Usmani on the last point: the purchase of the commodity \"from the client himself on 'buy back' agreement is not allowed in Shari'ah. Thus murabahah based on 'buy back' agreement is nothing more than an interest based transaction\" (Usmani, p. 75)."
+  },
+  {
+   "t": "p",
+   "x": "In its rulings for sukuk ijarah (26.34-26.50), the SC: identified assets \"must be covered by a takaful scheme\", but \"if the takaful scheme is unavailable or is not commercially viable as determined by the Shariah adviser, conventional insurance is allowed to be procured\" (SC 26.49). The text does not say whether this rule reaches sukuk murabahah."
+  },
+  {
+   "t": "p",
+   "x": "**For the teacher:** AAOIFI allows the customer to be the bank's buying agent only \"in case of a dire need\"; Usmani allows it \"in exceptional cases\"; Bank Negara Malaysia allows it as a normal option, with documents kept separate. On insurance, AAOIFI and BNM both let the bank add the cost to the price; BNM also lets the customer agree to bear it. After the sale, if the customer refuses delivery, AAOIFI lets the bank stipulate that it may revoke the contract or sell the asset for the customer's account and recover any balance from him (SS 8, 4/11)."
+  },
+  {
+   "t": "h",
+   "l": 2,
+   "x": "4.6 Security for the price",
+   "id": "crs-40"
+  },
+  {
+   "t": "table",
+   "h": [
+    "Point",
+    "Usmani",
+    "AAOIFI SS 8",
+    "Bank Negara Malaysia"
+   ],
+   "r": [
+    [
+     "When may security be taken?",
+     "Only once the sale has created a debt; a promissory note \"must be after the actual sale takes place\" (pp. 75-76, 88)",
+     "Cheques or promissory notes may be taken **before** the murabahah \"as a guarantee of the indebtedness that will be created\", on the written condition that they are used only on their due dates; but \"The requirement to provide cheques as security is not permissible in countries where they could be presented for payment before their due date\" (5/3)",
+     "Collateral must be Shariah-compliant (17.6); but \"interest bearing debt based asset such as Conventional Fixed Deposit Certificate\" may be collateral up to its principal (17.7)"
+    ],
+    [
+     "The sold goods as security",
+     "Allowed; he concludes that the earlier jurists required prior delivery only in cash sales (pp. 88-89)",
+     "The bank may receive a mortgage and an authority to sell (5/2, 5/5)",
+     "Collateral is used to recover the debt (17.8)"
+    ],
+    [
+     "Keeping title until full payment",
+     "(not discussed in these pages; the Fiqh Academy: the seller \"has no right to secure the ownership\" after the sale, but may require the buyer to mortgage the sold goods with him, Resolution 51 (2/6), clause Sixth)",
+     "A condition that ownership will not pass until full payment is not allowed; but registration in the customer's name may be postponed (5/4)",
+     "Registration may be deferred until full settlement (13.18)"
+    ],
+    [
+     "A third-party guarantee",
+     "Allowed; the classical books are \"almost unanimous\" that no fee may be charged on a guarantee, and some contemporary scholars are reconsidering this because of the needs of international trade (pp. 90-91)",
+     "A third-party guarantee is among the permissible securities (5/2)",
+     "Guarantees of the purchase and of the debt may be arranged (17.2-17.3)"
+    ]
+   ]
+  },
+  {
+   "t": "p",
+   "x": "The SC Guidelines (sukuk) take a further position on guarantees: \"Kafalah may be provided with or without the imposition of fee\" (SC 26.18); it must be executed separately from the sukuk contract (26.19); where a kafalah \"cannot be procured from Islamic banks or kafalah providers, conventional guarantee is allowed to be procured\" (26.20); under sukuk murabahah it may be given by any party, up to the amount due (26.21)."
+  },
+  {
+   "t": "p",
+   "x": "**For the teacher:** AAOIFI and Usmani differ on when cheques or notes may be taken: AAOIFI allows them before the sale, on conditions; Usmani says a note may be signed only after the sale, because only then is the customer a debtor. On a fee for a guarantee, Usmani reports the classical bar, and the SC Guidelines allow a fee. BNM accepts a conventional fixed deposit as collateral (17.7), where AAOIFI's list of securities is of permissible ones (5/2)."
+  },
+  {
+   "t": "h",
+   "l": 2,
+   "x": "4.7 Late payment",
+   "id": "crs-41"
+  },
+  {
+   "t": "table",
+   "h": [
+    "Source",
+    "May the seller add to the debt or keep a charge as income?",
+    "What is allowed"
+   ],
+   "r": [
+    [
+     "Usmani",
+     "No: \"In the case of default by the buyer in the payment of price at the due date, the price cannot be increased\" (p. 76)",
+     "An undertaking by the buyer to pay a set amount to a charitable fund kept by the bank, which must not form part of the bank's income; he gives a model clause, based on \"a ruling given by some Maliki jurists\" (pp. 96-98)"
+    ],
+    [
+     "Usmani, on compensation",
+     "He reports a proposal by \"some contemporary scholars\" that deliberate defaulters pay compensation equal to the profit of the bank's investment account, with conditions; he says it \"is not accepted by the majority of the present day scholars. (including the author)\" (as printed), and reports that the Fiqh Academy resolved that \"no such compensation is allowed in Shari'ah\" (pp. 91-95; his footnote cites \"Resolution no. 53, Vth Annual Session\", Journal no. 6). The Academy's own numbering for its ruling on instalment sales is Resolution No. 51 (2/6), sixth session, Jeddah, 17-23 Sha'ban 1410 AH (14-20 March 1990): \"it is not permissible to impose a compensation in case he delays the payment\" (IIFA Resolution 51, clause 4)",
+     "—"
+    ],
+    [
+     "AAOIFI",
+     "No: \"the amount due is just the amount of the unpaid selling price. It is not permissible for the Institution to impose any additional payment on the customer for the Institution's benefit\" (SS 8, 5/8)",
+     "An undertaking to donate; the Shari'ah board must have full knowledge that any such amount \"is indeed spent on charitable causes\", not for the institution's own benefit (5/6). The procrastinating debtor \"is liable for legal and other expenses incurred by the creditor in order to recover his debt\" (AAOIFI SS 3, 2/1/4)"
+    ],
+    [
+     "AAOIFI accounting",
+     "—",
+     "\"Any charity payment against defaults and delayed payments by the customer shall not be recognised as an income of the seller\" (FAS 28, para. 38)"
+    ],
+    [
+     "IFSB",
+     "\"There is no late payment penalty fee or increase in price in exchange for extending or rescheduling the date of payment of a murabahah receivable ...\" (IFSB-23, para. 393(a)(iv)); the IFSB calls its list \"neither exhaustive nor conclusive\", varying \"according to the views of different Sharīʻah boards\" (para. 393)",
+     "—"
+    ],
+    [
+     "Bank Negara Malaysia",
+     "**Yes, for actual loss**: late payment charges as set by the authorities may consist of \"ta`widh (compensation) for actual loss borne by the seller, which may be recognised as income to the seller; and/or (b) gharamah (penalty), which shall not be recognised as income\" (BNM 19.1-19.2)",
+     "The penalty goes to charitable bodies (19.2); the seller may also charge \"all actual costs incurred to recover the defaulted payment\", such as legal fees (14.18)"
+    ],
+    [
+     "SC Guidelines (sukuk)",
+     "Compensation (*ta`widh*) is allowed under sukuk murabahah \"only if the issuer or the obligor delays the payment of any amount due and payable to the sukukholders\"; the text does not say whether it may be income (SC Guidelines, 26.15)",
+     "—"
+    ]
+   ]
+  },
+  {
+   "t": "p",
+   "x": "Other protections: an **acceleration clause**, making the remaining instalments due on default after notice (Usmani, p. 71; AAOIFI SS 8, 5/1; BNM 14.19); the Fiqh Academy allows it if the buyer agreed to it at the contract (Resolution 51 (2/6), clause Fifth)."
+  },
+  {
+   "t": "p",
+   "x": "**For the teacher:** this is a real difference. Usmani, AAOIFI, the IFSB's list and the Fiqh Academy (Resolution 51) allow no gain to the seller from late payment; Bank Negara Malaysia allows compensation for actual loss as income, and requires a clause on compensation for default in the documents (BNM 23.6(e)); the SC Guidelines allow compensation in sukuk on delay. On the costs of recovering the debt there is no difference: AAOIFI (SS 3, 2/1/4) and BNM (14.18) both put them on the debtor."
+  },
+  {
+   "t": "h",
+   "l": 2,
+   "x": "4.8 Early payment: the rebate",
+   "id": "crs-42"
+  },
+  {
+   "t": "table",
+   "h": [
+    "Source",
+    "Rule"
+   ],
+   "r": [
+    [
+     "Usmani",
+     "A rebate may not be stipulated in the agreement, \"nor can the client claim it as his right\"; the bank may give one \"on its own\". He reports that the majority of jurists bar a discount made a condition of early payment (the \"Give discount and receive (your debts) soon\" question), that the hadith cited for it is weak, as he reports al-Bayhaqi saying, and that the Fiqh Academy took the same view (pp. 99-100; his footnote cites \"Resolution no. 66, VIth Session\", Journal no. 7)"
+    ],
+    [
+     "The Fiqh Academy",
+     "Resolution No. 64 (2/7), seventh session, Jeddah, 7-12 Dhu al-Qa'dah 1412 AH (9-14 May 1992): a discount of a deferred debt to speed up payment, at the request of either party, \"is permissible in Shariah and does not fall within Ribā if not based on a prior agreement\"; not if a third party is involved (clause 4). AAOIFI cites the same resolution as \"No. 64 (7/2)\" (SS 8, App. D). The earlier Resolution 51 (2/6) had put the question off for further study"
+    ],
+    [
+     "Classical jurists (on a deferred debt settled early for less)",
+     "Ibn Qudamah: a settlement of a deferred debt for part of it paid now \"is not allowed\"; disliked by Zayd ibn Thabit, Ibn Umar, Sa'id ibn al-Musayyab, al-Qasim, Salim, al-Hasan, al-Sha'bi, Malik, al-Shafi'i, al-Thawri, Ibn 'Uyaynah, Hushaym, Abu Hanifah and Ishaq; \"no harm in it\" is reported from Ibn Abbas, al-Nakha'i and Ibn Sirin; al-Hasan and Ibn Sirin are also reported to see no harm in taking goods (*'urud*) for the debt before it is due. Without prior agreement, each side's act is a gift and is allowed (*al-Mughni* 4:367, this manual's translation)"
+    ],
+    [
+     "AAOIFI",
+     "\"It is permissible for the Institution to give up part of the selling price if the customer pays early, provided this was not part of the contractual agreement\" (SS 8, 5/9)"
+    ],
+    [
+     "Bank Negara Malaysia",
+     "The seller \"may consider waiving part of the outstanding debt\" on early settlement (18.1); \"A rebate clause shall be incorporated in the murabahah contract provided that it is a requirement imposed by the authority\" (18.2); periodic *ibra'* (release) on instalments is allowed (18.3). Its documentation rule (an S paragraph, that is, a binding standard; see 5.3) lists, among what the murabahah documents \"shall include\", a \"provision of rebate due to early settlement of selling price\" (23.6(d)); the document is to be read with BNM's \"Guidelines on rebate (Ibra') for Sale-based Financing\" (App. 5)"
+    ],
+    [
+     "SC Guidelines",
+     "*Ibra'* (release of rights on debts due) may be applied in murabahah, including on early redemption of sukuk (26.12-26.13); \"The ibra' clause and the formula for the computation of early settlement may be stated in the main agreement\" of sukuk murabahah, kept apart from the price, under mode of payment (26.13(c)); sukukholders \"may impose early settlement charges pursuant to an early redemption up to the unearned profit amount\" (26.24); a floating profit rate may be applied in sukuk murabahah \"based on the principle of ibra'\" (26.14)"
+    ],
+    [
+     "AAOIFI accounting",
+     "A rebate on early settlement is set first against deferred profit, then current profit, then expense (FAS 28, para. 29)"
+    ]
+   ]
+  },
+  {
+   "t": "p",
+   "x": "**For the teacher:** Usmani and AAOIFI bar a rebate written into the contract as a right; the Fiqh Academy allows a discount not based on prior agreement; Bank Negara Malaysia requires a rebate clause where the authority imposes it and lists a rebate provision among the required documents; the SC Guidelines allow the ibra' clause in the main sukuk agreement. Classically, most of the jurists Ibn Qudamah names disliked an agreed early-payment discount, and some allowed it."
+  },
+  {
+   "t": "h",
+   "l": 2,
+   "x": "4.9 Rescheduling and roll-over",
+   "id": "crs-43"
+  },
+  {
+   "t": "ul",
+   "i": [
+    "Usmani: a murabahah \"cannot be rolled over for a further period\"; once the goods are sold, \"there is no question of effecting another sale on the same commodity between the same parties. The roll-over in murabahah is nothing but interest pure and simple\" (pp. 98-99). He also rejects rescheduling the price into a different hard currency so that the bank gains from its rise: \"Rescheduling must always be on the basis of the same amount in the same currency\" (p. 103). AAOIFI allows payment in another currency only by agreement at the time of payment, never stipulated in the contract (SS 8, 5/10; see 3.7).",
+    "AAOIFI: no renewal of a murabahah \"on the same commodity that was the subject matter of a previous Murabahah contract with the same customer, i.e. to refinance the transaction\" (SS 8, 2/2/8); no extension \"in exchange for an additional payment in case of rescheduling, irrespectively of whether the debtor is solvent or insolvent\" (5/7).",
+    "Bank Negara Malaysia: the parties may extend or reschedule \"without any increase in amount to the remaining debt\" (14.13); \"Notwithstanding paragraph 14.13\", they may settle the debt \"by entering into a new contract that may results [sic] in a new debt obligation\" (14.14); the seller may ask for more security (14.15). On default, the seller may buy the same asset back from the defaulting purchaser for cash at an agreed price and set the proceeds off against the debt (14.16), and may then lease it to him on a lease ending in ownership (14.17).",
+    "SC Guidelines (sukuk): a cut in the profit rate only by *ibra'*; a rise only \"by executing a new and separate contract\", after which the outstanding obligation under the first contract \"will be settled and terminated\", before maturity (26.60); the maturity date may be revised by a supplemental contract if all agree and \"There is no revision to increase the selling price\" (26.64); such a supplemental contract does not end the first contract (26.66)."
+   ]
+  },
+  {
+   "t": "p",
+   "x": "**For the teacher:** compare BNM 14.14 and 14.16, and SC 26.60, with AAOIFI 2/2/3 and 2/2/8 and Usmani's ban on buy-back and roll-over. The texts deal with different moments (a new sale at the start, or a settlement after default), and they do not say how their rules relate."
+  },
+  {
+   "t": "h",
+   "l": 2,
+   "x": "4.10 Using an interest rate as a benchmark",
+   "id": "crs-44"
+  },
+  {
+   "t": "table",
+   "h": [
+    "Source",
+    "Rule"
+   ],
+   "r": [
+    [
+     "Usmani",
+     "Using LIBOR to set the profit \"cannot be considered desirable\", but if the murabahah meets all the conditions, \"merely using the interest rate as a benchmark for determining the profit of murabahah does not render the transaction as invalid, haram or prohibited\"; banks \"should get rid of this practice as soon as possible\" and develop their own benchmark (pp. 81-82)"
+    ],
+    [
+     "AAOIFI",
+     "The price and profit may not depend \"on unknown variations or variations that are determinable in the future, such as by concluding the sale and making the profit dependent on the rate of LIBOR that will prevail in the future\"; a known indicator may be used at the promise stage as \"a comfort indicator\", but the profit at the sale is a fixed percentage \"not tied up with LIBOR or a time factor\" (SS 8, 4/6)"
+    ],
+    [
+     "Bank Negara Malaysia",
+     "The mark-up may be an absolute amount, a percentage of cost, \"or a reference rate such as the Base Lending Rate (BLR), the Base Financing Rate (BFR), Kuala Lumpur Interbank Offered Rate (KLIBOR) or Cost of Funds (COF)\" (14.3); any reference rate used \"shall be specified\" (14.4); periodic *ibra'* \"based on certain benchmark\" is allowed on instalments (18.3)"
+    ],
+    [
+     "SC Guidelines (sukuk)",
+     "A floating profit rate, or a mix of fixed and floating, \"may be applied in sukuk murabahah ... based on the principle of ibra'\" (26.14)"
+    ]
+   ]
+  },
+  {
+   "t": "h",
+   "l": 2,
+   "x": "4.11 Common mistakes, as Usmani lists them",
+   "id": "crs-45"
+  },
+  {
+   "t": "p",
+   "x": "Usmani names \"Some Basic Mistakes in Murabahah Financing\" (Usmani, pp. 104-106), among them:"
+  },
+  {
+   "t": "ol",
+   "i": [
+    "Using murabahah for every kind of financing, such as overheads or salaries.",
+    "Fictitious deals, where the client never meant to buy a commodity. His remedies: pay the supplier directly; if the client must buy as agent, require invoices; otherwise arrange physical inspection.",
+    "Selling to the client before the bank has bought from the supplier, when all documents are signed at once.",
+    "International commodity deals for liquidity that do not meet the Shari'ah rules.",
+    "Murabahah on goods the client has already bought from a third party."
+   ]
+  },
+  {
+   "t": "h",
+   "l": 2,
+   "x": "4.12 Commodity murabahah and the IFSB",
+   "id": "crs-46"
+  },
+  {
+   "t": "p",
+   "x": "The IFSB treats commodity murabahah transactions (CMT) separately: interbank deals to manage short-term liquidity, and financing to customers (IFSB-23, paras. 442-451). Its capital rules follow the risks at each stage: while the commodity is held, a market risk; once sold, a credit risk on the receivable. With a binding, legally enforceable promise to buy, no market-risk charge applies; otherwise a commodities charge applies (IFSB-23, paras. 446-449), which under the simplified approach is 15% of the net position plus 3% of gross positions (para. 355). In its description, the counterparty in commodity murabahah financing \"immediately sells the commodities on the spot market without appointing the IIFS as an agent to sell on his behalf\" (para. 443(b))."
+  },
+  {
+   "t": "p",
+   "x": "**The Fiqh Academy on organised tawarruq.** Where the bank arranges the customer's onward sale of the commodity for cash, the transaction is what the Academy calls structured (organised) tawarruq. Resolution No. 179 (5/19), nineteenth session, Sharjah, 1-5 Jumada al-Ula 1430 AH (26-30 April 2009): classical tawarruq (buying on credit and selling to someone other than the original seller for cash) \"is permitted by Shariah, provided that it satisfies Shariah-acceptable conditions of sale\"; but \"Structured and inverse tawaruq are prohibited because they involve explicit, implicit or customary collusion\" between financer and the one seeking cash (IIFA Resolution 179). The IFSB's capital rules do not rule on this point. Bank Negara Malaysia's Shariah Advisory Council, at its 199th meeting (26 November 2019), ruled that executing tawarruq via straight-through processing \"is permissible subject to the following conditions\": the contracts in the correct sequence and evidenced; an identifiable asset; dual agency observing \"the requirements as stipulated in the policy document on Tawarruq\", with a clear segregation of the agent's roles; ownership and its risks established and documented; and the purchaser's right to take delivery, disclosed to the customer (BNM, SAC ruling published 19 May 2020)."
+  },
+  {
+   "t": "p",
+   "x": "**AAOIFI Shari'ah Standard 30, Monetization (*tawarruq*).** Issued 1 Dhul-Qa'dah 1427 AH (13 November 2006) (SS 30, 6). It defines monetization as buying a commodity for a deferred price \"and selling it to a third party for a spot price so as to obtain cash\", and *'inah* as selling it for a lower spot price \"to the same party from whom the commodity was purchased\" (SS 30, 2). The beneficiary may be the customer or the Institution itself (3/1). Its controls:"
+  },
+  {
+   "t": "ul",
+   "i": [
+    "The requirements of SS 8 apply; there is a real commodity that the seller owns before selling it; any binding promise is from one party only; the commodity is not gold, silver or currency (4/1).",
+    "The commodity is identified, described or shown by a sample, and actually or constructively received (4/2-4/4).",
+    "It \"must be sold to a party other than the one from whom it was purchased on deferred payment basis (third party), so as to avoid 'Inah\", and \"shall not return back to the seller by virtue of prior agreement or collusion between the two parties, or according to tradition\" (4/5).",
+    "The purchase and the resale may not be linked so that the client loses his right to receive the commodity (4/6).",
+    "\"The client shall not delegate the Institution or its agent to sell, on his behalf, a commodity that he purchased from the same Institution and, similarly, the Institution shall not accept such delegation.\" Where the regulations allow the client to sell only through the Institution, he may appoint it after he has actually or constructively received the commodity (4/7). The Institution \"should not arrange proxy of a third party to sell\" for the client (4/8); the client sells himself or through an agent other than the Institution (4/9).",
+    "Where the Institution itself needs cash: monetization \"is not a mode of investment or financing\" and is used only when it faces the danger of a liquidity shortage (5/1); \"Institutions shall use their own bodies for selling the monetization commodity, though using brokers for this purpose is permissible\" (5/2)."
+   ]
+  },
+  {
+   "t": "p",
+   "x": "Its stated basis cites the texts that permit sale, two resolutions of the Islamic Fiqh Academy of the Muslim World League and the Standing Committee of the Supreme Board of Shari'ah Scholars of Saudi Arabia (Fatwa No. 19297). It reports that the majority of the jurists prohibit *'inah* and permit monetization, \"except Ibn Taymiyyah and Ibn Al-Qayyim who consider monetization as prohibited or worthy of aversion\" (SS 30, Appendix B)."
+  },
+  {
+   "t": "p",
+   "x": "The three bodies differ on a bank-arranged tawarruq: the Fiqh Academy prohibits organised tawarruq (Resolution 179); AAOIFI permits tawarruq under its controls but bars the bank, its agent, or a third party it arranges, from selling the commodity for the client, except where the law allows the client to sell only through the bank (SS 30, 4/7-4/8); Bank Negara Malaysia's Shariah Advisory Council permits tawarruq via straight-through processing with dual agency, under its conditions."
+  },
+  {
+   "t": "p",
+   "x": "Among the Ja'fari reports, al-Kafi's \"'Aynah\" chapter, no. 2 (2.3.4) describes a customer who wants money buying silk from a merchant and selling it on to the man the merchant bought it from, with each side free to back out and the loss before the sale on the merchant; the Imam says there is no harm in it \"if you do not go beyond this\" (this manual's translation)."
+  },
+  {
+   "t": "p",
+   "x": "For murabahah generally (IFSB-23, paras. 418-441):"
+  },
+  {
+   "t": "ul",
+   "i": [
+    "An asset held for sale in a murabahah or a non-binding MPO is inventory, with, \"using the simplified approach\", a 15% capital charge, \"which equates to a risk weight of 187.5% if the minimum capital requirement is 8%\" (para. 437).",
+    "In a binding MPO the bank \"is not exposed to market risk in respect of the asset, but only to credit risk\" (para. 439).",
+    "Once sold, the receivable is risk-weighted by the obligor's rating, or 100% if unrated (paras. 428, 433); collateralised murabahah may get a preferential 75% for eligible retail customers, small businesses or residential real estate (para. 435).",
+    "The classification into binding and non-binding MPO is \"subject to the criteria and opinions set out by the respective Sharīʻah Supervisory Board\" (para. 421)."
+   ]
+  },
+  {
+   "t": "h",
+   "l": 2,
+   "x": "4.13 Accounting: AAOIFI FAS 28",
+   "id": "crs-47"
+  },
+  {
+   "t": "p",
+   "x": "AAOIFI's Financial Accounting Standard 28, *Murabaha and Other Deferred Payment Sales*, is effective for financial statements beginning on or after 1 January 2019 and supersedes FAS 2 and FAS 20 (FAS 28, paras. 51, 53)."
+  },
+  {
+   "t": "ul",
+   "i": [
+    "**Inventory** is recognised when the institution controls it, \"i.e., the time when it essentially acquires substantially all risks and rewards incidental to ownership\" (para. 5), at cost (para. 6); held for sale, at the lower of cost and net realisable value (para. 11), but at cost where a credit-worthy customer has a binding promise to buy at or above cost (para. 12).",
+    "**The sale**: receivables at face value (para. 9); in a deferred sale, the profit is deferred and amortised over the credit period on a time-proportionate basis (paras. 23-25), by the effective profit rate method for more than 12 months (para. 26). Where the cash sale price is above cost, that part of the profit is not deferred (para. 23).",
+    "**Discounts** received after the sale reduce the cost of sales (para. 32); if passed on to the customer, they are a deduction from revenue (para. 33); if not, they go to income (cash murabahah) or to deferred profit (deferred murabahah) (para. 34).",
+    "**Rebates** on early settlement are set against deferred profit first (para. 29).",
+    "**Deposits** (*hamish jiddiyyah*, *'arboun*) are a liability of the seller (para. 35); their forfeiture follows the Shari'ah rules and the contract (para. 36); **charity** payments for late payment are not income (para. 38)."
+   ]
+  },
+  {
+   "t": "hr"
+  },
+  {
+   "t": "h",
+   "l": 1,
+   "x": "Part 5. Governance: what six frameworks require",
+   "id": "crs-48"
+  },
+  {
+   "t": "table",
+   "h": [
+    "#",
+    "Framework",
+    "Who",
+    "Murabahah texts used here"
+   ],
+   "r": [
+    [
+     "1",
+     "**AAOIFI**",
+     "Accounting and Auditing Organization for Islamic Financial Institutions (Bahrain)",
+     "SS 8 Murabahah (issued 16 May 2002; current amended version adopted at meeting no. 39, dated as printed 13-15 Muharram 1435 AH, 6-8 November 2014); SS 30 Monetization (Tawarruq) (issued 13 November 2006); SS 3, 2/1/4; FAS 28 (effective 2019)"
+    ],
+    [
+     "2",
+     "**IFSB**",
+     "Islamic Financial Services Board (Kuala Lumpur)",
+     "IFSB-23 (December 2021): para. 393(a) and sections 5.1-5.2 (paras. 418-451)"
+    ],
+    [
+     "3",
+     "**BNM**",
+     "Bank Negara Malaysia",
+     "Policy Document on Murabahah (issued 23 December 2013; in force 1 January 2014); Shariah Governance Policy Document (issued 20 September 2019)"
+    ],
+    [
+     "4",
+     "**CBUAE**",
+     "Central Bank of the UAE",
+     "Standard re. Shari'ah Governance for Islamic Financial Institutions (issued 21 April 2020; no murabahah-specific text)"
+    ],
+    [
+     "5",
+     "**SAMA**",
+     "Saudi Central Bank",
+     "Shariah Governance Framework for Local Banks (February 2020) (no murabahah-specific text)"
+    ],
+    [
+     "6",
+     "**SC**",
+     "Securities Commission Malaysia",
+     "Guidelines on Islamic Capital Market Products and Services (first issued 28 November 2022; revised 8 February 2024 and 30 March 2026), Chapter 26, paras. 26.01-26.15, 26.18-26.21, 26.24, 26.29, 26.49, 26.60, 26.64, 26.66"
+    ]
+   ]
+  },
+  {
+   "t": "h",
+   "l": 2,
+   "x": "5.1 AAOIFI",
+   "id": "crs-49"
+  },
+  {
+   "t": "p",
+   "x": "**Shari'ah Standard 8, Murabahah.** Issued on 4 Rabi' I 1423 AH (16 May 2002) (SS 8, clause 6). Its rules were first adopted as \"Shari'ah Rules for the Murabahah\" at the Shari'ah Board's meeting no. 4 (25-27 Safar 1421 AH, 29-31 May 2000); the history notes that \"Some paragraphs were adopted by the unanimous vote of the members ... while the other paragraphs were adopted by the majority vote\" (App. C). It was reformatted as a standard at meeting no. 8 (11-16 May 2002). The text gives two places for meeting no. 8: \"Mecca\" in the adoption note and \"Al-Madinah Al-Munawwarah\" in App. C. It was reviewed in March 2012 in Qatar and adopted in its \"current amended version\" at meeting no. 39 in Bahrain, dated as printed 13-15 Muharram 1435 AH, corresponding to 6-8 November 2014 (App. C); the printed Hijri and common-era dates do not match."
+  },
+  {
+   "t": "p",
+   "x": "Scope: the murabahah transaction and its stages, the guarantees before it (promise, security deposit) and the guarantees for recovering the debt (SS 8, clause 1)."
+  },
+  {
+   "t": "table",
+   "h": [
+    "Clauses",
+    "Rule",
+    "See"
+   ],
+   "r": [
+    [
+     "2/1-2/2",
+     "The customer's wish; buying only from a third party; related suppliers checked for *'inah*; no musharakah with a promise to buy by murabahah; no deferred murabahah in gold, silver or currency; no negotiable sukuk of murabahah receivables; no renewal",
+     "3.6, 4.5, 4.9"
+    ],
+    [
+     "2/3",
+     "The promise: not binding on both; a bilateral promise only with an option to cancel; terms may be revised before the sale; purchase on a \"sale or return\" basis",
+     "4.3"
+    ],
+    [
+     "2/4",
+     "No commitment fee; no fee for a credit facility; document costs shared evenly unless agreed; syndication arrangement fee; feasibility study fee",
+     "5.7, row 4"
+    ],
+    [
+     "2/5",
+     "Guarantees before the sale: supplier performance; no customer guarantee against damage; *hamish jiddiyyah*; *'arboun*",
+     "4.3, 4.5"
+    ],
+    [
+     "3/1-3/2",
+     "Acquisition and possession by the bank; the customer as agent only in dire need; risk; insurance",
+     "4.5"
+    ],
+    [
+     "4/1-4/11",
+     "The sale: not automatic on possession; compensation for breach; disclosure of credit purchase and expenses; direct costs only; later discounts; fixed and known price and profit; instalments; sale \"as is\"; hidden and new defects; the customer's refusal to take delivery",
+     "3.1-3.8, 4.3, 4.5, 4.10"
+    ],
+    [
+     "5/1-5/10",
+     "Guarantees and debt: acceleration; securities; cheques before the sale; title not withheld; donation undertaking; no increase on rescheduling or default; rebate not stipulated; payment in another currency",
+     "3.7, 4.6-4.9"
+    ]
+   ]
+  },
+  {
+   "t": "p",
+   "x": "**Financial Accounting Standard 28.** See 4.13."
+  },
+  {
+   "t": "h",
+   "l": 2,
+   "x": "5.2 IFSB",
+   "id": "crs-50"
+  },
+  {
+   "t": "ul",
+   "i": [
+    "**Shari'ah rules repeated** (IFSB-23, para. 393(a)), which the IFSB calls \"indicative examples\" that \"may vary according to the views of different Sharīʻah boards\" (para. 393): the asset exists at the time of sale; it is in the bank's \"legal and constructive possession\" when offered for sale; its use is lawful; and \"There is no late payment penalty fee or increase in price in exchange for extending or rescheduling the date of payment of a murabahah receivable ...\" (393(a)(i)-(iv)).",
+    "**Capital**: see 4.12."
+   ]
+  },
+  {
+   "t": "h",
+   "l": 2,
+   "x": "5.3 Bank Negara Malaysia",
+   "id": "crs-51"
+  },
+  {
+   "t": "p",
+   "x": "The Policy Document on Murabahah was issued on 23 December 2013 and \"comes into effect on 1 January 2014\" (BNM 6.1); it supersedes the Shariah Parameter Reference 1 – Murabahah of 26 August 2009 (BNM 7.1). It covers the murabahah contract and the MPO (BNM 3.1). Each paragraph is marked **S** (a standard that must be complied with) or **G** (guidance) (BNM 8.2)."
+  },
+  {
+   "t": "p",
+   "x": "**Shari'ah requirements**: definition (10.1); binding, a trust sale (11.1-11.2); parties, offer and acceptance (12); the asset and its transfer, possession and risk, defects (13); price, cost, mark-up and reference rates, rescheduling and default (14); the MPO and the promise (15); the purchasing agent (16); guarantees, collateral, deposits and *'urbun* (17); rebate (18); late payment charges (19); dissolution and completion (20-21)."
+  },
+  {
+   "t": "p",
+   "x": "**Operational requirements**: board and Shariah committee duties (22); documentation, including what the murabahah documents must contain (among them a rebate provision for early settlement and a compensation clause for default, 23.6(d)-(e)), separate agency and promise documents, proof of ownership before the sale (23.17), the currency of settlement (23.18), pricing policy (23.19), transfer (23.20) and inventory (23.21) (23.1-23.21); disclosure to customers (24); risk management (25). The document is to be read with other BNM texts, including its guidelines on rebate (*ibra'*) for sale-based financing and on late payment charges (App. 5)."
+  },
+  {
+   "t": "p",
+   "x": "**Points to discuss.** Bank Negara Malaysia differs from AAOIFI on: compensation for late payment as income (19.2); a rebate clause required where the authority imposes it (18.2), and a rebate provision among the required documents (23.6(d)); reference rates such as KLIBOR for the mark-up (14.3); the customer as purchasing agent as a normal option (16.1); rescheduling into a new contract (14.14) and buy-back from a defaulting purchaser (14.16); a conventional fixed deposit as collateral up to its principal (17.7); the customer agreeing to bear the takaful cost before the sale (17.5); the asset held by the customer in trust before the sale (15.13-15.14); and *'urbun*, which the seller keeps if the purchaser does not go ahead (17.17), where AAOIFI prefers a refund of what is left after actual damage (2/5/6), though its definitions appendix says the Institution \"may retain the whole amount\" (App. E)."
+  },
+  {
+   "t": "p",
+   "x": "**Shari'ah governance.** BNM's Shariah Governance Policy Document (issued 20 September 2019; in force from 1 April 2020, except para. 12.5, from 1 April 2023; paras. 4.1-4.2) applies to Islamic financial institutions (2.1). Where BNM's Shariah Advisory Council has made no ruling, or the Shariah committee cannot decide, the institution refers the matter to that Council (10.6). It must manage Shariah non-compliance risk through Shariah risk management, Shariah review and Shariah audit (16.3). The document has no murabahah-specific rule."
+  },
+  {
+   "t": "h",
+   "l": 2,
+   "x": "5.4 Central Bank of the UAE",
+   "id": "crs-52"
+  },
+  {
+   "t": "p",
+   "x": "The CBUAE's Standard re. Shari'ah Governance for Islamic Financial Institutions was \"Issued in Abu Dhabi on 21/04/2020\". It has no rules specific to murabahah. It requires the standard to be read with the standards and resolutions of the **Higher Shari'ah Authority** (the HSA) (3.2), and says the Board's Shari'ah governance framework \"should incorporate\" \"the three lines of defense approach comprising the business line, the support and control functions, and internal Shari'ah audit function\" (6.1); the institution \"must establish effective internal Shari'ah controls comprising of three lines of defense approach\" (9.1). It also defines an annual external Shari'ah audit (Art. 4, definition (c)). It names AAOIFI as one of the bodies whose professional certificates qualify the heads of internal Shari'ah control and audit (10.2(c), 11.2(c))."
+  },
+  {
+   "t": "h",
+   "l": 2,
+   "x": "5.5 Saudi Central Bank (SAMA)",
+   "id": "crs-53"
+  },
+  {
+   "t": "p",
+   "x": "SAMA's Shariah Governance Framework (February 2020) sets \"a minimum set of regulations and guidelines\" (Art. 1) so that Islamic banking transactions in Saudi Arabia are Shariah compliant. It contains no rules specific to murabahah and names no contract standard for it."
+  },
+  {
+   "t": "h",
+   "l": 2,
+   "x": "5.6 Securities Commission Malaysia",
+   "id": "crs-54"
+  },
+  {
+   "t": "p",
+   "x": "The SC Guidelines on Islamic Capital Market Products and Services, Chapter 26 (ringgit-denominated sukuk), have no section headed murabahah, but several general rules reach sukuk murabahah:"
+  },
+  {
+   "t": "ul",
+   "i": [
+    "**The asset**: for sukuk murabahah (and *bai' bithaman ajil*, *istisna'* and ijarah), the asset, \"whether tangible or intangible\", and its use must comply with Shariah, with prior consent of a chargee or joint owner (26.07(a)-(b)). \"Where the identified asset is in the form of a receivable, it must be mustaqir (established and certain) and transacted on spot either in the form of cash or commodities\" (26.07(c)). (Compare BNM 13.3(b): no asset \"which is debt in nature\"; AAOIFI 2/2/7.)",
+    "**Endorsement and use of proceeds**: an issuer \"must seek the endorsement from the SAC prior to lodgement\" (26.01), and must ensure the proceeds \"are utilised for Shariah - compliant purposes only\" (26.06).",
+    "**Asset pricing**: the purchase price of an identified asset \"must not exceed 1.51 times of\" its fair value or another appropriate value (26.10).",
+    "**Release (*ibra'*)** on debts under murabahah, including on early redemption, with the ibra' clause allowed in the main agreement, apart from the price (26.12-26.13); a floating profit rate in sukuk murabahah \"based on the principle of ibra'\" (26.14); early settlement charges \"up to the unearned profit amount\" (26.24); write-off of Tier 2 sukuk murabahah by ibra' at the point of non-viability (26.29).",
+    "**Compensation (*ta`widh*)** only on delay (26.15).",
+    "**Guarantee (*kafalah*)**: with or without a fee (26.18); executed separately (26.19); a conventional guarantee where kafalah cannot be procured (26.20); by any party, limited to the amount due and payable, including *ta`widh*, fees and expenses (26.21).",
+    "**Revising the terms**: profit rate down only by ibra', up only by a new contract that settles the first (26.60); maturity revised by a supplemental contract with no increase in the selling price (26.64), which does not end the first contract (26.66).",
+    "**Shari'ah adviser**: the adviser must issue a Shariah pronouncement, with its basis and rationale (26.05); a revision to the principal terms that has a Shariah implication needs the SAC's endorsement (26.02-26.03); one with no Shariah implication needs a letter of confirmation from the Shariah adviser (26.04)."
+   ]
+  },
+  {
+   "t": "p",
+   "x": "The resolutions of the SC's Shariah Advisory Council on murabahah are not covered here."
+  },
+  {
+   "t": "h",
+   "l": 2,
+   "x": "5.7 A compliance checklist for a murabahah product",
+   "id": "crs-55"
+  },
+  {
+   "t": "table",
+   "h": [
+    "#",
+    "Check",
+    "AAOIFI SS 8",
+    "BNM",
+    "IFSB-23",
+    "SC (sukuk)"
+   ],
+   "r": [
+    [
+     "1",
+     "The bank buys only at the customer's request, for a commodity he needs (Usmani: not for overheads, bills or salaries, p. 73)",
+     "2/1/1",
+     "",
+     "",
+     ""
+    ],
+    [
+     "1a",
+     "The customer has not already bought the item or accepted the supplier's offer; any prior contract genuinely excluded",
+     "2/2/1-2/2/2",
+     "If he has bought it, the bank must acquire ownership afresh (15.8)",
+     "",
+     ""
+    ],
+    [
+     "2",
+     "Supplier is a third party; related suppliers checked",
+     "2/2/3-2/2/4",
+     "The bank may assess the supplier (23.12) and must check the customer's capability (23.13) before the purchase",
+     "",
+     ""
+    ],
+    [
+     "2a",
+     "A supplier named by the customer: when the bank may decline",
+     "2/1/2",
+     "15.9",
+     "",
+     ""
+    ],
+    [
+     "2b",
+     "No musharakah joined to a promise to buy the partner's share by murabahah (a promise at market price, with a new contract, is allowed)",
+     "2/2/5",
+     "",
+     "",
+     ""
+    ],
+    [
+     "2c",
+     "The customer's written order: the asset, the estimated price, the proposed supplier",
+     "",
+     "23.4",
+     "",
+     ""
+    ],
+    [
+     "2d",
+     "The promise in due form; a general price list from a supplier is only \"an invitation to negotiate\"; an invoice addressed to the bank is preferable",
+     "2/1/3-2/1/4",
+     "",
+     "",
+     ""
+    ],
+    [
+     "3",
+     "The promise is one-sided (or carries an option to cancel); separate from the sale",
+     "2/3/1-2/3/3",
+     "15.2-15.3, 23.8",
+     "Binding or non-binding MPO, as the Shari'ah board decides (para. 421); both treated (paras. 425, 429)",
+     ""
+    ],
+    [
+     "4",
+     "No commitment fee; no fee for the credit facility; document costs shared evenly unless agreed, and only actual costs; syndication arrangement fee; feasibility study fee",
+     "2/4/1-2/4/5",
+     "",
+     "",
+     ""
+    ],
+    [
+     "4a",
+     "The customer as guarantor of the supplier's performance or delivery, but not of damage",
+     "2/5/1-2/5/2",
+     "15.15-15.16",
+     "",
+     ""
+    ],
+    [
+     "5",
+     "Deposit used only for actual loss; no opportunity cost",
+     "2/5/3-2/5/5, 4/2",
+     "15.6, 17.10-17.14",
+     "paras. 425, 429",
+     ""
+    ],
+    [
+     "5a",
+     "*'Urbun*: when taken, and what happens to it if the customer does not proceed (the frameworks differ)",
+     "2/5/6 (refund after actual damage preferred); App. E (may retain)",
+     "17.15-17.17 (seller keeps it)",
+     "para. 425 (owned by the bank)",
+     ""
+    ],
+    [
+     "6",
+     "The bank buys, owns and possesses the asset before the sale; risk is the bank's; possession actual or constructive",
+     "3/1/1, 3/2/1-3/2/5",
+     "13.1, 13.8, 15.7, 15.10, 15.17, 23.17; the acquisition genuine and documented (23.11)",
+     "para. 393(a)(i)-(ii)",
+     ""
+    ],
+    [
+     "6d",
+     "The contract with the supplier: at a meeting, or by offer and acceptance in writing or by modern means of communication",
+     "3/1/2",
+     "",
+     "",
+     ""
+    ],
+    [
+     "6e",
+     "A policy for tradable assets the bank keeps (safekeeping, condition, valuation, agents)",
+     "",
+     "23.21",
+     "",
+     ""
+    ],
+    [
+     "6c",
+     "Not several murabahah contracts on one asset at the same time",
+     "",
+     "13.11",
+     "",
+     ""
+    ],
+    [
+     "6a",
+     "Insurance or takaful before the sale: who pays; whether added to cost",
+     "3/2/6-3/2/7",
+     "15.11-15.12, 17.5",
+     "",
+     ""
+    ],
+    [
+     "6b",
+     "Asset held by the customer before the sale only in trust; loss through his negligence his",
+     "",
+     "15.13-15.14",
+     "",
+     ""
+    ],
+    [
+     "7",
+     "Customer as agent only where allowed; bank pays the supplier; agency in a separate document; liabilities separated in time; documents in the bank's name (or undisclosed agency)",
+     "3/1/3-3/1/7",
+     "Differs from 3/1/3 (\"dire need\"): the customer as agent is a normal option (16.1); 16.2-16.5, 23.7; also: the bank names the quotation it has chosen (16.6), stays liable for the asset (16.10) and checks that the asset meets the customer's needs (23.14); differs from 3/1/4: the agent may advance his own money \"for partial payment of the purchase price\", reimbursed or set off against the price (16.7-16.8); agency and purchase-undertaking documents executed before the acquisition where used to mitigate risk (25.9)",
+     "",
+     ""
+    ],
+    [
+     "7a",
+     "The sale is a separate act after possession; the customer cannot be forced to buy",
+     "4/1",
+     "Compare: once the agent has bought, the murabahah \"must be entered into\" (16.9)",
+     "",
+     ""
+    ],
+    [
+     "8",
+     "Cost disclosed: direct costs only; credit purchase disclosed; currency of the cost disclosed",
+     "4/3-4/4; App. D (currency)",
+     "14.2, 14.5-14.10; App. 4 (25.24)",
+     "",
+     ""
+    ],
+    [
+     "8a",
+     "A later discount from the supplier: passed to the customer (AAOIFI); BNM: a discount at purchase (14.9), no rule on later discounts",
+     "4/5",
+     "14.9",
+     "",
+     ""
+    ],
+    [
+     "8b",
+     "Defects: hidden defects, the defect option, sale \"as is\"",
+     "4/9-4/10",
+     "13.13-13.17; recourse for a defect (15.18), or a clause exempting the seller and assigning recourse against the supplier, with the supplier's consent (15.19)",
+     "",
+     ""
+    ],
+    [
+     "9",
+     "Price and profit fixed at the sale; no floating profit after the sale",
+     "4/6-4/7",
+     "14.1-14.4; differs: 14.3 allows a reference rate such as KLIBOR for the mark-up, and 18.3 periodic ibra' \"based on certain benchmark\"",
+     "",
+     "Differs: 26.14 allows a floating rate in sukuk murabahah by ibra'"
+    ],
+    [
+     "10",
+     "No deferred murabahah in gold, silver or currency; no debt as the asset",
+     "2/2/6 (gold, silver, currency); 2/2/7 and App. D (debt)",
+     "13.3-13.4",
+     "",
+     "Differs: 26.07(c) allows a receivable that is established and transacted on spot"
+    ],
+    [
+     "10a",
+     "Payment in another currency only by agreement at the time of payment (AAOIFI), or as agreed (BNM)",
+     "5/10",
+     "14.10, 14.12, 23.18",
+     "",
+     ""
+    ],
+    [
+     "11",
+     "Late payment: no increase for the bank, or only what the framework allows; actual recovery costs",
+     "5/6, 5/8; SS 3, 2/1/4 (recovery costs)",
+     "19.1-19.2; 14.18; recovery costs may be claimed from the collateral by agreement (17.9)",
+     "para. 393(a)(iv)",
+     "26.15"
+    ],
+    [
+     "11a",
+     "Acceleration of the instalments on default",
+     "5/1",
+     "14.19",
+     "",
+     ""
+    ],
+    [
+     "12",
+     "Rebate: not stipulated (AAOIFI), or as the authority requires (BNM)",
+     "5/9",
+     "18.1-18.3; documents must include a rebate provision (23.6(d))",
+     "",
+     "Differs: 26.13(c) allows the ibra' clause in the main agreement; 26.24 early settlement charges; 26.29 (Tier 2 sukuk murabahah written off by ibra')"
+    ],
+    [
+     "13a",
+     "After a default buy-back, a lease ending in ownership (*ijarah muntahia bi al-tamlik*)",
+     "",
+     "14.17",
+     "",
+     ""
+    ],
+    [
+     "13",
+     "No roll-over or paid rescheduling",
+     "2/2/8, 5/7",
+     "14.13 (no increase); differs: 14.14 allows settlement by a new contract, 14.16 buy-back on default",
+     "para. 393(a)(iv)",
+     "Differs: 26.60 (a rise only by a new contract that settles the first); 26.64 (no increase in price)"
+    ],
+    [
+     "14",
+     "Securities and cheques: when taken, and on what terms",
+     "5/2-5/5",
+     "17.6-17.8; takaful from the purchaser covering the debt on his loss of legal capacity (17.4); differs: 17.7 accepts a conventional fixed deposit up to principal",
+     "para. 426",
+     "Differs: 26.18 (kafalah with or without fee, against Usmani's classical bar, 4.6), 26.20 (a conventional guarantee where kafalah cannot be had); 26.19, 26.21"
+    ],
+    [
+     "15",
+     "Title not withheld until full payment",
+     "5/4",
+     "13.18",
+     "",
+     ""
+    ],
+    [
+     "16",
+     "Accounting standard identified",
+     "FAS 28",
+     "",
+     "",
+     ""
+    ],
+    [
+     "16a",
+     "After the sale, the customer's refusal to take delivery provided for",
+     "4/11",
+     "",
+     "",
+     ""
+    ],
+    [
+     "16b",
+     "Ending the contract: the cases of dissolution and what is returned; completion by full payment, transfer of the debt (*hiwalah*), rebate or set-off, after which both are free (21.1-21.2)",
+     "",
+     "20.1-20.3, 21.1-21.2",
+     "",
+     ""
+    ],
+    [
+     "16c",
+     "Disclosure to the customer before the contract",
+     "",
+     "24.1",
+     "",
+     ""
+    ],
+    [
+     "16d",
+     "Capital treatment by stage: inventory before the sale, binding or non-binding MPO, receivable after the sale",
+     "",
+     "",
+     "paras. 437-439",
+     ""
+    ],
+    [
+     "16e",
+     "Arabic terms in the documents explained or translated",
+     "",
+     "23.9",
+     "",
+     ""
+    ],
+    [
+     "16f",
+     "Tawarruq: the onward sale of the commodity (4.12)",
+     "SS 30, 4/5-4/9, 5/2",
+     "SAC ruling, 199th meeting",
+     "paras. 442-451",
+     ""
+    ],
+    [
+     "17",
+     "Shariah committee and Shariah review and audit in place",
+     "",
+     "22.1-22.3; SG PD 2019, 10.6, 16.3",
+     "",
+     "26.01 (SAC endorsement before lodgement), 26.02-26.05, 26.06 (proceeds for Shariah-compliant purposes)"
+    ]
+   ]
+  },
+  {
+   "t": "p",
+   "x": "For institutions under the Central Bank of the UAE or the Saudi Central Bank, row 17 is governed by their own governance texts (CBUAE 3.2, 6.1, 10.2, 11.2; SAMA SGF); neither has a murabahah-specific rule (5.4-5.5)."
+  },
+  {
+   "t": "hr"
+  },
+  {
+   "t": "h",
+   "l": 1,
+   "x": "Part 6. Teaching aids",
+   "id": "crs-56"
+  },
+  {
+   "t": "h",
+   "l": 2,
+   "x": "6.1 Case studies",
+   "id": "crs-57"
+  },
+  {
+   "t": "p",
+   "x": "*All five cases are illustrations made for this manual.*"
+  },
+  {
+   "t": "p",
+   "x": "**Case 1: The paperwork signed on one day.** A bank signs the promise, the agency, the customer's offer and its own acceptance on the same morning, before the supplier has delivered."
+  },
+  {
+   "t": "p",
+   "x": "*Discussion points:* No sale before the bank owns and possesses the goods (AAOIFI SS 8, 3/1/1; BNM 15.7; Usmani, p. 105, mistake 3). The risk must sit with the bank between buying and selling (Usmani, p. 75; AAOIFI SS 8, 3/1/5, 3/2/2). The stages must really happen in order (Usmani, pp. 74-75, 106)."
+  },
+  {
+   "t": "p",
+   "x": "**Case 2: The trader's costs.** A trader bought cloth for 10,000, paid 500 freight and 800 for dyeing, and pays 1,000 a month in shop rent. He wants to sell on murabahah at 10% over cost."
+  },
+  {
+   "t": "p",
+   "x": "*Discussion points:* Freight: in the basic price but earning no profit unless disclosed (Malik); may be added by custom (al-Kasani; AAOIFI 4/3 \"transportation\"; BNM App. 4). Dyeing: earns profit like the goods (Malik); may be added by custom (al-Kasani); must be disclosed as it is (Ahmad's apparent view, per Ibn Qudamah, for fulling, mending, embellishing and sewing; applied here to dyeing); a hired worker's wage may be added and stated as \"it stood me at so much\" (al-Sha'bi, al-Hakam, al-Shafi'i) (3.2). Shop rent: not cost (Usmani, p. 71; BNM 14.6; and, for AAOIFI, only direct third-party costs, 4/3-4/4). With a 10% mark-up: on Malik's view, 10,000 + 800 earn profit and 500 freight is added without profit (11,880 + 500 = 12,380); where both are added with profit, 11,300 x 1.1 = 12,430."
+  },
+  {
+   "t": "p",
+   "x": "**Case 3: The hidden credit.** A dealer bought a car on six months' credit and sells it the next day on murabahah, saying only \"it cost me 50,000\"."
+  },
+  {
+   "t": "p",
+   "x": "*Discussion points:* Must he disclose the credit (Ibn Qudamah; al-Kasani; AAOIFI SS 8, 4/3)? What can the buyer do? Take at the price paid now or cancel (a narration from Ahmad; Abu Hanifah; al-Shafi'i); take or return (al-Kasani); keep the car on the same credit term (Ahmad per Ibn al-Mundhir; Shurayh; the Ja'fari report) (3.3.1)."
+  },
+  {
+   "t": "p",
+   "x": "**Case 4: The late payer.** A customer is two months late. The bank wants to add 1.5% a month and keep it."
+  },
+  {
+   "t": "p",
+   "x": "*Discussion points:* No increase for the bank: Usmani; AAOIFI SS 8, 5/6 and 5/8 (only an undertaking to donate to charity); IFSB 393(a)(iv) (no late payment penalty fee); the Fiqh Academy, Resolution 51. BNM 19.2: compensation for actual loss may be income; the penalty goes to charity. FAS 28, para. 38. Usmani also reports, and rejects, a proposal by some contemporary scholars for compensation from deliberate defaulters (4.7)."
+  },
+  {
+   "t": "p",
+   "x": "**Case 5: Paying early.** A customer wants to settle a three-year murabahah after one year and asks for a discount."
+  },
+  {
+   "t": "p",
+   "x": "*Discussion points:* Not as a contractual right (Usmani; AAOIFI SS 8, 5/9); allowed if not based on prior agreement (Fiqh Academy, Resolution 64); BNM 18.2 where the authority requires a rebate clause, and 23.6(d) on the documents; SC *ibra'*, with the clause allowed in the main agreement (26.12-26.13), and early settlement charges up to the unearned profit (26.24). Classically: most jurists Ibn Qudamah names disliked an agreed discount for early payment; Ibn Abbas, al-Nakha'i and Ibn Sirin are reported to have allowed it (4.8)."
+  },
+  {
+   "t": "h",
+   "l": 2,
+   "x": "6.2 Review questions (with answers)",
+   "id": "crs-58"
+  },
+  {
+   "t": "ol",
+   "i": [
+    "**How does murabahah differ from musawamah?** In murabahah the seller states his cost and his profit; in musawamah he states only a price (Usmani, pp. 65-66).",
+    "**Must payment in murabahah be deferred?** No; it may be spot or deferred (Usmani, p. 65; BNM 14.11).",
+    "**Name two costs that may and two that may not be added to the cost.** May: freight and customs duty (Usmani, p. 71); transportation and storage (AAOIFI SS 8, 4/3; BNM App. 4, 25.24). May not: staff salaries and premise rent (Usmani, p. 71; BNM 14.6); the bank's own staff's pay (AAOIFI SS 8, 4/4).",
+    "**What happens if the seller overstated his cost?** Views differ: the excess and its profit are taken off (the Hanbalis; al-Thawri; Ibn Abi Layla; one Shafi'i view; Abu Yusuf); taken off, with an option to cancel (Ahmad's text in Hanbal's narration; reported for al-Shafi'i); the buyer may keep at the full price or return (Abu Hanifah, for murabahah; Muhammad); if the goods are gone, value or true cost plus profit (Malik) (3.4).",
+    "**Is the customer's promise to buy binding?** Al-Shafi'i keeps both sides free (*al-Umm* 3:39); the Ja'fari report bars binding him before the goods are bought (al-Kafi 5, Commerce, \"Murabahah\", no. 6); Usmani reports a classical view, attributed to Abu Hanifah, al-Shafi'i, Ahmad and some Malikis, that a promise is not enforceable; the Fiqh Academy calls a one-sided promise morally binding, and legally binding where the promisee has incurred expenses on it; AAOIFI and BNM make it binding (BNM: once the seller has acted to acquire the asset, 15.2), with compensation for actual loss (4.3).",
+    "**Which period is the \"only feature\" that distinguishes murabahah from an interest loan, for Usmani?** The period between the bank's purchase and its sale to the client, when the goods are at the bank's risk (Usmani, p. 75).",
+    "**May a murabahah be rolled over?** Usmani and AAOIFI: no (Usmani, pp. 98-99; AAOIFI SS 8, 2/2/8). BNM allows rescheduling without increase and settlement by a new contract (BNM 14.13-14.14). The SC Guidelines allow a higher profit rate only by a new contract that settles the first, and a later maturity only with no increase in the price (SC 26.60, 26.64).",
+    "**May a Malaysian bank keep a late-payment charge?** Compensation for actual loss, yes; a penalty, no (BNM 19.2).",
+    "**May the profit be tied to LIBOR?** Usmani: not invalid but undesirable; AAOIFI: a known indicator may be a \"comfort indicator\" at the promise stage, but the profit at the sale is a fixed percentage \"not tied up with LIBOR or a time factor\" (4/6); BNM: a reference rate may be used and must be specified (14.3-14.4); the SC Guidelines: a floating rate in sukuk murabahah by ibra' (26.14) (4.10).",
+    "**Which accounting standard applies?** AAOIFI FAS 28, from 1 January 2019 (FAS 28, para. 51)."
+   ]
+  },
+  {
+   "t": "h",
+   "l": 2,
+   "x": "6.3 Common mistakes",
+   "id": "crs-59"
+  },
+  {
+   "t": "table",
+   "h": [
+    "Mistake",
+    "Correction"
+   ],
+   "r": [
+    [
+     "\"Murabahah means a loan with a mark-up.\"",
+     "It is a sale; the bank must own the goods and carry their risk first (Usmani, pp. 65, 73)."
+    ],
+    [
+     "\"Murabahah must be on credit.\"",
+     "Payment may be spot or deferred (Usmani, p. 65)."
+    ],
+    [
+     "\"Any expense of the bank may go into the cost.\"",
+     "Only direct costs of the goods; not overheads (Usmani, p. 71; AAOIFI SS 8, 4/4; BNM 14.6)."
+    ],
+    [
+     "\"All schools agree on what happens if the seller lies about his cost.\"",
+     "They differ: deduction; deduction with an option; an option to keep at full price or return; and Malik's rules by value (3.4)."
+    ],
+    [
+     "\"A higher credit price is interest.\"",
+     "Usmani reports that \"all the four schools ... and the majority\" allow a higher price fixed at the sale, and an increase after it is not allowed (Usmani, pp. 79-81; *Tanwir al-Miqbas*, on 2:275); the Fiqh Academy also allows it (Resolution 51). But offering a cash price and a credit price together, with neither fixed, is \"two sales in one\" for the majority as Ibn Qudamah reports them (3.5)."
+    ],
+    [
+     "\"Every framework bars any late-payment income.\"",
+     "Bank Negara Malaysia allows compensation for actual loss as income (BNM 19.2)."
+    ],
+    [
+     "\"The customer may sell the goods to the bank and buy them back.\"",
+     "Not allowed (Usmani, p. 75; AAOIFI SS 8, 2/2/3). Bank Negara Malaysia has two different rules: where the customer has already bought, the bank acquires ownership afresh (15.8); and after default the bank may buy the asset back from the purchaser for cash (14.16) (4.5, 4.9)."
+    ],
+    [
+     "\"Al-Shafi'i allowed the binding promise used by banks.\"",
+     "He allowed the arrangement with both sides free; if they bound themselves, he held it void (*al-Umm* 3:39)."
+    ]
+   ]
+  },
+  {
+   "t": "hr"
+  },
+  {
+   "t": "h",
+   "l": 1,
+   "x": "Part 7. Scholars and works quoted",
+   "id": "crs-60"
+  },
+  {
+   "t": "table",
+   "h": [
+    "#",
+    "Scholar",
+    "Dates",
+    "School",
+    "Work quoted",
+    "Used in"
+   ],
+   "r": [
+    [
+     "1",
+     "Malik ibn Anas",
+     "d. 795",
+     "Maliki",
+     "*al-Muwatta*, Business Transactions, no. 1425 in the English translation quoted (Kitab al-Buyu', Bab bay' al-murabahah, no. 77, in the 'Abd al-Baqi edition, 2:668)",
+     "3.2, 3.4, 3.7, 3.10, 6"
+    ],
+    [
+     "2",
+     "Al-Shafi'i",
+     "d. 820",
+     "Shafi'i",
+     "*al-Umm* 3:39",
+     "4.3, 6"
+    ],
+    [
+     "3",
+     "Al-Kasani",
+     "d. 1191",
+     "Hanafi",
+     "*Bada'i' al-Sana'i'* 5:220-226",
+     "1.2, 2, 3, 3.1.1, 6"
+    ],
+    [
+     "4",
+     "Ibn Qudamah",
+     "1147-1223",
+     "Hanbali",
+     "*al-Mughni* 4:136-143, 4:175-177, 4:367",
+     "1.2, 2.3, 3, 4.3, 4.8, 6"
+    ],
+    [
+     "5",
+     "Al-Kulayni, reporting Imams abu Ja'far, Abu Abdullah and Abu al-Hasan",
+     "c. 864-941",
+     "Ja'fari",
+     "*al-Kafi*, vol. 5, Book of Commerce: \"Murabahah\" chapter, nos. 1-8; \"'Aynah\" chapter, no. 2 (English and Arabic)",
+     "2.3.3, 2.3.4, 3.3.1, 3.3.3, 3.7, 3.10, 4.3, 4.12, 6.2"
+    ],
+    [
+     "6",
+     "Ibn Babawayh (al-Shaykh al-Saduq), reporting Imam Abu Abdullah",
+     "d. 991",
+     "Ja'fari",
+     "*Man la yahduruh al-faqih*, vol. 3, no. 3794 (English)",
+     "2.3.4, 3.3.1"
+    ],
+    [
+     "7",
+     "Ibn Abbas (*Tanwir al-Miqbas* is attributed to him; the attribution is not certain, 2.3.1)",
+     "d. 686",
+     "(Companion)",
+     "*Tanwir al-Miqbas*, on 2:275 (English)",
+     "2.3.1, 6.3"
+    ],
+    [
+     "8",
+     "Muhammad Taqi Usmani",
+     "b. 1943",
+     "Hanafi",
+     "*An Introduction to Islamic Finance*, pp. 12-13, 65-106",
+     "throughout"
+    ]
+   ]
+  },
+  {
+   "t": "p",
+   "x": "**Others named, as the authors give them:** Abu Hanifah and Ahmad ibn Hanbal, whose views are reported throughout Part 3; Abu Yusuf and Muhammad (named only so) and Zufar (named by al-Kasani); al-Khiraqi, al-Qadi, Abu al-Khattab, Ibn Abi Musa, Hanbal, Abu Talib and Ibn al-Mundhir (named by Ibn Qudamah); and, as holders of views in Ibn Qudamah's lists, Ibn Umar, Ibn Abbas, Masruq, al-Hasan, Ikrimah, Sa'id ibn Jubayr, Ata' ibn Yasar, Ishaq, Sa'id ibn al-Musayyib, Ibn Sirin, Shurayh, al-Nakha'i, al-Thawri, Ibn Abi Layla, Tawus, al-Awza'i, Abu Thawr, al-Sha'bi, al-Hakam and Hammad; and, on early-payment discounts, Zayd ibn Thabit, al-Qasim, Salim, Ibn 'Uyaynah and Hushaym (*al-Mughni* 4:367). Abu Bakr and Bilal appear in the reports in 2.3.2; 'Umar ibn al-Khattab in AAOIFI's basis for *'arboun*; Muyassir, Jarrah al-Mada'ini, al-Halabi, Isma'il ibn 'Abd al-Khaliq, Abu al-Hasan and others in the Ja'fari reports; al-Kalbi, Abu Salih and Muhammad ibn Marwan al-Suddi in the chain of *Tanwir al-Miqbas*; Ibn Taymiyyah and Ibn al-Qayyim on tawarruq, as AAOIFI SS 30 reports them (4.12); Ibn 'Umar and Ibn Sirin on *'arboun*, with Malik, al-Shafi'i, the people of opinion and Abu al-Khattab on the other side (*al-Mughni* 4:175)."
+  },
+  {
+   "t": "p",
+   "x": "**Hadith graders cited:** al-Majlisi (*Mir'at al-'Uqul*) and al-Behbudi (*Sahih al-Kafi*; *Sahih al-Faqih*), for the Ja'fari reports. The Sunni hadith in this manual are given as the jurists and standards cite them; no grade is given for them here."
+  },
+  {
+   "t": "p",
+   "x": "**Institutions:** AAOIFI, IFSB, Bank Negara Malaysia (and its Shariah Advisory Council), Central Bank of the UAE and its Higher Shari'ah Authority, Saudi Central Bank, Securities Commission Malaysia, the International Islamic Fiqh Academy (Resolutions 40-41, 51, 64, 72 and 179, from the Academy's own pages; also as Usmani and AAOIFI cite it); and, as AAOIFI SS 30 cites them, the Islamic Fiqh Academy of the Muslim World League and the Standing Committee of the Supreme Board of Shari'ah Scholars of Saudi Arabia."
+  },
+  {
+   "t": "hr"
+  },
+  {
+   "t": "h",
+   "l": 1,
+   "x": "Part 8. Glossary",
+   "id": "crs-61"
+  },
+  {
+   "t": "table",
+   "h": [
+    "Word",
+    "Plain meaning"
+   ],
+   "r": [
+    [
+     "AH",
+     "A year of the Islamic lunar calendar, counted from the Prophet's emigration to Medina in 622 CE"
+    ],
+    [
+     "'Arboun ('urbun)",
+     "An earnest payment at the sale, giving the buyer a period to decide"
+    ],
+    [
+     "Ashab al-ra'y",
+     "\"The people of opinion\": a name used by Ibn Qudamah for a group of jurists; he does not list them"
+    ],
+    [
+     "Bay'",
+     "Sale"
+    ],
+    [
+     "Bay' al-bara'ah",
+     "A sale \"as is\", free of liability for defects"
+    ],
+    [
+     "Bay' bil-wafa'",
+     "A sale with a promise to resell when the price is returned"
+    ],
+    [
+     "Bay' mu'ajjal",
+     "A sale on deferred payment"
+    ],
+    [
+     "BLR, BFR, COF",
+     "Base Lending Rate, Base Financing Rate, Cost of Funds: reference rates named by Bank Negara Malaysia"
+    ],
+    [
+     "Dah yazdah",
+     "\"Ten, eleven\": a profit stated as a ratio of the cost (one on every ten)"
+    ],
+    [
+     "Fiqh",
+     "Islamic law as the jurists work it out"
+    ],
+    [
+     "Gharamah",
+     "A penalty; in Malaysian practice, a late-payment penalty that goes to charity"
+    ],
+    [
+     "Hadith",
+     "A report of what the Prophet Muhammad said, did or approved"
+    ],
+    [
+     "Hamish jiddiyyah (HJ)",
+     "A security deposit paid with a promise to buy, to show seriousness; \"HJ\" in the IFSB text"
+    ],
+    [
+     "Ibra'",
+     "Release of a right, such as part of a debt"
+    ],
+    [
+     "IIFS",
+     "Institutions offering Islamic financial services: the IFSB's term for Islamic banks and similar institutions"
+    ],
+    [
+     "'Inah",
+     "A sale and buy-back on different terms; AAOIFI calls it \"sell and buy back\" and treats it as prohibited (SS 8, App. D); SS 30 defines it beside tawarruq (4.12). The schools' rulings on it are not set out in this manual"
+    ],
+    [
+     "Ishrak",
+     "Selling a share of goods at its share of the cost"
+    ],
+    [
+     "Istihsan",
+     "Juristic preference: a ruling that departs from strict analogy for a reason the jurist judges stronger"
+    ],
+    [
+     "Istisna'",
+     "An order to manufacture or build something, with the price agreed in advance"
+    ],
+    [
+     "Kafil / kafalah",
+     "A guarantor / a guarantee"
+    ],
+    [
+     "Karahat tanzih",
+     "A mild dislike: the act is discouraged but valid"
+    ],
+    [
+     "Khiyanah",
+     "Breach of trust; in murabahah, a false statement of cost"
+    ],
+    [
+     "Khiyar al-'ayb",
+     "The defect option: the buyer's right to return goods with a hidden defect"
+    ],
+    [
+     "KLIBOR, LIBOR",
+     "Interbank interest rates (Kuala Lumpur; London) used as benchmarks"
+    ],
+    [
+     "Madhhab",
+     "A school of law"
+    ],
+    [
+     "Mudarabah / mudarib",
+     "A partnership in which one party gives the capital and the other (the *mudarib*) works with it, the profit being shared"
+    ],
+    [
+     "Mukatab",
+     "A slave who has contracted to buy his freedom"
+    ],
+    [
+     "Mukhatarah",
+     "A hazard or gamble"
+    ],
+    [
+     "Murabahah",
+     "A sale at the seller's stated cost plus a stated profit"
+    ],
+    [
+     "Murabahah to the purchase orderer (MPO)",
+     "The bank's version: the customer promises to buy goods the bank will acquire"
+    ],
+    [
+     "Musawamah",
+     "A bargained sale, with no reference to the seller's cost"
+    ],
+    [
+     "Qirat",
+     "A small unit of weight; here, a fraction of a gold dinar"
+    ],
+    [
+     "Ra's al-mal",
+     "\"Capital\": here, the seller's cost, the first price"
+    ],
+    [
+     "Raqm",
+     "The price written on the goods"
+    ],
+    [
+     "Riba",
+     "\"Increase\": usury; forbidden. In this manual it appears as an extra on a debt for time (4.7-4.9) and as an increase in exchanges of gold, silver, currencies and other *ribawi* goods (3.6)"
+    ],
+    [
+     "Ribawi asset",
+     "An asset subject to the rules of usury, such as gold, silver and currency"
+    ],
+    [
+     "Ribh",
+     "Profit"
+    ],
+    [
+     "SAC",
+     "Shariah Advisory Council. Bank Negara Malaysia and the Securities Commission Malaysia each have one; they are two different bodies"
+    ],
+    [
+     "Sahih",
+     "\"Sound\": a grade word"
+    ],
+    [
+     "Salam",
+     "A sale in which the price is paid now for goods to be delivered later"
+    ],
+    [
+     "SGF",
+     "SAMA's Shariah Governance Framework (February 2020)"
+    ],
+    [
+     "Shari'ah",
+     "Islamic law as a whole"
+    ],
+    [
+     "Sukuk",
+     "Islamic investment certificates"
+    ],
+    [
+     "Sulh",
+     "Settlement of a claim or debt"
+    ],
+    [
+     "Sunnah",
+     "The Prophet's example, known through hadith"
+    ],
+    [
+     "Takaful",
+     "Islamic mutual insurance"
+    ],
+    [
+     "Ta'widh",
+     "Compensation; in Bank Negara Malaysia's text, compensation for actual loss from late payment, which may be income (BNM 19.2)"
+    ],
+    [
+     "Tawarruq",
+     "Buying a commodity on credit and selling it for cash to someone else, to obtain cash"
+    ],
+    [
+     "Tawliyah",
+     "Resale at cost, with no profit"
+    ],
+    [
+     "Wa'd",
+     "A promise"
+    ],
+    [
+     "Wadi'ah (in sale), muwada'ah",
+     "Resale at a stated loss on the cost (3.1.1)"
+    ],
+    [
+     "Wakil / wakalah",
+     "An agent / agency"
+    ]
+   ]
+  },
+  {
+   "t": "hr"
+  },
+  {
+   "t": "h",
+   "l": 1,
+   "x": "Sources",
+   "id": "crs-62"
+  },
+  {
+   "t": "p",
+   "x": "**Books**"
+  },
+  {
+   "t": "ul",
+   "i": [
+    "Muhammad Taqi Usmani, *An Introduction to Islamic Finance*, Quranic Studies Publishers (Maktaba Ma'ariful Qur'an), Karachi, as on the cover of the PDF copy used (pages as printed on the page footers); pp. 12-13, 65-106.",
+    "Malik ibn Anas, *al-Muwatta*, Business Transactions, no. 1425, in English translation (in the 'Abd al-Baqi edition, Kitab al-Buyu', no. 77, 2:668).",
+    "Al-Shafi'i, *al-Umm*, Dar al-Fikr edition, vol. 3, p. 39.",
+    "Al-Kasani, *Bada'i' al-Sana'i' fi Tartib al-Shara'i'*, first edition, Cairo, 1327-1328 AH (vol. 5: Matba'at al-Jamaliyyah), vol. 5, pp. 220-226.",
+    "Ibn Qudamah, *al-Mughni*, Maktabat al-Qahirah, 1388-1389 AH, vol. 4, pp. 136-143, 175-177 and 367.",
+    "Al-Kulayni, *al-Kafi*, vol. 5, Book of Commerce, chapter \"Selling for Capital with an Additional Certain Percentage Profit (Murabahah) or a Certain Amount of Profit with Mention of Percentage Ratio\", nos. 1-8, and chapter \"Merchandise Sold on Credit Is Purchased Back for Cash at a Lower Price Called ('Aynah)\", no. 2, in English translation, with the Arabic.",
+    "Ibn Babawayh (al-Shaykh al-Saduq), *Man la yahduruh al-faqih*, vol. 3, no. 3794, in English translation.",
+    "*Tanwir al-Miqbas min Tafsir Ibn 'Abbas* (attributed to Ibn Abbas; also catalogued under al-Firuzabadi), on Qur'an 2:275, in English translation; the Arabic and the note on its chain from quranpedia.net (https://quranpedia.net/ayahs/2/275/1/363).",
+    "Hadith grades: Muhammad Baqir al-Majlisi, *Mir'at al-'Uqul*; Muhammad Baqir al-Behbudi, *Sahih al-Kafi* and *Sahih al-Faqih*."
+   ]
+  },
+  {
+   "t": "p",
+   "x": "**Standards and regulators**"
+  },
+  {
+   "t": "ul",
+   "i": [
+    "AAOIFI Shari'ah Standard 8, Murabahah (issued 16 May 2002; current amended version adopted at meeting no. 39).",
+    "AAOIFI Shari'ah Standard 30, Monetization (Tawarruq) (issued 13 November 2006; adopted at meeting no. 17, Makkah, 18-23 November 2006).",
+    "AAOIFI Shari'ah Standard 3, clause 2/1/4.",
+    "AAOIFI Financial Accounting Standard 28, Murabaha and Other Deferred Payment Sales (effective 1 January 2019).",
+    "IFSB-23, Revised Capital Adequacy Standard for Institutions Offering Islamic Financial Services [Banking Segment] (December 2021).",
+    "International Islamic Fiqh Academy, Resolutions 40-41 (2/5, 3/5), 51 (2/6), 64 (2/7), 72 (3/8) and 179 (5/19), from the Academy's site: https://iifa-aifi.org/en/32332.html, /32398.html, /32442.html, /32466.html, /32987.html.",
+    "Bank Negara Malaysia, Shariah Advisory Council, ruling on the execution of tawarruq via straight-through processing (199th meeting, 26 November 2019; published 19 May 2020), https://www.bnm.gov.my/-/ruling-of-the-shariah-advisory-council-sac-of-the-bank-negara-malaysia-at-its-199th-meeting.",
+    "Bank Negara Malaysia, Policy Document on Murabahah, BNM/RH/STD 028-4, issued 23 December 2013, in force 1 January 2014.",
+    "Bank Negara Malaysia, Policy Document on Shariah Governance, BNM/RH/PD 028-100, issued 20 September 2019.",
+    "Central Bank of the UAE, Standard re. Shari'ah Governance for Islamic Financial Institutions, issued 21 April 2020.",
+    "Saudi Central Bank, Shariah Governance Framework for Local Banks Operating in Saudi Arabia, February 2020.",
+    "Securities Commission Malaysia, Guidelines on Islamic Capital Market Products and Services, SC-GL/1-2022 (R2-2026), Chapter 26, https://www.sc.com.my/regulation/guidelines/islamic-capital-market-products-and-services."
+   ]
+  }
+ ]
+}

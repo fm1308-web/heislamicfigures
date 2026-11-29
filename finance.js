@@ -1739,7 +1739,7 @@ window.FinanceView = (function(){
   // ── Lecture levels (28 Nov 2026, Adam): BASICS (Qur'an words, chapters 1-3), CHAIN (development steps
   //    per contract, chapter 4), COURSE (the full professional manual per contract, only once it has passed QA).
   //    A contract is listed here ONLY when its file data/Finance/courses/<id>.json is built from a QA-passed manual.
-  var COURSE_IDS = { C01:true, C02:true };
+  var COURSE_IDS = { C01:true, C02:true, C03:true, C05:true, C08:true, C10:true };
   var _lecLevel = 'basics';
   var _courseCache = {};
 

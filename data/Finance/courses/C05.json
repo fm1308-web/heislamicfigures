@@ -1,0 +1,2804 @@
+{
+ "_meta": {
+  "type": "usul_course",
+  "contract": "C05",
+  "built": "2026-11-29",
+  "built_by": "Factory Code window",
+  "from": "research-drops/usul-master-lectures/salam/lecture-salam.md",
+  "edition": 3,
+  "qa": "Independent QA v1-v3 (QA-REPORT-20261129-salam-*); v3 PASS WITH MINOR, 0 MAJOR (QA-REPORT-20261129-salam-v3.md); Adam: plug in all that are ready, 29 Nov 2026",
+  "words": 22938
+ },
+ "contract": "C05",
+ "title": "Salam: A Teacher's Manual",
+ "subtitle": [
+  "From the classical forward sale to the governance rules. Master course, edition 3 (2026).",
+  "One of the core contracts of Islamic finance."
+ ],
+ "blocks": [
+  {
+   "t": "h",
+   "l": 2,
+   "x": "How to use this manual",
+   "id": "crs-1"
+  },
+  {
+   "t": "p",
+   "x": "**Who it is for.** A teacher who will explain salam (a sale with the price paid now and the goods delivered later) to people who work in finance but know no Arabic and nothing of Islamic law. The manual assumes no prior knowledge. Every Arabic word is explained the first time it appears and is listed in the glossary (Part 8)."
+  },
+  {
+   "t": "p",
+   "x": "**How it is built.** Eight parts, each building on the last:"
+  },
+  {
+   "t": "ol",
+   "i": [
+    "The word and the idea",
+    "Salam in academic terms: what kind of contract it is, and why it is allowed",
+    "The rules of the classical contract, with every school's position",
+    "Salam in practice: how banks use it today",
+    "Governance: what the regulators and standard-setters say",
+    "Teaching aids: worked cases, review questions, common mistakes",
+    "The scholars and works quoted",
+    "Glossary"
+   ]
+  },
+  {
+   "t": "p",
+   "x": "**How sources are shown.** Every rule carries its source in brackets: the author and the page, or the standard and the clause. For example \"(Usmani, p. 129)\" or \"(AAOIFI SS 10, 3/1/3)\". **Hadith** (reports of what the Prophet Muhammad said, did or approved) and the reports of the Shia Imams are cited by collection and report number; *al-Kafi* is cited by volume, book, chapter and the number of the report within its chapter (2.3.5). Quotations from al-Tirmidhi, Ibn Majah, *al-Muwatta* and al-Kafi are from existing English translations; the copies used do not name the translators. Where the Arabic of a report says something different from the English, this manual follows the Arabic and says so. Where a report's grade is given, the grader is named. Quotations from Arabic books with no English edition named (*al-Mughni*, *Bada'i' al-Sana'i'*, *al-Mudawwana*, *al-Umm*, the commentaries of al-Tabari and al-Qurtubi) are this manual's own translations. Where the scholars or schools disagree, every view is given with the name of the person or school who holds it. No view is presented as \"the\" answer. Where an author gives his own opinion, it is marked as his."
+  },
+  {
+   "t": "p",
+   "x": "**Words used throughout.** *Shari'ah* is Islamic law as a whole; *fiqh* is that law as the jurists work it out. The *Sunnah* is the Prophet's example, known through hadith. The *Companions* are the people who knew the Prophet and followed him. *Sunni* and *Shia* are the two main branches of Islam. In the Shia branch, an *Imam* is one of the leaders from the Prophet's family whose reports carry authority. A *dirham* was a silver coin and a *dinar* a gold coin. Dates are given in the common era (CE) unless marked **AH**: years of the Islamic lunar calendar, counted from the Prophet's emigration to Medina in 622 CE."
+  },
+  {
+   "t": "p",
+   "x": "**The schools named in this manual.** Islamic law has several schools (*madhhab*, plural *madhahib*). Four are Sunni: the **Hanafi** (Abu Hanifah, d. 767), **Maliki** (Malik ibn Anas, d. 795), **Shafi'i** (al-Shafi'i, d. 820) and **Hanbali** (Ahmad ibn Hanbal, d. 855). The Shia school named here is the **Ja'fari** or **Imami** school, named after Ja'far al-Sadiq (d. 765)."
+  },
+  {
+   "t": "p",
+   "x": "**Suggested teaching plan.** Five sessions of about 90 minutes:"
+  },
+  {
+   "t": "table",
+   "h": [
+    "Session",
+    "Parts",
+    "Goal"
+   ],
+   "r": [
+    [
+     "1",
+     "1 and 2",
+     "The idea, the names, the evidence, why salam is an exception"
+    ],
+    [
+     "2",
+     "3.1-3.8",
+     "The conditions: price paid now, goods that can be described, the term, availability"
+    ],
+    [
+     "3",
+     "3.9-3.18",
+     "Security, disposal before delivery, substitutes, delivery, failure, cancellation"
+    ],
+    [
+     "4",
+     "4",
+     "The bank's salam: parallel salam, the promise to buy, risk, capital, accounting"
+    ],
+    [
+     "5",
+     "5 and 6",
+     "The frameworks; cases and review"
+    ]
+   ]
+  },
+  {
+   "t": "p",
+   "x": "**By the end of the course a learner should be able to:**"
+  },
+  {
+   "t": "ul",
+   "i": [
+    "define salam in one sentence and name its four parts;",
+    "explain why salam is an exception to the rule that a seller must own and hold what he sells;",
+    "state at least six questions on which the schools disagree, with who holds which view;",
+    "explain why the price must be paid at once, and the different limits on any delay;",
+    "describe parallel salam and the rule that the two contracts must stand apart;",
+    "name the salam rules in each framework that has them (AAOIFI and the IFSB), and say which frameworks have none."
+   ]
+  },
+  {
+   "t": "p",
+   "x": "**What Part 5 covers.** Six frameworks. AAOIFI's salam standard (SS 10) is covered in full; for the IFSB, its capital adequacy standard (IFSB-23) is used. Bank Negara Malaysia, the Central Bank of the UAE, the Saudi Central Bank and the Securities Commission Malaysia are covered for their Shari'ah governance texts and sukuk rules, which have no salam-specific rules."
+  },
+  {
+   "t": "hr"
+  },
+  {
+   "t": "h",
+   "l": 1,
+   "x": "Part 1. The word and the idea",
+   "id": "crs-2"
+  },
+  {
+   "t": "h",
+   "l": 2,
+   "x": "1.1 What salam is",
+   "id": "crs-3"
+  },
+  {
+   "t": "p",
+   "x": "In a normal sale the goods exist, the seller owns them and he has them in hand. Usmani lists these as the three \"ingredients\" of the basic condition that the goods \"must be in the physical or constructive possession of the seller\": the goods must exist, the seller must own them, and they must have come into his possession, \"either physically or constructively\" (Usmani, p. 128). He then says: \"There are only two exceptions to this general principle in Shari'ah. One is salam and the other is istisna'\" (Usmani, p. 128). *Istisna'* (an order to manufacture) has its own manual."
+  },
+  {
+   "t": "p",
+   "x": "Usmani defines salam as \"a sale whereby the seller undertakes to supply some specific goods to the buyer at a future date in exchange of an advanced price fully paid at spot\" (Usmani, p. 128). In short: **the price is paid now, in full; the goods are delivered later.**"
+  },
+  {
+   "t": "p",
+   "x": "Ibn Qudamah, the Hanbali jurist, gives the classical definition: salam is that a person pays a present counter-value for a counter-value described and owed (literally \"in the liability\", *fi al-dhimmah*) up to a term (*al-Mughni* 4:207, this manual's translation)."
+  },
+  {
+   "t": "h",
+   "l": 2,
+   "x": "1.2 The names",
+   "id": "crs-4"
+  },
+  {
+   "t": "p",
+   "x": "The contract has two names. Ibn Qudamah says it \"is called *salam* and *salaf*\", and that one says *aslama*, *aslafa* and *sallafa* for making it (*al-Mughni* 4:207, this manual's translation). AAOIFI allows the contract to be made \"using the word Salam, or Salaf, or sale, or any term that indicates sale of a prescribed commodity for deferred delivery in exchange for immediate payment of the price\" (AAOIFI SS 10, 2/2). AAOIFI's accounting standard notes that salam is \"Also referred to as Salaf (having the literal meanings of borrowing)\" (AAOIFI FAS 52, footnote 9). Al-Kasani reports that \"our three scholars\" (his name for the Hanafi masters) hold that salam is made with the word *salam*, *salaf* or sale, while **Zufar** holds that it is made only with the word *salam*, because the law allowed it under that name as an exception (*Bada'i'* 5:201, this manual's translation). The *salaf* of salam is not a loan: in law it is a sale. (*Salaf* is also used elsewhere for a loan; teach the learner to read the context.)"
+  },
+  {
+   "t": "p",
+   "x": "The Hanafi jurist al-Kasani calls salam a \"sale of the bankrupt\" (*bay' al-mafalis*) (*Bada'i'* 5:201, this manual's translation): it is the contract of people who have no goods yet and need money now. Ibn Qudamah says the same in other words when he gives the reason for the permission (2.3.4)."
+  },
+  {
+   "t": "h",
+   "l": 2,
+   "x": "1.3 The people and the parts",
+   "id": "crs-5"
+  },
+  {
+   "t": "p",
+   "x": "Usmani gives the four Arabic terms (Usmani, pp. 128-129):"
+  },
+  {
+   "t": "table",
+   "h": [
+    "Arabic",
+    "English",
+    "What it is"
+   ],
+   "r": [
+    [
+     "*Rabb al-salam*",
+     "The buyer",
+     "He pays the price now"
+    ],
+    [
+     "*Muslam ilayh*",
+     "The seller",
+     "He receives the price now and owes the goods"
+    ],
+    [
+     "*Ra's al-mal*",
+     "The capital (the price)",
+     "The cash price paid in advance"
+    ],
+    [
+     "*Muslam fih*",
+     "The goods",
+     "What is bought and is to be delivered later"
+    ]
+   ]
+  },
+  {
+   "t": "p",
+   "x": "AAOIFI uses *al-Muslam Fihi* for the goods and \"capital of Salam\" for the price (AAOIFI SS 10, 3/1, 3/2). Its accounting standard calls the price \"the Salam capital\" (AAOIFI FAS 52, para. 5(f))."
+  },
+  {
+   "t": "h",
+   "l": 2,
+   "x": "1.4 Definitions side by side",
+   "id": "crs-6"
+  },
+  {
+   "t": "table",
+   "h": [
+    "Source",
+    "Definition"
+   ],
+   "r": [
+    [
+     "Ibn Qudamah",
+     "Paying a present counter-value for a counter-value described and owed, up to a term (*al-Mughni* 4:207)"
+    ],
+    [
+     "Usmani",
+     "\"a sale whereby the seller undertakes to supply some specific goods to the buyer at a future date in exchange of an advanced price fully paid at spot\" (p. 128)"
+    ],
+    [
+     "AAOIFI SS 10",
+     "A \"sale of a prescribed commodity for deferred delivery in exchange for immediate payment of the price\" (2/2)"
+    ],
+    [
+     "AAOIFI FAS 52",
+     "\"the sale of a (pre-specified) commodity for deferred delivery in exchange for immediate payment in full\" (para. 5(f))"
+    ],
+    [
+     "IFSB-23",
+     "\"a contract to purchase, at a predetermined price, a specified kind of commodity ... that is not identified but it is a liability of the seller to deliver on a specified future date in a specified quantity and quality\" (para. 454)"
+    ]
+   ]
+  },
+  {
+   "t": "p",
+   "x": "Three points are common to all: the price is paid at the start; the goods are described, not identified; and delivery is at a set future time. The IFSB adds that the bank as buyer \"makes full payment of the purchase price upon execution of a salam contract or within a subsequent period not exceeding two or three days ...\" (IFSB-23, para. 454). How long the payment may be delayed is a point of difference (3.1)."
+  },
+  {
+   "t": "h",
+   "l": 2,
+   "x": "1.5 A first picture",
+   "id": "crs-7"
+  },
+  {
+   "t": "p",
+   "x": "A farmer needs money in March to plant and to feed his family until harvest. A buyer pays him in March for 1,000 bags of wheat of a stated kind and quality, to be delivered on 31 December. The farmer has the money now; the buyer gets the wheat later, and usually at a lower price than the spot price. Usmani gives both reasons: salam \"was beneficial to the seller, because he received the price in advance, and it was beneficial to the buyer also, because normally, the price in salam used to be lower than the price in spot sales\" (Usmani, p. 129)."
+  },
+  {
+   "t": "p",
+   "x": "What the buyer owns in March is not a particular heap of wheat. It is a right to receive wheat of that description. Any wheat that meets the description will do (3.3)."
+  },
+  {
+   "t": "h",
+   "l": 2,
+   "x": "1.6 Salam is an exception, so its conditions are strict",
+   "id": "crs-8"
+  },
+  {
+   "t": "p",
+   "x": "Because salam allows the sale of something the seller does not yet have, Usmani says it \"was an exception to the general rule that prohibits the forward sales, and therefore, it was subjected to some strict conditions\" (Usmani, p. 129). Ibn Qudamah gives the same reasoning in reverse: salam already carries some uncertainty (*gharar*) that was allowed because people need it, so no further uncertainty may be added (*al-Mughni* 4:221). Much of Part 3 is about these conditions."
+  },
+  {
+   "t": "hr"
+  },
+  {
+   "t": "h",
+   "l": 1,
+   "x": "Part 2. Salam in academic terms",
+   "id": "crs-9"
+  },
+  {
+   "t": "h",
+   "l": 2,
+   "x": "2.1 A kind of sale: the rules of sale apply",
+   "id": "crs-10"
+  },
+  {
+   "t": "p",
+   "x": "Ibn Qudamah: salam \"is a kind of sale\", made with whatever makes a sale and with the words *salam* and *salaf*, and the conditions of sale apply to it (*al-Mughni* 4:207, this manual's translation). AAOIFI likewise lets the word \"sale\" make the contract (AAOIFI SS 10, 2/2)."
+  },
+  {
+   "t": "p",
+   "x": "Two consequences follow:"
+  },
+  {
+   "t": "ul",
+   "i": [
+    "**The goods are a debt, but they are also the thing sold.** Al-Kasani: the goods, \"even if they are a debt, are the thing sold\", and a thing sold may not be sold on before it is received (*Bada'i'* 5:214, this manual's translation). See 3.11.",
+    "**The price is the other counter-value.** It must be known (AAOIFI SS 10, 3/1/2) and, because salam is a sale of a debt for a present price, it must be paid at once (3.1)."
+   ]
+  },
+  {
+   "t": "p",
+   "x": "AAOIFI's accounting standard adds a point its Shari'ah committee confirmed: in salam \"sale is executed at the contract stage, and a non-monetary debt arises\"; salam is \"not promises for future execution of a sale transaction but rather are future sales transactions which are exceptionally allowed by Shari'ah\" (AAOIFI FAS 52, para. BC25). This separates salam from a promise to buy or sell in the future, which FAS 52 leaves out of its scope (FAS 52, para. 5(a), BC5)."
+  },
+  {
+   "t": "h",
+   "l": 2,
+   "x": "2.2 Why selling what one does not have is allowed here",
+   "id": "crs-11"
+  },
+  {
+   "t": "p",
+   "x": "The rule Usmani states (1.1) has three parts: the goods exist, the seller owns them, and they are in his possession (Usmani, p. 128). Salam sets aside all three: the goods may not exist yet, and the seller neither owns nor holds them. What replaces them is the seller's binding liability to deliver goods of a stated description at a stated time. That is why salam needs:"
+  },
+  {
+   "t": "ul",
+   "i": [
+    "full payment now, so that the deal is not a debt for a debt (3.1);",
+    "a description exact enough that the seller can be held to it (3.2-3.4);",
+    "a known date (3.5-3.7);",
+    "goods that will be available when due (3.8)."
+   ]
+  },
+  {
+   "t": "h",
+   "l": 2,
+   "x": "2.3 Why it is allowed: the evidence",
+   "id": "crs-12"
+  },
+  {
+   "t": "h",
+   "l": 3,
+   "x": "2.3.1 The Qur'an",
+   "id": "crs-13"
+  },
+  {
+   "t": "p",
+   "x": "The verse on written debts is the starting point. AAOIFI gives it in this form: \"{O ye who believe! When you deal with each other, in transactions involvingfuture obligations in afixed period time, reduce them to writing}\" (AAOIFI SS 10, App. B, as printed)."
+  },
+  {
+   "t": "p",
+   "x": "**Ibn Abbas.** Al-Tabari, in his commentary on this verse, reports several chains from Ibn Abbas. In the first, Ibn Abbas said of the verse: salam \"in wheat, in a known measure, to a known term\"; in the second chain listed with it, he said the verse \"came down\" about salam in a known measure, to a known term; in the two chains after that, about salam (or *salaf*) in wheat, in a known measure, to a known term. In another, Ibn Abbas said: \"I bear witness that the guaranteed *salaf* to a named term: God has made it lawful and permitted it,\" and he recited this verse (al-Tabari, on 2:282, reports 4946-4947, this manual's translation). Al-Tabari also says that Ibn Abbas \"used to say: this verse came down about salam in particular\" (al-Tabari, on 2:282, this manual's translation). Ibn Qudamah gives the second report through Sa'id's chain (*al-Mughni* 4:207), and AAOIFI gives it too: \"I declare that a Salaf (Salam) contract in which the commodity is guaranteed for future delivery has been permitted by Allah\" (AAOIFI SS 10, App. B)."
+  },
+  {
+   "t": "p",
+   "x": "**Al-Tabari's own reading is wider.** For al-Tabari, \"when you contract a debt\" means when you sell or buy on a debt; he adds that loans (*qard*) and salam may come within it, and so may the sale of goods present for a deferred price (al-Tabari, on 2:282, this manual's translation). An early holder of the wider reading is al-Dahhak, in al-Tabari's report: whoever sells to a named term is ordered to write it down, \"small or large\" (al-Tabari, on 2:282, report 4948, this manual's translation). Al-Qurtubi reads Ibn Abbas's words \"this verse came down about salam in particular\" as naming the occasion only: \"the salam of the people of Medina was the cause of the verse; then it covers all debt dealings, by consensus\" (al-Qurtubi, *al-Jami' li-Ahkam al-Qur'an*, on 2:282, first point, this manual's translation). So the readings differ: the verse is about salam in particular (Ibn Abbas, as al-Tabari reports him); it covers all deferred debts, salam among them (al-Dahhak; al-Tabari himself); its occasion was salam and it covers all debts by consensus (al-Qurtubi, who so reads Ibn Abbas). Ibn Qudamah takes a middle line: the word suits salam and \"includes it by its generality\" (*al-Mughni* 4:207, this manual's translation)."
+  },
+  {
+   "t": "h",
+   "l": 3,
+   "x": "2.3.2 The Prophet and the Companions",
+   "id": "crs-14"
+  },
+  {
+   "t": "p",
+   "x": "**The hadith of Ibn Abbas.**"
+  },
+  {
+   "t": "q",
+   "x": "\"When the Prophet (ﷺ) arrived in Al-Madinah, they were paying in advance for fruits. So he said: 'Whoever pays in advance, then let him pay in advance for known measurements (of dates), and known weights for a specified period of time.'\" (al-Tirmidhi, no. 1311)"
+  },
+  {
+   "t": "p",
+   "x": "Al-Tirmidhi grades it: \"The Hadith of Ibn 'Abbas is a Hasan Sahih Hadith\" (al-Tirmidhi, no. 1311). Al-Albani grades it *sahih* (*Sahih wa Da'if Sunan al-Tirmidhi*, no. 1311); Zubair Ali Zai marks it \"Agreed upon (Bukhari and Muslim)\" (his edition of al-Tirmidhi, no. 1311). Ibn Majah has it with \"two or three years in advance\" and \"a known amount or a known weight, to be delivered at a known time\" (Ibn Majah, no. 2280); al-Albani grades that *sahih* and Zai marks it agreed upon (Ibn Majah, no. 2280). Ibn Qudamah gives it with \"two and three years\" and calls it agreed upon (*al-Mughni* 4:207). AAOIFI gives it with \"one or two years\" (AAOIFI SS 10, App. B). The number of years differs between the versions. The three conditions (known measure, known weight, known term) are in the versions of al-Tirmidhi, Ibn Majah and Ibn Qudamah; AAOIFI's first text names only \"a specified scale and weight\", and its second text adds the date of delivery (AAOIFI SS 10, App. B)."
+  },
+  {
+   "t": "p",
+   "x": "Usmani says of this hadith: \"This hadith is reported by all the six famous books of hadith\", citing Ibn al-Humam (Usmani, p. 131, n. 3)."
+  },
+  {
+   "t": "p",
+   "x": "**The Companions practised it.** Abdullah ibn Abi Awfa said: \"We used to make payments in advance at the time of the Messenger of Allah (ﷺ) and the time of Abu Bakr and 'Umar ... for wheat, barley, raisins and dates, to people who did not yet possess those things\" (Ibn Majah, no. 2282). Al-Albani and Zai grade it *sahih* (Ibn Majah, no. 2282). Ibn Qudamah gives a fuller version from al-Bukhari: Abdullah ibn Abi Awfa and Abd al-Rahman ibn Abza said they used to make salam with Nabataean traders from Syria in wheat, barley and raisins, and when asked whether those traders had crops, they said: we did not ask them about that (*al-Mughni* 4:207). The point of the last line: the seller does not need to own a field (3.3, 3.8)."
+  },
+  {
+   "t": "p",
+   "x": "**Abdullah ibn Umar.** \"Abdullah ibn Umar said that there was no harm in a man making an advance to another man for food, with a set description and price until a set date, as long as it was not in crops, or dates which had not begun to ripen\" (*al-Muwatta*, no. 1397)."
+  },
+  {
+   "t": "h",
+   "l": 3,
+   "x": "2.3.3 Consensus",
+   "id": "crs-15"
+  },
+  {
+   "t": "p",
+   "x": "Ibn al-Mundhir, as Ibn Qudamah quotes him: all the people of knowledge from whom we have preserved a view agreed that salam is permitted (*al-Mughni* 4:207, this manual's translation). AAOIFI: \"The scholars are unanimous on the permissibility cf a Salam contract\", and it cites Ibn al-Mundhir (AAOIFI SS 10, App. B, as printed)."
+  },
+  {
+   "t": "p",
+   "x": "The consensus is on salam as such. Its conditions are much disputed (Part 3)."
+  },
+  {
+   "t": "h",
+   "l": 3,
+   "x": "2.3.4 The wisdom of the permission",
+   "id": "crs-16"
+  },
+  {
+   "t": "ul",
+   "i": [
+    "**Ibn Qudamah:** people need it, because those who own crops, fruit and trade need to spend on themselves and on their crops until these are complete, and they may lack the money; so salam was allowed for them to benefit, and the buyer benefits from the lower price (*al-Mughni* 4:207, this manual's translation).",
+    "**Usmani:** \"The basic purpose of this sale was to meet the needs of the small farmers who needed money to grow their crops and to feed their family upto the time of harvest\"; after usury was forbidden they could not borrow on interest; the same was true of traders who exported and imported goods (Usmani, p. 129).",
+    "**AAOIFI:** salam \"facilitates a type cf financing for people in need of it\", in particular \"farmers, market gardeners and merchants\"; the buyer may benefit \"by acquiring the commodity at a price below the market price\"; and its use \"is not, however, confined to these fields\" but can serve \"industry or trade\" (AAOIFI SS 10, App. B, as printed)."
+   ]
+  },
+  {
+   "t": "h",
+   "l": 3,
+   "x": "2.3.5 The Shia (Ja'fari) reports",
+   "id": "crs-17"
+  },
+  {
+   "t": "p",
+   "x": "Al-Kulayni's *al-Kafi* has three chapters on salam (in its English translation, \"advance payment\"), all in vol. 5, the Book of Commerce: \"Purchase of Food in Salam (Advance Payment) Manner\" (cited here as \"Food\"), \"Advance Payment in the Transaction of Goods\" (\"Goods\") and \"Advance Payment for Buying Slaves and Animals\" (\"Animals\"); one more report used is in the chapter \"Exchange of One Kind of Food Items for another Kind\". Each report is cited by its number within its chapter. The reports are of the Imams, chiefly Abu Abd Allah (the reports give only this name). The grades are those of al-Majlisi (*Mir'at al-'Uqul*) and al-Behbudi (*Sahih al-Kafi*)."
+  },
+  {
+   "t": "table",
+   "h": [
+    "Report",
+    "What it says",
+    "Grades"
+   ],
+   "r": [
+    [
+     "al-Kafi 5, Commerce, \"Food\", no. 1",
+     "Amir al-Mu'minin (Ali): \"There is no harm in salam by a known measure to a known term; no salam is made to the threshing, nor to the harvest\" (this manual's translation of the Arabic; see 3.7). The English copy used reads \"Advance payment is not made except for threshing and the time of harvest\", the reverse of the Arabic; this manual follows the Arabic",
+     "al-Majlisi: *muwaththaq*; al-Behbudi: *sahih*"
+    ],
+    [
+     "\"Food\", no. 2",
+     "Advance payment for foodstuff of a known measure and an appointed time: \"It is not harmful\"",
+     "al-Majlisi: *sahih*; al-Behbudi: *sahih*"
+    ],
+    [
+     "\"Food\", no. 3",
+     "A seller who has no farm, food or animals but buys and delivers at the time: \"If he guarantees it within the appointed time then it is not harmful\"; if he delivers only part, the buyer may ask for the rest of his capital",
+     "al-Majlisi: *hasan*; al-Behbudi: *sahih*"
+    ],
+    [
+     "\"Goods\", no. 1",
+     "\"Advance payment to receive goods at an appointed time in the future is lawful if the length and width are fully described\"",
+     "al-Majlisi: *hasan*; al-Behbudi: *sahih*"
+    ],
+    [
+     "\"Animals\", no. 3",
+     "\"Advance payment to buy an animal is not unlawful if the age of animals is clearly described\"",
+     "al-Majlisi: *hasan*; al-Behbudi: *sahih*"
+    ]
+   ]
+  },
+  {
+   "t": "p",
+   "x": "So the Ja'fari reports, like the Sunni texts, rest salam on a known quantity, a known description and a known time. Where they differ from some Sunni schools (animals; taking money instead of the goods), the difference is shown in Part 3."
+  },
+  {
+   "t": "h",
+   "l": 1,
+   "x": "Part 3. The rules of salam, with every school's position",
+   "id": "crs-18"
+  },
+  {
+   "t": "p",
+   "x": "The hadith gives three conditions: a known measure or weight and a known term (2.3.2). The jurists add others. Ibn Qudamah counts six conditions that all must be met, and two more on which the Hanbali reports differ: knowing the description of a price that is shown rather than owed, and naming the place of delivery (*al-Mughni* 4:207, 4:224-226; see 3.1 and 3.9). Usmani lists seven conditions on which \"All the Muslim jurists are unanimous\" and then the points \"which have been a point of difference\" (Usmani, pp. 129-132). This Part follows the order of the contract: the price, the goods, the term, delivery, and what may happen in between."
+  },
+  {
+   "t": "h",
+   "l": 2,
+   "x": "3.1 The price must be paid at once",
+   "id": "crs-19"
+  },
+  {
+   "t": "p",
+   "x": "**The rule.** Usmani: \"it is necessary for the validity of salam that the buyer pays the price in full to the seller at the time of effecting the sale\" (Usmani, p. 129). Two reasons:"
+  },
+  {
+   "t": "ul",
+   "i": [
+    "**A debt for a debt.** Without full payment the deal \"will be tantamount to sale of a debt against a debt, which is expressly prohibited by the Holy Prophet\" (Usmani, p. 129). Al-Kasani: the goods are a debt, so parting without receiving the price is parting \"from a debt for a debt\", and the Prophet \"forbade the sale of *al-kali' bil-kali'*\", that is, deferred for deferred (*Bada'i'* 5:202, this manual's translation).",
+    "**The purpose of salam.** \"the basic wisdom behind the permissibility of salam is to fulfill the instant needs of the seller\" (Usmani, p. 129). The name says the same: *salam* and *salaf* mean an advance (*Bada'i'* 5:202; AAOIFI SS 10, App. B)."
+   ]
+  },
+  {
+   "t": "p",
+   "x": "**How long may payment be delayed?** Here the sources differ."
+  },
+  {
+   "t": "table",
+   "h": [
+    "Position",
+    "Holder",
+    "Source"
+   ],
+   "r": [
+    [
+     "The price must be received in the session of the contract; if the parties part first, the contract is void",
+     "Hanbali; Abu Hanifah; al-Shafi'i",
+     "*al-Mughni* 4:223"
+    ],
+    [
+     "The price must be received in the session (*majlis*)",
+     "Hanafi",
+     "*Bada'i'* 5:202"
+    ],
+    [
+     "Receipt may be delayed two or three days \"and more\", as long as the delay is not a condition",
+     "Malik, as Ibn Qudamah reports him",
+     "*al-Mughni* 4:223"
+    ],
+    [
+     "By analogy, receipt in the session is not required when the price is a specific object rather than a debt; \"and it is the view of Malik\". \"The general body of scholars\" (*'ammat al-'ulama'*), as al-Kasani words it, require receipt in either case, by *istihsan* (preferring a stronger reason over the analogy)",
+     "Malik, as al-Kasani reports him; \"the general body of scholars\", as al-Kasani gives them",
+     "*Bada'i'* 5:203 (this manual's translation)"
+    ],
+    [
+     "\"Imam Malik is of the view that the seller may give a concession of two or three days to the buyers, but this concession should not form part of the agreement\"",
+     "Malik, as Usmani reports him",
+     "Usmani, p. 129"
+    ],
+    [
+     "Payment \"may be delayed for two or three days at\" most; \"Even if such a short delay has been stipulated earlier, this will not affect the Salam contract provided that the period of delay is not equal to or greater than the delivery period\"",
+     "AAOIFI",
+     "SS 10, 3/1/3"
+    ],
+    [
+     "Full payment \"upon execution of a salam contract or within a subsequent period not exceeding two or three days or based on what is customary considered as a brief period of time\"",
+     "IFSB",
+     "IFSB-23, para. 454"
+    ]
+   ]
+  },
+  {
+   "t": "p",
+   "x": "Note the difference between Malik as reported (the delay must not be a condition) and AAOIFI (a short delay may be stipulated)."
+  },
+  {
+   "t": "p",
+   "x": "**Usmani's statement of agreement.** Usmani writes that \"all the Muslim jurists are unanimous on the point that full payment of the price is necessary in salam\" (Usmani, p. 129). The difference is only on how soon."
+  },
+  {
+   "t": "p",
+   "x": "**Part paid now, part later.** If the buyer pays half now and agrees to pay the rest later: on al-Khiraqi's view the whole contract fails; on another Hanbali view it stands for the part paid. Ibn Qudamah reports that the second is Abu Hanifah's view and the first al-Shafi'i's, and calls the first more correct (*al-Mughni* 4:224)."
+  },
+  {
+   "t": "p",
+   "x": "If only part of the price was received before the parties parted, the views are these (*al-Mughni* 4:223):"
+  },
+  {
+   "t": "table",
+   "h": [
+    "Position",
+    "Holder"
+   ],
+   "r": [
+    [
+     "The contract is not valid, since the price must be received \"in full\"",
+     "The apparent meaning of al-Khiraqi's words; reported from Ibn Shubrumah and al-Thawri"
+    ],
+    [
+     "Valid for the part received? Two views",
+     "Abu al-Khattab; Ibn Qudamah says this is what al-Shafi'i's school requires"
+    ],
+    [
+     "Of 300 dirhams paid for three kinds of goods, where some coins are false, each kind is reduced in proportion, and the contract stands for the rest",
+     "Ahmad, in Ibn Mansur's report"
+    ],
+    [
+     "Half paid and half by a transfer of debt (*hawalah*), or set off against a debt: valid for the half received, void for the rest",
+     "al-Sharif Abu Ja'far"
+    ],
+    [
+     "With a transfer of debt, the whole is void; with a debt set off, valid for the part received",
+     "Abu Hanifah, as reported"
+    ]
+   ]
+  },
+  {
+   "t": "p",
+   "x": "The Hanafis allow the price to be paid through a transfer of debt (*hawalah*) or a guarantee (*kafalah*), if it is received before the parties part; Zufar does not (*Bada'i'* 5:203)."
+  },
+  {
+   "t": "p",
+   "x": "**A debt may not be the price.** If a man is owed a dinar and he makes it the price of salam in food, the salam is void. Ibn al-Mundhir reports agreement on this from Malik, al-Awza'i, al-Thawri, Ahmad, Ishaq, the Hanafis (*ashab al-ra'y*, \"the people of opinion\") and al-Shafi'i; and from Ibn Umar that \"it is not right\" (*al-Mughni* 4:224, this manual's translation). AAOIFI: \"It is not permitted that a debt be recognised as the capital of Salam, such as using as the capital of Salam loans or debts owed by the seller to the Institution as a result of previous transactions\" (AAOIFI SS 10, 3/1/4)."
+  },
+  {
+   "t": "p",
+   "x": "**The price need not be cash.** AAOIFI allows fungible goods (\"such as wheat and other cereals\"), provided they do not fall into usury; items of value such as livestock; and the use of an asset, \"such as living in a house or having the use of an aircraft or a ship for a certain period\", where handing over the asset counts as immediate receipt (AAOIFI SS 10, 3/1/1). It bases the use-of-an-asset rule on \"the view of the Maliki scholars\" (AAOIFI SS 10, App. B). In principle the price should be cash, with the currency, amount and manner of payment clearly defined; if it is fungible goods, \"the kind, type, specifications and quantity of these shall be clearly defined\" (AAOIFI SS 10, 3/1/2). The Hanbalis differ on goods as the price. Ibn Abi Musa: the price of salam may only be gold or silver; al-Qadi says this is the apparent view of Ahmad, and Ibn al-Mundhir reports that Ahmad disliked paying for a measured thing with a weighed one, and for a weighed thing with a measured one. On the other Hanbali report, goods may be the price (*al-Mughni* 4:225-226)."
+  },
+  {
+   "t": "p",
+   "x": "**Must the price be described and measured?**"
+  },
+  {
+   "t": "table",
+   "h": [
+    "Position",
+    "Holder",
+    "Source"
+   ],
+   "r": [
+    [
+     "A price owed in the liability (not shown) must be known by description; no disagreement",
+     "Ibn Qudamah",
+     "*al-Mughni* 4:225"
+    ],
+    [
+     "A price that is shown must also be known by description",
+     "al-Qadi and Abu al-Khattab, citing Ahmad's words; Malik; Abu Hanifah",
+     "*al-Mughni* 4:225"
+    ],
+    [
+     "A shown price need not be described",
+     "The apparent words of al-Khiraqi; one of al-Shafi'i's two views",
+     "*al-Mughni* 4:225"
+    ],
+    [
+     "If the price is measured, weighed or counted in near-equal units, its amount must be stated; pointing to it is not enough",
+     "Abu Hanifah; Sufyan al-Thawri; one of al-Shafi'i's two views",
+     "*Bada'i'* 5:201-202"
+    ],
+    [
+     "Pointing to it is enough",
+     "Abu Yusuf; Muhammad; al-Shafi'i's other view",
+     "*Bada'i'* 5:201-202"
+    ]
+   ]
+  },
+  {
+   "t": "p",
+   "x": "On the stricter view, a price that cannot be described (such as gems) may not be used (*al-Mughni* 4:225). The same Hanafi dispute decides one measured price paid for two kinds of goods without the share of each: void for Abu Hanifah, valid for Abu Yusuf and Muhammad (*Bada'i'* 5:202). If the parties later disagree on the amount of the price, the seller's word is taken (*al-Mughni* 4:225)."
+  },
+  {
+   "t": "p",
+   "x": "**No option to cancel.** For the Hanafis, a salam may not carry an option to cancel (*khiyar al-shart*) for either party. If the holder drops the option before the parties part and the price is still in the seller's hands, the contract becomes valid; Zufar disagrees (*Bada'i'* 5:201)."
+  },
+  {
+   "t": "p",
+   "x": "**Defective or stolen coins.** If the coins paid turn out to be bad, and the price was a specific sum, the contract fails on their return; if it was a sum owed in the liability, they may be replaced in the session. If the bad coins are found after parting, the Hanbalis have two views; the view that the contract stands is that of Abu Yusuf and Muhammad, one of al-Shafi'i's two views and al-Muzani's choice, on condition that the replacement is received in the session of return (*al-Mughni* 4:223-224). Ahmad: \"if the dirhams turn out to be stolen, there is no sale between them\" (*al-Mughni* 4:224, this manual's translation). In the Mudawwana, the answer given for bad coins is that the salam is not undone and the coins are replaced (*al-Mudawwana* 3:80). For the Hanafis, if poor coins are returned after parting, the salam fails for Abu Hanifah and Zufar even if they are replaced in the session of return; for Abu Yusuf and Muhammad it fails only if they are not replaced in that session (*Bada'i'* 5:205). Al-Kasani adds that by analogy Abu Hanifah's view reduces the contract by the amount returned, which is Zufar's view, but that Abu Hanifah allowed a small amount, returned and replaced in that session, to leave the whole contract standing; the reports from him differ on where \"small\" ends, though all count a third as small (*Bada'i'* 5:206). If the buyer pays better coins than agreed, the seller must accept them for \"our three scholars\"; Zufar says he is not compelled (*Bada'i'* 5:203)."
+  },
+  {
+   "t": "h",
+   "l": 2,
+   "x": "3.2 What may be bought by salam",
+   "id": "crs-20"
+  },
+  {
+   "t": "p",
+   "x": "**The general rule.** Anything whose quality and quantity can be stated exactly. Usmani: \"Salam can be effected in those commodities only the quality and quantity of which can be specified exactly\"; \"precious stones cannot be sold on the basis of salam, because every piece of precious stones is normally different from the other\" (Usmani, p. 130). Ibn Qudamah: no salam in gems and pearls, since their prices differ widely with size, roundness and clarity; this is the view of al-Shafi'i and the *ashab al-ra'y*; \"it is reported\" from Malik that salam in them is valid if a known amount is stipulated, by a known weight (*al-Mughni* 4:208, this manual's translation). Al-Kasani, for the Hanafis, lists gems and pearls among the things in which salam is not allowed (*Bada'i'* 5:209). Ibn Qudamah's first condition: the goods must be capable of being fixed by the descriptions by which their price differs (*al-Mughni* 4:207). AAOIFI: salam is permitted \"for fungible goods, like those that may be weighed, measured or counted, the articles ct which do not differ in any significant manner\" (AAOIFI SS 10, 3/2/1, as printed). It adds branded, standardised factory products (3/2/2), and excludes a specific thing like \"this car\", land, buildings and trees, and \"articles whose values change according to subjective assessment, like jewellery and antiques\" (3/2/3)."
+  },
+  {
+   "t": "p",
+   "x": "**Mixtures.** Ibn Qudamah reports al-Qadi's four kinds: a mixture whose parts are intended and can be told apart, such as cloth of cotton and linen (allowed); an additive for the thing's own benefit, such as rennet in cheese or salt in bread (allowed); a mixture of intended parts that cannot be told apart, such as perfumes and compound medicines (not allowed); and an additive that serves no purpose, such as milk mixed with water (not allowed) (*al-Mughni* 4:208). Buttermilk (*makhid*): allowed by Ahmad; not by al-Shafi'i, because of the water in it (*al-Mughni* 4:214)."
+  },
+  {
+   "t": "p",
+   "x": "**Things cooked by fire.** The Hanbalis allow salam in bread and the like; al-Shafi'i does not allow it in anything worked by fire, because fire varies (*al-Mughni* 4:208-209). Cooked or roasted meat: not allowed for al-Qadi, which is al-Shafi'i's school; allowed for some other Hanbalis (*al-Mughni* 4:209). Al-Kasani reports that by number salam in bread is not allowed by agreement; by weight, al-Karkhi reports it not allowed in their view, while the *Nawadir* of Ibn Rustam has it not allowed for Abu Hanifah and Muhammad and allowed for Abu Yusuf (*Bada'i'* 5:211)."
+  },
+  {
+   "t": "p",
+   "x": "**Animals.**"
+  },
+  {
+   "t": "table",
+   "h": [
+    "Position",
+    "Holder",
+    "Source"
+   ],
+   "r": [
+    [
+     "Not allowed",
+     "One Hanbali report; al-Thawri; the *ashab al-ra'y*; reported from Umar, Ibn Mas'ud, Hudhayfah, Sa'id ibn Jubayr, al-Sha'bi and al-Juzajani",
+     "*al-Mughni* 4:209"
+    ],
+    [
+     "Not allowed, because animals differ too widely to be described; Ibn Abbas reports that the Prophet \"forbade salaf in animals\"",
+     "Hanafi",
+     "*Bada'i'* 5:209 (this manual's translation)"
+    ],
+    [
+     "\"disliked delay in delivery of animals\"",
+     "Sufyan and the people of Kufa",
+     "al-Tirmidhi, no. 1311"
+    ],
+    [
+     "Allowed: the apparent view of the Hanbali school (Ahmad, in al-Athram's report)",
+     "Hanbali; as Ibn al-Mundhir lists them, Ibn Mas'ud, Ibn Abbas, Ibn Umar, Sa'id ibn al-Musayyib, al-Hasan, al-Sha'bi, Mujahid, al-Zuhri, al-Awza'i, al-Shafi'i, Ishaq and Abu Thawr; al-Juzajani adds Ata' and al-Hakam",
+     "*al-Mughni* 4:209"
+    ],
+    [
+     "Allowed: \"This is the view of Ash-Shafi'i, Ahmad and Ishaq\"",
+     "al-Shafi'i, Ahmad, Ishaq",
+     "al-Tirmidhi, no. 1311"
+    ],
+    [
+     "Allowed, by describing kind, type, quality and age",
+     "al-Shafi'i, as al-Kasani reports him",
+     "*Bada'i'* 5:209"
+    ],
+    [
+     "Allowed if the age is described",
+     "Ja'fari",
+     "al-Kafi 5, Commerce, \"Animals\", nos. 3 (al-Majlisi: *hasan*; al-Behbudi: *sahih*) and 11 (al-Majlisi: *muwaththaq*; al-Behbudi: *sahih*)"
+    ]
+   ]
+  },
+  {
+   "t": "p",
+   "x": "Ibn Mas'ud and al-Sha'bi appear on both sides in Ibn Qudamah's lists. Ibn Qudamah explains one side: al-Sha'bi said Ibn Mas'ud disliked salaf in animals only because people stipulated the offspring of a known stallion (*al-Mughni* 4:210). Those who allow it cite the Prophet's taking a young camel in advance (the report of Abu Rafi') and his order to buy a camel for two \"to the coming of the charity\", and Ali's sale of his camel for twenty camels to a term (*al-Mughni* 4:209-210). Those who forbid it cite Umar's saying that among the doors of usury is \"salam in the tooth\" (that is, in animals of a stated age) (*al-Mughni* 4:209, this manual's translation)."
+  },
+  {
+   "t": "p",
+   "x": "**Meat.**"
+  },
+  {
+   "t": "table",
+   "h": [
+    "Position",
+    "Holder",
+    "Source"
+   ],
+   "r": [
+    [
+     "Allowed",
+     "Hanbali; Malik; al-Shafi'i",
+     "*al-Mughni* 4:211"
+    ],
+    [
+     "Not allowed, \"because it varies\"",
+     "Abu Hanifah, as Ibn Qudamah reports",
+     "*al-Mughni* 4:211"
+    ],
+    [
+     "Not allowed in any form, because of fat and leanness, and bone; al-Kasani calls this the apparent report from Abu Hanifah \"and it is the correct view\"",
+     "Abu Hanifah (*zahir al-riwayah*)",
+     "*Bada'i'* 5:210 (this manual's translation)"
+    ],
+    [
+     "Boneless meat allowed",
+     "Abu Hanifah, in al-Karkhi's report",
+     "*Bada'i'* 5:210"
+    ],
+    [
+     "Allowed if the kind, type, quality, quantity, age and cut are stated",
+     "Abu Yusuf; Muhammad",
+     "*Bada'i'* 5:210"
+    ],
+    [
+     "Advised against, because the seller may give fat meat one time, wasted (*al-tawi*) another and lean another: \"Buy with examination and in hand in hand manner\"",
+     "Abu Ja'far (the report gives only this name)",
+     "al-Kafi 5, Commerce, \"Animals\", no. 12 (al-Majlisi: *da'if*; al-Behbudi: not included in his *Sahih al-Kafi*; the description of the meat follows the Arabic)"
+    ]
+   ]
+  },
+  {
+   "t": "p",
+   "x": "**Heads, trotters, hides and fish.** Heads and extremities (*al-ru'us wa-l-atraf*, in Ibn Qudamah's words): the two Hanbali reports apply; al-Shafi'i has two views; allowed by Malik, al-Awza'i and Abu Thawr; not by Abu Hanifah (*al-Mughni* 4:210). Hides: the same Hanbali difference; not allowed by al-Shafi'i; allowed in Ibn Qudamah's view (*al-Mughni* 4:211). Al-Kasani lists hides, leather, heads and trotters (*al-akari'*) among things in which salam is not allowed (*Bada'i'* 5:209). Fish: small fish allowed by measure or weight; for large fish two reports from Abu Hanifah, not allowed (like meat) or allowed by weight (*Bada'i'* 5:211)."
+  },
+  {
+   "t": "p",
+   "x": "**Fruit and things counted.** Ibn Qudamah reports two Hanbali reports. In one (Ishaq ibn Ibrahim's report from Ahmad), salam is only in what is measured, weighed or can be fixed exactly; Ibn al-Mundhir reports from Ahmad **and Ishaq** that there is \"no good\" in salam in pomegranates, quinces, melons and cucumbers. In the other (Isma'il ibn Sa'id and Ibn Mansur), salam is allowed in fruit and vegetables because they can be fixed by size or weight; Ibn Qudamah gives this as the view of Abu Hanifah, al-Shafi'i and al-Awza'i. Ibn al-Mundhir also reports al-Shafi'i forbidding salam in eggs and walnuts, and Ibn Qudamah says this may be a second view of his (*al-Mughni* 4:210, this manual's translation). On how they are measured: walnuts and eggs by number (Hanbali; Abu Hanifah; al-Awza'i), or only by measure or weight (al-Shafi'i); things that vary, such as pomegranates, by number with their size, or only by weight (two Hanbali views; the second is Abu Hanifah's and al-Shafi'i's) (*al-Mughni* 4:218). Al-Kasani allows walnuts and eggs by number or measure; Zufar does not (*Bada'i'* 5:208). Al-Kasani, for the Hanafis, says salam is not allowed in \"counted things that differ\" and names melons, cucumbers, pomegranates and quinces among them (*Bada'i'* 5:209, this manual's translation). The two books report the Hanafi position differently on these fruits; both reports are given here."
+  },
+  {
+   "t": "h",
+   "l": 2,
+   "x": "3.3 Not from a named field",
+   "id": "crs-21"
+  },
+  {
+   "t": "p",
+   "x": "**The rule.** Usmani: \"Salam cannot be effected on a particular commodity or on a product of a particular field or farm\", because the crop may be destroyed and \"the delivery remains uncertain\" (Usmani, p. 130). AAOIFI: \"it is not permissible to stipulate that al-Muslam Fihi must be from a specific piece of land\"; on the delivery date the seller may deliver whatever meets the specification, \"irrespective of whether such items are from his own fields or factories or elsewhere\" (AAOIFI SS 10, 3/2/3)."
+  },
+  {
+   "t": "p",
+   "x": "**The evidence.** Ibn al-Mundhir called the voiding of salam in the fruit of a named orchard \"like a consensus\", naming al-Thawri, Malik, al-Awza'i, al-Shafi'i, the Hanafis and Ishaq (*al-Mughni* 4:221, this manual's translation). The hadith cited for it: a Jewish man paid dinars in advance for dates \"from the garden of the tribe of Banu so-and-so\", and the Prophet said: \"For such and such a price at such and such a time, but not from the garden of the tribe of Banu so-and- so\" (Ibn Majah, no. 2281). **Grade:** al-Albani and Zai grade this report *da'if* (weak) (Ibn Majah, no. 2281). AAOIFI gives the same story and attaches to it al-Shawkani's remark, \"There is an unknown narrator in the chain of transmission of this Hadith\", explaining that Abu Dawud narrated it \"from a Najrani man from Ibn Umar\" (AAOIFI SS 10, App. B, n. 13). The chain al-Shawkani describes is that of the Ibn Umar report about the grove (Ibn Majah, no. 2284, below), not that of the Jewish man's report, which runs through Abdullah ibn Salam (Ibn Majah, no. 2281). The two texts do not match; AAOIFI's note is given as it stands."
+  },
+  {
+   "t": "p",
+   "x": "**Nuances:**"
+  },
+  {
+   "t": "ul",
+   "i": [
+    "**Malik: a named garden once its fruit is ripening.** In the Mudawwana, buying the fruit of a named garden after it has begun to ripen, to be taken over the next days, is allowed in Malik's view \"as a sale, not as a salaf\" (*al-Mudawwana* 3:57, this manual's translation). It is then not salam at all, and the rules of salam (such as prepayment) do not apply in the same way.",
+    "**Ibn Umar**: salam is allowed \"as long as it was not in crops, or dates which had not begun to ripen\" (*al-Muwatta*, no. 1397).",
+    "**Al-Shafi'i**: no salam even for one handful of fresh dates from a named garden to the next day, because blight may strike (*al-Umm* 3:102).",
+    "**A named region or city.** Al-Kasani: salam in wheat of a whole region such as Khurasan or Iraq is allowed, and so is the food of a large city such as Samarqand or Bukhara, because its food is not expected to run out; some Hanafi teachers allow only a whole region; al-Kasani calls correct the view that any place whose food does not usually run out may be named, but not a named piece of land or village. Wheat of Harat, a village, is not allowed; cloth \"of Harat\" is allowed, because there the name gives the type (*Bada'i'* 5:211-212).",
+    "**Ja'fari**: if the food of a named town is not stated exactly, the seller may deliver from anywhere (al-Kafi 5, Commerce, \"Food\", no. 11; al-Majlisi: *majhul*; al-Behbudi: *sahih*).",
+    "**The Ibn Umar report in Ibn Majah**: a man paid in advance for a grove of trees before they bore fruit, and they bore nothing; the Prophet told the seller to give back what he took, \"and do not take payment in advance for date palms until their usefulness appears\" (Ibn Majah, no. 2284). Al-Albani and Zai grade it *da'if* (Ibn Majah, no. 2284)."
+   ]
+  },
+  {
+   "t": "h",
+   "l": 2,
+   "x": "3.4 Quality and quantity must be stated",
+   "id": "crs-22"
+  },
+  {
+   "t": "ul",
+   "i": [
+    "**Quality.** \"the quality of the commodity ... is fully specified leaving no ambiguity which may lead to a dispute. All the possible details in this respect must be expressly mentioned\" (Usmani, p. 130). AAOIFI: the description must remove uncertainty, \"except for minor discrepancies that are customarily ignored\" (AAOIFI SS 10, 3/2/5); the reference for descriptions \"is customary practice and the experience of experts\" (3/2/6).",
+    "**Quantity.** \"If the commodity is quantified in weights according to the usage of its traders, its weight must be determined, and if it is quantified through measures, its exact measure should be known. What is normally weighed cannot be quantified in measures and vice versa\" (Usmani, p. 130). AAOIFI: quantity by \"weight, measurement, volume and number\" according to the item's nature (AAOIFI SS 10, 3/2/7). No salam by a measure or weight that the buyer only shows, since it may be lost or disputed (*al-Umm* 3:95; *al-Mughni* 4:222); Ibn al-Mundhir reports agreement on this from al-Thawri, al-Shafi'i, Abu Hanifah and his companions, and Abu Thawr (*al-Mughni* 4:216-217). A named man's measure that people know is allowed (*al-Mughni* 4:217).",
+    "**A measured thing by weight, or a weighed thing by measure.** Usmani: \"What is normally weighed cannot be quantified in measures and vice versa\" (Usmani, p. 130). The Hanbalis report two views: Ahmad, asked by al-Athram about dates by weight, said only by measure, and al-Qadi and Ibn Abi Musa took it that way; in al-Marrudhi's report Ahmad allowed milk by measure or weight, which is the view of al-Shafi'i and Ibn al-Mundhir, and Ibn Qudamah calls this \"more correct\". Malik: allowed if people trade dates by weight (*al-Mughni* 4:217, this manual's translation). Al-Kasani also allows it (*Bada'i'* 5:208).",
+    "**Goods measured by length.** Ja'fari: advance payment for goods is lawful \"if the length and width are fully described\" (al-Kafi 5, Commerce, \"Goods\", no. 1)."
+   ]
+  },
+  {
+   "t": "h",
+   "l": 2,
+   "x": "3.5 Must there be a term? (*salam hall*, immediate salam)",
+   "id": "crs-23"
+  },
+  {
+   "t": "table",
+   "h": [
+    "Position",
+    "Holder",
+    "Source"
+   ],
+   "r": [
+    [
+     "A term is a condition; immediate salam is not valid",
+     "Ahmad (in al-Marrudhi's report); Abu Hanifah; Malik; al-Awza'i",
+     "*al-Mughni* 4:218"
+    ],
+    [
+     "A term is a condition, because the hadith orders it as it orders the measure, and because immediate salam leads to dispute",
+     "Hanafi",
+     "*Bada'i'* 5:212"
+    ],
+    [
+     "Immediate salam is valid: what is valid with a term is valid without, and more so, since it is further from uncertainty",
+     "al-Shafi'i; Abu Thawr; Ibn al-Mundhir",
+     "*al-Mughni* 4:218; *al-Umm* 3:97"
+    ]
+   ]
+  },
+  {
+   "t": "p",
+   "x": "Al-Shafi'i's words: salaf \"is a sale guaranteed by description; if they choose to make it to a term, it is allowed, and to make it immediate\", and the immediate form \"is more fitting to be allowed\" (*al-Umm* 3:97, this manual's translation). He reports that Ata' first said salaf is only for something deferred and later changed his view (*al-Umm* 3:97)."
+  },
+  {
+   "t": "p",
+   "x": "Ibn Qudamah answers: the Prophet ordered the term \"and his order requires obligation\"; salam was allowed as a concession for benefit, and without a term there is no benefit; and an immediate salam loses its name, since *salam* means one side is hastened and the other deferred (*al-Mughni* 4:218, this manual's translation). For the Hanbalis, an immediate sale of goods described in the liability is valid; Ibn Qudamah says its meaning is the meaning of salam and the two differ only in the word used (*al-Mughni* 4:219)."
+  },
+  {
+   "t": "h",
+   "l": 2,
+   "x": "3.6 How long must the term be?",
+   "id": "crs-24"
+  },
+  {
+   "t": "table",
+   "h": [
+    "Position",
+    "Holder",
+    "Source"
+   ],
+   "r": [
+    [
+     "A period that affects the price, \"like the month and what is near it\"",
+     "Hanbali",
+     "*al-Mughni* 4:220 (this manual's translation)"
+    ],
+    [
+     "Half a day is enough",
+     "\"The companions of Abu Hanifah\", as Ibn Qudamah reports",
+     "*al-Mughni* 4:220"
+    ],
+    [
+     "Three days",
+     "Some of them; al-Awza'i",
+     "*al-Mughni* 4:220"
+    ],
+    [
+     "Left to the parties; even half a day",
+     "al-Karkhi, for the Hanafis",
+     "*Bada'i'* 5:213"
+    ],
+    [
+     "At least three days, by analogy with the option period",
+     "Some Hanafi teachers (al-Kasani calls this analogy unsound)",
+     "*Bada'i'* 5:213"
+    ],
+    [
+     "A month",
+     "Muhammad, as al-Kasani reports; al-Kasani himself calls it \"the correct view\"",
+     "*Bada'i'* 5:213 (this manual's translation)"
+    ],
+    [
+     "Not one or two days; a term \"in which markets rise and fall\". Malik set no limit",
+     "Malik",
+     "*al-Mudawwana* 3:79-80"
+    ],
+    [
+     "Fifteen or twenty days",
+     "The answering jurist in the Mudawwana (the page gives no name)",
+     "*al-Mudawwana* 3:79"
+    ],
+    [
+     "Not except to a term in which markets rise and fall",
+     "Sa'id ibn al-Musayyib, as al-Layth reports him in the Mudawwana",
+     "*al-Mudawwana* 3:79 (this manual's translation)"
+    ],
+    [
+     "Not less than fifteen days, \"because the rates of the market may change within a fortnight\"",
+     "Malik, as Usmani reports him (citing al-Dardir and al-Khurashi)",
+     "Usmani, p. 132"
+    ],
+    [
+     "No minimum: the hadith sets none; the parties may fix any date",
+     "\"some other jurists, like Imam Shafi'i and some Hanafi jurists\", as Usmani reports",
+     "Usmani, p. 132"
+    ],
+    [
+     "No minimum is stated; the date must be known",
+     "AAOIFI",
+     "SS 10, 3/2/9"
+    ]
+   ]
+  },
+  {
+   "t": "p",
+   "x": "Usmani gives the Hanafi and Hanbali minimum as one month (Usmani, pp. 131-132). The sources above show that the Hanafi school itself holds several views."
+  },
+  {
+   "t": "p",
+   "x": "**Usmani's own view.** \"This view seems to be preferable in the present circumstances, because the Holy Prophet ... has not prescribed a minimum period\"; \"The seller himself is the best judge of his interest\" (Usmani, p. 132). This is his opinion, which he says \"Certain contemporary jurists have adopted\", citing Ashraf Ali Thanawi (Usmani, p. 132)."
+  },
+  {
+   "t": "h",
+   "l": 2,
+   "x": "3.7 The date must be known",
+   "id": "crs-25"
+  },
+  {
+   "t": "ul",
+   "i": [
+    "**The rule.** Ibn Qudamah knows of no disagreement that the term must be known in general (*al-Mughni* 4:219). Usmani: \"The exact date and place of delivery must be specified in the contract\" (Usmani, p. 130). AAOIFI: the date must be known \"in a manner that eliminates any uncertainty or ambiguity\" (AAOIFI SS 10, 3/2/9).",
+    "**\"To the harvest.\"** Not valid for the Hanbalis; this was also said by Ibn Abbas, Abu Hanifah, al-Shafi'i and Ibn al-Mundhir. Another report from Ahmad: \"I hope there is no harm in it\", which is also the view of Malik and Abu Thawr; Ibn Umar is reported to have bought \"to the stipend\" (*al-'ata'*), which was also the view of Ibn Abi Layla (*al-Mughni* 4:219, this manual's translation). Al-Shafi'i: a salaf to the date harvest or the grain harvest is void, because the harvest moves earlier and later; and a sale \"to the stipend\" (*al-'ata'*), to the date harvest or to the grain harvest is void (*al-Umm* 3:97, this manual's translation). In the Ja'fari reports, Ali (Amir al-Mu'minin) is reported to say: \"no salam is made to the threshing, nor to the harvest\" (al-Kafi 5, Commerce, \"Food\", no. 1, this manual's translation of the Arabic; al-Majlisi: *muwaththaq*; al-Behbudi: *sahih*). The English copy used reads \"Advance payment is not made except for threshing and the time of harvest\", which reverses the Arabic; this manual follows the Arabic, so the report stands with those for whom a term to the harvest is not valid.",
+    "**Non-Islamic calendars.** A term by months or feasts known to Muslims, such as Kanun and Shubat or Nawruz: not valid on the apparent words of al-Khiraqi and Ibn Abi Musa; valid for al-Qadi, al-Awza'i and al-Shafi'i; al-Awza'i also allowed a term to the Christians' Easter and fast. A term by a feast Muslims do not know is not valid (*al-Mughni* 4:221).",
+    "**\"In such a month\".** It falls due at the start of the month; another view says it is not valid; Ibn Qudamah calls the first correct (*al-Mughni* 4:220).",
+    "**Delivery in instalments.** AAOIFI allows several delivery dates, \"provided the capital of Salam was paid at the time the contract was originally concluded\" (AAOIFI SS 10, 3/2/9). The Ja'fari reports allow buying milk to be taken a set amount every day (al-Kafi 5, Commerce, \"Animals\", no. 13; al-Majlisi: *sahih*; al-Behbudi: *sahih*), and skins from a butcher, a known amount every day (same chapter, no. 10; al-Majlisi: *mursal* like *muwaththaq*; al-Behbudi: *sahih*). Ahmad, in al-Athram's report, allowed a dinar paid to a butcher for a described pound of meat each day, which is also Malik's view; al-Shafi'i has two views on one kind of goods to two terms, one of them that it is not valid (*al-Mughni* 4:230)."
+   ]
+  },
+  {
+   "t": "h",
+   "l": 2,
+   "x": "3.8 The goods must be available when due",
+   "id": "crs-26"
+  },
+  {
+   "t": "p",
+   "x": "**At the delivery date.** The goods must be generally available at the due date; Ibn Qudamah knows of no disagreement (*al-Mughni* 4:221). So no salam in grapes or fresh dates to Shubat or Adhar (winter months) (*al-Mughni* 4:221). AAOIFI: the goods must \"be commonly available under normal circumstances at the place where it should be on the delivery date\" (AAOIFI SS 10, 3/2/8)."
+  },
+  {
+   "t": "p",
+   "x": "**From the contract until delivery?**"
+  },
+  {
+   "t": "table",
+   "h": [
+    "Position",
+    "Holder",
+    "Source"
+   ],
+   "r": [
+    [
+     "The goods must exist in the market from the day of the contract until delivery; otherwise the salam is not valid",
+     "Hanafi",
+     "*Bada'i'* 5:211; Usmani, p. 131"
+    ],
+    [
+     "The same",
+     "al-Thawri, al-Awza'i, the *ashab al-ra'y*",
+     "*al-Mughni* 4:222"
+    ],
+    [
+     "Not a condition; only availability at the due date is",
+     "Malik, al-Shafi'i, Ishaq, Ibn al-Mundhir; Hanbali",
+     "*al-Mughni* 4:222; Usmani, p. 131"
+    ],
+    [
+     "Paying out of season for delivery in season is allowed",
+     "Malik",
+     "*al-Mudawwana* 3:79"
+    ],
+    [
+     "Paying in season, or out of season, for delivery out of season is not allowed",
+     "The answering jurist in the Mudawwana (no \"Malik said\" on the page)",
+     "*al-Mudawwana* 3:79"
+    ]
+   ]
+  },
+  {
+   "t": "p",
+   "x": "The Hanafi reason: the seller may die before the due date, and the debt would then fall due at once, so the goods must be available at every point (*al-Mughni* 4:222); and the ability to deliver must be present now, not doubtful later (*Bada'i'* 5:211). The other schools answer that people paid in advance for fruit \"a year and two years\" and the Prophet allowed it (*al-Mughni* 4:222, this manual's translation); al-Shafi'i: the Prophet \"allowed salaf in two years and three\", although fresh dates are not available for most of such a period (*al-Umm* 3:102, this manual's translation)."
+  },
+  {
+   "t": "p",
+   "x": "Usmani says the second view \"can be adopted in the present circumstances\", citing Thanawi (Usmani, p. 131)."
+  },
+  {
+   "t": "h",
+   "l": 2,
+   "x": "3.9 The place of delivery",
+   "id": "crs-27"
+  },
+  {
+   "t": "p",
+   "x": "Ibn Qudamah counts this as the second condition on which the Hanbali reports differ (*al-Mughni* 4:226)."
+  },
+  {
+   "t": "table",
+   "h": [
+    "Position",
+    "Holder",
+    "Source"
+   ],
+   "r": [
+    [
+     "Not a condition",
+     "al-Qadi; Ahmad, Ishaq and a group of the hadith scholars, as Ibn al-Mundhir reports; Abu Yusuf and Muhammad; one of al-Shafi'i's two views",
+     "*al-Mughni* 4:226"
+    ],
+    [
+     "A condition",
+     "al-Thawri; al-Shafi'i's other view",
+     "*al-Mughni* 4:226"
+    ],
+    [
+     "Leaving it out is disliked",
+     "al-Awza'i",
+     "*al-Mughni* 4:226"
+    ],
+    [
+     "A condition if carrying the goods has a cost; otherwise not",
+     "Abu Hanifah; some of al-Shafi'i's followers",
+     "*al-Mughni* 4:226"
+    ],
+    [
+     "In open country it must be named; elsewhere naming it is \"good\", and if not named the place of contract applies",
+     "Ibn Abi Musa",
+     "*al-Mughni* 4:226 (this manual's translation)"
+    ],
+    [
+     "Naming a place other than the place of contract is valid",
+     "Ibn Qudamah",
+     "*al-Mughni* 4:227"
+    ],
+    [
+     "Naming another place is not valid",
+     "Another report from Ahmad, which Ibn Abi Musa mentions",
+     "*al-Mughni* 4:227"
+    ],
+    [
+     "Whenever a place is named there are two reports",
+     "al-Qadi and Abu al-Khattab; chosen by Abu Bakr (Ibn Qudamah calls this unsound)",
+     "*al-Mughni* 4:227"
+    ],
+    [
+     "A condition when the goods need carriage and cost to move, because the place of contract is not fixed for delivery",
+     "Abu Hanifah",
+     "*Bada'i'* 5:213"
+    ],
+    [
+     "Not a condition: the place of contract is fixed",
+     "Abu Yusuf and Muhammad",
+     "*Bada'i'* 5:213"
+    ],
+    [
+     "For goods with no carriage cost: two reports, either the seller delivers where he wishes, or the place of contract is fixed (the second is also Abu Yusuf's and Muhammad's view)",
+     "Abu Hanifah",
+     "*Bada'i'* 5:213"
+    ],
+    [
+     "Required: \"The exact date and place of delivery must be specified in the contract\"",
+     "Usmani",
+     "Usmani, p. 130"
+    ],
+    [
+     "\"I like him to stipulate the place where he will receive it\"",
+     "al-Shafi'i",
+     "*al-Umm* 3:95 (this manual's translation)"
+    ],
+    [
+     "The parties may name the place; if they do not, the place of contract applies unless delivery there is impossible, and then custom decides",
+     "AAOIFI",
+     "SS 10, 3/2/10"
+    ]
+   ]
+  },
+  {
+   "t": "p",
+   "x": "If a city is named, delivery anywhere in it is enough; delivery elsewhere may be refused, and a fee for carrying it there may not be taken (*Bada'i'* 5:213-214). Al-Kasani also notes that if the seller dies before the term, the debt falls due (*Bada'i'* 5:213)."
+  },
+  {
+   "t": "h",
+   "l": 2,
+   "x": "3.10 Security for delivery: pledge and guarantor",
+   "id": "crs-28"
+  },
+  {
+   "t": "table",
+   "h": [
+    "Position",
+    "Holder",
+    "Source"
+   ],
+   "r": [
+    [
+     "No pledge (*rahn*) and no guarantor (*kafil*) may be taken from the seller",
+     "al-Khiraqi and Abu Bakr; one Hanbali report (al-Marrudhi, Ibn al-Qasim, Abu Talib); disliked, as reported, by Ali, Ibn Umar, Ibn Abbas, al-Hasan, Sa'id ibn Jubayr and al-Awza'i",
+     "*al-Mughni* 4:232"
+    ],
+    [
+     "Allowed",
+     "Another Hanbali report (Hanbal); Ata', Mujahid, Amr ibn Dinar, al-Hakam, Malik, al-Shafi'i, Ishaq, the *ashab al-ra'y*, Ibn al-Mundhir",
+     "*al-Mughni* 4:232"
+    ],
+    [
+     "A pledge for the goods is allowed, because they are a true debt; a guarantee (*kafalah*) and a transfer (*hawalah*) are allowed too",
+     "Hanafi",
+     "*Bada'i'* 5:214"
+    ],
+    [
+     "A pledge may be taken in salam. If it perishes before the term: no liability for animals or slaves; the holder is liable for the value of cloth, goods or coins",
+     "Malik, as the Mudawwana gives his school",
+     "*al-Mudawwana* 3:104"
+    ],
+    [
+     "Security \"in the form of a guarantee or in the form of mortgage or hypothecation\"",
+     "Usmani",
+     "Usmani, p. 133"
+    ],
+    [
+     "The goods \"may be secured by a mortgagee or a guarantee or any other permissible means\"",
+     "AAOIFI",
+     "SS 10, 3/3 (as printed)"
+    ]
+   ]
+  },
+  {
+   "t": "p",
+   "x": "Ibn Abbas and Ibn Umar appear on both sides: they are among those reported to dislike the pledge, and they are also the source of the report, cited by those who allow it, that the debt in the verse is salam (*al-Mughni* 4:232)."
+  },
+  {
+   "t": "p",
+   "x": "**The reasons.** Those who allow it cite the verse of debt, which goes on to \"a pledge in hand\" (2:283), and report from Ibn Abbas and Ibn Umar that the debt meant is salam (*al-Mughni* 4:232). Those who forbid it say the pledge cannot secure the price, which the seller already owns, nor the goods, which cannot be recovered from the pledge itself; and that recovering from the pledge or the guarantor would be taking something else in place of the goods, which the hadith \"Whoever pays in advance for something, let him not turn it to something else\" forbids (*al-Mughni* 4:232-233, this manual's translation; see 3.12 on this hadith's grade)."
+  },
+  {
+   "t": "p",
+   "x": "**On cancellation.** If the salam is cancelled, the pledge falls and the guarantor is released; the seller must return the price at once (*al-Mughni* 4:233)."
+  },
+  {
+   "t": "h",
+   "l": 2,
+   "x": "3.11 Selling the goods before delivery",
+   "id": "crs-29"
+  },
+  {
+   "t": "p",
+   "x": "**Agreed.** \"Selling the goods of salam before receiving them\": Ibn Qudamah knows of no disagreement that it is forbidden, citing the Prophet's ban on selling food before receiving it and on \"profit on what is not guaranteed\" (*al-Mughni* 4:227, this manual's translation). Al-Kasani: the goods, though a debt, are the thing sold (*Bada'i'* 5:214). Malik in the Muwatta: \"The Messenger of Allah, may Allah bless him and grant him peace, forbade selling food before getting delivery of it\" (*al-Muwatta*, no. 1397). AAOIFI: \"It is not permitted for the buyer to sell al-Muslam Fihi before taking possession of it\" (AAOIFI SS 10, 4/1). Usmani: the bank \"cannot sell those commodities before they are actually delivered to them, because it is prohibited in Shari'ah\" (Usmani, p. 133)."
+  },
+  {
+   "t": "p",
+   "x": "**Partnership and resale at cost.** Taking a partner in the goods (*shirkah*) or reselling them at cost (*tawliyah*) before delivery: not allowed for the Hanbalis and \"most of the people of knowledge\"; Malik is reported to allow both, on a report that the Prophet allowed partnership and resale at cost; Ibn Qudamah says he does not know that report (*al-Mughni* 4:227, this manual's translation). In al-Muwatta Malik says: \"There is an indulgence for revocation, partnership, and transfer, as long as increase, decrease, or deferment does not come into them\" (*al-Muwatta*, no. 1397)."
+  },
+  {
+   "t": "p",
+   "x": "**Transfer of the debt (*hawalah*).**"
+  },
+  {
+   "t": "table",
+   "h": [
+    "Position",
+    "Holder",
+    "Source"
+   ],
+   "r": [
+    [
+     "Not allowed, in either direction: transfer is only on a settled debt, and salam may be cancelled",
+     "Hanbali",
+     "*al-Mughni* 4:227-228"
+    ],
+    [
+     "A transfer of the goods and a guarantee of them are allowed",
+     "Hanafi",
+     "*Bada'i'* 5:214"
+    ]
+   ]
+  },
+  {
+   "t": "p",
+   "x": "**Salam sukuk.** Because selling the salam debt before delivery is selling a debt, AAOIFI rules: \"It is not permitted to issue tradable Sukuk based on the debt from a Salam contract\" (AAOIFI SS 10, 7; App. B). See 4.6."
+  },
+  {
+   "t": "h",
+   "l": 2,
+   "x": "3.12 Taking something else in place of the goods",
+   "id": "crs-30"
+  },
+  {
+   "t": "table",
+   "h": [
+    "Position",
+    "Holder",
+    "Source"
+   ],
+   "r": [
+    [
+     "Forbidden: taking something other than the goods in exchange for them, whether worth the same, less or more",
+     "Hanbali; Abu Hanifah; al-Shafi'i",
+     "*al-Mughni* 4:228"
+    ],
+    [
+     "Allowed for barley in place of wheat, if the wheat cannot be found at the due date, and nothing beyond that (one Hanbali report, through Ibn Abi Musa). Ibn Qudamah reads it as resting on the report that wheat and barley are one kind, and says the correct view of the school is the opposite",
+     "Ahmad, as reported",
+     "*al-Mughni* 4:228"
+    ],
+    [
+     "Allowed, if taken at once and not deferred (the sentence ends with the words *ila al-ta'am*, \"to the food\", which this manual does not translate further)",
+     "Malik, as Ibn Qudamah reports him",
+     "*al-Mughni* 4:228"
+    ],
+    [
+     "\"If you get what you paid in advance for, well; otherwise take a substitute less than it, and do not profit twice\"",
+     "Ibn Abbas, as Ibn al-Mundhir reports",
+     "*al-Mughni* 4:228 (this manual's translation)"
+    ],
+    [
+     "No exchange before receipt",
+     "Hanafi",
+     "*Bada'i'* 5:214"
+    ],
+    [
+     "For goods bought for 100 dinars, the buyer may not take 1,000 dirhams instead; only cancellation, and then a new deal",
+     "Sa'id ibn Salim; al-Shafi'i agrees",
+     "*al-Umm* 3:135"
+    ],
+    [
+     "\"Whoever pays in advance in a sale, let him not turn it to something else, nor sell it until he receives it\"",
+     "Ibn Umar and Abu Sa'id, as al-Shafi'i reports them; al-Shafi'i agrees",
+     "*al-Umm* 3:135 (this manual's translation)"
+    ],
+    [
+     "After the due date, the buyer may take barley or Syrian wheat for wheat, or poorer dates for good ones, \"when the measure of what he takes is like the measure of what he paid for in advance\"; on cancelling a food salam he takes back only the price he paid, since taking anything else \"would be selling food before getting delivery of it\"",
+     "Malik, in his own words",
+     "*al-Muwatta*, no. 1397"
+    ],
+    [
+     "The buyer may take dirhams, or the seller's other goods, if he names them",
+     "Ja'fari",
+     "al-Kafi 5, Commerce, \"Food\", nos. 6 (al-Majlisi: *mursal* like *muwaththaq*; al-Behbudi: not included in his *Sahih al-Kafi*), 7 (al-Majlisi: *sahih*; al-Behbudi: *sahih*) and 12 (al-Majlisi: *da'if* by the common view; al-Behbudi: not included)"
+    ],
+    [
+     "If the seller sends dirhams at the due date and tells the buyer to buy the food himself: \"I think someone other than you should take charge of it, and you stand with him until you receive what is yours; do not undertake its purchase yourself\" (no. 5); \"someone else should be with him, to deliver it to him\" (no. 9)",
+     "Ja'fari",
+     "al-Kafi 5, Commerce, \"Food\", nos. 5 (al-Majlisi: *sahih*; al-Behbudi: not included) and 9 (al-Majlisi: *mursal* like *muwaththaq*; al-Behbudi: *sahih*) (this manual's translation of the Arabic)"
+    ],
+    [
+     "Two measures of barley for one of wheat, to make up what is missing: not valid, \"the origin of barley is from wheat\"; the seller may return dirhams in proportion to what is missing",
+     "Ja'fari",
+     "al-Kafi 5, Commerce, \"Exchange of One Kind of Food Items for another Kind\", no. 1 (al-Majlisi: *sahih*; al-Behbudi: *sahih*)"
+    ],
+    [
+     "Offered the value of the servant in silver: \"he takes only his servant, or the silver he gave him the first time, with nothing added to it\"",
+     "Ali, as Abu Ja'far (the report gives only this name) reports him",
+     "al-Kafi 5, Commerce, \"Animals\", no. 2 (al-Majlisi: *hasan*; al-Behbudi: not included; this manual's translation of the Arabic; the English copy used reads \"can refuse to take anything other than his servant or the note\")"
+    ],
+    [
+     "After the due date, for goods other than currency, \"whether or not the substitute is similar in kind\", if not stipulated in the contract, if the substitute is \"suitable for being exchanged as al-Muslam Fihi for the capital\" (this manual reads this as: the exchange is free of usury), and if it is not worth more in the market than the goods at delivery",
+     "AAOIFI",
+     "SS 10, 4/2"
+    ]
+   ]
+  },
+  {
+   "t": "p",
+   "x": "**The hadith.** Those who forbid it cite: \"When you have paid in advance for something, do not exchange it for something else\" (Ibn Majah, no. 2283). **Grade:** the translation marks it \"(Da'if)\"; al-Albani and Zai grade it *da'if* (Ibn Majah, no. 2283). Ibn Qudamah gives it from Abu Dawud and Ibn Majah (*al-Mughni* 4:228)."
+  },
+  {
+   "t": "p",
+   "x": "**What is not a substitute.** Goods of the same kind, better or poorer in quality, are not a substitute: delivering them is \"settling the right, with a favour from one of them\" (*al-Mughni* 4:228, this manual's translation). Ata', asked about being offered other food, measure for measure, with no excess in what is given over what was owed, said there was no harm: \"that is not a sale; that is only settlement\"; al-Shafi'i agrees, because salaf is for a description, not a specific thing. Sa'id ibn Salim: taking other wheat in place of Syrian wheat is no harm; al-Shafi'i agrees (*al-Umm* 3:135, this manual's translation)."
+  },
+  {
+   "t": "p",
+   "x": "**AAOIFI's reason** for capping the substitute's value: \"to deter the buyer from malting a compound profit on one deal\" (AAOIFI SS 10, App. B, as printed). Compare Ibn Abbas: \"do not profit twice\"."
+  },
+  {
+   "t": "h",
+   "l": 2,
+   "x": "3.13 Delivery: better, worse, or a different kind",
+   "id": "crs-31"
+  },
+  {
+   "t": "ul",
+   "i": [
+    "**Same kind, as described:** the buyer must accept. If he refuses, he is told to take it or release the seller; if he still refuses, the judge receives it for him (*al-Mughni* 4:231). AAOIFI: \"If the buyer refuses to accept al-Muslam Fihi, he shall be compelled to do so\" (AAOIFI SS 10, 5/1).",
+    "**Same kind, better:** the buyer must accept (*al-Mughni* 4:231). AAOIFI: the buyer must accept, \"provided that the seller shall not seek a higher price for the better quality\"; \"However, this will apply only if the (inferior) description specified in the contract is not itself deemed vital\" (AAOIFI SS 10, 5/2).",
+    "**Same kind, poorer:** the buyer need not accept; he may if both agree; but the poorer goods plus something extra may not be agreed, because that sells the quality on its own (*al-Mughni* 4:231). AAOIFI: he may reject or accept, and they may settle \"even at a discounted price\" (AAOIFI SS 10, 5/3). Ibn Qudamah's rule (no poorer goods with something extra) and AAOIFI's settlement at a discount are set side by side here; neither text says whether they describe the same deal.",
+    "**A different type within the same kind, offered:** the buyer need not accept (Ibn Qudamah; al-Shafi'i's school); al-Qadi says he must, since the two are one kind (*al-Mughni* 4:231).",
+    "**A different type within the same kind, if both agree:** allowed (Ibn Qudamah); not allowed (some of al-Shafi'i's followers); Ibrahim: \"do not take above your salam in measure or description\" (*al-Mughni* 4:231, this manual's translation).",
+    "**\"Take the better and give me a dirham more\":** not valid for the Hanbalis, because quality may not be sold on its own; valid for Abu Hanifah (*al-Mughni* 4:231). **A larger quantity for an extra dirham** is valid, because extra quantity may be sold on its own (*al-Mughni* 4:231).",
+    "**A commodity of the same genus but a different one** (as printed: \"al-Muslam Fihi is corn and the commodity that the seller wants to deliver is wheat\"): not allowed as delivery; only under the substitution rules (AAOIFI SS 10, 5/4).",
+    "**Ja'fari** (al-Kafi 5, Commerce, \"Animals\"): an older sheep (*al-raba'*) in place of a younger (*al-thani*): \"It is not unlawful\" (no. 6; al-Majlisi: *sahih*; al-Behbudi: *sahih*; also no. 14, which asks whether it is with the owner's good consent; al-Majlisi: *majhul* like *sahih*; al-Behbudi: *sahih*); below or above the condition, \"If it is with fine consent it is not unlawful\" (no. 7; al-Majlisi: *sahih*; al-Behbudi: not included; also no. 1, al-Majlisi: *da'if* by the common view, al-Behbudi: not included; and no. 9, below the condition, al-Majlisi: *majhul*, al-Behbudi: not included); \"They can take below their condition and not above the condition\" (no. 8; al-Majlisi: *hasan*; al-Behbudi: not included). So the reports differ: below or above by consent (nos. 1, 7), and below only (no. 8).",
+    "**Ibrahim** (the text gives only this name): \"Take your salam or less than your salam, and do not take more than your salam\" (*al-Mughni* 4:231, this manual's translation).",
+    "**The least that meets the description.** The buyer is owed only the least that the description covers. Wheat must be clean of straw, chaff and barley; a little earth that does not affect the measure must be accepted, much earth that takes room in the measure need not; dates only when dry. He need not accept a defective item, and if he finds a defect after receipt he may claim a replacement or compensation (*arsh*) (*al-Mughni* 4:232).",
+    "**Receipt by measure or weight.** Measured goods are received only by measuring and weighed goods only by weighing, not by estimate; whether the buyer may dispose of his share before it is measured: two views (holders not named); if they disagree on the amount, the receiver's word on oath; al-Qadi: a full measure, as much as it holds, not levelled off, not pressed or shaken (*al-Mughni* 4:232)."
+   ]
+  },
+  {
+   "t": "h",
+   "l": 2,
+   "x": "3.14 Delivery before the due date",
+   "id": "crs-32"
+  },
+  {
+   "t": "table",
+   "h": [
+    "Situation",
+    "Rule",
+    "Source"
+   ],
+   "r": [
+    [
+     "Goods that spoil, or whose old is worse than new, or animals, or goods costly to store, or a time of danger",
+     "The buyer need not accept early",
+     "*al-Mughni* 4:231"
+    ],
+    [
+     "Goods that do not change (iron, lead, copper, oil, honey), with no cost or danger",
+     "The buyer must accept",
+     "*al-Mughni* 4:231"
+    ],
+    [
+     "Goods that conform",
+     "The buyer must accept, unless he \"has a valid reason for rejecting the goods\"",
+     "AAOIFI SS 10, 5/5"
+    ],
+    [
+     "Goods that conform, delivered early to a bank",
+     "The bank \"is not oblige to accept\"; if it does, it bears storage, *takaful* and spoilage costs",
+     "IFSB-23, para. 396(d) (as printed)"
+    ]
+   ]
+  },
+  {
+   "t": "p",
+   "x": "AAOIFI and the IFSB differ in wording: AAOIFI makes acceptance the rule unless there is a valid reason; the IFSB says the bank is not obliged."
+  },
+  {
+   "t": "h",
+   "l": 2,
+   "x": "3.15 If the seller cannot deliver",
+   "id": "crs-33"
+  },
+  {
+   "t": "p",
+   "x": "**The buyer's options.**"
+  },
+  {
+   "t": "table",
+   "h": [
+    "Position",
+    "Holder",
+    "Source"
+   ],
+   "r": [
+    [
+     "The buyer may wait until the goods exist, or cancel and take back the price (or its like or value)",
+     "Hanbali (the view Ibn Qudamah calls correct); al-Shafi'i; Ishaq; Ibn al-Mundhir",
+     "*al-Mughni* 4:222"
+    ],
+    [
+     "The contract is cancelled by the failure itself",
+     "Another Hanbali view",
+     "*al-Mughni* 4:222"
+    ],
+    [
+     "If part fails, cancel all, or wait; or cancel the missing part only (two views)",
+     "Hanbali",
+     "*al-Mughni* 4:222-223"
+    ],
+    [
+     "If the goods were available at the due date but run out before receipt, the salam stands and the buyer may cancel or wait",
+     "Hanafi",
+     "*Bada'i'* 5:211"
+    ],
+    [
+     "If there is not enough to fill the order and he cancels, \"he must only take back the silver, gold, or price which he paid exactly\"",
+     "Malik",
+     "*al-Muwatta*, no. 1397"
+    ],
+    [
+     "The buyer may take part of the goods and the rest of his capital back",
+     "Ja'fari",
+     "al-Kafi 5, Commerce, \"Food\", nos. 3 (al-Majlisi: *hasan*; al-Behbudi: *sahih*), 4 (al-Majlisi: *sahih*; al-Behbudi: *sahih*) and 10 (al-Majlisi: *sahih*; al-Behbudi: not included); al-Kafi 5, Commerce, \"Animals\", nos. 8 (al-Majlisi: *hasan*; al-Behbudi: not included) and 9 (al-Majlisi: *majhul*; al-Behbudi: not included)"
+    ],
+    [
+     "Wait, or cancel and recover the paid capital; or agree a substitute under 4/2",
+     "AAOIFI",
+     "SS 10, 5/8"
+    ]
+   ]
+  },
+  {
+   "t": "p",
+   "x": "**Insolvency.** AAOIFI: \"If the seller fails to perform his obligation, owing to insolvency, he should be granted an extension of time for delivery\" (AAOIFI SS 10, 5/6)."
+  },
+  {
+   "t": "p",
+   "x": "**No penalty for late delivery.** AAOIFI: it is \"not permitted to stipulate a penalty clause in respect of delay in the delivery of al-Muslam Fihi\" (SS 10, 5/7). The reason: al-Muslam Fihi \"is considered to be a debt; and it is not permitted to stipulate payment in excess of the principal amount of debts\" (SS 10, App. B). The IFSB repeats it and notes the contrast: such a penalty is \"allowed under istisnā` or parallel istisnā`\" (IFSB-23, para. 393(b)(ii))."
+  },
+  {
+   "t": "p",
+   "x": "**If a Christian bought wine by salam and one party then became Muslim:** Ibn al-Mundhir reports agreement that the buyer takes back his money; so said al-Thawri, Ahmad, Ishaq and the *ashab al-ra'y*, and Ibn Qudamah agrees (*al-Mughni* 4:223)."
+  },
+  {
+   "t": "p",
+   "x": "**Disputes between the parties.** On whether the term has fallen due, the seller's word is taken; on whether the goods were delivered, the buyer's; on whether the price was received, the seller's. If they agree it was received but differ on whether it was before parting, the word of the one who says it was in the session is taken, and if both bring proof, his proof is preferred (*al-Mughni* 4:235)."
+  },
+  {
+   "t": "h",
+   "l": 2,
+   "x": "3.16 Cancellation by agreement (*iqalah*)",
+   "id": "crs-34"
+  },
+  {
+   "t": "ul",
+   "i": [
+    "**Cancelling the whole salam:** allowed. Ibn al-Mundhir reports agreement; cancellation \"is a dissolution, not a sale\" (*al-Mughni* 4:228, this manual's translation). Al-Qadi: if the buyer says \"settle with me for its price\", that is a valid cancellation (*al-Mughni* 4:228). Al-Kasani adds that regret is more likely in salam, \"because it is a sale at the lowest of prices\", which makes the case for cancellation stronger (*Bada'i'* 5:214, this manual's translation). AAOIFI: allowed by agreement \"in return for repayment in full of the amount of the capital of Salam\" (AAOIFI SS 10, 4/3).",
+    "**Cancelling part:** two Hanbali reports: not allowed (\"it is reported from him that it is not allowed\"), and allowed (\"Hanbal reported from Ahmad that he said: there is no harm in it\") (*al-Mughni* 4:228, this manual's translation). Disliked: Ibn Umar, Sa'id ibn al-Musayyib, al-Hasan, Ibn Sirin, al-Nakha'i, Sa'id ibn Jubayr, Rabi'ah, Ibn Abi Layla, Ishaq. Allowed: Ibn Abbas, Ata', Tawus, Muhammad ibn Ali (the page gives only this name), Humayd ibn Abd al-Rahman, Amr ibn Dinar, al-Hakam, al-Thawri, al-Shafi'i, al-Nu'man (that is, Abu Hanifah) and his companions, Ibn al-Mundhir (*al-Mughni* 4:228-229). The worry of those who dislike it: in salam the price is usually set with an increase for the deferral (in Ibn Qudamah's words, the salaf \"is usually increased in its price for the deferral\"), so part-cancellation leaves the rest carrying a benefit from the part cancelled (*al-Mughni* 4:229, this manual's translation). Al-Shafi'i reports Ata' as seeing no harm in taking back the capital, or giving more time, or taking part of the goods and waiting for the rest; Amr ibn Dinar as seeing no harm in taking part of the capital and part in food; and Ibn Abbas (through Sa'id ibn Jubayr): \"that is the right way, to take part of it as food and part as dinars\" (*al-Umm* 3:135, this manual's translation). AAOIFI allows partial cancellation for a corresponding part of the price (SS 10, 4/3). Ja'fari: the seller may ask the buyer \"to accept half of the foodstuff or one-third or less or more and take the remaining of his capital back\": \"It is not harmful\" (al-Kafi 5, Commerce, \"Food\", no. 10; al-Majlisi: *sahih*; al-Behbudi: not included).",
+    "**Using the returned price for something else before receiving it:** not allowed for Abu Hanifah and al-Sharif Abu Ja'far; allowed for al-Qadi Abu Ya'la and al-Shafi'i, but not as the price of a new salam, which would be a debt for a debt (*al-Mughni* 4:229). Al-Kasani: exchanging the returned price for something of another kind is not allowed for the Hanafis; Zufar allows it (*Bada'i'* 5:203). Malik: on cancelling, the buyer \"must only take back the silver, gold, or price which he paid exactly. He does not buy anything else from the man for the same price until he has got back what he paid\" (*al-Muwatta*, no. 1397).",
+    "**Malik on deferment:** if the buyer, on cancelling, defers taking his money, \"revocation becomes a sale\": \"Revocation is that in which neither the buyer nor the seller is increased\" (*al-Muwatta*, no. 1397)."
+   ]
+  },
+  {
+   "t": "h",
+   "l": 2,
+   "x": "3.17 Usury between the price and the goods",
+   "id": "crs-35"
+  },
+  {
+   "t": "p",
+   "x": "Salam cannot be used where the two sides must be exchanged on the spot. Usmani: \"if gold is purchased in exchange of silver, it is necessary, according to Shari'ah, that the delivery of both be simultaneous. Here, salam cannot work\"; the same for wheat bartered for barley (Usmani, p. 130). Al-Kasani: the two counter-values must not share one of the two attributes of usury of excess, measure or weight, or genus; otherwise there is usury of delay (*riba al-nasa'*) (*Bada'i'* 5:214). AAOIFI: the goods may not be currency, gold or silver if the price was currency, gold or silver (AAOIFI SS 10, 3/2/4)."
+  },
+  {
+   "t": "p",
+   "x": "**Money as the goods.** Salam in dirhams and dinars: allowed by al-Sharif Abu Ja'far, which is Malik's and al-Shafi'i's school; not allowed by Abu Hanifah, as Ibn Qudamah reports (*al-Mughni* 4:226). Al-Kasani: not allowed, because dirhams and dinars are not fixed by being pointed to; for unworked gold and silver the Hanafi reports differ; copper coins (*fulus*) by number are allowed for Abu Hanifah and Abu Yusuf and not for Muhammad (*Bada'i'* 5:208, 5:212)."
+  },
+  {
+   "t": "p",
+   "x": "**One price for two kinds.**"
+  },
+  {
+   "t": "table",
+   "h": [
+    "Position",
+    "Holder",
+    "Source"
+   ],
+   "r": [
+    [
+     "One dinar for a measure of wheat and a measure of barley, without the price of each: not valid",
+     "The base text of al-Khiraqi (Hanbali)",
+     "*al-Mughni* 4:229"
+    ],
+    [
+     "Valid",
+     "Malik",
+     "*al-Mughni* 4:229"
+    ],
+    [
+     "Two views, like the two schools",
+     "al-Shafi'i",
+     "*al-Mughni* 4:229"
+    ],
+    [
+     "Valid, on the second Hanbali view that knowing the price's amount is not required",
+     "A Hanbali view Ibn Qudamah applies here",
+     "*al-Mughni* 4:229"
+    ],
+    [
+     "Five dinars and fifty dirhams for one measure of wheat are not valid until the share of each is stated",
+     "Ibn Abi Musa",
+     "*al-Mughni* 4:229"
+    ],
+    [
+     "\"The better view is that this is valid\"",
+     "Ibn Qudamah",
+     "*al-Mughni* 4:229 (this manual's translation)"
+    ],
+    [
+     "One measured price for two kinds without the share of each: void",
+     "Abu Hanifah",
+     "*Bada'i'* 5:202"
+    ],
+    [
+     "Valid",
+     "Abu Yusuf; Muhammad",
+     "*Bada'i'* 5:202"
+    ]
+   ]
+  },
+  {
+   "t": "h",
+   "l": 2,
+   "x": "3.18 Summary: where the sources differ",
+   "id": "crs-36"
+  },
+  {
+   "t": "p",
+   "x": "Every disagreement set out in Parts 1 to 3, with every holder named there. The section number shows where the sources are given."
+  },
+  {
+   "t": "table",
+   "h": [
+    "Question",
+    "Positions (holders)",
+    "See"
+   ],
+   "r": [
+    [
+     "What the verse of debt (2:282) is about",
+     "Salam in particular (Ibn Abbas, as al-Tabari reports); all deferred debts, salam among them (al-Dahhak; al-Tabari); salam was the occasion, and the verse covers all debts by consensus (al-Qurtubi, reading Ibn Abbas so); salam, included by its generality (Ibn Qudamah)",
+     "2.3.1"
+    ],
+    [
+     "The words that make the contract",
+     "*Salam*, *salaf* or sale (Ibn Qudamah; \"our three scholars\" of the Hanafis; AAOIFI 2/2); only the word *salam* (Zufar)",
+     "1.2"
+    ],
+    [
+     "Delay in paying the price",
+     "In the session only (Hanbali; Abu Hanifah; al-Shafi'i; \"the general body of scholars\", as al-Kasani words it, even for a specific object, by *istihsan*); two or three days \"and more\" if not a condition (Malik, as Ibn Qudamah reports); no receipt needed for a specific object, by analogy (Malik, as al-Kasani reports); two or three days, not part of the agreement (Malik, as Usmani reports); two or three days at most, even if stipulated, and less than the delivery period (AAOIFI 3/1/3); two or three days \"or ... what is customary considered as a brief period of time\" (IFSB 454)",
+     "3.1"
+    ],
+    [
+     "Part of the price received before parting",
+     "Whole contract void (al-Khiraqi's words; reported from Ibn Shubrumah and al-Thawri); two views on the part received (Abu al-Khattab; al-Shafi'i's school); each kind reduced in proportion (Ahmad, in Ibn Mansur's report); valid for the half received (al-Sharif Abu Ja'far); whole void with a transfer of debt, valid for the part received with a set-off (Abu Hanifah, as reported)",
+     "3.1"
+    ],
+    [
+     "Half paid now, half deferred by agreement",
+     "Whole void (al-Khiraqi; al-Shafi'i, as Ibn Qudamah reports; Ibn Qudamah calls this more correct); valid for the part paid (another Hanbali view; Abu Hanifah, as Ibn Qudamah reports)",
+     "3.1"
+    ],
+    [
+     "Price paid through a transfer of debt or a guarantee, received in the session",
+     "Allowed (the Hanafis); not allowed (Zufar)",
+     "3.1"
+    ],
+    [
+     "Bad coins found after parting",
+     "The contract fails (one Hanbali view); it stands if they are replaced in the session of return (another Hanbali view; Abu Yusuf; Muhammad; one of al-Shafi'i's views; al-Muzani); it fails even if replaced (Abu Hanifah; Zufar); by analogy reduced by the amount (Zufar's view, and Abu Hanifah's by analogy, as al-Kasani gives it), a small amount overlooked (Abu Hanifah); not undone, the coins replaced (the Mudawwana). Stolen dirhams: \"there is no sale between them\" (Ahmad)",
+     "3.1"
+    ],
+    [
+     "Better coins than agreed",
+     "The seller must accept (\"our three scholars\"); he is not compelled (Zufar)",
+     "3.1"
+    ],
+    [
+     "Goods as the price",
+     "Only gold or silver (Ibn Abi Musa; al-Qadi, as the apparent view of Ahmad); Ahmad disliked a measured thing for a weighed one and the reverse (Ibn al-Mundhir's report); goods allowed (another Hanbali report; AAOIFI 3/1/1, and the use of an asset on \"the view of the Maliki scholars\", App. B)",
+     "3.1"
+    ],
+    [
+     "Description of a price that is shown",
+     "Required (al-Qadi and Abu al-Khattab, citing Ahmad's words; Malik; Abu Hanifah); not required (al-Khiraqi's apparent words; one of al-Shafi'i's views)",
+     "3.1"
+    ],
+    [
+     "Amount of a measured or weighed price",
+     "Must be stated (Abu Hanifah; Sufyan al-Thawri; one of al-Shafi'i's views); pointing is enough (Abu Yusuf; Muhammad; al-Shafi'i's other view)",
+     "3.1"
+    ],
+    [
+     "An option to cancel, dropped before parting",
+     "The contract becomes valid (Hanafi); it does not (Zufar)",
+     "3.1"
+    ],
+    [
+     "Gems and pearls",
+     "Not allowed (Hanbali; al-Shafi'i; the *ashab al-ra'y*; the Hanafis, as al-Kasani lists; Usmani; AAOIFI, for jewellery); allowed if a known amount is stipulated (Malik, as reported)",
+     "3.2"
+    ],
+    [
+     "Bread and things cooked by fire",
+     "Allowed (Hanbali); not allowed (al-Shafi'i). Bread by weight: not allowed (the Hanafis, as al-Karkhi reports; Abu Hanifah and Muhammad, in the *Nawadir*), allowed (Abu Yusuf, in the *Nawadir*). Cooked meat: not allowed (al-Qadi; al-Shafi'i's school), allowed (some Hanbalis)",
+     "3.2"
+    ],
+    [
+     "Buttermilk",
+     "Allowed (Ahmad); not allowed (al-Shafi'i)",
+     "3.2"
+    ],
+    [
+     "Animals",
+     "Not allowed (one Hanbali report; al-Thawri; the *ashab al-ra'y*; reported from Umar, Ibn Mas'ud, Hudhayfah, Sa'id ibn Jubayr, al-Sha'bi and al-Juzajani; the Hanafis, as al-Kasani reports); delay disliked (Sufyan and the people of Kufa, as al-Tirmidhi reports); allowed (the apparent Hanbali view; Ibn Mas'ud, Ibn Abbas, Ibn Umar, Sa'id ibn al-Musayyib, al-Hasan, al-Sha'bi, Mujahid, al-Zuhri, al-Awza'i, al-Shafi'i, Ishaq and Abu Thawr, as Ibn al-Mundhir lists them; Ata' and al-Hakam, as al-Juzajani reports; al-Shafi'i, Ahmad and Ishaq, as al-Tirmidhi reports; the Ja'fari reports). Ibn Mas'ud and al-Sha'bi are on both lists",
+     "3.2"
+    ],
+    [
+     "Meat",
+     "Allowed (Hanbali; Malik; al-Shafi'i; Abu Yusuf; Muhammad); not allowed (Abu Hanifah, in the apparent report, which al-Kasani calls correct); boneless meat allowed (Abu Hanifah, in al-Karkhi's report); advised against (Abu Ja'far, in a Ja'fari report graded *da'if*)",
+     "3.2"
+    ],
+    [
+     "Heads, trotters, hides, fish",
+     "Heads and trotters: allowed (Malik; al-Awza'i; Abu Thawr; one of al-Shafi'i's views), not allowed (Abu Hanifah; al-Shafi'i's other view; the Hanafis, as al-Kasani lists), two Hanbali reports. Hides: the same Hanbali difference; allowed (Ibn Qudamah), not allowed (al-Shafi'i; the Hanafis). Large fish: two reports from Abu Hanifah",
+     "3.2"
+    ],
+    [
+     "Fruit and things counted",
+     "Only what is measured, weighed or fixed exactly (Ahmad, in Ishaq ibn Ibrahim's report); \"no good\" in pomegranates, quinces, melons and cucumbers (Ahmad and Ishaq, as Ibn al-Mundhir reports; the Hanafis, as al-Kasani reports); allowed (Ahmad, in the reports of Isma'il ibn Sa'id and Ibn Mansur; Abu Hanifah, al-Shafi'i and al-Awza'i, as Ibn Qudamah reports); eggs and walnuts not allowed (al-Shafi'i, as Ibn al-Mundhir reports, possibly a second view). Walnuts and eggs by number (Hanbali; Abu Hanifah; al-Awza'i; al-Kasani), only by measure or weight (al-Shafi'i), not at all (Zufar). Pomegranates and the like: by number with their size, or only by weight (two Hanbali views; the second is Abu Hanifah's and al-Shafi'i's)",
+     "3.2"
+    ],
+    [
+     "A measured thing by weight, or a weighed thing by measure",
+     "Not allowed (Usmani; Ahmad, in al-Athram's report; al-Qadi; Ibn Abi Musa); allowed (Ahmad, in al-Marrudhi's report; al-Shafi'i; Ibn al-Mundhir; Ibn Qudamah; al-Kasani); allowed where people trade that way (Malik)",
+     "3.4"
+    ],
+    [
+     "A named orchard, field or village",
+     "Not allowed (al-Thawri, Malik, al-Awza'i, al-Shafi'i, the Hanafis and Ishaq, as Ibn al-Mundhir reports; Usmani; AAOIFI 3/2/3; Ibn Umar, for unripened crops); a named garden already ripening, as an ordinary sale (Malik); the food of a region or a large city allowed (al-Kasani), only a whole region (some Hanafi teachers); a town not stated exactly, delivery from anywhere (Ja'fari)",
+     "3.3"
+    ],
+    [
+     "Immediate salam",
+     "Not valid (Ahmad, in al-Marrudhi's report; Abu Hanifah; Malik; al-Awza'i; the Hanafis; Ata', at first); valid (al-Shafi'i; Abu Thawr; Ibn al-Mundhir; Ata', later)",
+     "3.5"
+    ],
+    [
+     "Minimum term",
+     "A month or near it (Hanbali); a month (Muhammad, which al-Kasani calls correct; the Hanafi and Hanbali schools, as Usmani reports); half a day (Abu Hanifah's companions, as Ibn Qudamah reports; al-Karkhi); three days (some of them; al-Awza'i; some Hanafi teachers); not one or two days, no fixed limit (Malik, in the Mudawwana); fifteen or twenty days (the answering jurist in the Mudawwana); not except to a term in which markets rise and fall (Sa'id ibn al-Musayyib, in the Mudawwana); not less than fifteen days (Malik, as Usmani reports); no minimum (al-Shafi'i and some Hanafis, as Usmani reports; Usmani's own view, which he says \"Certain contemporary jurists have adopted\", citing Thanawi); none set (AAOIFI 3/2/9)",
+     "3.6"
+    ],
+    [
+     "A term \"to the harvest\" or \"to the stipend\"",
+     "To the harvest not valid (Hanbali; Ibn Abbas; Abu Hanifah; al-Shafi'i; Ibn al-Mundhir); \"I hope there is no harm\" (a report from Ahmad; Malik; Abu Thawr); to the stipend allowed (Ibn Umar; Ibn Abi Layla), void (al-Shafi'i); no salam to the threshing or the harvest (Ali, in a Ja'fari report, in its Arabic)",
+     "3.7"
+    ],
+    [
+     "Months or feasts of non-Muslims known to Muslims",
+     "Not valid (al-Khiraqi's apparent words; Ibn Abi Musa); valid (al-Qadi; al-Awza'i; al-Shafi'i); to the Christians' Easter and fast also allowed (al-Awza'i)",
+     "3.7"
+    ],
+    [
+     "A term \"in such a month\"",
+     "Due at its start (Ibn Qudamah); not valid (another view)",
+     "3.7"
+    ],
+    [
+     "Delivery in instalments",
+     "Allowed (Ahmad, in al-Athram's report; Malik; AAOIFI 3/2/9; the Ja'fari reports); two views, one that it is not valid (al-Shafi'i)",
+     "3.7"
+    ],
+    [
+     "Availability from the contract to delivery",
+     "Required (the Hanafis; al-Thawri; al-Awza'i; the *ashab al-ra'y*); only at delivery (Malik; al-Shafi'i; Ishaq; Ibn al-Mundhir; Hanbali; Usmani, who says this view \"can be adopted\", citing Thanawi); paying out of season for delivery in season allowed (Malik, in the Mudawwana), for delivery out of season not allowed (the answering jurist in the Mudawwana). AAOIFI requires availability at the delivery date (3/2/8)",
+     "3.8"
+    ],
+    [
+     "Place of delivery",
+     "Not a condition (al-Qadi; Ahmad, Ishaq and a group of hadith scholars, as Ibn al-Mundhir reports; Abu Yusuf; Muhammad; one of al-Shafi'i's views); a condition (al-Thawri; al-Shafi'i's other view; Usmani); leaving it out disliked (al-Awza'i); a condition if carriage has a cost (Abu Hanifah; some of al-Shafi'i's followers); for goods with no carriage cost, two reports (Abu Hanifah); in open country it must be named (Ibn Abi Musa); \"I like him to stipulate\" (al-Shafi'i); optional, the place of contract by default (AAOIFI 3/2/10). Naming another place: valid (Ibn Qudamah), not valid (another report from Ahmad, which Ibn Abi Musa mentions), two reports (al-Qadi; Abu al-Khattab; Abu Bakr)",
+     "3.9"
+    ],
+    [
+     "Pledge and guarantor",
+     "Allowed, with no liability for an animal or slave pledge that perishes and liability for cloth, goods or coins (Malik, in the Mudawwana). Not allowed (al-Khiraqi; Abu Bakr; one Hanbali report through al-Marrudhi, Ibn al-Qasim and Abu Talib); disliked (reported from Ali, Ibn Umar, Ibn Abbas, al-Hasan, Sa'id ibn Jubayr and al-Awza'i); allowed (another Hanbali report, through Hanbal; Ata', Mujahid, Amr ibn Dinar, al-Hakam, Malik, al-Shafi'i, Ishaq, the *ashab al-ra'y* and Ibn al-Mundhir; the Hanafis, as al-Kasani reports; Usmani; AAOIFI 3/3). Ibn Abbas and Ibn Umar are on both sides",
+     "3.10"
+    ],
+    [
+     "Partnership or resale at cost before receipt",
+     "Not allowed (Hanbali; \"most of the people of knowledge\"); allowed (Malik, as reported; in his own words, \"an indulgence for revocation, partnership, and transfer\" without increase, decrease or deferment)",
+     "3.11"
+    ],
+    [
+     "Transfer of the salam debt",
+     "Not allowed (Hanbali); allowed, and a guarantee too (Hanafi)",
+     "3.11"
+    ],
+    [
+     "Taking something else in place of the goods",
+     "Forbidden (Hanbali; Abu Hanifah; al-Shafi'i; the Hanafis, as al-Kasani reports; Ibn Umar and Abu Sa'id, as al-Shafi'i reports; Sa'id ibn Salim, with al-Shafi'i, for dirhams in place of dinars); the buyer takes only the goods or his first price, with nothing added (Ali, as Abu Ja'far, named only so, reports him); barley for wheat only (Ahmad, through Ibn Abi Musa); allowed if taken at once (Malik, as Ibn Qudamah reports); for food, on cancelling only the price, and after the due date only same-measure grain or dates (Malik, in his own words in the Muwatta); other food, measure for measure, \"is only settlement\" (Ata'; al-Shafi'i); other wheat for Syrian wheat (Sa'id ibn Salim; al-Shafi'i); a lesser substitute (Ibn Abbas); dirhams or named goods (Ja'fari reports); with dirhams the seller sends, the food bought by someone else, the buyer not buying it himself (Ja'fari reports); no barley for wheat to make up a shortfall (a Ja'fari report); after the due date, not currency, not stipulated, \"suitable for being exchanged\" for the capital, not above market value (AAOIFI 4/2)",
+     "3.12"
+    ],
+    [
+     "A different type of the same kind",
+     "Offered: the buyer need not accept (Ibn Qudamah; al-Shafi'i's school), must accept (al-Qadi). By agreement: allowed (Ibn Qudamah), not allowed (some of al-Shafi'i's followers; Ibrahim, named only so: \"do not take above your salam\"). Poorer goods plus something extra: not allowed (Ibn Qudamah); a settlement \"even at a discounted price\" (AAOIFI 5/3). In the Ja'fari reports: below or above the condition by consent, no harm; an older animal for a younger, no harm; below the condition and not above (one report)",
+     "3.13"
+    ],
+    [
+     "\"Take the better and give me a dirham more\"",
+     "Not valid (Hanbali); valid (Abu Hanifah)",
+     "3.13"
+    ],
+    [
+     "Early delivery",
+     "Depends on harm to the buyer (Hanbali); must accept unless there is a valid reason (AAOIFI 5/5); not obliged (IFSB 396(d))",
+     "3.14"
+    ],
+    [
+     "Failure to deliver",
+     "Wait or cancel (Hanbali main view; al-Shafi'i; Ishaq; Ibn al-Mundhir; the Hanafis, if the goods ran out after the due date; AAOIFI 5/8, or a substitute; an insolvent seller given more time, AAOIFI 5/6); cancelled by the failure itself (another Hanbali view); if part fails, cancel all or wait, or cancel the missing part only (two Hanbali views); on cancelling, the price exactly (Malik); part of the goods and the rest of the capital (Ja'fari reports)",
+     "3.15"
+    ],
+    [
+     "Partial cancellation",
+     "Not allowed or disliked (one report from Ahmad; Ibn Umar, Sa'id ibn al-Musayyib, al-Hasan, Ibn Sirin, al-Nakha'i, Sa'id ibn Jubayr, Rabi'ah, Ibn Abi Layla, Ishaq); allowed (Hanbal's report from Ahmad; Ibn Abbas, Ata', Tawus, Muhammad ibn Ali (named only so), Humayd ibn Abd al-Rahman, Amr ibn Dinar, al-Hakam, al-Thawri, al-Shafi'i, Abu Hanifah and his companions, Ibn al-Mundhir; Ata', Amr ibn Dinar and Ibn Abbas, as al-Shafi'i reports; the Ja'fari reports; AAOIFI 4/3)",
+     "3.16"
+    ],
+    [
+     "Using the returned price before receiving it",
+     "Not allowed (Abu Hanifah; al-Sharif Abu Ja'far; the Hanafis, as al-Kasani reports; Malik: take back exactly the price); allowed, but not as the price of a new salam (al-Qadi Abu Ya'la; al-Shafi'i); exchange allowed (Zufar)",
+     "3.16"
+    ],
+    [
+     "Money as the goods",
+     "Allowed (al-Sharif Abu Ja'far; Malik; al-Shafi'i); not allowed (Abu Hanifah; the Hanafis, as al-Kasani reports); unworked gold and silver: not allowed (the *Kitab al-Sarf* report), allowed (the *Kitab al-Mudarabah* report), as al-Kasani gives the Hanafi reports; copper coins by number allowed (Abu Hanifah; Abu Yusuf), not allowed (Muhammad)",
+     "3.17"
+    ],
+    [
+     "One price for two kinds",
+     "Not valid (al-Khiraqi's text; Ibn Abi Musa, for gold and silver paid together; Abu Hanifah); valid (Malik; a second Hanbali view; Ibn Qudamah, for Ibn Abi Musa's case; Abu Yusuf; Muhammad); two views (al-Shafi'i)",
+     "3.17"
+    ]
+   ]
+  },
+  {
+   "t": "hr"
+  },
+  {
+   "t": "h",
+   "l": 1,
+   "x": "Part 4. Salam in practice",
+   "id": "crs-37"
+  },
+  {
+   "t": "h",
+   "l": 2,
+   "x": "4.1 Salam as a mode of financing",
+   "id": "crs-38"
+  },
+  {
+   "t": "p",
+   "x": "Usmani: salam \"is basically a mode of financing for small farmers and traders. This mode of financing can be used by the modern banks and financial institutions, especially to finance the agricultural sector\" (Usmani, p. 133). The bank pays the farmer now and receives the crop later. Its profit comes from the price: \"the price in salam may be fixed at a lower rate than the price of those commodities delivered at spot. In this way, the difference between the two prices may be a valid profit for the banks or financial institutions\" (Usmani, p. 133)."
+  },
+  {
+   "t": "p",
+   "x": "AAOIFI sees a wider use: salam \"responds to the needs ct a large number of business enterprises at different levels, ranging from small and medium• sized enterprises to conglomerates\" in agriculture, industry and trade, as a way of financing working capital (AAOIFI SS 10, App. B, as printed)."
+  },
+  {
+   "t": "p",
+   "x": "**Security.** The bank \"can also ask him to furnish a security, which may be in the form of a guarantee or in the form of mortgage or hypothecation\"; on default \"the guarantor may be asked to deliver the same commodity\", or the mortgaged property may be sold and the proceeds used \"either to realize the required commodity by purchasing it from the market, or to recover the price advanced by him\" (Usmani, p. 133). Recall that al-Khiraqi, Abu Bakr and one Hanbali report do not allow a pledge or guarantor in salam at all, and that it is reported disliked by Ali, Ibn Umar, Ibn Abbas, al-Hasan, Sa'id ibn Jubayr and al-Awza'i (3.10)."
+  },
+  {
+   "t": "h",
+   "l": 2,
+   "x": "4.2 The bank's problem: it receives goods, not money",
+   "id": "crs-39"
+  },
+  {
+   "t": "p",
+   "x": "Usmani names the difficulty: banks \"will receive certain commodities from their clients, and will not receive money\"; they \"cannot sell those commodities before they are actually delivered to them\" (Usmani, p. 133). His answer, in his own words: \"the concept of the financial institutions dealing in money only is foreign to Islamic Shari'ah\"; \"They shall have to establish a special cell for dealing in commodities\" (Usmani, p. 133)."
+  },
+  {
+   "t": "p",
+   "x": "He then gives \"two other ways of benefiting from the contract of salam\" (Usmani, p. 134):"
+  },
+  {
+   "t": "ol",
+   "i": [
+    "**Parallel salam.** The bank sells the same kind of goods, by a second salam, to a third party \"for the same date of delivery\". \"The period of salam in the second (parallel) transaction being shorter, the price may be a little higher than the price of the first transaction, and the difference between the two prices shall be the profit earned by the institution\" (Usmani, p. 134).",
+    "**A promise to buy.** If a parallel salam is not feasible, the bank obtains \"a promise to purchase from a third party. This promise should be unilateral from the expected buyer\"; when the goods arrive, they are sold to that party \"at a pre-agreed price, according to the terms of the promise\" (Usmani, p. 134)."
+   ]
+  },
+  {
+   "t": "p",
+   "x": "**The forbidden third way.** \"A third option is sometimes proposed that, at the date of delivery, the commodity is sold back to the seller at a higher price. But this suggestion is not in line with the dictates of Shari'ah\"; done at a higher price before delivery, \"it will be tantamount to riba\"; and even after delivery \"it cannot be pre-arranged at the time of original sale\" (Usmani, p. 134)."
+  },
+  {
+   "t": "h",
+   "l": 2,
+   "x": "4.3 The rules of parallel salam",
+   "id": "crs-40"
+  },
+  {
+   "t": "p",
+   "x": "**Two forms.** AAOIFI allows both:"
+  },
+  {
+   "t": "ul",
+   "i": [
+    "the seller in the first salam buys, by a second independent salam with a third party, goods of the same description in order to deliver them to his own buyer (AAOIFI SS 10, 6/1);",
+    "the buyer in the first salam sells, by a second salam to a third party, goods matching the description of what he is to receive (AAOIFI SS 10, 6/2)."
+   ]
+  },
+  {
+   "t": "p",
+   "x": "**The two contracts must stand apart.** This is the central rule."
+  },
+  {
+   "t": "ul",
+   "i": [
+    "Usmani: \"Each contract should have its own force and its performance should not be contingent on the other\" (Usmani, p. 135). In his example, A buys 1,000 bags of wheat from B for 31 December and sells 1,000 bags to C for the same date: \"even if B did not deliver wheat on 31 December, A is duty bound to deliver 1000 bags of wheat to C\"; if B delivers defective goods, \"A is still obligated to deliver the goods to C according to the specifications agreed with him\" (Usmani, p. 135).",
+    "AAOIFI: the parties may not \"link the obligations under the two Salam contracts together so that the execution of the obligations of one contract is contingent on the outcome of the other\"; the injured party in the first contract \"has no right ... to terminate the second Salam contract or to delay in performing it\" (AAOIFI SS 10, 6/3).",
+    "IFSB: \"Sale and purchase contracts cannot be interdependent and interconditional on each other, such as salam and parallel salam\" (IFSB-23, para. 393(b)(i)); non-delivery by the first seller \"does not discharge the IIFS's obligations to deliver the commodity under a parallel salam contract\" (para. 456).",
+    "AAOIFI's accounting standard defines parallel salam in the same way, \"without making the execution of the second Salam contract dependent on the execution of the first one\", and notes that \"the sequence of the execution of the two independent Salam transactions may vary according to the transaction structure\" (AAOIFI FAS 52, para. 5(d))."
+   ]
+  },
+  {
+   "t": "p",
+   "x": "**Why it is allowed.** AAOIFI: parallel salam \"represents two Salam deals that are separable from each other despite the fact that the descriptions of the subject-matter in the two contracts are similar. However, the contract does not lead to two sales in one, which is impermissible\" (AAOIFI SS 10, App. B)."
+  },
+  {
+   "t": "p",
+   "x": "**Only with a third party.** Usmani: \"Parallel salam is allowed with a third party only. The seller in the first contract cannot be made purchaser in the parallel contract of salam, because it will be a buy-back contract\". This holds even for a separate company \"fully owned by the seller in the first contract\"; but if the subsidiary \"is not wholly owned\", a parallel salam with it is allowed, \"even if some share-holders are common\" (Usmani, p. 135)."
+  },
+  {
+   "t": "p",
+   "x": "**All the rules of salam apply to each leg.** \"All the rules cf Salam as explained in items 1-5 above are applicable to Parallel Salam as well\" (AAOIFI SS 10, 6/4, as printed). This manual's reading: the bank pays its own price at once in the leg where it buys, and receives the full price at once in the leg where it sells, within the short delay the frameworks allow (AAOIFI SS 10, 3/1/3: two or three days; IFSB-23, para. 454: two or three days or \"what is customary considered as a brief period of time\")."
+  },
+  {
+   "t": "h",
+   "l": 2,
+   "x": "4.4 A master agreement",
+   "id": "crs-41"
+  },
+  {
+   "t": "p",
+   "x": "A bank and a supplier may sign a framework agreement for a series of salam contracts. AAOIFI allows \"a general framework or a master agreement that consists of an understanding to conclude successive Salam contracts\", setting quantity, specifications, delivery, \"the basis for determining the price, and the manner of payment\", with each contract executed separately at its date (AAOIFI SS 10, 2/1/1). When a contract is concluded on that basis, the memorandum's terms become part of it, unless the parties exempt themselves from some of them (2/1/2)."
+  },
+  {
+   "t": "h",
+   "l": 2,
+   "x": "4.5 An agent to sell the goods",
+   "id": "crs-42"
+  },
+  {
+   "t": "p",
+   "x": "The bank may appoint an agent to sell the goods it receives. AAOIFI's accounting standard notes that \"at times, the seller of the first leg of the transaction is also appointed as an agent for this purpose\", referring to SS 10 4/1 and SS 11 6/8 (AAOIFI FAS 52, footnote 13). The agency fee is accounted for separately from the sale revenue (FAS 52, para. 20). (This manual's note: such an agency should not become a way of making the pre-arranged sale back to the first seller that Usmani rejects, 4.2.)"
+  },
+  {
+   "t": "h",
+   "l": 2,
+   "x": "4.6 Salam sukuk",
+   "id": "crs-43"
+  },
+  {
+   "t": "p",
+   "x": "AAOIFI: \"It is not permitted to issue tradable Sukuk based on the debt from a Salam contract\", because \"trading with such Sukuk is a form of sale of debt which is prohibited\" (AAOIFI SS 10, 7; App. B). AAOIFI's standard does cover \"issuing Salam Sukuk\" in its scope (AAOIFI SS 10, 1); the bar is on making them tradable."
+  },
+  {
+   "t": "h",
+   "l": 2,
+   "x": "4.7 The risks",
+   "id": "crs-44"
+  },
+  {
+   "t": "p",
+   "x": "The IFSB lists the operational risks a bank faces as salam buyer (IFSB-23, para. 396):"
+  },
+  {
+   "t": "ul",
+   "i": [
+    "**Inferior goods.** For agricultural goods of lower quality than specified, the bank \"can either reject the goods or accept them at the originally agreed price\"; if it accepts, it may have to sell in the parallel salam at a lower price, unless the parallel buyer agrees to take them at the contract price (para. 396(c)).",
+    "**Early delivery** and the costs of storage, *takaful* (Islamic insurance) and spoilage (para. 396(d); see 3.14).",
+    "**Late delivery under a parallel salam.** If goods cannot be delivered to the parallel buyer, \"the IIFS may face legal risk, unless the parallel salam buyer agrees to modify the delivery date\" (para. 396(e))."
+   ]
+  },
+  {
+   "t": "p",
+   "x": "**Capital.** IFSB-23 section 5.3 sets the capital for salam (paras. 452-467, with Tables 28 and 29 on the stages of the contract that attract capital charges):"
+  },
+  {
+   "t": "ul",
+   "i": [
+    "The bank faces \"the credit risk of not receiving the purchased commodity after disbursing the purchase price\" and price risk on the commodity (para. 452).",
+    "**Credit risk:** the receivable is risk-weighted by the supplier's rating; \"If the supplier/counterparty is unrated (which will normally be the case), a risk weight of 100% shall apply\" (para. 459). It applies from the contract until receipt of the goods (para. 461). Salam and parallel salam credit exposures \"cannot be offset\" (para. 462).",
+    "**Market risk:** under the simplified approach, \"the capital charge will be equal to 15% of the net position in each commodity, plus an additional charge equivalent to 3% of the gross positions\" (para. 463). For market risk, salam and parallel salam positions in the same group of commodities may be offset (para. 464).",
+    "**Supervisory discretion:** where the supplier defaults and there is no parallel salam, the IFSB notes it is \"arguably excessive\" to charge both credit and market risk; this is left to the supervisor (para. 458, footnote 176)."
+   ]
+  },
+  {
+   "t": "h",
+   "l": 2,
+   "x": "4.8 Accounting: AAOIFI FAS 52",
+   "id": "crs-45"
+  },
+  {
+   "t": "p",
+   "x": "AAOIFI's FAS 52, *Deferred Delivery Sales: Salam and Istisna*, was \"issued as final on 11 Rajab 1447H, corresponding to 31 December 2025\" and \"shall be effective on the financial statements of institutions for financial periods beginning on or after 1 January 2027\" (FAS 52, paras. H10, 38). With FAS 53 it supersedes the earlier FAS 7, *Salam and Parallel Salam* (FAS 52, para. 39)."
+  },
+  {
+   "t": "p",
+   "x": "**In the buyer's books** (the bank as buyer):"
+  },
+  {
+   "t": "ul",
+   "i": [
+    "On signing, \"investment in Salam contract\", equal to the cash paid in advance (para. 6(a)).",
+    "Inventory only when the bank \"controls the subject-matter\" (para. 7), at cost (para. 8).",
+    "At each period end, the investment at its outstanding amount less impairment; \"A delay in, or inability of the seller to perform, delivery ... shall be considered as objective evidence of impairment\" (paras. 10, 12).",
+    "Revenue only on sale to the eventual buyer: \"The buyer shall not recognise any revenue, hence profit, till the time the subject-matter of Salam or Istisna transaction is not sold to the eventual buyer\" (para. 19)."
+   ]
+  },
+  {
+   "t": "p",
+   "x": "**In the seller's books:** a liability called \"Salam goods deliverable\", equal to the cash received (para. 25(a))."
+  },
+  {
+   "t": "p",
+   "x": "**Parallel salam:** accounted for separately, as buyer and as seller, \"on a mutually exclusive basis\" (para. 34). In the balance sheet the two are shown \"without netting off\" (para. 24(a))."
+  },
+  {
+   "t": "p",
+   "x": "**Why no profit at signing.** \"Merely entering into a transaction to acquire an asset (even if at a price lower than its fair or realisable value) does not give rise to revenue or profit\" (FAS 52, para. BC12). This mirrors the Shari'ah rule that the bank's profit comes from selling goods it has received (3.11)."
+  },
+  {
+   "t": "hr"
+  },
+  {
+   "t": "h",
+   "l": 1,
+   "x": "Part 5. Governance: what six frameworks require",
+   "id": "crs-46"
+  },
+  {
+   "t": "table",
+   "h": [
+    "#",
+    "Framework",
+    "Who",
+    "Salam texts used here"
+   ],
+   "r": [
+    [
+     "1",
+     "**AAOIFI**",
+     "Accounting and Auditing Organization for Islamic Financial Institutions (Bahrain)",
+     "SS 10 Salam and Parallel Salam (issued 29 Safar 1422 AH, 23 May 2001; current amended version adopted at meeting no. 39); FAS 52 (effective 1 January 2027)"
+    ],
+    [
+     "2",
+     "**IFSB**",
+     "Islamic Financial Services Board (Kuala Lumpur)",
+     "IFSB-23 (December 2021): paras. 393(b), 396 and section 5.3 (paras. 452-467, Tables 28-29)"
+    ],
+    [
+     "3",
+     "**BNM**",
+     "Bank Negara Malaysia",
+     "No salam policy document among the documents used for this manual; *Shariah Governance* policy document (issued 20 September 2019)"
+    ],
+    [
+     "4",
+     "**CBUAE**",
+     "Central Bank of the UAE",
+     "Standard re. Shari'ah Governance for Islamic Financial Institutions (issued 21 April 2020; no salam-specific text)"
+    ],
+    [
+     "5",
+     "**SAMA**",
+     "Saudi Central Bank",
+     "Shariah Governance Framework for Local Banks (February 2020) (no salam-specific text)"
+    ],
+    [
+     "6",
+     "**SC**",
+     "Securities Commission Malaysia",
+     "Guidelines on Islamic Capital Market Products and Services, Chapter 26 (no salam-specific text)"
+    ]
+   ]
+  },
+  {
+   "t": "h",
+   "l": 2,
+   "x": "5.1 AAOIFI",
+   "id": "crs-47"
+  },
+  {
+   "t": "p",
+   "x": "**Shari'ah Standard 10, Salam and Parallel Salam.** The standard \"was issued on 29 Safar 1422 A.H., corresponding to 23 May 2001 A.D.\" (SS 10, clause 8). Its history (App. A):"
+  },
+  {
+   "t": "ul",
+   "i": [
+    "The Fatwa and Arbitration Committee commissioned a study and exposure draft on 11 Shawwal 1420 AH (17 January 2000) and discussed it in Bahrain (26-28 April 2000) and Abu Dhabi (10 November 2000).",
+    "The Shari'ah Board reviewed the revised draft at meeting no. 5 in Makkah, 8-12 Ramadan 1421 AH. App. A gives this as \"4-8 December 2001\" in its first paragraph and \"4-8 December 2000\" later; the Hijri date falls in December 2000, so the two common-era dates do not match.",
+    "A public hearing was held in Bahrain on 27-28 February 2001.",
+    "The Board adopted the rules as \"Shari'ah rules for Salam and Parallel Salam\" at meeting no. 6 in Madinah (25-29 Safar 1422 AH, 19-23 May 2001). \"Some paragraphs were adopted by the unanimous vote of the members of the Shari'ah Board while the other paragraphs were adopted by the majority vote\" (App. A).",
+    "At meeting no. 8 (28 Safar - 4 Rabi' I 1423 AH, 11-16 May 2002) the reformatted version was adopted. App. A places this meeting in Madinah; the standard's own adoption note says it was \"held in Mecca\". App. A calls the standard \"Shari'ah Standard No. (9) on Salam and Parallel Salam\", while the standard itself is numbered 10. These details do not match, and nothing in the text says which is right.",
+    "Reviewed in March 2012 in Qatar; adopted \"in its current amended version\" at meeting no. 39 in Bahrain, dated as printed 13-15 Muharram 1435 AH, corresponding to 6-8 November 2014 (App. A). The printed Hijri and common-era dates do not match: Muharram 1435 fell in November 2013."
+   ]
+  },
+  {
+   "t": "p",
+   "x": "Scope: \"Salam and Parallel Salam transactions, whether the Institution is the buyer or the seller, and issuing Salam Sukuk\"; not *istisna'*, which has its own standard (SS 10, clause 1)."
+  },
+  {
+   "t": "table",
+   "h": [
+    "Clauses",
+    "Rule",
+    "See"
+   ],
+   "r": [
+    [
+     "2/1-2/2",
+     "Master agreement and memorandum of understanding; the words that make a salam",
+     "1.2, 4.4"
+    ],
+    [
+     "3/1/1-3/1/4",
+     "The price: goods, livestock or use of an asset allowed; known; paid immediately, a delay of two or three days at most, which may be stipulated if it is shorter than the delivery period; no debt as price",
+     "3.1"
+    ],
+    [
+     "3/2/1-3/2/10",
+     "The goods: fungible and describable; branded factory goods; no specific item, land, jewellery or antiques, or named land; no currency for currency; description, quantity, availability at delivery, known date, instalments, place",
+     "3.2-3.9, 3.17"
+    ],
+    [
+     "3/3",
+     "Security by pledge, guarantee or other means",
+     "3.10"
+    ],
+    [
+     "4/1-4/3",
+     "No sale before possession; substitute after the due date, not currency, not stipulated, not above market value; full or partial cancellation",
+     "3.11, 3.12, 3.16"
+    ],
+    [
+     "5/1-5/8",
+     "Delivery; better, worse, different goods; early delivery; insolvency extension; no penalty clause for delay; options when goods are unavailable",
+     "3.13-3.15"
+    ],
+    [
+     "6/1-6/4",
+     "Parallel salam in both directions; no linking; all salam rules apply",
+     "4.3"
+    ],
+    [
+     "7",
+     "No tradable salam sukuk",
+     "4.6"
+    ]
+   ]
+  },
+  {
+   "t": "p",
+   "x": "**Financial Accounting Standard 52.** See 4.8."
+  },
+  {
+   "t": "h",
+   "l": 2,
+   "x": "5.2 IFSB",
+   "id": "crs-48"
+  },
+  {
+   "t": "ul",
+   "i": [
+    "**Shari'ah rules repeated** (IFSB-23, para. 393(b)), among what the IFSB calls \"indicative examples\" that \"may vary according to the views of different Sharīʻah boards\" (para. 393): salam and parallel salam may not be interdependent; no penalty clause for late delivery under salam, though allowed under *istisna'*; and \"As with salam, an essential characteristic of an istisnā` contract is that the subject matter is not identified\" (393(b)(i)-(iii)).",
+    "**Operational risks:** para. 396 (4.7).",
+    "**Capital:** section 5.3 (4.7).",
+    "This manual uses the IFSB's capital adequacy standard (IFSB-23) only; the IFSB's other standards are not used here. The IFSB's definition of a commodity for this purpose is \"a fungible physical product which is and can be traded on a secondary market\", which includes \"agricultural products, minerals (including oil) and precious metals (excluding gold and silver)\" (IFSB-23, para. 454, footnote 175)."
+   ]
+  },
+  {
+   "t": "h",
+   "l": 2,
+   "x": "5.3 Bank Negara Malaysia",
+   "id": "crs-49"
+  },
+  {
+   "t": "p",
+   "x": "None of the Bank Negara Malaysia policy documents used for this manual (on murabahah, *istisna'*, ijarah, *wakalah*, *kafalah*, *qard*, *rahn*, and Shariah governance) contains a rule on salam."
+  },
+  {
+   "t": "p",
+   "x": "**Shari'ah governance.** BNM's Shariah Governance Policy Document (issued 20 September 2019; in force from 1 April 2020, except para. 12.5, from 1 April 2023; paras. 4.1-4.2) is applicable to Islamic financial institutions (2.1); the Shariah committee's advice covers the institution's \"aims and operations, business, affairs and activities\" (10.2). Where BNM's Shariah Advisory Council has made no ruling, or the Shariah committee cannot decide, the institution refers the matter to that Council (10.6). It must manage Shariah non-compliance risk through Shariah risk management, Shariah review and Shariah audit (16.3). The document has no salam-specific rule."
+  },
+  {
+   "t": "h",
+   "l": 2,
+   "x": "5.4 Central Bank of the UAE",
+   "id": "crs-50"
+  },
+  {
+   "t": "p",
+   "x": "The CBUAE's Standard re. Shari'ah Governance for Islamic Financial Institutions was \"Issued in Abu Dhabi on 21/04/2020\". It has no rules specific to salam. It requires the standard to be read with the standards and resolutions of the **Higher Shari'ah Authority** (the HSA), and requires a Shari'ah governance framework built on \"the three lines of defense approach comprising the business line, the support and control functions, and internal Shari'ah audit function\". It names AAOIFI as one of the bodies whose professional certificates qualify the heads of Shari'ah functions."
+  },
+  {
+   "t": "h",
+   "l": 2,
+   "x": "5.5 Saudi Central Bank (SAMA)",
+   "id": "crs-51"
+  },
+  {
+   "t": "p",
+   "x": "SAMA's Shariah Governance Framework (February 2020) sets \"a minimum set of regulations and guidelines\" so that Islamic banking transactions in Saudi Arabia are Shariah compliant. It contains no rules specific to salam and names no contract standard for it."
+  },
+  {
+   "t": "h",
+   "l": 2,
+   "x": "5.6 Securities Commission Malaysia",
+   "id": "crs-52"
+  },
+  {
+   "t": "p",
+   "x": "Chapter 26 of the SC Guidelines on Islamic Capital Market Products and Services (ringgit-denominated sukuk) has no rule specific to salam. Among the texts used for this manual, the sukuk rule on salam is AAOIFI's bar on tradable salam sukuk (4.6)."
+  },
+  {
+   "t": "h",
+   "l": 2,
+   "x": "5.7 A compliance checklist for a salam product",
+   "id": "crs-53"
+  },
+  {
+   "t": "table",
+   "h": [
+    "#",
+    "Check",
+    "Source"
+   ],
+   "r": [
+    [
+     "0a",
+     "A master agreement, if used, sets quantity, specifications, delivery, the basis of the price and payment; each salam is concluded separately",
+     "AAOIFI SS 10, 2/1/1-2/1/2"
+    ],
+    [
+     "0b",
+     "The contract is made with words that show a salam (*salam*, *salaf*, sale or any equivalent term)",
+     "AAOIFI SS 10, 2/2 (Zufar: only *salam*, 1.2)"
+    ],
+    [
+     "1",
+     "The price is paid in full at the contract. The frameworks differ on any delay: AAOIFI allows two or three days at most, which may be stipulated if shorter than the delivery period; the IFSB allows two or three days \"or based on what is customary considered as a brief period of time\"",
+     "AAOIFI SS 10, 3/1/3; IFSB-23, para. 454; for the schools, 3.1"
+    ],
+    [
+     "1a",
+     "The price is known: cash with currency, amount and manner of payment; or fungible goods with kind, type, specifications and quantity; or livestock, or the use of an asset",
+     "AAOIFI SS 10, 3/1/1-3/1/2"
+    ],
+    [
+     "2",
+     "The price is not a debt the seller already owes the bank",
+     "AAOIFI SS 10, 3/1/4"
+    ],
+    [
+     "3",
+     "The goods are fungible and can be described exactly; not a specific item, land, jewellery or antiques",
+     "AAOIFI SS 10, 3/2/1-3/2/3, 3/2/5"
+    ],
+    [
+     "3a",
+     "Branded, standardised factory products may be bought by salam",
+     "AAOIFI SS 10, 3/2/2"
+    ],
+    [
+     "4",
+     "The goods are not tied to a named field, farm or piece of land",
+     "AAOIFI SS 10, 3/2/3; Usmani, p. 130"
+    ],
+    [
+     "5",
+     "No currency, gold or silver for a price in currency, gold or silver",
+     "AAOIFI SS 10, 3/2/4"
+    ],
+    [
+     "6",
+     "Quality, quantity and the date of delivery are stated",
+     "AAOIFI SS 10, 3/2/5-3/2/9; Usmani, p. 130"
+    ],
+    [
+     "6a",
+     "The place of delivery: the frameworks differ. AAOIFI makes it optional (the place of contract by default, or custom if delivery there is impossible); Usmani requires it to be specified; the schools differ (3.9)",
+     "AAOIFI SS 10, 3/2/10; Usmani, p. 130"
+    ],
+    [
+     "7",
+     "The goods will be commonly available at the delivery date and place (the schools differ on availability from the contract onwards, 3.8)",
+     "AAOIFI SS 10, 3/2/8"
+    ],
+    [
+     "8",
+     "Any security is by pledge, guarantee or other permissible means (some Hanbalis do not allow a pledge or guarantor in salam, 3.10)",
+     "AAOIFI SS 10, 3/3"
+    ],
+    [
+     "9",
+     "The bank does not sell the goods before it takes possession",
+     "AAOIFI SS 10, 4/1"
+    ],
+    [
+     "9a",
+     "Cancellation (*iqalah*) only against return of the capital, in full or for the part cancelled",
+     "AAOIFI SS 10, 4/3"
+    ],
+    [
+     "10",
+     "Any substitute is agreed only after the due date; is not currency; was not stipulated in the contract; may be of the same kind or not; is suitable to be exchanged for the capital as the goods would be; and its market value is not greater than that of the goods at delivery (the schools differ on any substitute, 3.12)",
+     "AAOIFI SS 10, 4/2"
+    ],
+    [
+     "10a",
+     "Delivery: conforming goods must be accepted; better goods accepted if no higher price is asked and the description is not vital; poorer goods may be rejected or accepted; a different commodity only as a substitute (the schools differ on poorer goods and other types, 3.13)",
+     "AAOIFI SS 10, 5/1-5/4"
+    ],
+    [
+     "10b",
+     "Early delivery: the frameworks differ. AAOIFI: the buyer must accept conforming goods unless he has a valid reason; the IFSB: the bank is not obliged to accept",
+     "AAOIFI SS 10, 5/5; IFSB-23, para. 396(d)"
+    ],
+    [
+     "10c",
+     "If the goods are unavailable at the due date, the buyer may wait, or cancel and recover the capital, or agree a substitute (the schools differ, 3.15)",
+     "AAOIFI SS 10, 5/8"
+    ],
+    [
+     "11",
+     "No penalty clause for late delivery",
+     "AAOIFI SS 10, 5/7; IFSB-23, para. 393(b)(ii)"
+    ],
+    [
+     "12",
+     "An insolvent seller is given more time (the classical texts used here give the buyer the choice to wait or cancel, 3.15)",
+     "AAOIFI SS 10, 5/6"
+    ],
+    [
+     "13",
+     "Any parallel salam is with a third party, not the first seller or a wholly owned subsidiary",
+     "Usmani, p. 135"
+    ],
+    [
+     "14",
+     "The parallel salam is not conditional on the first salam",
+     "AAOIFI SS 10, 6/3; IFSB-23, para. 393(b)(i)"
+    ],
+    [
+     "14a",
+     "All the rules of salam apply to the parallel salam",
+     "AAOIFI SS 10, 6/4"
+    ],
+    [
+     "15",
+     "No sale back to the seller pre-arranged at the original contract",
+     "Usmani, p. 134"
+    ],
+    [
+     "16",
+     "No tradable sukuk on the salam debt",
+     "AAOIFI SS 10, 7"
+    ],
+    [
+     "17",
+     "Accounting under FAS 52 from 1 January 2027; no profit until the goods are sold",
+     "AAOIFI FAS 52, paras. 19, 38"
+    ],
+    [
+     "18",
+     "Capital: 100% risk weight for an unrated supplier; no offset of salam and parallel salam credit exposures",
+     "IFSB-23, paras. 459, 462"
+    ],
+    [
+     "18a",
+     "Operational risks of the bank as buyer (inferior goods, early delivery, late delivery under a parallel salam) are managed",
+     "IFSB-23, para. 396"
+    ],
+    [
+     "18b",
+     "Where the supplier defaults and there is no parallel salam, the supervisor's choice on charging credit and market risk is known",
+     "IFSB-23, para. 458, n. 176"
+    ]
+   ]
+  },
+  {
+   "t": "hr"
+  },
+  {
+   "t": "h",
+   "l": 1,
+   "x": "Part 6. Teaching aids",
+   "id": "crs-54"
+  },
+  {
+   "t": "h",
+   "l": 2,
+   "x": "6.1 Case studies",
+   "id": "crs-55"
+  },
+  {
+   "t": "p",
+   "x": "**Case 1. The late payment.** A bank signs a salam with a date farmer on 1 March for delivery on 1 September. The contract says the bank will pay the price on 10 March."
+  },
+  {
+   "t": "ul",
+   "i": [
+    "*Question:* Is the salam valid?",
+    "*Discussion:* For the Hanbalis, Abu Hanifah and al-Shafi'i, the price must be received before the parties part (*al-Mughni* 4:223). Malik, as Ibn Qudamah reports, allows two or three days or more if the delay is not a condition (*al-Mughni* 4:223). Malik, as Usmani reports, allows a concession of two or three days that is not part of the agreement (Usmani, p. 129). AAOIFI allows two or three days at most, even if stipulated (SS 10, 3/1/3). The IFSB allows two or three days \"or ... what is customary considered as a brief period of time\" (IFSB-23, para. 454). A nine-day stipulated delay fails the views of the schools and of AAOIFI listed here; under the IFSB's wording the answer turns on what custom treats as a brief period."
+   ]
+  },
+  {
+   "t": "p",
+   "x": "**Case 2. Wheat from one farm.** A mill asks the bank to buy by salam \"the wheat of the Al-Noor farm\"."
+  },
+  {
+   "t": "ul",
+   "i": [
+    "*Question:* What is wrong, and how is it fixed?",
+    "*Discussion:* A named farm may fail to produce (Usmani, p. 130). The jurists treat this as near-consensus (*al-Mughni* 4:221). Fix: describe the wheat by kind, quality and quantity, not by its source (AAOIFI SS 10, 3/2/3). Note Malik's separate rule for a named garden already ripening, bought as an ordinary sale (*al-Mudawwana* 3:57)."
+   ]
+  },
+  {
+   "t": "p",
+   "x": "**Case 3. Two weeks.** A trader wants a salam in rice, delivery in 14 days."
+  },
+  {
+   "t": "ul",
+   "i": [
+    "*Question:* Is the term long enough?",
+    "*Discussion:* For the Hanbalis, a month or near it (*al-Mughni* 4:220); for Muhammad, a month (*Bada'i'* 5:213); for the Hanafi and Hanbali schools, one month, as Usmani reports (Usmani, pp. 131-132): all of these fail a 14-day term. Malik, as Usmani reports, not less than fifteen days (Usmani, p. 132): this fails too. Abu Hanifah's companions, half a day, and some of them and al-Awza'i, three days, as Ibn Qudamah reports (*al-Mughni* 4:220); al-Karkhi, half a day, and some Hanafi teachers, three days (*Bada'i'* 5:213): these pass. In the Mudawwana, Malik sets no fixed limit but not one or two days, and the answering jurist gives fifteen or twenty days; Sa'id ibn al-Musayyib, as al-Layth reports him, only to a term in which markets rise and fall (*al-Mudawwana* 3:79-80). No minimum for al-Shafi'i and some Hanafis as Usmani reports, and for Usmani himself (Usmani, p. 132); AAOIFI sets none. The learner should list all views."
+   ]
+  },
+  {
+   "t": "p",
+   "x": "**Case 4. The parallel buyer and the missing wheat.** The bank bought 500 tonnes of wheat from Farmer B and sold 500 tonnes by parallel salam to Mill C, same date. B fails to deliver."
+  },
+  {
+   "t": "ul",
+   "i": [
+    "*Question:* Must the bank deliver to C?",
+    "*Discussion:* Yes. The bank is \"duty bound to deliver\" and must find the wheat elsewhere (Usmani, p. 135; AAOIFI SS 10, 6/3; IFSB-23, para. 456). Against B, the bank may wait or cancel and recover its price (*al-Mughni* 4:222; AAOIFI SS 10, 5/8); on another Hanbali view the contract is cancelled by the failure itself (*al-Mughni* 4:222); AAOIFI also allows the parties to agree a substitute (SS 10, 5/8) and requires more time for a seller who fails through insolvency (SS 10, 5/6)."
+   ]
+  },
+  {
+   "t": "p",
+   "x": "**Case 5. Money instead of wheat.** At the due date Farmer B offers the bank cash equal to the market value of the wheat."
+  },
+  {
+   "t": "ul",
+   "i": [
+    "*Question:* May the bank accept?",
+    "*Discussion:* Forbidden for the Hanbalis, Abu Hanifah and al-Shafi'i (*al-Mughni* 4:228; *al-Umm* 3:135). Malik's position is reported in two ways. Ibn Qudamah reports him allowing something else in place of the goods if it is taken at once, not deferred (the sentence ends with the words *ila al-ta'am*, \"to the food\") (*al-Mughni* 4:228). In his own words in al-Muwatta, for a food salam, on cancelling the buyer takes back only the price he paid, since anything else \"would be selling food before getting delivery of it\", and after the due date he may take only other grain or dates of the same measure (*al-Muwatta*, no. 1397); this manual's note: cash in place of wheat is neither of these. Ibn Abbas allows a substitute of lesser value, \"do not profit twice\"; a Hanbali report through Ibn Abi Musa allows only barley for wheat (*al-Mughni* 4:228). AAOIFI excludes currency as a substitute (SS 10, 4/2). The Ja'fari reports allow taking dirhams or the seller's named goods (al-Kafi 5, Commerce, \"Food\", nos. 6, 7, 12); where the seller sends dirhams, the food is to be bought by someone else, with the buyer standing by (same chapter, nos. 5, 9). The bank may instead cancel and take back exactly its price (AAOIFI SS 10, 4/3; *al-Muwatta*, no. 1397)."
+   ]
+  },
+  {
+   "t": "p",
+   "x": "**Case 6. The subsidiary.** The bank buys palm oil by salam from Company B and sells it by parallel salam to Company C, which B owns 100%."
+  },
+  {
+   "t": "ul",
+   "i": [
+    "*Question:* Allowed?",
+    "*Discussion:* No: in practical terms a buy-back. If C were not wholly owned by B, it would be allowed (Usmani, p. 135)."
+   ]
+  },
+  {
+   "t": "p",
+   "x": "**Case 7. The penalty clause.** The draft salam contract adds a charge of 1% a month for late delivery."
+  },
+  {
+   "t": "ul",
+   "i": [
+    "*Question:* Allowed?",
+    "*Discussion:* No (AAOIFI SS 10, 5/7; IFSB-23, para. 393(b)(ii)). Contrast *istisna'*, where the IFSB says such a clause is allowed."
+   ]
+  },
+  {
+   "t": "h",
+   "l": 2,
+   "x": "6.2 Review questions (with answers)",
+   "id": "crs-56"
+  },
+  {
+   "t": "ol",
+   "i": [
+    "**What are the three conditions in the hadith of Ibn Abbas?** A known measure, a known weight, a known term (al-Tirmidhi, no. 1311; Ibn Majah, no. 2280).",
+    "**Why must the price be paid at once?** Otherwise it is a debt for a debt; and the purpose of salam is the seller's present need (Usmani, p. 129; *Bada'i'* 5:202).",
+    "**Is salam in animals allowed?** Disputed: not for the Hanafis, one Hanbali report, al-Thawri, and (delay disliked) Sufyan and the people of Kufa; allowed for al-Shafi'i, the apparent Hanbali view, Ishaq, Abu Thawr and the Ja'fari reports. Companions are reported on both sides (3.2).",
+    "**Must the goods exist on the day of the contract?** For the Hanafis, al-Thawri, al-Awza'i and the *ashab al-ra'y*, from contract to delivery; for Malik, al-Shafi'i, Ishaq, Ibn al-Mundhir and the Hanbalis, only at delivery (3.8).",
+    "**Is an immediate salam valid?** No for the Hanbalis, Hanafis, Malik and al-Awza'i; yes for al-Shafi'i, Abu Thawr and Ibn al-Mundhir (3.5).",
+    "**May the bank sell the goods before it receives them?** Not by sale for the Hanbalis and \"most of the people of knowledge\" (*al-Mughni* 4:227) and AAOIFI (SS 10, 4/1). Malik is reported to allow partnership and resale at cost (*al-Mughni* 4:227), and in al-Muwatta speaks of \"an indulgence for revocation, partnership, and transfer\" (no. 1397); the Hanafis allow a transfer of the goods (*Bada'i'* 5:214) (3.11).",
+    "**May the bank take a pledge from the farmer?** Malik, al-Shafi'i, the Hanafis, one Hanbali report, Usmani and AAOIFI allow it; al-Khiraqi, Abu Bakr and another Hanbali report do not, and it is reported disliked by Ali, Ibn Umar, Ibn Abbas, al-Hasan, Sa'id ibn Jubayr and al-Awza'i (3.10).",
+    "**What is the key rule of parallel salam?** The two contracts are independent; neither depends on the other (Usmani, p. 135; AAOIFI SS 10, 6/3).",
+    "**What is the credit risk weight for an unrated salam supplier under IFSB-23?** 100% (para. 459).",
+    "**When does a bank recognise profit on salam under FAS 52?** Only when the goods are sold to the eventual buyer (para. 19)."
+   ]
+  },
+  {
+   "t": "h",
+   "l": 2,
+   "x": "6.3 Common mistakes",
+   "id": "crs-57"
+  },
+  {
+   "t": "table",
+   "h": [
+    "Mistake",
+    "Correction"
+   ],
+   "r": [
+    [
+     "\"Salam is a loan repaid in goods.\"",
+     "It is a sale; the goods are the thing sold (*al-Mughni* 4:207; *Bada'i'* 5:214; AAOIFI FAS 52, para. BC25)."
+    ],
+    [
+     "\"The bank can pay the farmer in instalments.\"",
+     "The price is paid at once, within the short delay the frameworks allow (two or three days, AAOIFI SS 10, 3/1/3; or a customary brief period, IFSB-23, para. 454; the schools differ, 3.1); delivery may be in instalments (AAOIFI SS 10, 3/2/9), though al-Shafi'i has two views on one kind of goods to two terms, one that it is not valid (*al-Mughni* 4:230)."
+    ],
+    [
+     "\"All schools require a minimum of one month.\"",
+     "The schools hold many views, from half a day to a month, and some set none (3.6)."
+    ],
+    [
+     "\"The farmer's own field must be named.\"",
+     "Naming a field invalidates salam for the schools Ibn al-Mundhir lists; Malik allows buying a named garden already ripening, but as an ordinary sale, and al-Kasani allows naming a whole region or large city (3.3)."
+    ],
+    [
+     "\"The bank may sell the wheat on to a mill before delivery.\"",
+     "Not by sale for the Hanbalis, \"most of the people of knowledge\" and AAOIFI; Malik is reported to allow partnership and resale at cost, and the Hanafis a transfer (3.11); the usual route is a separate parallel salam (4.3)."
+    ],
+    [
+     "\"If the first seller defaults, the bank is excused in the parallel salam.\"",
+     "It is not (Usmani, p. 135; AAOIFI SS 10, 6/3)."
+    ],
+    [
+     "\"A late-delivery penalty protects the bank.\"",
+     "Not allowed in salam (AAOIFI SS 10, 5/7)."
+    ],
+    [
+     "\"Salam receivables can back tradable sukuk.\"",
+     "Not allowed (AAOIFI SS 10, 7)."
+    ],
+    [
+     "\"All schools forbid taking anything other than the goods.\"",
+     "The Hanbalis, Hanafis and al-Shafi'i do; Ibn Abbas, a Hanbali report through Ibn Abi Musa (barley for wheat), the Ja'fari reports and AAOIFI allow it under conditions that differ; Malik is reported both ways (Ibn Qudamah's report; his own words in al-Muwatta, for food) (3.12)."
+    ]
+   ]
+  },
+  {
+   "t": "hr"
+  },
+  {
+   "t": "h",
+   "l": 1,
+   "x": "Part 7. Scholars and works quoted",
+   "id": "crs-58"
+  },
+  {
+   "t": "table",
+   "h": [
+    "#",
+    "Scholar",
+    "Dates",
+    "School",
+    "Work quoted",
+    "Used in"
+   ],
+   "r": [
+    [
+     "1",
+     "Malik ibn Anas",
+     "d. 795",
+     "Maliki",
+     "*al-Muwatta*, no. 1397 in the English copy used (Kitab al-Buyu', no. 49, in the 'Abd al-Baqi edition, 2:644-645)",
+     "2.3.2, 3.3, 3.11-3.16, 3.18, 6.1-6.3"
+    ],
+    [
+     "2",
+     "The Mudawwana (questions of Sahnun answered on Malik's school)",
+     "Sahnun d. 854",
+     "Maliki",
+     "*al-Mudawwana* 3:57, 3:79-80, 3:104",
+     "3.1, 3.3, 3.6, 3.8, 3.10"
+    ],
+    [
+     "3",
+     "Al-Shafi'i",
+     "d. 820",
+     "Shafi'i",
+     "*al-Umm* 3:95, 3:97, 3:102, 3:135",
+     "3.3, 3.5, 3.7, 3.9, 3.12"
+    ],
+    [
+     "4",
+     "Al-Kasani",
+     "d. 1191",
+     "Hanafi",
+     "*Bada'i' al-Sana'i'* 5:201-214",
+     "1.2, 2.1, 3, 6"
+    ],
+    [
+     "5",
+     "Ibn Qudamah",
+     "1147-1223",
+     "Hanbali",
+     "*al-Mughni* 4:207-235",
+     "1, 2, 3, 6"
+    ],
+    [
+     "6",
+     "Al-Tabari",
+     "839-923",
+     "(commentator)",
+     "Commentary on Qur'an 2:282",
+     "2.3.1, 3.18"
+    ],
+    [
+     "6a",
+     "Al-Qurtubi",
+     "c. 1214-1273",
+     "(commentator)",
+     "*al-Jami' li-Ahkam al-Qur'an*, on Qur'an 2:282, first point",
+     "2.3.1, 3.18"
+    ],
+    [
+     "7",
+     "Al-Tirmidhi",
+     "824-892",
+     "(hadith)",
+     "*Jami'*, no. 1311 (English)",
+     "2.3.2, 3.2"
+    ],
+    [
+     "8",
+     "Ibn Majah",
+     "824-887",
+     "(hadith)",
+     "*Sunan*, nos. 2280-2284 (English)",
+     "2.3.2, 3.3, 3.12"
+    ],
+    [
+     "9",
+     "Al-Kulayni",
+     "c. 864-941",
+     "Ja'fari",
+     "*al-Kafi*, vol. 5, Book of Commerce: \"Food\", nos. 1-7, 9-12; \"Exchange of One Kind of Food Items for another Kind\", no. 1; \"Goods\", no. 1; \"Animals\", nos. 1-3, 6-14 (English and Arabic)",
+     "2.3.5, 3, 6.1"
+    ],
+    [
+     "10",
+     "Muhammad Taqi Usmani",
+     "b. 1943",
+     "Hanafi",
+     "*An Introduction to Islamic Finance*, pp. 128-135",
+     "throughout"
+    ]
+   ]
+  },
+  {
+   "t": "p",
+   "x": "**Others named, as the authors give them:** Ibn Abbas, Ibn Umar, Abdullah ibn Abi Awfa and Abu Rafi' (Companions, in the reports); Abu Bakr and Umar (named with Ibn Abi Awfa in Ibn Majah, no. 2282); Abd al-Rahman ibn Abza; al-Dahhak (in al-Tabari); al-Bukhari (named for the report of Ibn Abi Awfa); Sufyan (in al-Tirmidhi's words); Ali (Amir al-Mu'minin), Abu Abd Allah, Abu Ja'far and abu al-Hassan (in the Ja'fari reports); Abu Yusuf and Muhammad (named by al-Kasani and Ibn Qudamah); Zufar, al-Karkhi and Ibn Rustam (named by al-Kasani); Abu Sa'id and Sa'id ibn Salim (named by al-Shafi'i); al-Layth and Sa'id ibn al-Musayyib (in the Mudawwana); Abu Talib, Ibn al-Qasim, Ishaq ibn Ibrahim, Isma'il ibn Sa'id and Ibn Mansur (narrators from Ahmad, named by Ibn Qudamah); al-Khiraqi, al-Qadi (Abu Ya'la), Abu al-Khattab, Ibn Abi Musa, Abu Bakr, al-Sharif Abu Ja'far, al-Athram, al-Marrudhi, Hanbal, Ibn al-Mundhir and al-Juzajani (named by Ibn Qudamah); and, as holders of views in Ibn Qudamah's lists, Umar, Ibn Mas'ud, Hudhayfah, Ali, Sa'id ibn Jubayr, al-Sha'bi, Sa'id ibn al-Musayyib, al-Hasan, Mujahid, al-Zuhri, al-Awza'i, Ishaq, Abu Thawr, Ata', al-Hakam, Amr ibn Dinar, Tawus, Rabi'ah, Ibn Sirin, al-Nakha'i, Ibn Abi Layla, al-Thawri, Ibn Shubrumah, al-Muzani, Humayd ibn Abd al-Rahman, Muhammad ibn Ali and Ibrahim (each named only so); al-Shawkani (quoted by AAOIFI); Ibn al-Humam, al-Dardir, al-Khurashi and Ashraf Ali Thanawi (cited by Usmani)."
+  },
+  {
+   "t": "p",
+   "x": "**Hadith graders cited:** al-Tirmidhi; al-Albani (*Sahih wa Da'if Sunan al-Tirmidhi*; *Sahih wa Da'if Sunan Ibn Majah*); Zubair Ali Zai (his checked editions); al-Majlisi (*Mir'at al-'Uqul*) and al-Behbudi (*Sahih al-Kafi*), for the Ja'fari reports."
+  },
+  {
+   "t": "p",
+   "x": "**Institutions:** AAOIFI, IFSB, Bank Negara Malaysia, Central Bank of the UAE and its Higher Shari'ah Authority, Saudi Central Bank, Securities Commission Malaysia."
+  },
+  {
+   "t": "hr"
+  },
+  {
+   "t": "h",
+   "l": 1,
+   "x": "Part 8. Glossary",
+   "id": "crs-59"
+  },
+  {
+   "t": "table",
+   "h": [
+    "Word",
+    "Plain meaning"
+   ],
+   "r": [
+    [
+     "AH",
+     "A year of the Islamic lunar calendar, counted from the Prophet's emigration to Medina in 622 CE"
+    ],
+    [
+     "Arsh",
+     "Compensation for a defect"
+    ],
+    [
+     "Ashab al-ra'y",
+     "\"The people of opinion\": a name used by Ibn Qudamah for a group of jurists; he does not list them"
+    ],
+    [
+     "Bay' al-mafalis",
+     "\"Sale of the bankrupt\": al-Kasani's name for salam, the contract of people who need money before they have goods"
+    ],
+    [
+     "Da'if",
+     "\"Weak\": a grade word"
+    ],
+    [
+     "Dhimmah",
+     "\"Liability\": the legal capacity to owe; goods \"in the liability\" are owed, not identified"
+    ],
+    [
+     "Fiqh",
+     "Islamic law as the jurists work it out"
+    ],
+    [
+     "Fulus",
+     "Copper coins"
+    ],
+    [
+     "Gharar",
+     "Uncertainty or hazard in a contract"
+    ],
+    [
+     "Hadith",
+     "A report of what the Prophet Muhammad said, did or approved"
+    ],
+    [
+     "Hasan",
+     "\"Good\": a grade word"
+    ],
+    [
+     "Hawalah",
+     "Transfer of a debt to another debtor"
+    ],
+    [
+     "Iqalah",
+     "Cancellation of a contract by agreement of both parties"
+    ],
+    [
+     "Istihsan",
+     "Preferring a stronger reason over a strict analogy (a Hanafi method)"
+    ],
+    [
+     "Istisna'",
+     "An order to manufacture; the other exception to the rule against selling what one does not have"
+    ],
+    [
+     "Kafil / kafalah",
+     "A guarantor / a guarantee"
+    ],
+    [
+     "Al-kali' bil-kali'",
+     "\"Deferred for deferred\": the sale of a debt for a debt, forbidden"
+    ],
+    [
+     "Khiyar al-shart",
+     "An option to cancel, stipulated in the contract"
+    ],
+    [
+     "Madhhab",
+     "A school of law"
+    ],
+    [
+     "Majhul",
+     "\"Unknown\": a grade word al-Majlisi uses"
+    ],
+    [
+     "Majlis",
+     "The session of the contract, before the parties part"
+    ],
+    [
+     "Mursal",
+     "\"Loosened\": a grade word al-Majlisi uses"
+    ],
+    [
+     "Muslam fih (al-Muslam Fihi)",
+     "The goods bought by salam"
+    ],
+    [
+     "Muslam ilayh",
+     "The seller in salam"
+    ],
+    [
+     "Muwaththaq",
+     "\"Made reliable\": a grade word al-Majlisi uses"
+    ],
+    [
+     "Parallel salam",
+     "A second, independent salam made to buy or sell goods matching those of the first"
+    ],
+    [
+     "Qard",
+     "A loan"
+    ],
+    [
+     "Ra's al-mal",
+     "\"Capital\": the price paid in advance in salam"
+    ],
+    [
+     "Rabb al-salam",
+     "The buyer in salam"
+    ],
+    [
+     "Rahn",
+     "A pledge or mortgage"
+    ],
+    [
+     "Riba",
+     "\"Increase\": usury; forbidden"
+    ],
+    [
+     "Riba al-nasa'",
+     "Usury of delay: the delay of one side in an exchange that must be on the spot"
+    ],
+    [
+     "Sahih",
+     "\"Sound\": a grade word"
+    ],
+    [
+     "Salaf",
+     "Another name for salam; also used for a loan"
+    ],
+    [
+     "Salam",
+     "A sale with the full price paid now and described goods delivered at a set future time"
+    ],
+    [
+     "Salam hall",
+     "An \"immediate\" salam with no term"
+    ],
+    [
+     "Shari'ah",
+     "Islamic law as a whole"
+    ],
+    [
+     "Shirkah",
+     "Partnership; here, taking a partner in goods bought"
+    ],
+    [
+     "Sukuk",
+     "Islamic investment certificates"
+    ],
+    [
+     "Sunnah",
+     "The Prophet's example, known through hadith"
+    ],
+    [
+     "Takaful",
+     "Islamic mutual insurance"
+    ],
+    [
+     "Tawliyah",
+     "Resale at cost, with no profit"
+    ],
+    [
+     "Wa'd",
+     "A promise"
+    ],
+    [
+     "Wakalah",
+     "Agency: acting for another"
+    ],
+    [
+     "Zahir al-riwayah",
+     "\"The apparent report\": the main transmitted texts of the Hanafi school, as al-Kasani uses the term"
+    ]
+   ]
+  },
+  {
+   "t": "hr"
+  },
+  {
+   "t": "h",
+   "l": 1,
+   "x": "Sources",
+   "id": "crs-60"
+  },
+  {
+   "t": "p",
+   "x": "**Books**"
+  },
+  {
+   "t": "ul",
+   "i": [
+    "Muhammad Taqi Usmani, *An Introduction to Islamic Finance*, Quranic Studies Publishers (Maktaba Ma'ariful Qur'an), Karachi, as on the cover of the PDF copy used (pages as printed on the page footers); pp. 128-135.",
+    "Ibn Qudamah, *al-Mughni*, Maktabat al-Qahirah, 1388-1389 AH, vol. 4, pp. 207-235. (Usmani cites *al-Mughni* from a Riyadh edition of 1981, whose page numbers differ.)",
+    "Al-Kasani, *Bada'i' al-Sana'i' fi Tartib al-Shara'i'*, first edition, Cairo, 1327-1328 AH (vol. 5: Matba'at al-Jamaliyyah), vol. 5, pp. 201-214.",
+    "Sahnun, *al-Mudawwana* (catalogued under Malik ibn Anas), Dar al-Kutub al-'Ilmiyyah, first edition, 1415 AH / 1994, vol. 3, pp. 57, 79-80, 104.",
+    "Al-Shafi'i, *al-Umm*, Dar al-Fikr edition, vol. 3, pp. 95, 97, 102, 135.",
+    "Al-Tabari, *Jami' al-Bayan*, on Qur'an 2:282 (Arabic), reports 4946-4948.",
+    "Al-Qurtubi, *al-Jami' li-Ahkam al-Qur'an*, on Qur'an 2:282, first point, https://quran.ksu.edu.sa/tafseer/qortobi/sura2-aya282.html.",
+    "Malik ibn Anas, *al-Muwatta*, Business Transactions, no. 1397, in English translation (in the 'Abd al-Baqi edition, Kitab al-Buyu', no. 49, 2:644-645).",
+    "Al-Tirmidhi, *Jami'*, no. 1311, in English translation.",
+    "Ibn Majah, *Sunan*, nos. 2280-2284, in English translation.",
+    "Al-Kulayni, *al-Kafi*, vol. 5, Book of Commerce, chapters \"Purchase of Food in Salam (Advance Payment) Manner\" (nos. 1-7, 9-12), \"Exchange of One Kind of Food Items for another Kind\" (no. 1), \"Advance Payment in the Transaction of Goods\" (no. 1) and \"Advance Payment for Buying Slaves and Animals\" (nos. 1-3, 6-14), in English translation, with the Arabic.",
+    "Hadith grades: al-Albani, *Sahih wa Da'if Sunan al-Tirmidhi* and *Sahih wa Da'if Sunan Ibn Majah*; Zubair Ali Zai, his checked editions of al-Tirmidhi and Ibn Majah; al-Majlisi, *Mir'at al-'Uqul*; al-Behbudi, *Sahih al-Kafi*."
+   ]
+  },
+  {
+   "t": "p",
+   "x": "**Standards and regulators**"
+  },
+  {
+   "t": "ul",
+   "i": [
+    "AAOIFI Shari'ah Standard 10, Salam and Parallel Salam (issued 23 May 2001; current amended version adopted at meeting no. 39).",
+    "AAOIFI Financial Accounting Standard 52, Deferred Delivery Sales: Salam and Istisna (issued 31 December 2025; effective 1 January 2027).",
+    "IFSB-23, Revised Capital Adequacy Standard for Institutions Offering Islamic Financial Services [Banking Segment] (December 2021).",
+    "Bank Negara Malaysia, *Shariah Governance* (policy document), BNM/RH/PD 028-100, issued 20 September 2019.",
+    "Central Bank of the UAE, Standard re. Shari'ah Governance for Islamic Financial Institutions, issued 21 April 2020.",
+    "Saudi Central Bank, Shariah Governance Framework for Local Banks Operating in Saudi Arabia, February 2020.",
+    "Securities Commission Malaysia, Guidelines on Islamic Capital Market Products and Services, SC-GL/1-2022 (R2-2026), Chapter 26, https://www.sc.com.my/regulation/guidelines/islamic-capital-market-products-and-services."
+   ]
+  }
+ ]
+}

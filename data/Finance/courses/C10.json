@@ -1,0 +1,1846 @@
+{
+ "_meta": {
+  "type": "usul_course",
+  "contract": "C10",
+  "built": "2026-11-29",
+  "built_by": "Factory Code window",
+  "from": "research-drops/usul-master-lectures/qard/lecture-qard.md",
+  "edition": 3,
+  "qa": "Independent QA v1-v3 (QA-REPORT-20261129-qard-*); v3 PASS WITH MINOR, 0 MAJOR (QA-REPORT-20261129-qard-v3*.md); Adam: plug in all that are ready, 29 Nov 2026",
+  "words": 17912
+ },
+ "contract": "C10",
+ "title": "Qard: A Teacher's Manual",
+ "subtitle": [
+  "From the classical law of the benevolent loan to the governance rules. Master course, edition 3 (2026).",
+  "One of the core contracts of Islamic finance."
+ ],
+ "blocks": [
+  {
+   "t": "h",
+   "l": 2,
+   "x": "How to use this manual",
+   "id": "crs-1"
+  },
+  {
+   "t": "p",
+   "x": "**Who it is for.** A teacher who will explain *qard* (the interest-free loan) to people who work in finance but know no Arabic and nothing of Islamic law. The manual assumes no prior knowledge. Every Arabic word is explained the first time it appears and is listed in the glossary (Part 8)."
+  },
+  {
+   "t": "p",
+   "x": "**How it is built.** Eight parts, each building on the last:"
+  },
+  {
+   "t": "ol",
+   "i": [
+    "The word and the idea",
+    "Qard in academic terms: what kind of contract it is, and why it is allowed",
+    "The rules, with every school's position",
+    "Qard in practice: how banks use it today",
+    "Governance: what the regulators and standard-setters say",
+    "Teaching aids: worked cases, review questions, common mistakes",
+    "The scholars and works quoted",
+    "Glossary"
+   ]
+  },
+  {
+   "t": "p",
+   "x": "**How sources are shown.** Every rule carries its source in brackets: the author and the page, or the standard and the clause. For example \"(Usmani, p. 18)\" or \"(AAOIFI SS 19, 4/1)\". Hadith (reports of what the Prophet Muhammad said, did or approved) and the reports of the Shia Imams are cited by collection and report number, from the English translations of the collections named in the Sources list; where a report's grade is given, every grader is named. *Al-Kafi* is cited by volume, book, chapter and the number printed at the head of each report in that chapter (for example \"al-Kafi 5, Commerce, Loan That Brings Profit, no. 1\"); *Man la yahduruh al-faqih* by the running number printed at the head of each report; the *Muwatta'* by the running number of the English translation used. Quotations from Arabic books with no English edition named (*al-Mughni*, *Bada'i' al-Sana'i'*, al-Qurtubi's commentary on the Qur'an) are this manual's own translations, marked \"(this manual's translation)\"; page numbers of *al-Mughni* are those of the Maktabat al-Qahirah printing. The Shafi'i and Maliki school books (*al-Umm*, *al-Mudawwana*) are not quoted here; where a Shafi'i or Maliki view comes from Ibn Qudamah or al-Kasani, it is marked \"as Ibn Qudamah reports\" or \"as al-Kasani reports\". Where the scholars, schools or frameworks disagree, every view is given with the name of the person or body who holds it. No view is presented as \"the\" answer. Where an author gives his own opinion, it is marked as his."
+  },
+  {
+   "t": "p",
+   "x": "**Words used throughout.** *Shari'ah* is Islamic law as a whole; *fiqh* is that law as the jurists work it out. *Sunni* and *Shia* are the two main branches of Islam. In the Shia branch, an *Imam* is one of the leaders from the Prophet's family whose reports carry authority. A *dirham* was a silver coin and a *dinar* a gold coin. *Riba* is the forbidden increase, usually translated \"usury\" or \"interest\". Dates are given in the common era (CE) unless marked **AH**: years of the Islamic lunar calendar, counted from the Prophet's emigration to Medina in 622 CE."
+  },
+  {
+   "t": "p",
+   "x": "**The schools named in this manual.** Four Sunni schools: the **Hanafi** (Abu Hanifah, d. 767), **Maliki** (Malik ibn Anas, d. 795), **Shafi'i** (al-Shafi'i, d. 820) and **Hanbali** (Ahmad ibn Hanbal, d. 855). The main Shia school is the **Ja'fari** or **Imami** school, named after Ja'far al-Sadiq (d. 765)."
+  },
+  {
+   "t": "p",
+   "x": "**Suggested teaching plan.** Four sessions of about 90 minutes:"
+  },
+  {
+   "t": "table",
+   "h": [
+    "Session",
+    "Parts",
+    "Goal"
+   ],
+   "r": [
+    [
+     "1",
+     "1 and 2",
+     "The idea; the evidence; a contract of kindness"
+    ],
+    [
+     "2",
+     "3.1-3.5",
+     "Making the loan; ownership; what may be lent; is a repayment date binding?"
+    ],
+    [
+     "3",
+     "3.6-3.16",
+     "The forbidden benefit; better repayment; gifts; loan with sale; repayment elsewhere; currency change; fees; summary of differences"
+    ],
+    [
+     "4",
+     "4, 5 and 6",
+     "Current accounts and bank practice; the frameworks; cases and review"
+    ]
+   ]
+  },
+  {
+   "t": "p",
+   "x": "**By the end of the course a learner should be able to:**"
+  },
+  {
+   "t": "ul",
+   "i": [
+    "define qard and explain why it is a contract of kindness, not of profit;",
+    "state the rule that any increase stipulated for the lender is riba, and its sources;",
+    "explain the difference between a stipulated benefit and an unstipulated gift or better repayment, with who holds which view;",
+    "set out the debate on whether a repayment date in a loan is binding, and where AAOIFI stands;",
+    "explain why AAOIFI treats current accounts as loans and why Bank Negara Malaysia moved *wadi'ah yad dhamanah* deposit products to qard, and what follows for gifts, perks and fees;",
+    "name the qard rules in each framework that has them."
+   ]
+  },
+  {
+   "t": "p",
+   "x": "**What Part 5 covers.** Six frameworks. AAOIFI, the IFSB and Bank Negara Malaysia have qard rules and are covered in full. The Securities Commission Malaysia's Chapter 26 has no qard clause. The Central Bank of the UAE and the Saudi Central Bank are covered for their Shari'ah governance texts, which have no qard-specific rules."
+  },
+  {
+   "t": "hr"
+  },
+  {
+   "t": "h",
+   "l": 1,
+   "x": "Part 1. The word and the idea",
+   "id": "crs-2"
+  },
+  {
+   "t": "h",
+   "l": 2,
+   "x": "1.1 What qard is",
+   "id": "crs-3"
+  },
+  {
+   "t": "p",
+   "x": "**The word.** Al-Kasani (Hanafi, d. 1191): \"*qard* in the language means cutting\"; the contract is so called because the lender cuts off a part of his property by handing it to the borrower (*Bada'i'* 7:395, this manual's translation). Ibn Qudamah (Hanbali, d. 1223): \"qard is a kind of *salaf*\" (*al-Mughni* 4:235, this manual's translation). *Salaf* means an advance; the older texts use it both for a loan and for an advance purchase (*salam*), so a teacher must read it in context."
+  },
+  {
+   "t": "p",
+   "x": "**The legal meaning.**"
+  },
+  {
+   "t": "ul",
+   "i": [
+    "AAOIFI: \"Qard is the transfer of ownership in fungible wealth to a person on whom it is binding to return wealth similar to it\" (SS 19, clause 2).",
+    "Bank Negara Malaysia: \"Qard refers to a contract of lending money by a lender to a borrower where the latter is bound to repay an equivalent replacement amount to the lender\" (BNM Qard 8.1). Money \"may include cash in any currency, gold or silver\" (BNM Qard 8.2).",
+    "The IFSB: \"Qarḍ is a loan given by an IIFS, where the borrower is contractually obliged to repay only the principal amount borrowed\" (IFSB-23, para. 555). (*IIFS*: institutions offering Islamic financial services.)"
+   ]
+  },
+  {
+   "t": "p",
+   "x": "So in qard the borrower becomes the **owner** of what he receives, may spend it, and owes back its **like**: the same amount of the same kind, no more."
+  },
+  {
+   "t": "p",
+   "x": "**English words.** \"Loan\" in English covers both lending money and lending a thing to be used and returned (a book, a car). Islamic law keeps these apart: lending a thing for use is *'ariyah*; lending a thing to be used up and replaced by its like is *qard*. The phrase *qard hasan*, \"a goodly loan\", comes from the Qur'an (2.1)."
+  },
+  {
+   "t": "h",
+   "l": 2,
+   "x": "1.2 The names and the parties",
+   "id": "crs-4"
+  },
+  {
+   "t": "table",
+   "h": [
+    "Arabic",
+    "Meaning",
+    "Bank example"
+   ],
+   "r": [
+    [
+     "*Muqrid*",
+     "The lender",
+     "The customer who keeps a current account; or the bank lending to a needy customer"
+    ],
+    [
+     "*Muqtarid* / *mustaqrid*",
+     "The borrower",
+     "The bank holding current accounts; or the customer"
+    ],
+    [
+     "*Mithl* / *badal*",
+     "The like / the replacement owed",
+     "The same sum of money"
+    ],
+    [
+     "*Ajal*",
+     "A term: the date for repayment",
+     "A one-year repayment date"
+    ],
+    [
+     "*Suftajah*",
+     "A note for repayment in another town",
+     "A transfer by note to a distant branch"
+    ]
+   ]
+  },
+  {
+   "t": "h",
+   "l": 2,
+   "x": "1.3 A first picture",
+   "id": "crs-5"
+  },
+  {
+   "t": "p",
+   "x": "A neighbour lends another 1,000 dirhams and is repaid 1,000 dirhams a year later. That is qard. If the lender had said \"repay me 1,100\", or \"repay me 1,000 and lend me your horse for a month\", the extra would be riba, and every source in this manual forbids it."
+  },
+  {
+   "t": "p",
+   "x": "Four questions run through the whole subject:"
+  },
+  {
+   "t": "ol",
+   "i": [
+    "What counts as a forbidden \"benefit\" to the lender, and what is a permitted gift or courtesy?",
+    "If the parties fix a repayment date, is the lender bound by it?",
+    "What may be lent: only money and goods sold by measure and weight, or also animals and other things?",
+    "What do banks do with qard today: current accounts, perks, fees, charity loans?"
+   ]
+  },
+  {
+   "t": "hr"
+  },
+  {
+   "t": "h",
+   "l": 1,
+   "x": "Part 2. Qard in academic terms",
+   "id": "crs-6"
+  },
+  {
+   "t": "h",
+   "l": 2,
+   "x": "2.1 Why it is allowed: the evidence",
+   "id": "crs-7"
+  },
+  {
+   "t": "p",
+   "x": "**The Qur'an.** The Qur'an asks: \"Who is it that will lend Allah a goodly loan (*qard hasan*), so that He may multiply it for him many times over?\" (2:245, this manual's translation). The commentators read the verse in more than one way. Al-Qurtubi (Maliki): it urges spending in God's cause, as Abu al-Dahdah did when he gave his garden; \"it was said\" that it urges charity and spending on the poor and needy; and he reports Abu Hurayrah: \"this is about spending on jihad\" (al-Qurtubi on 2:245, this manual's translation); in the same place he goes on to the loan between people, whose reward is great \"because it relieves a Muslim\" (al-Qurtubi on 2:245, this manual's translation). Mufti Muhammad Shafi' (Hanafi), *Ma'ariful Qur'an*: the loan to God means spending in His way, and the verse has also been explained as actual lending to people, helping them in their hour of need (*Ma'ariful Qur'an* on 2:245). The \"goodly loan\" to God also appears at 5:12, 57:11, 57:18, 64:17 and 73:20. Two other verses bear on lending: \"when you contract a debt for a stated term, write it down\" (2:282, this manual's translation), and \"if he is in hardship, then a delay until ease; and that you remit it as charity is better for you\" (2:280, this manual's translation). Bank Negara Malaysia cites the verse as implying \"the general permissibility of the qard contract\" (BNM Qard, Appendix 1, para. 2)."
+  },
+  {
+   "t": "p",
+   "x": "**How the reports are graded.** Hadith scholars grade each report by its chain of narrators: *sahih* (sound), *hasan* (good), *hasan sahih* (good and sound), *da'if* (weak), *da'if jiddan* (very weak). Each grade below is given with the scholar who gave it; the Glossary (Part 8) lists these words."
+  },
+  {
+   "t": "p",
+   "x": "**The Prophet borrowed, and repaid better.**"
+  },
+  {
+   "t": "ul",
+   "i": [
+    "Abu Rafi', the Prophet's freed slave: the Prophet borrowed a young camel; when camels of the charity came in, he told Abu Rafi' to repay the man. Abu Rafi' found only an older, better camel. The Prophet said: \"Give it to him. The best of people are those who discharge their debts in the best manner\" (*Muwatta'* 1437, Yahya's transmission). The same report is in al-Tirmidhi 1318 (al-Tirmidhi: hasan sahih; al-Albani: sahih; Zubair Ali Zai: in Sahih Muslim) and Ibn Majah 2285 (al-Albani: sahih; Zubair Ali Zai: in Sahih Muslim). Ibn Qudamah opens his proofs from the Sunnah with it and says Muslim narrated it (*al-Mughni* 4:235).",
+    "Abu Hurayrah: the Prophet borrowed a camel of a certain age and repaid an older one, saying \"The best among you is the best in repaying\" (al-Tirmidhi 1316; al-Tirmidhi: \"a Hasan Sahih Hadith\"; al-Albani: sahih; Zubair Ali Zai: agreed upon, i.e. also in al-Bukhari and Muslim). Al-Tirmidhi adds that some scholars \"saw no harm is taking a camel of a particular age as a loan\", naming al-Shafi'i, Ahmad and Ishaq, \"But some of them disliked that\" (al-Tirmidhi 1316, as printed).",
+    "'Irbad ibn Sariyah: a Bedouin was repaid an older camel than he had lent and remarked on it; the Prophet said \"The best of people are those who are best in repaying\" (Ibn Majah 2286; al-Albani: sahih; Zubair Ali Zai: sahih).",
+    "The Prophet borrowed thirty or forty thousand when he fought at Hunayn and repaid it on his return, saying \"The reward for lending is repayment and words of paradise\" (Ibn Majah 2424, as printed; al-Albani: hasan; Zubair Ali Zai: chain hasan)."
+   ]
+  },
+  {
+   "t": "p",
+   "x": "**The virtue of lending.** Several reports praise lending; their grades differ, and each grade is given with its grader."
+  },
+  {
+   "t": "ul",
+   "i": [
+    "Ibn Mas'ud, from the Prophet: \"There is no Muslim who lends something to another Muslim twice, but it will be like giving charity once\" (Ibn Majah 2430; al-Albani: \"da'if, except the part from the Prophet, which is hasan\" (this manual's translation); Zubair Ali Zai: da'if). The words quoted are the part from the Prophet. Bank Negara Malaysia cites it as Ibn Majah 2421 (BNM Qard, Appendix 1, para. 3(a)); in the numbering used here, no. 2421 is a different report.",
+    "Anas, from the Prophet, of the Night Journey (*Isra'*): written at the gate of Paradise, \"Charity brings a tenfold reward and a loan brings an eighteen fold reward\", because the beggar asks while he has something, while the borrower borrows only from need (Ibn Majah 2431; al-Albani: da'if jiddan, \"very weak\"; Zubair Ali Zai: da'if). Ibn Qudamah cites it from Ibn Majah without a grade (*al-Mughni* 4:236), and so does al-Qurtubi (on 2:245).",
+    "Abu al-Darda': \"That I lend two dinars, and they are returned, and then I lend them again, is dearer to me than giving them in charity\" (*al-Mughni* 4:236, this manual's translation).",
+    "In the Ja'fari collections, the Imam Ja'far al-Sadiq read \"kindness\" (*ma'ruf*) in the verse \"There is no good in much of their secret talk except in one who enjoins charity, or kindness, or reconciliation\" (4:114) as \"giving a loan\" (al-Faqih 3, no. 3706); and Abu Ja'far (named in the English translation as the Imam al-Baqir) said that one who lends until the borrower can pay \"his wealth will be considered in Zakat\" (the obligatory alms), and the angels will continue praying for him until he receives it back\" (al-Faqih 3, no. 3708). Al-Behbudi did not include either in his *Sahih al-Faqih*."
+   ]
+  },
+  {
+   "t": "p",
+   "x": "**Consensus (*ijma'*).** Ibn Qudamah: qard \"is permitted by the Sunnah and consensus\" (*al-Mughni* 4:235, this manual's translation); \"The Muslims agree that qard is permitted\" (*al-Mughni* 4:236, this manual's translation). Bank Negara Malaysia: \"Muslim jurists have reached ijma` on the permissibility of the qard contract\" (BNM Qard, Appendix 1, para. 4)."
+  },
+  {
+   "t": "h",
+   "l": 2,
+   "x": "2.2 Recommended for the lender, permitted for the borrower (Ibn Qudamah)",
+   "id": "crs-8"
+  },
+  {
+   "t": "p",
+   "x": "The heading is Ibn Qudamah's (Hanbali) rule; the other schools' own books are not quoted on it here. Al-Qurtubi (Maliki) speaks of the great reward of lending (on 2:245)."
+  },
+  {
+   "t": "p",
+   "x": "**For the lender, recommended.** Ibn Qudamah: qard \"is recommended for the lender and permitted for the borrower\" (*al-Mughni* 4:236, this manual's translation), because it relieves a brother's hardship. It is not obligatory: Ahmad said there is no sin on one who is asked for a loan and does not lend (*al-Mughni* 4:236)."
+  },
+  {
+   "t": "p",
+   "x": "**For the borrower, not blameworthy.** Ahmad: \"qard is not begging\", that is, not disliked, because the Prophet himself borrowed (*al-Mughni* 4:236, this manual's translation)."
+  },
+  {
+   "t": "p",
+   "x": "**But the borrower must be honest about his means.** Ibn Abi Musa (Hanbali): \"I do not like that he burden his trust with what he does not have\" (*al-Mughni* 4:236, this manual's translation). Ibn Qudamah explains: he means what he cannot repay; whoever wants to borrow should let the lender know his situation and not deceive him, \"unless it is a small thing whose like is not hard to return\" (*al-Mughni* 4:236, this manual's translation). The Ja'fari reports are sharp on this: \"Any man who goes to another man and borrows money from him while intending not to repay it, then he is a thief and a transgressor\" (al-Faqih 3, no. 3689; al-Behbudi: not included). Asked whether a man in debt should borrow again in hard times or take charity, the Imam said \"He should use what he has to repay his debt and should not consume people's wealth unless he has the means to repay them\" (al-Faqih 3, no. 3690; al-Behbudi: sahih). The same chapter has further reports on borrowing and debt: borrow in God's name when lawful earning fails (no. 3684); a man may borrow to perform the Hajj or to marry (no. 3685); God helps the debtor who intends to repay, in proportion to his intention (no. 3687); and others on the ethics of debt (nos. 3691-3694); al-Behbudi included only no. 3693 of these. Bank Negara Malaysia quotes a report of Abu Hurayrah from al-Bukhari: \"Whoever takes people's wealth with the intention of repaying it, Allah will repay it on his behalf; and whoever takes it in order to use it up, Allah will destroy him\" (BNM Qard, Appendix 1, para. 3(b))."
+  },
+  {
+   "t": "h",
+   "l": 2,
+   "x": "2.3 What kind of contract it is",
+   "id": "crs-9"
+  },
+  {
+   "t": "p",
+   "x": "**A contract of kindness, not of exchange.** Ibn Qudamah calls qard \"a contract of accommodation and drawing near to God\" (*'aqd irfaq wa qurbah*) (*al-Mughni* 4:240, this manual's translation). AAOIFI: in qard \"commutative aspect and that of donation stand combined, however, the act cf donation is predominant\" (SS 19, App. B, as printed). That is why the lender must have the capacity to make gifts: AAOIFI requires \"legal capacity for making a donation\" in the lender and only \"legal capacity to undertake transactions\" in the borrower (SS 19, 3/2-3/3). Al-Kasani: lending needs the capacity to make gifts, so it may not be done by \"the father, the guardian, the minor, the slave permitted to trade, and the *mukatab*\", because \"qard of property is a gift\" for the present, with nothing given in exchange at the time (*Bada'i'* 7:394, this manual's translation)."
+  },
+  {
+   "t": "p",
+   "x": "**Like a loan of use.** Al-Kasani explains why the Hanafis treat a repayment date as not binding: qard \"is treated in the way of '*ariyah*\" (a loan of use), because an exchange of a thing for its like on credit would be forbidden; so the law treats it as if the borrower used the thing for a time and gave back the thing itself, though in fact he gives back its like (*Bada'i'* 7:396, this manual's translation)."
+  },
+  {
+   "t": "p",
+   "x": "**Why it matters.** Because qard is kindness, a return *stipulated* for the lender takes it out of its purpose: Ibn Qudamah says that a stipulated increase \"takes it out of its nature\" as a contract of accommodation (*al-Mughni* 4:240, this manual's translation), and al-Kasani that it is \"a surplus with nothing in exchange for it\" (*Bada'i'* 7:395, this manual's translation); see 3.6. A return that was not stipulated is treated differently, and the sources divide. A better repayment at the end is allowed by the Prophet's practice and the jurists named in 3.8, while some Companions, as reported, took only the like (3.8). A gift or favour during the loan is barred by the Hanbalis, al-Qurtubi and AAOIFI unless it was customary between the two before the loan, while the Ja'fari reports variously count it against the debt, allow it where customary before, or allow it if it is not a condition (3.9). Usmani (Hanafi, b. 1943) states the principle for a financier: \"If he wants to assist the debtor, he should resist from claiming any excess on the principal of his loan, because his aim is to assist him. However, if he wants to have a share in the profits of his debtor, it is necessary that he should also share him in his losses\" (Usmani, p. 18). And: \"According to Shari'ah, interest free loans are meant for cooperative and charitable activities, and not normally for commercial transactions, except in a very limited range\" (Usmani, p. 6)."
+  },
+  {
+   "t": "hr"
+  },
+  {
+   "t": "h",
+   "l": 1,
+   "x": "Part 3. The rules, with every school's position",
+   "id": "crs-10"
+  },
+  {
+   "t": "h",
+   "l": 2,
+   "x": "3.1 Making the loan",
+   "id": "crs-11"
+  },
+  {
+   "t": "p",
+   "x": "**Words.** Qard is made by offer and acceptance, in the words *qard* or *salaf* \"or any other word or act that conveys the meaning of Qard\" (AAOIFI SS 19, 3/1). Ibn Qudamah: also by any words that carry the meaning, such as \"I give you this to own, on condition that you return its replacement\". If someone says \"I give you this to own\" and mentions no replacement, and nothing shows a loan was meant, \"it is a gift\" (*al-Mughni* 4:236, this manual's translation). Bank Negara Malaysia: offer and acceptance \"may be expressed orally, in writing or by any other methods recognised by Shariah\" (BNM Qard 12.2)."
+  },
+  {
+   "t": "p",
+   "x": "**Is acceptance part of the contract?** For Muhammad (al-Shaybani) and in one report from Abu Yusuf, qard needs offer and acceptance, like a sale; in another report from Abu Yusuf, only the offer is essential, because lending is like a loan of use (*Bada'i'* 7:394). (Al-Kasani names them only as \"Muhammad\" and \"Abu Yusuf\".)"
+  },
+  {
+   "t": "p",
+   "x": "**No option to cancel.** Hanbali: no right of cancellation (*khiyar*) applies, because the lender entered knowing the benefit was for the other, and the borrower may return it whenever he likes (*al-Mughni* 4:236)."
+  },
+  {
+   "t": "h",
+   "l": 2,
+   "x": "3.2 When does the borrower own it?",
+   "id": "crs-12"
+  },
+  {
+   "t": "ul",
+   "i": [
+    "**On possession.** Hanbali: \"ownership in qard is established by possession\" (*al-Mughni* 4:236, this manual's translation). AAOIFI: \"The borrower comes to own the subject-matter of Qard (the wealth loaned) through possession, and he becomes liable for (the repayment of) a similar subject-matter\" (SS 19, 3/4/1). The Hanafi main transmission is the same (*Bada'i'* 7:396). AAOIFI's reason: donation predominates in qard, so the rule is \"similar to that for gift (Hibah) in which ownership is transferred with the taking of possession\" (SS 19, App. B).",
+    "**Only once he has used it up.** A report from Abu Yusuf in *al-Nawadir*: the borrower does not own it by possession until he consumes it (*Bada'i'* 7:396)."
+   ]
+  },
+  {
+   "t": "h",
+   "l": 2,
+   "x": "3.3 Can the lender take back the very thing?",
+   "id": "crs-13"
+  },
+  {
+   "t": "p",
+   "x": "Suppose a man lends 100 kilos of wheat, and the wheat is still in the borrower's store. May the lender demand that same wheat back?"
+  },
+  {
+   "t": "ul",
+   "i": [
+    "**Hanbali: no.** The contract is \"binding on the lender and not binding on the borrower\"; the lender gave up ownership for a replacement, so he cannot reclaim the thing itself (*al-Mughni* 4:237, this manual's translation). The borrower, on the other hand, may return the same thing if it is unchanged, and the lender must accept it; Ibn Qudamah adds a possibility that the lender need not accept a thing that has no like, since on one view such a loan requires its value (*al-Mughni* 4:237).",
+    "**Al-Shafi'i: yes.** Whoever may claim the like of a thing may take the thing itself while it exists (*al-Mughni* 4:237, as Ibn Qudamah reports him).",
+    "**Hanafi main view:** the borrower may choose to give that wheat or other wheat like it; in Abu Yusuf's report in *al-Nawadir*, the borrower must hand over that very wheat if the lender asks (*Bada'i'* 7:396)."
+   ]
+  },
+  {
+   "t": "h",
+   "l": 2,
+   "x": "3.4 What may be lent",
+   "id": "crs-14"
+  },
+  {
+   "t": "p",
+   "x": "**Money and things measured or weighed.** All agree these may be lent. Ibn al-Mundhir: \"All from whom we have preserved knowledge agree that borrowing what has a like, of things measured and weighed and foods, is permitted\" (*al-Mughni* 4:237, this manual's translation)."
+  },
+  {
+   "t": "p",
+   "x": "**Animals and other things described.**"
+  },
+  {
+   "t": "ul",
+   "i": [
+    "**Hanbali and al-Shafi'i (as Ibn Qudamah reports):** anything that may be the object of a salam (described goods for future delivery) may be lent; the proof is that the Prophet borrowed a young camel, which is neither measured nor weighed (*al-Mughni* 4:238). Malik: \"no harm in borrowing any animals with a set description and itemisation, and one must return the like of them\" (*Muwatta'* 1442).",
+    "**Things that cannot be the object of a salam** (jewels and the like). Al-Qadi: they may be lent, and their value is returned; Abu al-Khattab: they may not, since a loan requires the like and these have none; al-Shafi'i's followers have two views like these (*al-Mughni* 4:238).",
+    "**Abu Hanifah:** only what is measured or weighed (*al-Mughni* 4:238). Al-Kasani: only things that have a like, such as things measured, weighed or counted in near-identical units; not cloth measured by length, nor counted things (the text reads \"near-identical\" here too, which appears to mean those that differ), because the value of such things would be disputed (*Bada'i'* 7:395). The two books report Abu Hanifah differently: Ibn Qudamah says measured or weighed things only; al-Kasani adds things counted in near-identical units."
+   ]
+  },
+  {
+   "t": "p",
+   "x": "**What is repaid for a thing that has no like.** Two Hanbali views: its value on the day of the loan, or its like, since the Prophet repaid a camel like the one he borrowed; on the second view, \"if the like cannot be had, its value on the day the like could not be had\" is due (*al-Mughni* 4:239, this manual's translation). Malik: \"the like of them\" (*Muwatta'* 1442)."
+  },
+  {
+   "t": "p",
+   "x": "**A known amount.** Coins of unknown weight, or goods measured by guess (*juzaf*), may not be lent, because the like could not be returned (*al-Mughni* 4:239). Coins used by count are repaid by count, and coins used by weight by weight: the view of al-Hasan, Ibn Sirin and al-Awza'i; Ayyub borrowed coins by count in Mecca and repaid by count in Basra (*al-Mughni* 4:239)."
+  },
+  {
+   "t": "p",
+   "x": "**Bread.** Abu Hanifah and Abu Yusuf: bread may not be lent, by weight or by count, because loaves differ too much; Muhammad allowed it by count, from people's custom, and al-Kasani notes a report that Ibrahim al-Nakha'i allowed it (*Bada'i'* 7:395). Ibn Qudamah: bread may be lent, as Abu Qilabah and Malik allowed and Abu Hanifah forbade; by weight it is allowed; by count there are two Hanbali reports (as al-Sharif Abu Ja'far gives them): not allowed, because bread is weighed, or allowed; Ibn Abi Musa: if they take care that it is like for like, weighing is not needed, \"but weighing is dearer to me\"; Ibn Qudamah takes the second report (*al-Mughni* 4:239-240, this manual's translation). He gives a report from 'Aishah that the Prophet said of neighbours lending bread and leaven, returning more or less, \"There is no harm; that is among the ways people help one another, no surplus is intended by it\" (*al-Mughni* 4:240, this manual's translation, as Abu Bakr gave it with his chain in *al-Shafi*), and a report from Mu'adh ibn Jabal, asked about borrowing bread and leaven: \"this is from noble manners: take the large and give the small, take the small and give the large\" (*al-Mughni* 4:240, this manual's translation, from the same book); neither report is graded there. A Ja'fari report: asked about borrowing bread from neighbours and returning it smaller or larger, the Imam said \"We borrow walnuts, sixty or seventy in number, and they may include small and large ones. There is no harm in this\" (al-Faqih 3, no. 3707; al-Behbudi: sahih)."
+  },
+  {
+   "t": "p",
+   "x": "**Human beings.** Ahmad: \"I dislike lending them.\" On one reading the dislike is mild and the loan is valid, the view of Ibn Juraij and al-Muzani; on the other it is a prohibition and the loan is invalid, which al-Qadi chose (*al-Mughni* 4:238, this manual's translation). Malik and al-Shafi'i, as Ibn Qudamah reports: male slaves may be lent but not female slaves, except to a relative she may never marry (*mahram*), lest the loan be used to make intercourse lawful and then return her. Ibn Qudamah's own view: lending slaves and slave-girls alike is valid (*al-Mughni* 4:238-239). Malik in the *Muwatta'*: \"This is not done in the case of female slaves. It is feared about that that it will lead to making halal what is not halal\" (*Muwatta'* 1442). (This is a historical question; it is given because the reasoning, that a loan must not become a device for what is forbidden, recurs below.)"
+  },
+  {
+   "t": "p",
+   "x": "**The frameworks.** AAOIFI: the subject-matter must be \"known fungible (Mithli) marketable wealth\" (SS 19, 3/4). Bank Negara Malaysia: it \"shall be fungible, deliverable and recognised by Shariah\" (BNM Qard 13.1); for gold or silver the documents must state the type, quantity and market value (BNM Qard 18.7)."
+  },
+  {
+   "t": "h",
+   "l": 2,
+   "x": "3.5 Is a repayment date binding?",
+   "id": "crs-15"
+  },
+  {
+   "t": "p",
+   "x": "A loan of 1,000 is made \"for one year\". May the lender demand it back after a month?"
+  },
+  {
+   "t": "ul",
+   "i": [
+    "**Not binding: Hanbali; al-Shafi'i, al-Awza'i, Ibn al-Mundhir, al-Harith al-'Ukli (as Ibn Qudamah reports).** \"If he fixed a term for the loan, it does not become deferred; it remains due now\" (*al-Mughni* 4:237, this manual's translation). Fixing a term is a kindness and a promise, which need not be kept (*al-Mughni* 4:237).",
+    "**Abu Hanifah: not binding in a loan,** though binding in a sale price, rent, dower or a divorce for payment (*khul'*), as Ibn Qudamah reports him (the value of a thing destroyed is due at once, like a loan), because a term takes a share of the price, and a loan's replacement cannot be more or less than the loan (*al-Mughni* 4:237). Al-Kasani: the term \"is not binding in qard, whether stipulated in the contract or later\", because qard is a gift and is treated as a loan of use; the one exception is a will that a person be lent 1,000 from the estate for a year, which binds the heirs (*Bada'i'* 7:396, this manual's translation).",
+    "**Binding: Malik and al-Layth (ibn Sa'd), as Ibn Qudamah reports.** \"The believers are bound by their conditions\" (*al-Mughni* 4:237, this manual's translation of the hadith as quoted there)."
+   ]
+  },
+  {
+   "t": "p",
+   "x": "**The frameworks take the binding view.**"
+  },
+  {
+   "t": "ul",
+   "i": [
+    "AAOIFI: \"It is permissible to stipulate a period in Qard. The borrower is, therefore, under no obligation to return it prior to the termination of the period nor can the lender demand it back prior to the end of the period. If, however, no period is stipulated, it is binding upon the borrower to return its substitute (Badal) on demand\" (SS 19, clause 6).",
+    "Bank Negara Malaysia: the money \"must be repaid according to the agreed term of the qard contract or, in the event that there is no such term, at the request of the lender\" (BNM Qard 14.10).",
+    "The IFSB: if a fixed period is stipulated, the borrower must repay \"on or before the agreed date of payment\"; if none, on demand (IFSB-23, para. 556). Its glossary, however, defines qard as money whose \"repayment ... is due at any point in time, even if it is deferred\" (IFSB-23, Definitions). The two texts read differently; a teacher may ask learners which classical view each follows."
+   ]
+  },
+  {
+   "t": "h",
+   "l": 2,
+   "x": "3.6 The forbidden benefit: any stipulated increase is riba",
+   "id": "crs-16"
+  },
+  {
+   "t": "p",
+   "x": "This is the heart of the subject."
+  },
+  {
+   "t": "p",
+   "x": "**The rule.** \"Every loan in which it is stipulated that he give more is forbidden, without disagreement\" (*al-Mughni* 4:240, this manual's translation). Ibn al-Mundhir: \"They agree that if the lender stipulates against the borrower an increase or a gift, and lends on that basis, taking the increase is riba\" (*al-Mughni* 4:240, this manual's translation). It is reported from Ubayy ibn Ka'b, Ibn Abbas and Ibn Mas'ud that they forbade \"a loan that draws a benefit\" (*al-Mughni* 4:240, this manual's translation). Al-Kasani cites a report that the Prophet \"forbade a loan that draws a benefit\", and adds that a stipulated increase \"resembles riba, because it is a surplus with nothing in exchange for it\" (*Bada'i'* 7:395, this manual's translation). As a saying of the Prophet, from 'Ali, \"Every loan, which leads to a benefit, is usury\", Ibn Hajar says that al-Harith ibn Abi Usamah reported it, \"but its chain of narrators is Saaqit (containing an extremely weak narrator)\" (*Bulugh al-Maram*, Business Transactions, sunnah.com Book 7, Hadith 99; Arabic \"وإسناده ساقط\"); the edition's note grades it \"very weak\" (*da'if jiddan*), citing Ibn Hajar's *al-Talkhis* that its chain has Sawwar ibn Mus'ab, who is \"abandoned\" (*matruk*). Al-Qurtubi (Maliki) reports that the Muslims agree that stipulating an increase in a loan is riba \"even if it is a handful of fodder\" (al-Qurtubi on 2:245, this manual's translation)."
+  },
+  {
+   "t": "p",
+   "x": "**No difference between quantity and quality.** It does not matter whether the increase is in amount or in quality, as when a man lends broken coins to be repaid in whole ones (*al-Mughni* 4:240). AAOIFI: the stipulation of an excess \"is prohibited, and it amounts to Riba, whether the excess is in terms of quality or\" (page break) \"quantity or whether the excess is a tangible thing or a benefit, and whether the excess is stipulated at the time cf the contract or while determining the period of delay for satisfaction or during the period of delay and, further, whether the stipulation is in writing or is part of customary practice\" (SS 19, 4/1, as printed)."
+  },
+  {
+   "t": "p",
+   "x": "**The Companions in the *Muwatta'*.**"
+  },
+  {
+   "t": "ul",
+   "i": [
+    "A man told 'Abd Allah ibn 'Umar he had made a loan and stipulated better in return. Ibn 'Umar: \"That is riba.\" He explained that a loan is of three kinds: one made for the sake of God, which has God's pleasure; one made for the sake of one's friend, which has the friend's goodwill; and one made \"by which you take what is impure by what is pure, and that is usury\". His advice: tear up the agreement; accept the like, or less and be rewarded, or better if given \"of his own good will\", which \"is his gratitude to you\" (*Muwatta'* 1440; the opening is this manual's translation of the Arabic, the rest is the English as printed).",
+    "Ibn 'Umar: \"If someone lends something, let the only condition be that it is repaid\" (*Muwatta'* 1441).",
+    "Ibn Mas'ud: \"If someone makes a loan, they should not stipulate better than it. Even if it is a handful of grass, it is usury\" (*Muwatta'* 1442)."
+   ]
+  },
+  {
+   "t": "p",
+   "x": "**The modern frameworks.**"
+  },
+  {
+   "t": "ul",
+   "i": [
+    "Bank Negara Malaysia: \"The qard contract must not contain any contractual benefit to the lender.\" This includes a pre-agreed periodic rebate (*ibra'*) on a deferred sale price linked to the qard, incentives based on a binding promise (*wa'd mulzim*) to a lender to enter a qard, and a gift (*hibah*) from the borrower \"that is conditional to the qard contract\" (BNM Qard 14.1). But a benefit \"that is generic in nature, not dependent on the qard contract, and not exclusive to the lender is allowed\" (14.2).",
+    "The IFSB: \"no payment in addition to the principal amount lent shall be required, as that would be ribā\" (IFSB-23, para. 555)."
+   ]
+  },
+  {
+   "t": "h",
+   "l": 2,
+   "x": "3.7 A stipulation to repay less",
+   "id": "crs-17"
+  },
+  {
+   "t": "p",
+   "x": "What if the lender agrees to take back *less*?"
+  },
+  {
+   "t": "ul",
+   "i": [
+    "**Hanbali: not allowed,** because a loan requires the like; a condition of less contradicts that as much as a condition of more (*al-Mughni* 4:242).",
+    "**One Shafi'i view: allowed,** because qard exists to help the borrower, and a condition of less does not take it out of its purpose (*al-Mughni* 4:242, as Ibn Qudamah reports the Shafi'is' two views).",
+    "**Without a condition,** repayment of less by mutual consent is allowed (*al-Mughni* 4:241). But sound coins fewer in number than the broken coins lent, taken in full settlement, are not allowed, with no second view in the school, because that exchanges money for less money (*al-Mughni* 4:242).",
+    "**A Ja'fari report.** A man owed a basket of unripe dates (*busr*) and was repaid with a smaller basket of fresh dates (*rutab*): \"no harm\"; and, owed *busr*, he took a larger basket of dried dates (*tamr*): \"no harm, if it is a known practice between the two of you\" (this manual's translation of the Arabic; the existing English has the kinds of dates the other way) (al-Kafi 5, Commerce, Borrowing Dirhams (Coins) to Keep the Good ones Among them, no. 7; al-Majlisi: sahih; al-Behbudi: sahih)."
+   ]
+  },
+  {
+   "t": "h",
+   "l": 2,
+   "x": "3.8 Unstipulated better repayment",
+   "id": "crs-18"
+  },
+  {
+   "t": "p",
+   "x": "If nothing was stipulated, may the borrower repay more or better, and may the lender accept?"
+  },
+  {
+   "t": "ul",
+   "i": [
+    "**Allowed.** Reported from Ibn 'Umar, Sa'id ibn al-Musayyab, al-Hasan, al-Nakha'i, al-Sha'bi, al-Zuhri, Makhul and Qatadah, and held by Malik, al-Shafi'i and Ishaq, as Ibn Qudamah reports; Ibn Qudamah holds it himself (\"we have\" the Prophet's repayment), saying that only a stipulated increase is barred (*al-Mughni* 4:241-242). The proof: the Prophet borrowed a young camel and repaid a better one (*al-Mughni* 4:242). **Half a dinar repaid with a whole one:** valid if he says half is repayment and half a deposit, or a salam; the lender may refuse it; but not if it is done by stipulation to get the difference between whole and broken coin (*al-Mughni* 4:242-243). Al-Qurtubi (Maliki): it is allowed to repay better than what was borrowed if it was not stipulated, \"because that is of the kind of kindness\" (al-Qurtubi on 2:245, this manual's translation). Al-Kasani: an unstipulated better repayment \"is of the kind of good repayment, which is recommended\", since riba is \"the name for an increase stipulated in the contract\" (*Bada'i'* 7:395, this manual's translation).",
+    "**Not allowed.** Reported from Ubayy ibn Ka'b, Ibn Abbas and Ibn 'Umar: the lender takes only the like of his loan, because a surplus would make it \"a loan that draws a benefit\" (*al-Mughni* 4:242, this manual's translation). Abu al-Khattab (Hanbali) reported two views from Ahmad (*al-Mughni* 4:242). (Ibn 'Umar is reported on both sides: in the *Muwatta'* he repaid better himself, 1438.)",
+    "**Malik's condition.** No harm in the borrower giving better \"when that is not a stipulation between them nor a custom. If that is by a stipulation or promise or custom, then it is disapproved, and there is no good in it\" (*Muwatta'* 1438).",
+    "**The known good payer.** Al-Qadi (Hanbali) gave a view that lending to someone known for repaying generously is disliked, since the lender hopes for his habit. Ibn Qudamah rejects it: the Prophet was known for good repayment; could anyone say lending to him was disliked? (*al-Mughni* 4:242).",
+    "**A second loan.** Ibn Abi Musa: if the borrower repaid more and then asks the same lender for a second loan, the lender may take only the like the second time; more would be forbidden (*al-Mughni* 4:242)."
+   ]
+  },
+  {
+   "t": "p",
+   "x": "**The Ja'fari reports.** In the chapter \"Borrowing Dirhams (Coins) to Keep the Good ones Among them\" (al-Kafi 5, Commerce), the reports allow better repayment where nothing was stipulated: heavier black dirhams for white ones borrowed by count, \"no harm in it if there is no condition in it; and even if he gave him all of it as a gift, that would be valid\" (no. 1, this manual's translation; the existing English's \"or\" makes the gift read as a second condition; al-Majlisi: hasan; al-Behbudi: not included); \"If you give dirhams as a loan, then the party pays you back with better ones, it is not unlawful, if there is no stipulation between you\" (no. 3; al-Majlisi: hasan; al-Behbudi: not included); better dirhams for impure ones \"without compulsion\" (no. 4; al-Majlisi: sahih; al-Behbudi: sahih). The Imam Ja'far said his father used to borrow poor dirhams and repay good ones (no. 6; al-Majlisi: sahih; al-Behbudi: sahih; also al-Faqih 3, no. 4026; al-Behbudi: sahih). Abu Maryam: the Prophet, when he owed something, \"would pay back heavier\" (no. 5; al-Majlisi: muwaththaq; al-Behbudi: sahih). And of a lender and borrower who both knew the loan was made in order to receive better dirhams, given without compulsion: \"it is not unlawful\" (no. 2; al-Majlisi: majhul; al-Behbudi: sahih)."
+  },
+  {
+   "t": "p",
+   "x": "**The frameworks.**"
+  },
+  {
+   "t": "ul",
+   "i": [
+    "AAOIFI: \"An excess over Qard is permissible in terms of quantity or quality, or offering of tangible property or extending of a benefit, at the time of satisfaction when it is not stipulated or is part of custom, irrespective of the subject-matter of Qard being cash or kind\" (SS 19, 5/2, as printed). The English is ambiguous; read with clause 4/1, which forbids an excess that \"is part of customary practice\", it means: not stipulated, and not a custom. AAOIFI's basis is the Abu Rafi' report and a report of Abu Hurayrah that the Prophet repaid a full *wasq* for half a *wasq*: \"One-half of this is your repayment and the other half is a present from me\" (SS 19, App. B, citing al-Bayhaqi).",
+    "Bank Negara Malaysia: a gift to the lender \"that is solely based on the borrower's discretion is allowed\" (BNM Qard 14.6). But the borrower \"must not disclose, promote or market the indicative rate or prospective granting of hibah\" (14.7), and may disclose past gifts only if this is not \"construed as an indicative hibah\" and creates no obligation (14.8); historical hibah must be based on the actual rate and carry a disclaimer (20.5)."
+   ]
+  },
+  {
+   "t": "h",
+   "l": 2,
+   "x": "3.9 Gifts and favours during the loan",
+   "id": "crs-19"
+  },
+  {
+   "t": "p",
+   "x": "Before repayment, may the lender accept a gift or a favour from the borrower?"
+  },
+  {
+   "t": "ul",
+   "i": [
+    "**Not unless there was such a custom before the loan.** Ibn Qudamah: if the borrower does it without a condition before repayment, \"he does not accept it, and accepting it is not permitted, unless he gives something in return, or counts it against his debt, unless it is something that was customary between them before the loan\" (*al-Mughni* 4:241, this manual's translation). He gives these reports (*al-Mughni* 4:241):",
+    "A man was owed twenty dirhams by a fisherman, who kept giving him fish until it reached thirteen dirhams' worth; Ibn Abbas told him: \"Give him seven dirhams\" (as al-Athram reported).",
+    "'Umar lent Ubayy ibn Ka'b ten thousand dirhams; Ubayy sent him fruit from his land, and 'Umar returned it. Ubayy came and said the people of Medina knew his fruit was among the best; 'Umar later accepted a gift from him.",
+    "Ubayy told Zirr ibn Hubaysh, who was going to Iraq: \"If you lend a man a loan and he brings your loan with a gift, take your loan and return his gift\" (this manual's translation).",
+    "'Abd Allah ibn Salam told Abu Musa in Medina that if a debtor gives him a load of straw, barley or fodder, \"do not take it, for it is riba\" (as Ibn Qudamah cites al-Bukhari; this manual's translation).",
+    "**The report of Anas.** \"If anyone of you borrow something then he gives (the lender) a gift or gives him a ride on his riding-beast, he should not accept the gift or the ride, unless they used to treat each other in that manner beforehand\" (Ibn Majah 2432, as printed; the Arabic says \"lends\" where the English has \"borrow\"; al-Albani: da'if; Zubair Ali Zai: da'if). Ibn Qudamah cites it from Ibn Majah (*al-Mughni* 4:241), and so does al-Qurtubi (Maliki), who holds that the borrower may not give the lender a gift, nor the lender accept it, unless that was their custom (al-Qurtubi on 2:245); AAOIFI cites it as its basis for clause 5/1, numbering it 2457 (SS 19, App. B).",
+    "**Work.** Ibn Abi Musa: if a lender has the borrower do work for him that he would not have done before the loan, it is \"a loan that draws a benefit\"; if he is the borrower's guest without prior custom, what he eats is counted against the debt (*al-Mughni* 4:241, this manual's translation).",
+    "**A loan that helps the lender only by the way.** If a man lends his farm worker money to buy oxen to work his land, or seed to sow in it, it is not allowed if this was made a condition of the loan, \"because he stipulated what benefits him, so it resembles stipulating an increase\". If it was not a condition, Ibn Abi Musa: not allowed, because it is \"a loan that draws a benefit\"; Ibn Qudamah: \"the more fitting is that it is allowed, if it is not stipulated\", because the borrower seeks his own benefit and the lender benefits only by the way (*al-Mughni* 4:243, this manual's translation). Ibn Qudamah also allows lending a bankrupt debtor a thousand to be repaid in fixed monthly amounts, since the lender only gains the recovery of what he is owed, and lending someone money to send to one's family, if nothing is taken for it (*al-Mughni* 4:243).",
+    "**Releasing the debt at death.** A lender who says \"when I die, you are released\" makes a valid bequest; \"if I die, you are released\" is not valid, being a release hung on a condition (*al-Mughni* 4:243)."
+   ]
+  },
+  {
+   "t": "p",
+   "x": "**The Ja'fari reports give more than one answer.** In the chapter \"The Case of Gift to a Creditor\" (al-Kafi 5, Commerce): a man told Ali that his debtor had sent him a gift; Ali said: \"Count it as part of payment for what he owes you\" (no. 1; al-Majlisi: muwaththaq; al-Behbudi: sahih). A man whose brother, holding his money, gave him what he spent on food, Hajj and charity was told he could take it, because the brother had given such things before the money was handed over (no. 2; al-Majlisi: majhul; al-Behbudi: not included). Ishaq ibn 'Ammar asked Abu al-Hasan (one of the Imams; the report does not say which) about a debtor who gives his creditor part of his profit, for fear the creditor will demand payment, with no condition between them: \"It is not harmful as long as it is not a condition\" (no. 3; al-Majlisi: da'if; al-Behbudi: sahih). On lodging: \"It is Makruh (undesirable) for a creditor to lodge with his debtor ... except for three days\" (al-Kafi 5, Commerce, Lodging With a Borrower When Demanding Payment, no. 1; al-Majlisi: majhul; al-Behbudi: sahih); he may eat his food \"for three days but not for more than three days\" (same chapter, no. 2; al-Majlisi: muwaththaq; al-Behbudi: sahih; also al-Faqih 3, no. 3705; al-Behbudi: sahih). Muhammad ibn Muslim asked about a borrower who pledged a servant, utensils or clothes, where the lender asked permission to use them and was given it freely: \"If he gives it willingly, there is no harm.\" He then said that people where he lived narrate \"that every loan that draws a benefit is corrupt\". The Imam answered: \"Is not the best loan the one that draws a benefit?\" (al-Kafi 5, Commerce, Loan That Brings Profit, no. 1, this manual's translation; al-Majlisi: hasan; al-Behbudi: sahih; also al-Faqih 3, no. 4029; al-Behbudi: sahih). Similar short reports: \"The best loan is that which attracts benefits\" (same chapter, no. 2; al-Majlisi: majhul; al-Behbudi: sahih; and no. 3; al-Majlisi: mursal; al-Behbudi: not included). (Compare Ibn Qudamah's rule on a lender's use of a pledge (*al-Mughni* 4:289; see the rahn manual): free use by a lender \"is a loan that draws a benefit, and that is forbidden\".) So the Ja'fari reports give several answers: count the gift against the debt (Gift to a Creditor, no. 1); take it where it was customary before the loan (no. 2); no harm where it is not a condition (no. 3; Loan That Brings Profit, nos. 1-3); and a creditor lodging with his debtor may eat his food for three days, not more."
+  },
+  {
+   "t": "p",
+   "x": "**AAOIFI.** \"It is not permissible to the borrower to offer tangible property or extend a benefit to the lender during the period of the Qard when this is done for the sake of Qard, unless giving of such benefits is a practice continuing among the parties from a time prior to the contract cf Qard\" (SS 19, 5/1, as printed)."
+  },
+  {
+   "t": "h",
+   "l": 2,
+   "x": "3.10 A loan combined with a sale",
+   "id": "crs-20"
+  },
+  {
+   "t": "p",
+   "x": "**The hadith.** 'Abd Allah ibn 'Amr: the Prophet said \"It is not lawful to lend and sell, nor two conditions in a sale, nor to profit from what is not possessed, nor to sell what one does not have\" (al-Tirmidhi 1234; al-Tirmidhi: hasan sahih; al-Albani: hasan sahih; Zubair Ali Zai: chain sahih). Malik reports that he had heard that the Prophet \"forbade 'selling and lending'\" (*Muwatta'* 1417)."
+  },
+  {
+   "t": "p",
+   "x": "**What it means.**"
+  },
+  {
+   "t": "ul",
+   "i": [
+    "Malik: one man says to another, \"I will take your goods for such-and-such if you lend me such-and-such\"; if they agree on that basis, it is not permitted; but \"If the one who stipulates the loan abandons his stipulation, then the sale is permitted\" (*Muwatta'* 1417).",
+    "Ahmad, as Ishaq ibn Mansur reports, with Ishaq ibn Rahawayh agreeing: the lender lends and then sells to the borrower for more than the thing is worth; or he lends against something and says \"If you are unable to pay it (the loan), the it (the collateral) will be a sale for you\" (al-Tirmidhi 1233, as printed; the word \"collateral\" is the translator's addition: the Arabic speaks of an advance for something).",
+    "Ibn Qudamah: if the lender stipulates that the borrower lease him his house, sell him something, or lend to him in return, it is not allowed, because the Prophet \"forbade sale and loan\", and it is a contract stipulated in a contract; if he stipulates that the borrower lease him the house for less than its rent, or rent the lender's house for more than its rent, or give him a gift, or work for him, \"it is more strongly forbidden\" (*al-Mughni* 4:241, this manual's translation)."
+   ]
+  },
+  {
+   "t": "p",
+   "x": "**The frameworks differ in emphasis.**"
+  },
+  {
+   "t": "ul",
+   "i": [
+    "AAOIFI: \"It is not permissible to stipulate a contract of Bay' (exchange, sale) er ljarah or other commutative contract within the contract of Qard\" (SS 19, clause 7, as printed). Its basis adds that such a condition \"removes the contract of Qard from its main purpose, which is to provide a facility\" (SS 19, App. B).",
+    "Bank Negara Malaysia: \"The qard contract may be arranged with an exchange contract (bai wa salaf)\", limited to a sale, lease or hire of services, but this is prohibited where it results in \"inter-conditionality and contingency between the exchange contract and qard contract\" and where \"the borrower provides contractual benefit exclusively to the lender\" (BNM Qard 15A.1-15A.2 and footnote 2)."
+   ]
+  },
+  {
+   "t": "h",
+   "l": 2,
+   "x": "3.11 Repayment in another town (*suftajah*)",
+   "id": "crs-21"
+  },
+  {
+   "t": "p",
+   "x": "A trader lends money in Mecca on condition that it is repaid to him, or to his agent, in Kufa. He saves himself the risk of carrying cash on the road. Is that a forbidden benefit?"
+  },
+  {
+   "t": "ul",
+   "i": [
+    "**Allowed.** Ibn al-Mundhir reported it from Ali, Ibn Abbas, al-Hasan ibn Ali, Ibn al-Zubayr, Ibn Sirin, 'Abd al-Rahman ibn al-Aswad, Ayyub al-Sakhtiyani, al-Thawri, Ahmad and Ishaq (*al-Mughni* 4:240). 'Ata': Ibn al-Zubayr took dirhams from people in Mecca and wrote for them to Mus'ab ibn al-Zubayr in Iraq, from whom they took them; Ibn Abbas saw no harm in it; Ali is reported to have seen no harm in the like, and so did Ibn Sirin and al-Nakha'i (all as Sa'id reported; *al-Mughni* 4:240). Al-Qadi: a guardian may lend an orphan's money for repayment in another town, to spare it the danger of the road (*al-Mughni* 4:240). Ibn Qudamah's own conclusion: \"the correct view is that it is permitted, because it is a benefit to both of them without harm to either\" (*al-Mughni* 4:241, this manual's translation). Where the thing lent costs something to carry, however, a condition to repay it elsewhere is not allowed, \"because it is an increase\" (*al-Mughni* 4:240, this manual's translation).",
+    "**Disliked.** Al-Hasan al-Basri, Maymun ibn Abi Shabib, 'Abdah ibn Abi Lubabah, Malik, al-Awza'i and al-Shafi'i, as Ibn Qudamah reports, because it may contain an increase (*al-Mughni* 4:240). Ahmad stated that a stipulation for a *suftajah* is not allowed; another report from him allows it (*al-Mughni* 4:240). 'Umar disliked lending *food* to be returned in another town and asked \"Where is the transport?\" (*Muwatta'* 1439): the case of a thing that costs something to carry.",
+    "**Hanafi: disliked.** Al-Kasani: the *suftajah* that merchants use \"is disliked, because the merchant benefits from it by being spared the danger of the road, so it resembles a loan that draws a benefit\"; Ibn Abbas's practice is read as a case where the note was not a condition of the loan (*Bada'i'* 7:395-396, this manual's translation).",
+    "**Ja'fari reports: allowed.** Asked about a man who advanced dirhams so that the other would pay him in another land, stipulating it: \"It is not unlawful\" (al-Kafi 5, Commerce, The Case of one Who Gives Dirhams to Receive them in another City, no. 1; al-Majlisi: sahih; al-Behbudi: sahih). Also no. 3 (al-Majlisi: sahih; al-Behbudi: sahih), and from the Imam Ali, of taking dirhams in Mecca and writing notes for payment in Kufa (no. 2; al-Majlisi: weak by the common view; al-Behbudi: not included). Al-Faqih: \"There is no harm in that\" (al-Faqih 3, no. 3941; al-Behbudi: sahih).",
+    "**AAOIFI: allowed.** \"It is permissible to stipulate the satisfaction (repayment) ofQard at a place other than that where the loan was made\" (SS 19, 4/2, as printed). Its basis names the Malikis and Hanbalis, Ibn Taymiyyah and Ibn al-Qayyim as holding it (SS 19, App. B). (Ibn Qudamah lists Malik among those who disliked it; AAOIFI lists the Malikis among those who allowed it. Both are given here as each source states.)"
+   ]
+  },
+  {
+   "t": "h",
+   "l": 2,
+   "x": "3.12 Where repayment is due",
+   "id": "crs-22"
+  },
+  {
+   "t": "p",
+   "x": "AAOIFI: \"The applicable rule is the return of an amount similar to the loan amount at the place where it was delivered\" (SS 19, 3/4/2). Ibn Qudamah: if the thing lent costs something to carry and the lender demands its like in another town, the borrower need not pay it there, though he must pay its value if asked; money, and things with no carriage cost, must be paid wherever demanded (*al-Mughni* 4:244). If the borrower offers the like in the other town, the lender may refuse it, \"because there is harm on him in taking it\", and claim its value in the town of the loan (*al-Mughni* 4:244, this manual's translation)."
+  },
+  {
+   "t": "h",
+   "l": 2,
+   "x": "3.13 When the currency changes",
+   "id": "crs-23"
+  },
+  {
+   "t": "p",
+   "x": "**A change in price.** The borrower returns the like, \"whether its price fell, rose or stayed the same\" (*al-Mughni* 4:244, this manual's translation). A fall in price is not a defect in the thing."
+  },
+  {
+   "t": "p",
+   "x": "**When the coins are withdrawn.** Suppose copper coins (*fulus*) were lent, and the ruler then banned them so that people stopped using them."
+  },
+  {
+   "t": "ul",
+   "i": [
+    "**Hanbali: their value.** The lender is owed their value, assessed \"on the day he took them\", whether the fall was small or large; Ahmad stated this of broken dirhams (*al-Mughni* 4:244, this manual's translation). Al-Qadi: only if people actually stopped using them; if they kept using them despite the ban, the lender must accept them (*al-Mughni* 4:244).",
+    "**Malik, al-Layth ibn Sa'd and al-Shafi'i: only the like,** as Ibn Qudamah reports them, because the ban is not a defect in the coins but like a fall in price (*al-Mughni* 4:244).",
+    "**Hanafi: split.** Abu Hanifah: the like; Abu Yusuf and Muhammad: their value, because their use as money has ended (*Bada'i'* 7:395).",
+    "**The Ja'fari reports point two ways.** Yunus wrote to al-Rida that he was owed dirhams that were current then but are not current today; the answer: \"You have the right to be paid what is current in circulation today as you had given him what was current in circulation among people in those days\" (al-Kafi 5, Commerce, Another Chapter about the Previous Topic, no. 1; al-Majlisi: sahih; al-Behbudi: not included). In *al-Faqih*, Yunus wrote that the ruler invalidated the dirhams and brought new ones of higher value; the answer: \"You have the right to the original dirhams\" (al-Faqih 3, no. 3716; al-Behbudi: not included)."
+   ]
+  },
+  {
+   "t": "p",
+   "x": "**A modern ruling.** The International Islamic Fiqh Academy: \"The norm in the settlement of debt incurred in a specific currency is that it should be settled in the same (currency), rather than in value terms\", and fixed debts may not \"be tied to the level of prices\" (Res. 42 (4/5), Kuwait, December 1988). Res. 115 (9/12) (Riyadh, September 2000) confirms this; it allows the parties, as a precaution against expected inflation, to fix the debt in gold or silver, a commodity, a basket, or a steadier currency, and forbids linking the amount repayable to an index at the time of the contract. BNM's rule on repayment in a different currency: at the prevailing rate on the payment date, or a rate agreed on that date (BNM Qard 14.11). Res. 231 (2/24) (24th session, Dubai, 4-6 November 2019) \"confirms resolution no. 42 (4/5)\" and \"considers it applicable in cases of non-inflation and low inflation\"; \"if hyperinflation occurs after the emergence of debt, nothing prevents the creditor and the debtor from agreeing to settle it with its value or by distributing losses between the two parties as a reconciliation\", or by a court or arbitration, \"but it is not permissible to previously agree on this matter when signing the contract\" (IIFA Res. 231, First and Third). A teacher can use this to open a discussion of loans in currencies that lose value."
+  },
+  {
+   "t": "h",
+   "l": 2,
+   "x": "3.14 Fees: arranging, servicing and guaranteeing loans",
+   "id": "crs-24"
+  },
+  {
+   "t": "p",
+   "x": "**A fee for arranging a loan.** Ibn Qudamah: if a man says \"Borrow a hundred for me from so-and-so, and you will have ten\", there is no harm: it is a reward for a permitted act (*ju'alah*), like \"Build this wall for me and you will have ten\" (*al-Mughni* 4:244, this manual's translation). AAOIFI: \"It is permissible to stipulate a reward for raising loans for another as long as it is not a fictional device (Hilah) for dealing in Riha\" (SS 19, clause 8, \"Riha\" as printed, for *riba*). The clause refers to AAOIFI Shari'ah Standard 15 on Ju'alah, item 8/3/2, quoting its condition \"that the transactions are not employed for raising interest bearing loans\" (SS 19, clause 8)."
+  },
+  {
+   "t": "p",
+   "x": "**A fee for guaranteeing.** Ibn Qudamah, in the same passage: \"Guarantee for me, and you will have a thousand\" is not allowed, because the guarantor who pays becomes a creditor of the debtor, \"so it became like a loan; and if he takes a fee, the loan becomes one that draws a benefit\" (*al-Mughni* 4:244, this manual's translation). Usmani gives the same reasoning: \"the person who advances money to another person as a loan cannot charge a fee for advancing a loan, because it falls under the definition of riba or interest which is prohibited. The guarantor should be subject to this prohibition all the more\" (Usmani, p. 90), \"because he does not advance money\" (p. 90); the most the guarantor may claim is \"his actual secretarial expenses incurred in offering the guarantee\" (p. 90). AAOIFI agrees: \"It is not permissible to take any remuneration whatsoever for providing a personal guarantee per se\", though the guarantor may claim the actual expenses (SS 5, 3/1/5), and the same holds for letters of guarantee (SS 5, 6/1/1). The frameworks in Malaysia differ: \"The guarantor may impose a fee for providing the kafalah service\" (BNM Kafalah 15.1), and in the capital market \"Kafalah may be provided with or without the imposition of fee\" (SC Guidelines 26.18)."
+  },
+  {
+   "t": "p",
+   "x": "**A service charge for the lender's costs.**"
+  },
+  {
+   "t": "ul",
+   "i": [
+    "AAOIFI: a lending institution may charge \"for services rendered in loans equivalent to the actual amount directly spent on such services. It is not permissible to the institution to charge an amount in excess of such a service charge\" (SS 19, 9/1). \"All charges in excess of the actual amount spent are prohibited\"; each loan bears its own charges, but a group loan may bear collective direct charges shared out in proportion, and the method must be \"laid down by the Shari'ah Supervisory Board of the institution in detail\" (SS 19, 9/1). Indirect costs \"like the salaries of the employees, the rentals of space, assets and means of transport as well as other management and general expenses\" are excluded (SS 19, 9/2). In AAOIFI's standard on possession, printed in the same volume, the borrower bears the costs of taking delivery in a qard, because the lender \"has undertaken a good act, and costs are not to be imposed on one who does a good act\" (SS 18, App. B). AAOIFI's basis cites a resolution of the International Islamic Fiqh Academy, no. 13 (1/3), on actual costs (SS 19, App. B).",
+    "Bank Negara Malaysia: a lender may charge a fee (*ujrah*) for identified services, benefits, facilities or privileges that are Shariah compliant and \"must not in any way be related to the qard contract\" (BNM Qard 15.1-15.2). The *ujrah* must be fixed and agreed (15.5) and may vary by service (15.6). For services that do relate to the qard, it must not charge *ujrah* (15.3) but \"may impose charges to cover the direct costs\" (15.4); \"direct costs\" are costs \"directly related to the qard transaction, either based on actual or estimated amount, without any profit or mark-up element\" (5.2), and fees must be \"based on the direct costs of completing the qard transactions\" (18.9). The Shariah committee endorses fee policies \"to ensure that such fees or charges do not contain any profit or mark-up element\" (17.6(c)). A fee \"must not be imposed on loan extension, delay in loan repayment or exchange of cash with cash at a different value (cash back services)\" (15.7).",
+    "**The difference.** AAOIFI allows only the actual amount spent; BNM allows direct costs based on an actual or estimated amount."
+   ]
+  },
+  {
+   "t": "h",
+   "l": 2,
+   "x": "3.15 How a qard ends",
+   "id": "crs-25"
+  },
+  {
+   "t": "p",
+   "x": "Bank Negara Malaysia lists five ways: full repayment at maturity; early repayment by agreement; full transfer of the borrower's obligation to a third party; full waiver by the lender; or full set-off (*muqassah*) between the parties (BNM Qard 16.1). After that, the parties are free of the contract (16.2)."
+  },
+  {
+   "t": "p",
+   "x": "**Late payment.** BNM: a borrower who fails to repay \"may be subject to late payment charges as determined by the relevant authorities\" (BNM Qard 14.12)."
+  },
+  {
+   "t": "h",
+   "l": 2,
+   "x": "3.16 Summary: where the sources differ",
+   "id": "crs-26"
+  },
+  {
+   "t": "table",
+   "h": [
+    "Question",
+    "Hanafi",
+    "Maliki",
+    "Shafi'i",
+    "Hanbali",
+    "Ja'fari reports",
+    "Others named",
+    "AAOIFI",
+    "BNM"
+   ],
+   "r": [
+    [
+     "Acceptance part of the contract?",
+     "Yes (Muhammad; one report from Abu Yusuf); offer alone (another report from Abu Yusuf)",
+     "—",
+     "—",
+     "—",
+     "—",
+     "—",
+     "Offer and acceptance (SS 19, 3/1)",
+     "Offer and acceptance evidenced (18.8)"
+    ],
+    [
+     "Owned on possession?",
+     "Yes (main); on consumption (Abu Yusuf's report in *al-Nawadir*)",
+     "—",
+     "—",
+     "Yes",
+     "—",
+     "—",
+     "Yes",
+     "—"
+    ],
+    [
+     "Lender may take back the same thing?",
+     "Borrower chooses (main); borrower must hand it over (Abu Yusuf's report in *al-Nawadir*)",
+     "—",
+     "Yes (as Ibn Qudamah reports)",
+     "No; possibility that a thing with no like need not be accepted back",
+     "—",
+     "—",
+     "—",
+     "—"
+    ],
+    [
+     "What may be lent",
+     "Only things with a like (measured, weighed; al-Kasani adds counted in near-identical units)",
+     "Animals by description; not female slaves (*Muwatta'*)",
+     "What may be the object of salam; not female slaves except to a *mahram* (as Ibn Qudamah reports)",
+     "What may be the object of salam; humans: disliked (two readings; al-Qadi invalid); Ibn Qudamah: slaves and slave-girls valid; jewels: al-Qadi yes, Abu al-Khattab no",
+     "(walnuts lent by number)",
+     "Humans valid: Ibn Juraij, al-Muzani; jewels: two Shafi'i views",
+     "Known fungible wealth",
+     "Fungible money, gold, silver"
+    ],
+    [
+     "Repaying a thing with no like",
+     "—",
+     "The like (*Muwatta'* 1442)",
+     "—",
+     "Two views: value on the day of the loan, or the like (if none can be had, its value on that day)",
+     "—",
+     "—",
+     "—",
+     "—"
+    ],
+    [
+     "Bread",
+     "Not allowed (Abu Hanifah, Abu Yusuf); by count allowed (Muhammad); al-Nakha'i allowed",
+     "Allowed (as Ibn Qudamah reports)",
+     "—",
+     "By weight allowed; by count two reports (Ibn Qudamah: allowed); Ibn Abi Musa prefers weight",
+     "Smaller or larger basket of other dates: no harm",
+     "Abu Qilabah allowed; 'Aishah and Mu'adh reports",
+     "—",
+     "—"
+    ],
+    [
+     "Repayment date binding?",
+     "No; a will that a person be lent from the estate for a year binds the heirs (al-Kasani)",
+     "Yes (Malik, as Ibn Qudamah reports)",
+     "No (as Ibn Qudamah reports)",
+     "No",
+     "—",
+     "Not binding: al-Awza'i, Ibn al-Mundhir, al-Harith al-'Ukli; binding: al-Layth; IFSB: on or before the agreed date (para. 556), though its glossary reads otherwise",
+     "Yes",
+     "Yes"
+    ],
+    [
+     "Stipulated increase",
+     "\"Resembles riba\" (al-Kasani)",
+     "Riba (Ibn Mas'ud in the *Muwatta'*; al-Qurtubi: by consensus)",
+     "—",
+     "Forbidden without disagreement",
+     "The reports allow better repayment \"if there is no condition in it\" (al-Kafi 5, Borrowing Dirhams no. 1)",
+     "Ibn al-Mundhir: consensus; Ubayy, Ibn Abbas, Ibn Mas'ud",
+     "Riba",
+     "No contractual benefit"
+    ],
+    [
+     "Stipulated lesser repayment",
+     "—",
+     "—",
+     "Two views (as Ibn Qudamah reports)",
+     "Not allowed",
+     "—",
+     "—",
+     "—",
+     "—"
+    ],
+    [
+     "Lesser repayment without stipulation",
+     "—",
+     "—",
+     "—",
+     "Allowed by consent; fewer sound coins for broken ones in full settlement not allowed",
+     "Owed unripe dates, a smaller basket of fresh dates: no harm",
+     "Ibn 'Umar: accept less \"and be rewarded\" (*Muwatta'* 1440)",
+     "—",
+     "—"
+    ],
+    [
+     "Unstipulated better repayment",
+     "Allowed (\"good repayment\")",
+     "Allowed if not stipulation, promise or custom (*Muwatta'*); allowed if not stipulated (al-Qurtubi)",
+     "Allowed (as Ibn Qudamah reports)",
+     "Allowed (Ibn Qudamah); two reports from Ahmad (Abu al-Khattab); half a dinar repaid with a whole one: valid if not stipulated; lending to a known generous payer: disliked (al-Qadi), rejected by Ibn Qudamah; second loan: only the like (Ibn Abi Musa)",
+     "Allowed if no condition; a larger basket of dried dates: no harm if a known practice between them",
+     "Allowed: Ibn 'Umar, Sa'id ibn al-Musayyab, al-Hasan, al-Nakha'i, al-Sha'bi, al-Zuhri, Makhul, Qatadah, Ishaq. Not allowed: Ubayy ibn Ka'b, Ibn Abbas, Ibn 'Umar (as reported)",
+     "Allowed if not stipulated and not a custom",
+     "Discretionary hibah allowed; not marketed"
+    ],
+    [
+     "Gift during the loan",
+     "—",
+     "Not unless customary before (al-Qurtubi)",
+     "—",
+     "Not unless prior custom, or counted or repaid; work for him: forbidden benefit; a guest's meals counted (Ibn Abi Musa); lending one's farm worker for oxen or seed, unstipulated: not allowed (Ibn Abi Musa), allowed (Ibn Qudamah)",
+     "Count it against the debt; allowed if customary before; no harm if not a condition; lodge three days only",
+     "Ibn Abbas (the fish), Ubayy, 'Abd Allah ibn Salam against; 'Umar returned Ubayy's fruit, then accepted a gift; report of Anas: not unless customary before (Ibn Majah 2432, da'if)",
+     "Not unless prior practice",
+     "Not if conditional"
+    ],
+    [
+     "Loan with sale",
+     "—",
+     "Not if stipulated; allowed if the loan condition is dropped",
+     "—",
+     "Not allowed; lease at less, or at more for the lender's house: more strongly forbidden",
+     "—",
+     "Ahmad and Ishaq (al-Tirmidhi)",
+     "Not allowed",
+     "Prohibited only where inter-conditional and benefit is exclusive to the lender"
+    ],
+    [
+     "Repayment in another town",
+     "Disliked (al-Kasani)",
+     "Disliked (as Ibn Qudamah reports); allowed (as AAOIFI reports)",
+     "Disliked (as Ibn Qudamah reports)",
+     "Allowed if no carriage cost (Ibn Qudamah); not if carriage cost; Ahmad two reports; guardian may (al-Qadi)",
+     "Allowed",
+     "Allowed: Ali, Ibn Abbas, al-Hasan ibn Ali, Ibn al-Zubayr, Ibn Sirin, 'Abd al-Rahman ibn al-Aswad, Ayyub, al-Thawri, Ishaq, al-Nakha'i; disliked: al-Hasan al-Basri, Maymun ibn Abi Shabib, 'Abdah ibn Abi Lubabah, al-Awza'i; 'Umar (food); allowed: Ibn Taymiyyah, Ibn al-Qayyim (as AAOIFI reports)",
+     "Allowed",
+     "—"
+    ],
+    [
+     "Withdrawn coins",
+     "Like (Abu Hanifah); value (Abu Yusuf, Muhammad)",
+     "Like (as Ibn Qudamah reports)",
+     "Like (as Ibn Qudamah reports)",
+     "Value on the day of the loan; al-Qadi: only if people stopped using them",
+     "What is current today (al-Kafi); the original dirhams (al-Faqih)",
+     "Like: al-Layth. Same currency, no indexation at the contract (Fiqh Academy Res. 42, 115); after hyperinflation, settlement at value or shared loss by agreement, court or arbitration, not agreed at the contract (Res. 231)",
+     "—",
+     "Different currency at the prevailing or agreed rate on payment"
+    ],
+    [
+     "Guarantee fee",
+     "—",
+     "—",
+     "—",
+     "Not allowed (Ibn Qudamah)",
+     "—",
+     "Not allowed, actual expenses only (Usmani)",
+     "Not allowed per se; actual expenses only (SS 5, 3/1/5, 6/1/1)",
+     "Allowed (BNM Kafalah 15.1); SC 26.18: with or without fee"
+    ],
+    [
+     "Service charges",
+     "—",
+     "—",
+     "—",
+     "—",
+     "—",
+     "Fiqh Academy Res. 13 (1/3), on actual costs (as AAOIFI cites it); borrower bears delivery costs (AAOIFI SS 18, App. B)",
+     "Actual direct cost only",
+     "Direct costs, actual or estimated"
+    ],
+    [
+     "Qard advance to sukuk holders at a shortfall",
+     "—",
+     "—",
+     "—",
+     "—",
+     "—",
+     "IFSB: not permissible for the sukuk manager to undertake to lend (IFSB-23, fn 211); SC Shariah Advisory Council: the issuer may advance part payment by qardh",
+     "—",
+     "—"
+    ]
+   ]
+  },
+  {
+   "t": "p",
+   "x": "A dash means the sources quoted in this manual do not state that school's or body's view on the point; holders are named in the body sections."
+  },
+  {
+   "t": "hr"
+  },
+  {
+   "t": "h",
+   "l": 1,
+   "x": "Part 4. Qard in practice",
+   "id": "crs-27"
+  },
+  {
+   "t": "h",
+   "l": 2,
+   "x": "4.1 Current accounts are loans to the bank",
+   "id": "crs-28"
+  },
+  {
+   "t": "p",
+   "x": "One use of qard in Islamic banking is not lending by banks but lending **to** them: the current account, which AAOIFI treats as a loan."
+  },
+  {
+   "t": "p",
+   "x": "**AAOIFI.** \"The reality of current accounts is that these are loans and not deposits. Thus, the institution comes to own the amounts and a liability to repay the amount is established against it\" (SS 19, 10/1/1). Its reasons: the bank owns the money, uses and invests it, and must return the like on demand, which \"is the very meaning of Qard\"; and it guarantees repayment even if the money is lost without its fault, unlike a deposit (*wadi'ah*), which is a trust (SS 19, App. B). AAOIFI cites International Islamic Fiqh Academy resolution no. 86 (3/9) on current accounts (SS 19, App. B)."
+  },
+  {
+   "t": "p",
+   "x": "**Bank Negara Malaysia** required banks to move products based on *wadi'ah yad dhamanah* (a \"guaranteed safekeeping\" deposit) to qard: \"An IFI is given until 31 July 2018 to revise all products based on wadi`ah yad dhamanah to qard and fully comply with the requirements in this policy document\" (BNM Qard 22.2). BNM's text speaks of \"qard deposits\" and of products based on *wadi'ah yad dhamanah*; it does not use the words \"current account\" there. A footnote refers to BNM's Wadi'ah policy document (para. 16), under which a wadi'ah is treated as a qard in stated cases (BNM Qard 22.1, footnote 4). The bank must have an independent Shariah review of the changes (22.7). Customers must be told of the change and may close the account at no cost if they do not accept it (22.3-22.4). New qard-based deposit products may not use the words \"wadi`ah\", \"wadi`ah yad dhamanah\", \"safekeeping\" or their derivatives (22.5)."
+  },
+  {
+   "t": "p",
+   "x": "**Why it matters.** If the customer is the lender and the bank the borrower, then everything in 3.6-3.9 applies to the bank as borrower: it may not give the customer a benefit for the sake of the loan."
+  },
+  {
+   "t": "h",
+   "l": 2,
+   "x": "4.2 Perks, gifts and fees on current accounts",
+   "id": "crs-29"
+  },
+  {
+   "t": "p",
+   "x": "**AAOIFI: no perks for the loan.** The bank may not give current account holders, \"in lieu of such accounts, material gifts, financial incentives, services or benefits that are not related to deposits and withdrawals\", including \"exemptions from charges in whole or in part, like exemption from credit card charges, deposit boxes, transfer charges and letters of guarantee and credit\"; perks \"not specific to current accounts are not governed by this rule\" (SS 19, 10/2). It may provide cheque books, ATM cards and similar services for deposits and withdrawals, with or without charge, and may treat some account holders differently in such services (SS 19, 10/1/3). It may charge for services to current account holders (SS 19, 10/1/2). AAOIFI's reason for allowing free cheque books: the benefit is mutual and is a means of repaying the loan (SS 19, App. B)."
+  },
+  {
+   "t": "p",
+   "x": "**Bank Negara Malaysia: discretion, not promise.** Contractual benefits to the lender are forbidden (14.1); generic benefits not dependent on the qard and not exclusive to the lender are allowed (14.2); identified services, facilities or privileges that are not exclusive to the lender are allowed (14.4); a discretionary hibah is allowed (14.6), but its indicative rate may not be marketed (14.7). In structuring, the bank must ensure \"no contractual benefits are offered by a borrower to a lender unless it is based on the borrower's discretion and not made conditional to the qard\" (BNM Qard 18.2(c))."
+  },
+  {
+   "t": "p",
+   "x": "**A teaching point.** The two frameworks draw the line in slightly different places. AAOIFI looks at whether the benefit is given \"in lieu of\" the account; BNM looks at whether it is contractual, conditional, exclusive or marketed. Case 2 (6.1) uses this."
+  },
+  {
+   "t": "h",
+   "l": 2,
+   "x": "4.3 Credit card cash withdrawals",
+   "id": "crs-30"
+  },
+  {
+   "t": "p",
+   "x": "A cash withdrawal on a credit card is a loan by the bank. AAOIFI: the charge for a cash withdrawal from a teller machine is \"a charge for services and are independent of the loan\" (SS 19, 10/3/1). It must be \"an amount that is certain within the limits of reasonable charges excluding profit from Qard\". \"It is not permissible to link the charge to the amount withdrawn\", nor to split withdrawals to collect repeated charges, nor to take account of the repayment period; \"Where there is a difference in currencies, the application of the rate for the prevailing currency is stipulated\" (SS 19, 10/3/2)."
+  },
+  {
+   "t": "h",
+   "l": 2,
+   "x": "4.4 Overdrafts between banks",
+   "id": "crs-31"
+  },
+  {
+   "t": "p",
+   "x": "To avoid interest between a bank and its correspondent banks, AAOIFI allows them to agree a ceiling on mutual overdrafts \"without any claims for profits (interest)\" (SS 19, 10/4). Its basis: the benefit is mutual, and the arrangement does not resemble \"You give me a loan and I will give you a loan\" (SS 19, App. B)."
+  },
+  {
+   "t": "h",
+   "l": 2,
+   "x": "4.5 Interest-free loans by banks",
+   "id": "crs-32"
+  },
+  {
+   "t": "p",
+   "x": "**Why banks lend little on qard.** The IFSB: \"most IIFS will not be providing any significant amount of lending on the basis of qarḍ, as Sharīʻah rules and principles require the borrower to pay only the principal amount in that case\" (IFSB-23, footnote 186). It lists reasons some do: lending to \"the poor, needy, widows, etc.\"; lending from their charity account \"(built out of their non-permissible income) to small entrepreneurs and new businesses\"; lending without interest as a business product; funding microfinance; or lending \"mainly for marketing or public acceptance purposes\" (IFSB-23, footnote 186)."
+  },
+  {
+   "t": "p",
+   "x": "**Charity funds.** Usmani proposes that late-payment amounts paid by defaulting customers go to a charity fund, from which \"The bank may also advance interest-free loans to the needy persons\" (Usmani, p. 96); he makes the same proposal for leasing (Usmani, p. 120)."
+  },
+  {
+   "t": "p",
+   "x": "**Purpose.** Bank Negara Malaysia: where the bank lends on qard, it \"must take reasonable steps to ensure that the purpose of lending is only for Shariah-compliant activities\" (BNM Qard 18.3)."
+  },
+  {
+   "t": "h",
+   "l": 2,
+   "x": "4.6 Securing a qard",
+   "id": "crs-33"
+  },
+  {
+   "t": "p",
+   "x": "A lender may take security for a qard. Bank Negara Malaysia: repayment \"may be secured through arrangement such as third-party guarantee (kafalah), pledge/charge (rahn) and takaful\" (BNM Qard 13.3). The IFSB: collateral \"is not provided automatically in a qarḍ contract but must be explicitly stated or be documented in a separate security agreement at or before the time of signing of the qarḍ contract\" (IFSB-23, para. 557). On using a pledged asset, the frameworks differ: BNM lets the pledgee use the collateral only where the debt \"does not arise from a loan contract (qard)\", so no use at all is allowed for a qard (BNM Rahn 15.3(b)); AAOIFI bars free use but allows use \"against the normal pay for similar assets\" with the pledgor's permission (SS 39, 3/2/9). A Ja'fari report allows a lender's use of a pledged servant or goods where the borrower gives it willingly (al-Kafi 5, Commerce, Loan That Brings Profit, no. 1; 3.9)."
+  },
+  {
+   "t": "h",
+   "l": 2,
+   "x": "4.7 Qard inside sukuk",
+   "id": "crs-34"
+  },
+  {
+   "t": "p",
+   "x": "In sukuk, a servicer may make a cash advance on the basis of qard to cover timing gaps in payments to investors. The IFSB: \"it is a Sharīʻah requirement that such facilities remain essentially separate from the sukūk and not obligatory in nature and that this separation be properly documented\" (IFSB-23, para. 672). \"A qarḍ (interest-free loan) made to enhance earnings raises issues of Sharīʻah compliance\" (IFSB-23, footnote 212)."
+  },
+  {
+   "t": "p",
+   "x": "**Qard when profit falls short: the IFSB and the SC differ.**"
+  },
+  {
+   "t": "ul",
+   "i": [
+    "IFSB: \"It is, however, not permissible for the manager of sukūk, whether the manager acts as muḍārib (investment manager), or shārik (partner) or wakīl (agent) for investment, to undertake to offer loans to sukūk holders when actual earnings fall short of expected earnings\"; a reserve account for shortfalls is permissible if stated in the prospectus (IFSB-23, footnote 211).",
+    "Securities Commission Malaysia, Shariah Advisory Council: \"the sukuk issuer is allowed to make advance part payment to the sukukholders when the realised profit rate is less than the expected profit rate\" in sukuk musharakah, mudharabah and wakalah bi al-istithmar; \"The advance part payment may be implemented in the form of qardh provided by the issuer\"; it \"is not a guarantee of profit\", because it is set off against the exercise price under the purchase or sale undertaking (SC SAC Resolutions, 31 December 2023, p. 131)."
+   ]
+  },
+  {
+   "t": "h",
+   "l": 2,
+   "x": "4.8 Islamic pawnbroking (*ar-rahnu*)",
+   "id": "crs-35"
+  },
+  {
+   "t": "p",
+   "x": "In Malaysia, \"Islamic pawnbroking refers to the provision of loan (qard) that is secured by collateral which is safekept by the IFI with fee\" (BNM Rahn, footnote 10 to 31.3(b)). \"A rahn contract may be arranged with qard contract\", and the collateral is liquidated to recover the qard as agreed (BNM Rahn 18.1-18.2). Expenses borne by the customer must be \"based on direct cost associated with the provision of collateral\" (BNM Rahn 29.13), and the product's expenses, tenure, redemption and liquidation must be disclosed (31.3(b)). BNM's default for those expenses: \"Except otherwise agreed by the contracting parties, the pledgor shall bear all expenses\" of safekeeping, documentation, liquidation and discharge (BNM Rahn 16.3). AAOIFI's texts that bear on a loan secured by a pledge: the pledgee bears safekeeping, documentation and selling costs \"except when the two parties agree that the mortgagor should bear such expenses\" (SS 39, 3/2/10); he may not take free benefit from the pledge (SS 39, 3/2/9); and in qard only the actual cost of services may be charged (SS 19, 9/1). The texts are given side by side; the rahn manual sets them out in full."
+  },
+  {
+   "t": "h",
+   "l": 2,
+   "x": "4.9 Capital for qard lending",
+   "id": "crs-36"
+  },
+  {
+   "t": "p",
+   "x": "The IFSB measures the exposure as the amount receivable less specific provisions, risk-weighted by the borrower's rating, with 100% for unrated borrowers; market risk applies only to qard in a foreign currency or in commodities (IFSB-23, paras. 559-562)."
+  },
+  {
+   "t": "hr"
+  },
+  {
+   "t": "h",
+   "l": 1,
+   "x": "Part 5. Governance",
+   "id": "crs-37"
+  },
+  {
+   "t": "h",
+   "l": 2,
+   "x": "The six frameworks",
+   "id": "crs-38"
+  },
+  {
+   "t": "table",
+   "h": [
+    "#",
+    "Short name",
+    "Body",
+    "Qard text"
+   ],
+   "r": [
+    [
+     "1",
+     "**AAOIFI**",
+     "Accounting and Auditing Organization for Islamic Financial Institutions",
+     "Shari'ah Standard 19, Loan (Qard) (issued 19 May 2004)"
+    ],
+    [
+     "2",
+     "**IFSB**",
+     "Islamic Financial Services Board",
+     "IFSB-23, Revised Capital Adequacy Standard (December 2021), paras. 554-562, 672, and footnotes 186, 211 and 212"
+    ],
+    [
+     "3",
+     "**BNM**",
+     "Bank Negara Malaysia",
+     "Policy Document on Qard (issued 26 February 2018; in force 31 July 2018); Shariah Governance Policy Document (issued 20 September 2019)"
+    ],
+    [
+     "4",
+     "**CBUAE**",
+     "Central Bank of the UAE",
+     "Standard re. Shari'ah Governance for Islamic Financial Institutions (issued 21 April 2020; no qard-specific text)"
+    ],
+    [
+     "5",
+     "**SAMA**",
+     "Saudi Central Bank",
+     "Shariah Governance Framework for Local Banks (February 2020) (no qard-specific text)"
+    ],
+    [
+     "6",
+     "**SC**",
+     "Securities Commission Malaysia",
+     "Guidelines on Islamic Capital Market Products and Services, Chapter 26 (no qard clause)"
+    ]
+   ]
+  },
+  {
+   "t": "h",
+   "l": 2,
+   "x": "5.1 AAOIFI",
+   "id": "crs-39"
+  },
+  {
+   "t": "p",
+   "x": "**Shari'ah Standard 19, Loan (Qard).** \"This Standard was issued on 30 Rabi' I, 1425 A.H., corresponding to 19 May 2004 A.D.\" (SS 19, clause 11). It was adopted at Board meeting no. 12 in Madinah, 26-30 Rabi' I 1425 AH, given as 15-19 May 2004 (Adoption); Appendix A gives the same meeting as \"15-20 May 2004\" (as printed). Appendix A: the Board decided to issue it at meeting no. 8 in Madinah, \"28 Safar to 3 Rabi' I, 1423 A.H., corresponding to 6-11 May 2002 A.D.\" (as printed; the standard on possession printed in the same volume gives the same meeting as \"28 Safar to 4 Rabi' I, 1423 A.H., corresponding to 11-16 May 2002\"); a consultant was commissioned on 24 Rajab 1423 AH (1 October 2002); Shari'ah Standards Committee 1 met in Bahrain (19 March and 16-17 April 2003), again on 25-26 June 2003 (place not stated), and in Amman (23-24 July 2003); the Board discussed the draft at meeting no. 11 in Makkah (27 October-2 November 2003); a public hearing was held in Bahrain on 21 January 2004 (App. A)."
+  },
+  {
+   "t": "table",
+   "h": [
+    "Clauses",
+    "Rule",
+    "See"
+   ],
+   "r": [
+    [
+     "1-2",
+     "Scope (not credit-sale prices or investment accounts); definition",
+     "1.1"
+    ],
+    [
+     "3/1-3/4/2",
+     "Offer and acceptance; capacity to donate (lender) and to transact (borrower); known fungible wealth; ownership on possession; repayment at the place of delivery",
+     "2.3, 3.1, 3.2, 3.4, 3.12"
+    ],
+    [
+     "4/1-4/2",
+     "Stipulated excess is riba; repayment elsewhere permitted",
+     "3.6, 3.11"
+    ],
+    [
+     "5/1-5/2",
+     "No benefit during the loan unless prior practice; unstipulated excess at repayment permitted",
+     "3.8, 3.9"
+    ],
+    [
+     "6",
+     "A stipulated period binds both",
+     "3.5"
+    ],
+    [
+     "7",
+     "No sale or lease stipulated in a qard",
+     "3.10"
+    ],
+    [
+     "8",
+     "Reward for raising loans",
+     "3.14"
+    ],
+    [
+     "9/1-9/2",
+     "Service charges: actual direct costs only",
+     "3.14"
+    ],
+    [
+     "10/1-10/4",
+     "Current accounts; perks; credit card cash withdrawals; interbank overdrafts",
+     "4.1-4.4"
+    ],
+    [
+     "App. B, C",
+     "Shari'ah basis; definitions",
+     "2, 3"
+    ]
+   ]
+  },
+  {
+   "t": "p",
+   "x": "**Note on scope.** SS 19 does not cover \"the price in a credit sale and investment accounts, because they have standards specific to them\" (SS 19, clause 1)."
+  },
+  {
+   "t": "h",
+   "l": 2,
+   "x": "5.2 IFSB",
+   "id": "crs-40"
+  },
+  {
+   "t": "p",
+   "x": "Qard without interest (IFSB-23, paras. 554-562): definition (555, with footnote 186 on the reasons for qard lending), repayment period (556), collateral (557), credit risk (558), measurement and risk weights (559-562). Servicer cash advances in sukuk (672), with footnotes 211 (no undertaking to lend at a shortfall) and 212; the supervisor may give servicer advances a 0% risk weight (672). See 3.5, 4.5-4.7, 4.9."
+  },
+  {
+   "t": "h",
+   "l": 2,
+   "x": "5.3 Bank Negara Malaysia",
+   "id": "crs-41"
+  },
+  {
+   "t": "p",
+   "x": "The Policy Document on Qard (BNM/RH/PD 028-7) was issued on 26 February 2018 and \"comes into effect on 31 July 2018, except for paragraph 22, which takes effect immediately upon issuance of this policy document\" (BNM Qard 4.1). Paragraphs are marked **S** (standard) or **G** (guidance)."
+  },
+  {
+   "t": "p",
+   "x": "**Part B, Shariah requirements and optional practices**: definition and nature (8-9); components, parties, offer and acceptance, money (10-13); salient features: no contractual benefit, hibah, benefit to the borrower, repayment, late payment (14); qard with a fee (15); qard with exchange contracts (15A); completion (16)."
+  },
+  {
+   "t": "p",
+   "x": "**Part C, operational requirements**: governance and oversight (17), structuring (18), risk management (19), business and market conduct (20), financial disclosure (21), transition from wadi'ah yad dhamanah (22). **Appendices**: legitimacy of qard (1), glossary (2)."
+  },
+  {
+   "t": "p",
+   "x": "**Points a reviewer checks.**"
+  },
+  {
+   "t": "ul",
+   "i": [
+    "*Part B:* the lender must own the money lent (11.2); an *ibra'* on full settlement of a sale price that is independent of the qard is not a contractual benefit (14.3); the borrower is entitled to any benefit or revenue from the money borrowed (14.9).",
+    "*Governance (17):* the board approves policies on acceptance of deposits, risk, reserves, disclosure, marketing, and fees and charges (17.5(b)); the Shariah committee reviews documents and promotional material (17.6(b)), endorses fee policies so that fees carry no profit or mark-up (17.6(c)), and endorses deposit-acceptance policies so that the bank is not exposed to reputational risk from the source of funds (17.6(d)).",
+    "*Structuring (18):* a minor needs a guardian's consent (18.5); an agent must be capable and the bank stays accountable for it (18.6); fees are based on direct costs (18.9); documents must not stipulate contractual benefits (18.11), must include at minimum the purpose, the relationship, the rights and obligations, other contracts used, the arrangement on the customer's death or termination, the arrangement on completion, and fees and charges (18.12), and the qard documents must be independent of other contracts in the same transaction (18.13).",
+    "*Part B, further:* agreed terms consistent with Shariah bind the parties (12.3); the borrower must repay \"at all times and in all circumstances\" (13.2); repayment in another currency at the prevailing or agreed rate on the payment date (14.11).",
+    "*Governance, further:* senior management must set policies on the management of qard, including fees and charges and the acceptance of deposits (17.7).",
+    "*Structuring, further:* roles stated clearly in the documents (18.4); offer and acceptance evidenced (18.8); a complete Shariah-compliant set of documents (18.10).",
+    "*Risk (19):* a risk framework covering liquidity and reputational risk from deposits (19.2); credit-risk controls in lending, including recovery and collateral management (19.4); liquidity to meet obligations at all times, \"particularly for repayment of qard deposits\" (19.3).",
+    "*Conduct (20):* fair dealing and disclosure of fees (20.2-20.3); promotion of identified services through cards and other channels must comply with qard requirements (20.4); historical hibah disclosed only at the actual rate with a disclaimer (20.5); Arabic terms explained (20.6).",
+    "*Disclosure (21):* proper accounting records (21.1)."
+   ]
+  },
+  {
+   "t": "p",
+   "x": "**Points to discuss.** BNM prohibits a loan combined with a sale, lease or hire only where the arrangement results in both inter-conditionality between the two contracts and a contractual benefit given exclusively to the lender (15A.2), where AAOIFI forbids stipulating any exchange contract in a qard (SS 19, clause 7). BNM allows a fee for identified services unrelated to the qard, and direct costs, actual or estimated, for related ones (5.2, 15.4, 18.9); AAOIFI allows only the actual amount directly spent (SS 19, 9/1). Both treat a stipulated term as binding (14.10; SS 19, clause 6), against the Hanafi, Shafi'i and Hanbali view (3.5)."
+  },
+  {
+   "t": "p",
+   "x": "**Printing point.** Para. 22.6(a) asks institutions to submit an implementation plan \"at the latest by 30 December 2016\", a date before the document's own issue date (as printed)."
+  },
+  {
+   "t": "p",
+   "x": "**Shari'ah governance.** BNM's Shariah Governance Policy Document (issued 20 September 2019; in force from 1 April 2020, except para. 12.5, from 1 April 2023; paras. 4.1-4.2) applies to Islamic financial institutions (2.1). Where BNM's Shariah Advisory Council has made no ruling, or the Shariah committee cannot decide, the institution refers the matter to that Council (10.6). It must manage Shariah non-compliance risk through Shariah risk management, Shariah review and Shariah audit (16.3). The Qard document itself requires the opinion of the Shariah Advisory Council where Shariah issues on qard are unresolved (BNM Qard 18.1(d))."
+  },
+  {
+   "t": "h",
+   "l": 2,
+   "x": "5.4 Central Bank of the UAE",
+   "id": "crs-42"
+  },
+  {
+   "t": "p",
+   "x": "The CBUAE's Standard re. Shari'ah Governance for Islamic Financial Institutions was \"Issued in Abu Dhabi on 21/04/2020\". It has no rules specific to qard. It requires the standard to be read with the standards and resolutions of the **Higher Shari'ah Authority** (the HSA) (3.2), and requires a Shari'ah governance framework built on \"the three lines of defense approach comprising the business line, the support and control functions, and internal Shari'ah audit function\" (6.1). It names AAOIFI and the General Council for Islamic Banks and Financial Institutions (CIBAFI) as examples of bodies whose professional certificates qualify the heads of Shari'ah functions (10.2(c), 11.2(c))."
+  },
+  {
+   "t": "h",
+   "l": 2,
+   "x": "5.5 Saudi Central Bank (SAMA)",
+   "id": "crs-43"
+  },
+  {
+   "t": "p",
+   "x": "SAMA's Shariah Governance Framework (February 2020) sets \"a minimum set of regulations and guidelines\" so that Islamic banking transactions in Saudi Arabia are Shariah compliant. It contains no rules specific to qard and names no contract standard for it."
+  },
+  {
+   "t": "h",
+   "l": 2,
+   "x": "5.6 Securities Commission Malaysia",
+   "id": "crs-44"
+  },
+  {
+   "t": "p",
+   "x": "Chapter 26 of the SC's Guidelines has no clause on qard; para. 26.18 allows a fee for kafalah (3.14). The SC's Shariah Advisory Council allows a sukuk issuer to make an advance part payment to sukuk holders by qardh when the realised profit falls short of the expected rate (SC SAC Resolutions, 31 December 2023, p. 131; see 4.7, where the IFSB's opposite position is given)."
+  },
+  {
+   "t": "h",
+   "l": 2,
+   "x": "5.7 A compliance checklist for a qard product",
+   "id": "crs-45"
+  },
+  {
+   "t": "table",
+   "h": [
+    "#",
+    "Check",
+    "Source"
+   ],
+   "r": [
+    [
+     "1",
+     "No increase, benefit, gift or rebate stipulated for the lender, in writing or by custom",
+     "AAOIFI SS 19, 4/1; BNM 14.1; *al-Mughni* 4:240"
+    ],
+    [
+     "2",
+     "Gifts to current-account holders: AAOIFI forbids material gifts, incentives and fee exemptions given \"in lieu of such accounts\" (10/2, App. B); BNM allows a discretionary hibah that is not conditional, promised or marketed as a rate (14.5-14.8)",
+     "AAOIFI SS 19, 10/2, App. B; BNM 14.5-14.8, 20.5"
+    ],
+    [
+     "3",
+     "Agreed terms consistent with Shariah bind; the borrower must repay at all times and in all circumstances",
+     "BNM 12.3, 13.2"
+    ],
+    [
+     "4",
+     "AAOIFI: no sale, lease or other exchange contract stipulated in the loan. BNM: an exchange contract may be arranged with a qard, but not where it is inter-conditional and gives an exclusive contractual benefit to the lender",
+     "AAOIFI SS 19, clause 7; BNM 15A.1-15A.2"
+    ],
+    [
+     "5",
+     "Service charges: AAOIFI, the actual amount directly spent, by a method laid down by the Shari'ah board; BNM, direct costs (actual or estimated) with no mark-up, under fee policies endorsed by the Shariah committee",
+     "AAOIFI SS 19, 9/1-9/2; BNM 5.2, 15.4, 17.6(c), 18.9"
+    ],
+    [
+     "6",
+     "No fee for extension, delay or cash-back",
+     "BNM 15.7"
+    ],
+    [
+     "7",
+     "The repayment basis is clear: a stipulated term binds (AAOIFI; BNM), otherwise repayment on demand; the documents state the agreed terms",
+     "AAOIFI SS 19, clause 6; BNM 14.10, 18.12"
+    ],
+    [
+     "8",
+     "Card cash-withdrawal fees \"an amount that is certain within the limits of reasonable charges excluding profit from Qard\", not tied to the amount or period; where currencies differ, the prevailing rate",
+     "AAOIFI SS 19, 10/3/2"
+    ],
+    [
+     "9",
+     "Deposit products based on qard are not named \"wadi'ah\" or \"safekeeping\"",
+     "BNM 22.5"
+    ],
+    [
+     "10",
+     "Purpose of the bank's lending is Shariah compliant",
+     "BNM 18.3"
+    ],
+    [
+     "11",
+     "Any collateral is documented at or before signing; under BNM the bank may not use collateral for a qard at all; under AAOIFI not free of charge",
+     "IFSB-23, para. 557; BNM Rahn 15.3(b); AAOIFI SS 39, 3/2/9"
+    ],
+    [
+     "12",
+     "Qard documents independent of other contracts; no contractual benefits in them",
+     "BNM 18.11, 18.13"
+    ],
+    [
+     "13",
+     "Liquidity for repayment of qard deposits",
+     "BNM 19.3"
+    ],
+    [
+     "14",
+     "For a pawnbroking product: expenses at direct cost, and the disclosures made",
+     "BNM Rahn 29.13, 31.3(b); compare AAOIFI SS 39, 3/2/9-3/2/10"
+    ]
+   ]
+  },
+  {
+   "t": "hr"
+  },
+  {
+   "t": "h",
+   "l": 1,
+   "x": "Part 6. Teaching aids",
+   "id": "crs-46"
+  },
+  {
+   "t": "h",
+   "l": 2,
+   "x": "6.1 Case studies",
+   "id": "crs-47"
+  },
+  {
+   "t": "p",
+   "x": "**Case 1. The loan with a lease.** A company lends a supplier 500,000 interest-free for a year, on condition that the supplier leases it a warehouse at half the market rent. *Questions.* Is this allowed? What if the lease were at full market rent? *Discussion.* At half rent it is a stipulated benefit, \"more strongly forbidden\" (*al-Mughni* 4:241). At full rent, the lease is still a contract stipulated in the loan: forbidden by Ibn Qudamah and by AAOIFI (SS 19, clause 7); under BNM it depends on whether the two are inter-conditional and whether a contractual benefit goes only to the lender (15A.2). Malik: \"If the one who stipulates the loan abandons his stipulation, then the sale is permitted\" (*Muwatta'* 1417)."
+  },
+  {
+   "t": "p",
+   "x": "**Case 2. The current account with free cards.** A bank offers current account holders a free credit card, free safe-deposit box and a quarterly \"loyalty gift\". *Questions.* Which of these may the bank offer under AAOIFI? Under BNM? *Discussion.* AAOIFI: the exemption from credit card and safe-deposit charges is expressly forbidden if given in lieu of the account (SS 19, 10/2); the gift too; but \"The perquisites and incentives that are not specific to current accounts are not governed by this rule\" (SS 19, 10/2), so a card offered to all customers alike is a different case. BNM: a contractual or promised gift is forbidden (14.1, 14.5); a gift solely at the bank's discretion is allowed (14.6) if not marketed as a rate (14.7); generic benefits not exclusive to lenders are allowed (14.2, 14.4); promotion of services through cards must comply with the qard rules (20.4). Ask learners: what makes a benefit \"for the sake of the loan\"?"
+  },
+  {
+   "t": "p",
+   "x": "**Case 3. The generous repayment.** A woman lends her cousin 10,000. A year later he repays 10,500, saying it is a thank-you. Nothing was agreed. A month later he asks for another loan. *Questions.* May she keep the 500? May she accept 10,500 again next time? *Discussion.* The first is allowed by the holders named in 3.8: the Prophet repaid better; Ibn Qudamah; Malik and al-Shafi'i (as Ibn Qudamah reports); the Hanafis (al-Kasani); the Ja'fari reports; AAOIFI (SS 19, 5/2). Some Companions as reported (Ubayy, Ibn Abbas, Ibn 'Umar) took only the like. For the second loan, Ibn Abi Musa says she may take only the like (*al-Mughni* 4:242); Malik would ask whether it has become a custom (*Muwatta'* 1438). Al-Qadi would dislike lending to a cousin known for generous repayment; Ibn Qudamah rejects that view (*al-Mughni* 4:242)."
+  },
+  {
+   "t": "p",
+   "x": "**Case 4. The fixed date.** A lender demands repayment of a one-year loan after three months because he needs the money. *Discussion.* Hanafi, Shafi'i and Hanbali: he may, the term is not binding (*al-Mughni* 4:237; *Bada'i'* 7:396). Malik and al-Layth (as Ibn Qudamah reports), AAOIFI (clause 6) and BNM (14.10): he may not. The IFSB's two texts read differently (para. 556 and its glossary; 3.5). Ask: which view protects the borrower, and which the lender?"
+  },
+  {
+   "t": "p",
+   "x": "**Case 5. The withdrawn coin.** A loan of 1,000 units of a currency is made; the government replaces the currency before repayment, and the old notes are no longer accepted anywhere. *Discussion.* Hanbali and the Hanafi companions: the value of what was lent; Malik, al-Layth, al-Shafi'i (as Ibn Qudamah reports) and Abu Hanifah: the like; the Ja'fari reports: what is current today (al-Kafi) or the original coins (al-Faqih); the Fiqh Academy: the same currency, with no link to price levels (Res. 42 (4/5)); as a precaution at the contract, the debt may be fixed in gold, silver, a commodity, a basket or a steadier currency (Res. 115 (9/12)); where hyperinflation occurs after the debt arises, the parties may settle at value or share the loss, but may not agree this at the contract (Res. 231 (2/24), 2019) (3.13). Ask: what would \"the like\" mean for notes no longer accepted?"
+  },
+  {
+   "t": "h",
+   "l": 2,
+   "x": "6.2 Review questions (with answers)",
+   "id": "crs-48"
+  },
+  {
+   "t": "ol",
+   "i": [
+    "*What is qard, in one sentence?* Transfer of ownership of fungible wealth to someone who must return its like (AAOIFI SS 19, clause 2).",
+    "*Why is any stipulated increase forbidden?* Ibn al-Mundhir reports agreement that taking it is riba (*al-Mughni* 4:240); al-Kasani says it \"resembles riba\", being a surplus with nothing in exchange (*Bada'i'* 7:395).",
+    "*Did the Prophet repay more than he borrowed?* Yes: a better camel (*Muwatta'* 1437; al-Tirmidhi 1318).",
+    "*Is a repayment date binding?* Not for the Hanafis, Shafi'is and Hanbalis; yes for Malik, AAOIFI and BNM; the IFSB's texts read both ways (3.5).",
+    "*May a lender accept a gift from the borrower during the loan?* Not unless it was their custom before (Hanbali; al-Qurtubi; AAOIFI 5/1); the Ja'fari reports variously count it against the debt, allow it where customary before, or allow it if it is not a condition (3.9).",
+    "*What is a suftajah, and is it allowed?* A note for repayment in another town; allowed by Ibn Qudamah (where nothing costs to carry), AAOIFI (which names the Malikis and Hanbalis as allowing it) and the Ja'fari reports; disliked by the Hanafis (al-Kasani) and by Malik and al-Shafi'i as Ibn Qudamah reports; Ahmad has two reports (3.11).",
+    "*May a bank charge a fee on a qard?* AAOIFI: the actual amount directly spent only (9/1). BNM: direct costs, actual or estimated, with no mark-up, and a fee for unrelated identified services (5.2, 15) (3.14).",
+    "*Why are current accounts loans?* The bank owns and uses the money and guarantees its return (AAOIFI SS 19, 10/1/1, App. B).",
+    "*May a credit card cash-withdrawal fee be a percentage of the amount?* No (AAOIFI SS 19, 10/3/2).",
+    "*May a guarantor charge a fee?* Ibn Qudamah and Usmani: no, it would make a loan draw a benefit (Usmani allows actual secretarial expenses); AAOIFI: \"It is not permissible to take any remuneration whatsoever for providing a personal guarantee per se\", though actual expenses may be claimed (SS 5, 3/1/5), and the same for letters of guarantee (SS 5, 6/1/1); BNM (Kafalah 15.1) and the SC (26.18): a fee may be charged (3.14)."
+   ]
+  },
+  {
+   "t": "h",
+   "l": 2,
+   "x": "6.3 Common mistakes",
+   "id": "crs-49"
+  },
+  {
+   "t": "table",
+   "h": [
+    "Mistake",
+    "Correction"
+   ],
+   "r": [
+    [
+     "\"Any extra at repayment is riba.\"",
+     "Only a stipulated (or, for some, customary) extra; a free better repayment is allowed by the holders named in 3.8, and some Companions, as reported, took only the like (3.8)."
+    ],
+    [
+     "\"A qard can carry a small fee to cover the bank's overheads.\"",
+     "AAOIFI excludes indirect costs such as salaries and rent (SS 19, 9/2)."
+    ],
+    [
+     "\"Current accounts are deposits held in trust.\"",
+     "AAOIFI treats current accounts as loans to the bank; BNM required *wadi'ah yad dhamanah* deposit products to be moved to qard, and treats a wadi'ah as qard in stated cases (4.1)."
+    ],
+    [
+     "\"All schools say the lender must wait until the agreed date.\"",
+     "Hanafi, Shafi'i and Hanbali: the term does not bind (3.5)."
+    ],
+    [
+     "\"The Ja'fari reports say every loan that draws a benefit is forbidden.\"",
+     "They forbid a stipulated benefit; reports say \"the best loan is that which attracts benefits\" where nothing was stipulated, though one report counts a gift against the debt and another limits a creditor's stay to three days (3.9)."
+    ],
+    [
+     "\"BNM forbids any loan combined with a sale.\"",
+     "Only where they are inter-conditional and give an exclusive contractual benefit to the lender (BNM 15A.2)."
+    ],
+    [
+     "\"The hadith on the eighteenfold reward is sound.\"",
+     "Graded da'if jiddan by al-Albani and da'if by Zubair Ali Zai (Ibn Majah 2431)."
+    ]
+   ]
+  },
+  {
+   "t": "hr"
+  },
+  {
+   "t": "h",
+   "l": 1,
+   "x": "Part 7. Scholars and works quoted",
+   "id": "crs-50"
+  },
+  {
+   "t": "table",
+   "h": [
+    "#",
+    "Scholar",
+    "Dates",
+    "School",
+    "Work quoted",
+    "Used in"
+   ],
+   "r": [
+    [
+     "1",
+     "Malik ibn Anas",
+     "711-795",
+     "Maliki",
+     "*al-Muwatta'*, nos. 1417, 1437-1442 (English, Yahya's transmission)",
+     "2.1, 3.4, 3.6, 3.8, 3.10, 3.11, 3.16, 6"
+    ],
+    [
+     "2",
+     "Al-Kasani",
+     "d. 1191",
+     "Hanafi",
+     "*Bada'i' al-Sana'i'* 7:394-396",
+     "1, 2, 3"
+    ],
+    [
+     "3",
+     "Ibn Qudamah",
+     "1147-1223",
+     "Hanbali",
+     "*al-Mughni* 4:235-244",
+     "1, 2, 3"
+    ],
+    [
+     "4",
+     "Al-Tirmidhi",
+     "824-892",
+     "(hadith)",
+     "*Jami'*, nos. 1233, 1234, 1316, 1318 (English)",
+     "2.1, 3.10, 6"
+    ],
+    [
+     "5",
+     "Ibn Majah",
+     "824-887",
+     "(hadith)",
+     "*Sunan*, nos. 2285, 2286, 2424, 2430, 2431, 2432 (English)",
+     "2.1, 3.9, 3.16, 6"
+    ],
+    [
+     "6",
+     "Al-Kulayni",
+     "864-941",
+     "Ja'fari",
+     "*al-Kafi*, vol. 5, Book of Commerce: chapters Lodging With a Borrower When Demanding Payment (nos. 1-2), The Case of Gift to a Creditor (nos. 1-3), Another Chapter about the Previous Topic (no. 1), Borrowing Dirhams (Coins) to Keep the Good ones Among them (nos. 1-7), Loan That Brings Profit (nos. 1-3), The Case of one Who Gives Dirhams to Receive them in another City (nos. 1-3) (English)",
+     "3.7-3.9, 3.11, 3.13, 4.6"
+    ],
+    [
+     "7",
+     "Ibn Babawayh (al-Shaykh al-Saduq)",
+     "923-991",
+     "Ja'fari",
+     "*Man la yahduruh al-faqih*, vol. 3, nos. 3684, 3685, 3687, 3689, 3690, 3691-3694, 3705-3708, 3716, 3941, 4026, 4029 (English)",
+     "2.1, 2.2, 3.4, 3.8, 3.9, 3.11, 3.13, 3.16, 6"
+    ],
+    [
+     "8",
+     "Muhammad Taqi Usmani",
+     "b. 1943",
+     "Hanafi",
+     "*An Introduction to Islamic Finance*, pp. 6, 18, 90, 96, 120",
+     "2.3, 3.14, 3.16, 4.5, 6"
+    ],
+    [
+     "9",
+     "Al-Qurtubi",
+     "c. 1214-1273",
+     "Maliki",
+     "*al-Jami' li-Ahkam al-Qur'an*, on 2:245",
+     "2.1, 2.2, 3.6, 3.8, 3.9, 3.16, 6"
+    ],
+    [
+     "10",
+     "Mufti Muhammad Shafi'",
+     "1897-1976",
+     "Hanafi",
+     "*Ma'ariful Qur'an*, on 2:245",
+     "2.1"
+    ],
+    [
+     "11",
+     "Ibn Hajar al-'Asqalani",
+     "1372-1449",
+     "(hadith)",
+     "*Bulugh al-Maram*, Business Transactions",
+     "3.6"
+    ]
+   ]
+  },
+  {
+   "t": "p",
+   "x": "**Others named, as the authors give them:** Abu Rafi', Abu Hurayrah, 'Irbad ibn Sariyah, Ibn Mas'ud, Anas, Abu al-Darda', 'Aishah, Mu'adh ibn Jabal (in a report Ibn Qudamah gives), Abu al-Dahdah (in al-Qurtubi), 'Abd Allah ibn 'Amr, Ubayy ibn Ka'b, Ibn Abbas, Ibn 'Umar, 'Umar ibn al-Khattab, Ali, al-Hasan ibn Ali, Ibn al-Zubayr, Mus'ab ibn al-Zubayr, 'Abd Allah ibn Salam, Abu Musa, Zirr ibn Hubaysh (in the reports); Abu Ja'far, Ja'far al-Sadiq (Abu Abd Allah) and al-Rida (Imams, in the Ja'fari reports), and Abu al-Hasan (an Imam; the report does not say which of the Imams who bore this name); Ishaq ibn 'Ammar, Muhammad ibn Muslim, Abu Maryam, and Yunus (ibn 'Abd al-Rahman) (narrators in the Ja'fari reports); al-Harith ibn Abi Usamah (named by Ibn Hajar); Ibn al-Mundhir, Ibn Abi Musa, al-Qadi, Abu al-Khattab, Abu Bakr, al-Athram, al-Harith al-'Ukli, al-Awza'i, al-Layth ibn Sa'd, Sa'id ibn al-Musayyab, al-Hasan, al-Nakha'i, al-Sha'bi, al-Zuhri, Makhul, Qatadah, Ishaq, al-Thawri, Ibn Sirin, 'Abd al-Rahman ibn al-Aswad, Ayyub al-Sakhtiyani, al-Hasan al-Basri, Maymun ibn Abi Shabib, 'Abdah ibn Abi Lubabah, 'Ata', Ibn Juraij, al-Muzani, Abu Qilabah, al-Sharif Abu Ja'far and Sa'id (named by Ibn Qudamah, who gives only the short names \"al-Hasan\", \"al-Nakha'i\", \"al-Zuhri\", \"Ishaq\" and \"'Ata'\" in the list at 4:242); Muhammad (al-Shaybani), Abu Yusuf and Ibrahim al-Nakha'i (named by al-Kasani); Ishaq ibn Mansur and Ishaq ibn Rahawayh (in al-Tirmidhi 1233); Ibn Taymiyyah and Ibn al-Qayyim (named by AAOIFI); al-Bayhaqi (cited by AAOIFI); al-Harith ibn Abi Usamah and Sawwar ibn Mus'ab (in Ibn Hajar's note)."
+  },
+  {
+   "t": "p",
+   "x": "**Hadith graders cited:** al-Tirmidhi; al-Albani; Zubair Ali Zai; Ibn Hajar (*Bulugh al-Maram*, with its editor's note); al-Majlisi (*Mir'at al-'Uqul*); al-Behbudi (*Sahih al-Kafi*, *Sahih al-Faqih*)."
+  },
+  {
+   "t": "p",
+   "x": "**Institutions:** AAOIFI, IFSB, Bank Negara Malaysia, Central Bank of the UAE and its Higher Shari'ah Authority, Saudi Central Bank, Securities Commission Malaysia, the International Islamic Fiqh Academy (Res. 42 (4/5), 115 (9/12) and 231 (2/24), and Res. 13 (1/3) and 86 (3/9) as AAOIFI cites them); the SC's Shariah Advisory Council."
+  },
+  {
+   "t": "hr"
+  },
+  {
+   "t": "h",
+   "l": 1,
+   "x": "Part 8. Glossary",
+   "id": "crs-51"
+  },
+  {
+   "t": "table",
+   "h": [
+    "Word",
+    "Plain meaning"
+   ],
+   "r": [
+    [
+     "AH",
+     "A year of the Islamic lunar calendar, counted from the Prophet's emigration to Medina in 622 CE"
+    ],
+    [
+     "Ajal",
+     "A term; the date for repayment"
+    ],
+    [
+     "'Aqd irfaq wa qurbah",
+     "\"A contract of accommodation and drawing near to God\": Ibn Qudamah's description of qard"
+    ],
+    [
+     "'Ariyah",
+     "A loan of a thing for use, returned itself"
+    ],
+    [
+     "Badal / mithl",
+     "The replacement / the like owed back"
+    ],
+    [
+     "Bai' wa salaf",
+     "A sale combined with a loan"
+    ],
+    [
+     "Da'if / da'if jiddan",
+     "Weak / very weak: grades of a report"
+    ],
+    [
+     "Dinar / dirham",
+     "A gold coin / a silver coin"
+    ],
+    [
+     "Fiqh",
+     "Islamic law as the jurists work it out"
+    ],
+    [
+     "Fulus",
+     "Copper coins"
+    ],
+    [
+     "Hasan / hasan sahih",
+     "Good / good and sound: grades of a report"
+    ],
+    [
+     "Hibah",
+     "A gift"
+    ],
+    [
+     "Hilah",
+     "A legal device used to reach a forbidden result"
+    ],
+    [
+     "Ibra'",
+     "A rebate or release from part of a debt"
+    ],
+    [
+     "Ijma'",
+     "Consensus of the scholars"
+    ],
+    [
+     "Imam",
+     "In the Shia branch, one of the leaders from the Prophet's family whose reports carry authority"
+    ],
+    [
+     "Isra'",
+     "The Prophet's Night Journey"
+    ],
+    [
+     "Ju'alah",
+     "A reward offered for doing a task"
+    ],
+    [
+     "Juzaf",
+     "Goods taken by guess, without measuring"
+    ],
+    [
+     "Kafalah",
+     "Guarantee"
+    ],
+    [
+     "Khiyar",
+     "A right to cancel a contract"
+    ],
+    [
+     "Khul'",
+     "A divorce the wife obtains by paying"
+    ],
+    [
+     "Mahram",
+     "A relative whom a woman may never marry"
+    ],
+    [
+     "Majhul / muwaththaq",
+     "\"With an unknown narrator\" / \"made reliable\" (a chain with a reliable narrator who is not an Imami): grade words used by al-Majlisi"
+    ],
+    [
+     "Ma'ruf",
+     "Kindness; what is customary and good"
+    ],
+    [
+     "Matruk",
+     "\"Abandoned\": a narrator whose reports are not used"
+    ],
+    [
+     "Mithli",
+     "Fungible: things that have a like, such as money and goods sold by measure or weight"
+    ],
+    [
+     "Muqassah",
+     "Set-off of debts"
+    ],
+    [
+     "Muqrid / muqtarid",
+     "The lender / the borrower"
+    ],
+    [
+     "Mursal",
+     "A report whose chain has a gap: in Sunni usage, one that skips the Companion; in al-Majlisi's grades, one with a missing or unnamed link before the Imam"
+    ],
+    [
+     "Mustaqrid",
+     "The one who seeks a loan, the borrower"
+    ],
+    [
+     "Qard / qard hasan",
+     "A loan to be repaid by its like / \"a goodly loan\""
+    ],
+    [
+     "Rahn",
+     "A pledge"
+    ],
+    [
+     "Ar-rahnu",
+     "Islamic pawnbroking: a loan secured by collateral the bank keeps for a fee (BNM's description)"
+    ],
+    [
+     "Riba",
+     "The forbidden increase; usury, interest"
+    ],
+    [
+     "Sahih",
+     "Sound: a grade of a report"
+    ],
+    [
+     "Salaf",
+     "An advance; used for a loan and for salam"
+    ],
+    [
+     "Salam",
+     "Advance purchase: price now, goods later"
+    ],
+    [
+     "Shari'ah",
+     "Islamic law as a whole"
+    ],
+    [
+     "Suftajah",
+     "A note for repayment in another town"
+    ],
+    [
+     "Sukuk",
+     "Investment certificates in Islamic finance"
+    ],
+    [
+     "Sunni / Shia",
+     "The two branches of Islam named in this manual"
+    ],
+    [
+     "Ujrah",
+     "A fee"
+    ],
+    [
+     "Wadi'ah (yad dhamanah)",
+     "A deposit held in trust (\"with guarantee\", in the Malaysian usage)"
+    ],
+    [
+     "Wa'd mulzim",
+     "A binding promise"
+    ],
+    [
+     "Wasq",
+     "A measure of grain"
+    ],
+    [
+     "Zakat",
+     "The obligatory annual alms"
+    ]
+   ]
+  },
+  {
+   "t": "hr"
+  },
+  {
+   "t": "h",
+   "l": 1,
+   "x": "Sources",
+   "id": "crs-52"
+  },
+  {
+   "t": "p",
+   "x": "**Books**"
+  },
+  {
+   "t": "ul",
+   "i": [
+    "Muhammad Taqi Usmani, *An Introduction to Islamic Finance*, Quranic Studies Publishers (Maktaba Ma'ariful Qur'an), Karachi (pages as printed in the book); pp. 6, 18, 90, 96, 120.",
+    "Al-Qurtubi, *al-Jami' li-Ahkam al-Qur'an*, on Qur'an 2:245.",
+    "Mufti Muhammad Shafi', *Ma'ariful Qur'an* (English translation), on Qur'an 2:245.",
+    "Ibn Hajar al-'Asqalani, *Bulugh al-Maram*, Book of Business Transactions, with its editor's note (sunnah.com, Book 7, Hadith 99).",
+    "Ibn Qudamah, *al-Mughni*, Maktabat al-Qahirah, 1388-1389 AH, vol. 4, pp. 235-244 (Bab al-Qard).",
+    "Al-Kasani, *Bada'i' al-Sana'i' fi Tartib al-Shara'i'*, first edition, Cairo, 1327-1328 AH (vols. 3-7: Matba'at al-Jamaliyyah), vol. 7, pp. 394-396 (Kitab al-Qard).",
+    "Malik ibn Anas, *al-Muwatta'*, Yahya's transmission, nos. 1417, 1437-1442, in English translation.",
+    "Al-Tirmidhi, *Jami'*, nos. 1233, 1234, 1316, 1318, in English translation.",
+    "Ibn Majah, *Sunan*, nos. 2285, 2286, 2424, 2430-2432, in English translation.",
+    "Al-Kulayni, *al-Kafi*, vol. 5, Book of Commerce (the chapters named in Part 7), in English translation, cited by the number printed at the head of each report.",
+    "Ibn Babawayh (al-Shaykh al-Saduq), *Man la yahduruh al-faqih*, vol. 3, chapters on debt and loan, on advance payment, and on usury, in English translation.",
+    "Hadith grades: al-Albani, *Sahih wa Da'if Sunan al-Tirmidhi* and *Sahih wa Da'if Sunan Ibn Majah*; Zubair Ali Zai, his checked editions; Muhammad Baqir al-Majlisi, *Mir'at al-'Uqul*; Muhammad Baqir al-Behbudi, *Sahih al-Kafi* and *Sahih al-Faqih*."
+   ]
+  },
+  {
+   "t": "p",
+   "x": "**Standards and regulators**"
+  },
+  {
+   "t": "ul",
+   "i": [
+    "AAOIFI Shari'ah Standard 19, Loan (Qard) (issued 19 May 2004).",
+    "AAOIFI Shari'ah Standard 39, Mortgage and Its Contemporary Applications, 3/2/9-3/2/10 (cross-reference).",
+    "AAOIFI Shari'ah Standard 5, Guarantees, 3/1/5 and 6/1/1.",
+    "IFSB-23, Revised Capital Adequacy Standard for Institutions Offering Islamic Financial Services [Banking Segment] (December 2021).",
+    "Bank Negara Malaysia, Policy Document on Qard, BNM/RH/PD 028-7, issued 26 February 2018, in force 31 July 2018.",
+    "Bank Negara Malaysia, Policy Document on Rahn, BNM/RH/PD 028-79, paras. 15.3, 16.3, 18.1-18.2, 29.13, 31.3(b) and footnote 10.",
+    "Bank Negara Malaysia, Policy Document on Kafalah, BNM/RH/PD028-4, issued 13 April 2017, para. 15.1.",
+    "Bank Negara Malaysia, Policy Document on Shariah Governance, BNM/RH/PD 028-100, issued 20 September 2019.",
+    "Central Bank of the UAE, Standard re. Shari'ah Governance for Islamic Financial Institutions, issued 21 April 2020.",
+    "Saudi Central Bank, Shariah Governance Framework for Local Banks Operating in Saudi Arabia, February 2020.",
+    "Securities Commission Malaysia, Guidelines on Islamic Capital Market Products and Services, SC-GL/1-2022 (R2-2026), Chapter 26, para. 26.18, https://www.sc.com.my/regulation/guidelines/islamic-capital-market-products-and-services.",
+    "Securities Commission Malaysia, Resolutions of the Shariah Advisory Council, 31 December 2023, p. 131 (advance part payment at a shortfall).",
+    "International Islamic Fiqh Academy, Resolution 42 (4/5), Kuwait, 1988; Resolution 115 (9/12), Riyadh, 2000 (https://iifa-aifi.org/en/32605.html); and Resolution 231 (2/24), Dubai, 2019 (https://iifa-aifi.org/en/5966.html), on changes in the value of currency."
+   ]
+  }
+ ]
+}

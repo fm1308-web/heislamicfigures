@@ -1,0 +1,2035 @@
+{
+ "_meta": {
+  "type": "usul_course",
+  "contract": "C08",
+  "built": "2026-11-29",
+  "built_by": "Factory Code window",
+  "from": "research-drops/usul-master-lectures/kafalah/lecture-kafalah.md",
+  "edition": 3,
+  "qa": "Independent QA v1-v3 (QA-REPORT-20261129-kafalah-*); v3 PASS WITH MINOR, 0 MAJOR (QA-REPORT-20261129-kafalah-v3.md); Adam: plug in all that are ready, 29 Nov 2026",
+  "words": 15834
+ },
+ "contract": "C08",
+ "title": "Kafalah: A Teacher's Manual",
+ "subtitle": [
+  "From the classical law of suretyship to the governance rules. Master course, edition 3 (2026).",
+  "One of the core contracts of Islamic finance."
+ ],
+ "blocks": [
+  {
+   "t": "h",
+   "l": 2,
+   "x": "How to use this manual",
+   "id": "crs-1"
+  },
+  {
+   "t": "p",
+   "x": "**Who it is for.** A teacher who will explain *kafalah* (guarantee, suretyship) to people who work in finance but know no Arabic and nothing of Islamic law. The manual assumes no prior knowledge. Every Arabic word is explained the first time it appears and is listed in the glossary (Part 8)."
+  },
+  {
+   "t": "p",
+   "x": "**How it is built.** Eight parts, each building on the last:"
+  },
+  {
+   "t": "ol",
+   "i": [
+    "The word and the idea",
+    "Kafalah in academic terms: what kind of contract it is, and why it is allowed",
+    "The rules, with every school's position",
+    "Kafalah in practice: how banks use it today",
+    "Governance: what the regulators and standard-setters say",
+    "Teaching aids: worked cases, review questions, common mistakes",
+    "The scholars and works quoted",
+    "Glossary"
+   ]
+  },
+  {
+   "t": "p",
+   "x": "**How sources are shown.** Every rule carries its source in brackets: the author and the page, or the standard and the clause. For example \"(Usmani, p. 90)\" or \"(AAOIFI SS 5, 3/1/5)\". Hadith (reports of what the Prophet Muhammad said, did or approved) and the reports of the Shia Imams are cited by collection and report number, from existing English translations; the copies used do not name the translators. *Al-Kafi* is cited by volume, book, chapter (with the chapter's title as the English copy gives it) and the number of the report within its chapter. Where the Arabic of a report says something different from the English, this manual follows the Arabic and says so. Where a report's grade is given, the grader is named. Quotations from Arabic books with no English edition named (*al-Mughni*, *Bada'i' al-Sana'i'*, *al-Mudawwana*, and the Qur'an commentaries of al-Tabari and al-Qurtubi) are this manual's own translations. Qur'an verses are given in the English of the standard that quotes them, named each time, or, where no named English is used, in this manual's own translation, marked as such. Where the scholars, schools or frameworks disagree, every view is given with the name of the person or body who holds it. No view is presented as \"the\" answer. Where an author gives his own opinion, it is marked as his."
+  },
+  {
+   "t": "p",
+   "x": "**Words used throughout.** *Shari'ah* is Islamic law as a whole; *fiqh* is that law as the jurists work it out. *Sunni* and *Shia* are the two main branches of Islam. In the Shia branch, an *Imam* is one of the leaders from the Prophet's family whose reports carry authority. A *dirham* was a silver coin and a *dinar* a gold coin. Dates are given in the common era (CE) unless marked **AH**: years of the Islamic lunar calendar, counted from the Prophet's emigration to Medina in 622 CE."
+  },
+  {
+   "t": "p",
+   "x": "**The schools named in this manual.** Four Sunni schools: the **Hanafi** (Abu Hanifah, d. 767), **Maliki** (Malik ibn Anas, d. 795), **Shafi'i** (al-Shafi'i, d. 820) and **Hanbali** (Ahmad ibn Hanbal, d. 855). The main Shia school is the **Ja'fari** or **Imami** school, named after Ja'far al-Sadiq (d. 765)."
+  },
+  {
+   "t": "p",
+   "x": "**Suggested teaching plan.** Four sessions of about 90 minutes:"
+  },
+  {
+   "t": "table",
+   "h": [
+    "Session",
+    "Parts",
+    "Goal"
+   ],
+   "r": [
+    [
+     "1",
+     "1 and 2",
+     "The idea; the evidence; joining two liabilities"
+    ],
+    [
+     "2",
+     "3",
+     "Consent, unknown and future debts, the dead debtor, who is claimed first, recourse, surety for a person, release"
+    ],
+    [
+     "3",
+     "4",
+     "The bank's guarantee: the fee question, letters of guarantee, guarantees in trust contracts, capital relief"
+    ],
+    [
+     "4",
+     "5 and 6",
+     "The frameworks; cases and review"
+    ]
+   ]
+  },
+  {
+   "t": "p",
+   "x": "**By the end of the course a learner should be able to:**"
+  },
+  {
+   "t": "ul",
+   "i": [
+    "define kafalah and name its parties;",
+    "explain the difference between a guarantee of debt and a surety for a person;",
+    "explain whether the debtor is released by a guarantee, with who holds which view;",
+    "set out the debate on charging a fee for a guarantee, and how AAOIFI and Bank Negara Malaysia differ on it;",
+    "explain why a partner, *mudarib* or agent may not guarantee capital, and what may be done instead;",
+    "name the kafalah rules in each framework that has them."
+   ]
+  },
+  {
+   "t": "p",
+   "x": "**What Part 5 covers.** Six frameworks. AAOIFI, the IFSB, Bank Negara Malaysia and the Securities Commission Malaysia have guarantee rules and are covered in full. The Central Bank of the UAE and the Saudi Central Bank are covered for their Shari'ah governance texts, which have no kafalah-specific rules."
+  },
+  {
+   "t": "hr"
+  },
+  {
+   "t": "h",
+   "l": 1,
+   "x": "Part 1. The word and the idea",
+   "id": "crs-2"
+  },
+  {
+   "t": "h",
+   "l": 2,
+   "x": "1.1 What kafalah is",
+   "id": "crs-3"
+  },
+  {
+   "t": "p",
+   "x": "*Kafalah* is a guarantee: one person adds his own liability to another's. Al-Kasani gives its root meaning as \"joining\" (*damm*) (*Bada'i'* 6:2); Ibn Qudamah derives *daman* from the same root, \"joining\", while al-Qadi derives it from *tadmin*, because the guarantor's liability comes to contain the right (*al-Mughni* 4:399). Ibn Qudamah: guarantee (*daman*) is \"joining the liability of the guarantor to the liability of the one guaranteed in the obligation of the right, so it is established in the liability of both, and the holder of the right may claim from whichever of them he wishes\" (*al-Mughni* 4:399, this manual's translation). Al-Kasani: kafalah is \"joining in language, and undertaking the claim for what is on the principal debtor in law\" (*Bada'i'* 6:2, this manual's translation). Bank Negara Malaysia: \"a contract where the guarantor conjoins the guaranteed party in assuming the latter's specified liability\" (BNM 8.1); its nature is \"to provide assurance on the fulfilment of an obligation of the guaranteed party's liability\" (BNM 9.1)."
+  },
+  {
+   "t": "p",
+   "x": "The two classical definitions differ. Ibn Qudamah joins the two liabilities in the obligation of the right itself, so the debt is owed by both. Al-Kasani joins them in the claim (*mutalabah*): the creditor may claim from both; on the view of most Hanafi teachers, the debt itself stays on the debtor (3.4 sets out this difference)."
+  },
+  {
+   "t": "h",
+   "l": 2,
+   "x": "1.2 The names and the parties",
+   "id": "crs-4"
+  },
+  {
+   "t": "p",
+   "x": "The jurists use several words for the guarantor. Ibn Qudamah: *damin*, *kafil*, *qabil*, *hamil*, *za'im* and *sabir* all mean the same (*al-Mughni* 4:400). Al-Kasani lists the words that make a guarantee: \"I am guarantor (*kafil*), or surety (*damin*), or bound (*za'im*), or liable (*gharim*), or answerable (*qabil*), or bearer (*hamil*)\", or \"you have it against me\", or \"you have it with me (*qibali*)\", or \"you have it from me (*'indi*)\" (*Bada'i'* 6:2, this manual's translation). The guarantor must be of legal capacity (BNM 11.2); the contracting parties \"shall be a natural person or a legal entity\" (BNM 11.3). The guarantor must consent: a guarantee under duress is void (*al-Mughni* 4:400). Who may stand as guarantor is set out in 3.1."
+  },
+  {
+   "t": "table",
+   "h": [
+    "Arabic",
+    "English",
+    "Who"
+   ],
+   "r": [
+    [
+     "*Kafil* (*damin*)",
+     "The guarantor",
+     "He adds his liability"
+    ],
+    [
+     "*Makful lahu* (*madmun lahu*)",
+     "The beneficiary, the creditor",
+     "He may claim from either"
+    ],
+    [
+     "*Makful 'anhu* (*madmun 'anhu*, *asil*)",
+     "The guaranteed party, the debtor",
+     "His liability is guaranteed"
+    ],
+    [
+     "*Makful bihi*",
+     "What is guaranteed",
+     "A debt, a thing, or a person's appearance"
+    ]
+   ]
+  },
+  {
+   "t": "p",
+   "x": "BNM names the three parties: \"the guarantor (kafil), the beneficiary (makful lahu), and the guaranteed party (makful 'anhu)\" (BNM 10.1(a))."
+  },
+  {
+   "t": "h",
+   "l": 2,
+   "x": "1.3 Kinds of guarantee",
+   "id": "crs-5"
+  },
+  {
+   "t": "ul",
+   "i": [
+    "**Of a debt** (*kafalah bil-dayn*, or *bil-mal*): the guarantor answers for a money debt.",
+    "**Of a thing** (*kafalah bil-'ayn*): to deliver an asset. BNM lists \"kafalah al-dayn (guarantee of a debt liability)\" and \"kafalah al-`ayn (guarantee to deliver a physical asset)\" (BNM 13.2).",
+    "**Of a person** (*kafalah bil-nafs*, *bil-badan*): to bring a person before a court or creditor (3.7). Bank Negara Malaysia's policy document is \"confined to financial guarantees (kafalah bi al-mal)\" and excludes guarantees of a person's presence or appearance (BNM 1.7); where this manual cites BNM, it is for guarantees of property.",
+    "**Of title** (*daman al-dark*): a third party's undertaking to refund the price if the goods sold turn out to belong to another (AAOIFI SS 5, 3/2). Ibn Qudamah's own position: a guarantee of title (*daman al-'uhdah*) given for the buyer against the seller \"is valid before the price is received and after it\" (*al-Mughni* 4:403, this manual's translation). He reports it allowed \"in general\" by Abu Hanifah, Malik and al-Shafi'i, and forbidden by some of al-Shafi'i's followers; al-Shafi'i: \"it is valid only after receipt\" (*al-Mughni* 4:403, this manual's translation). On the words used, Ibn Qudamah reports Abu Yusuf holding \"I guarantee his *'uhdah*\" not valid, because *'uhdah* may mean the deed, and answers that by custom it means the guarantee of the price; a guarantee of *khalas* (to secure the thing sold itself for the buyer) is void for Abu Bakr, as the page names him, and Ahmad, of a man who sold a slave and guaranteed his *khalas*, asked how he could secure it if the slave turns out to be free; if both are guaranteed together, the *khalas* is void and the *'uhdah* has two views (*al-Mughni* 4:404). Al-Kasani: a guarantee of the *dark* is valid without dispute among the Hanafis; a guarantee of the *'uhdah* is void for Abu Hanifah, because the word may mean the deed, and valid for \"the two\" (*'indahuma*, the Hanafi name for Abu Yusuf and Muhammad) (*Bada'i'* 6:9). The two books differ on whose view the deed argument is: Ibn Qudamah gives it as Abu Yusuf's, al-Kasani as Abu Hanifah's. Both are given here."
+   ]
+  },
+  {
+   "t": "p",
+   "x": "AAOIFI's standard calls personal guarantees one of several \"securities\", alongside documents, attestation, mortgages, cheques and promissory notes (SS 5, clause 1). A guarantee may be stipulated in contracts of exchange, and a bank may require one or more guarantors (SS 5, 2/1/1, 3/1/1)."
+  },
+  {
+   "t": "h",
+   "l": 2,
+   "x": "1.4 A first picture",
+   "id": "crs-6"
+  },
+  {
+   "t": "p",
+   "x": "A small firm buys equipment from a bank by murabahah and pays over two years. The bank asks for a guarantor. The firm's owner signs as guarantor. If the firm does not pay an instalment, the bank may claim from the firm or from the owner; if the owner pays, he may recover from the firm what he paid. Usmani: \"The seller in a murabahah financing can also ask the purchaser/client to furnish a guarantee from a third party. In case of default in the payment of price at the due date, the seller may have recourse to the guarantor, who will be liable to pay the amount guaranteed by him\" (Usmani, p. 90)."
+  },
+  {
+   "t": "hr"
+  },
+  {
+   "t": "h",
+   "l": 1,
+   "x": "Part 2. Kafalah in academic terms",
+   "id": "crs-7"
+  },
+  {
+   "t": "h",
+   "l": 2,
+   "x": "2.1 Why it is allowed: the evidence",
+   "id": "crs-8"
+  },
+  {
+   "t": "p",
+   "x": "**The Qur'an.** Qur'an 12:72, in AAOIFI's English: \"They said: 'We miss the great beaker of the king; for him who produces it, is (the reward of) a camel load; I will be bound by it\" (AAOIFI SS 5, App. B). In Bank Negara Malaysia's English: \"[The officials] said, \"We are missing the king's goblet.\" [And their chief added], \"He who brings it shall have a camel-load of provisions; I personally guarantee it\"\" (BNM, App. 1). Ibn Qudamah: \"Ibn Abbas said: the *za'im* is the guarantor\" (*al-Mughni* 4:400, this manual's translation). Al-Tabari reads the verse: \"I am guarantor (*kafil*) that I will pay him a camel-load of food when he brings me the king's cup\", and gives \"guarantor (*kafil*)\" from Ibn Abbas, Sa'id ibn Jubayr, Qatadah, al-Dahhak and Ibn Ishaq, and from Mujahid in one report; in other reports Mujahid says \"the *za'im* is the herald who said: O caravan\" (al-Tabari, *Jami' al-Bayan*, on Qur'an 12:72, nos. 19543-19554, this manual's translation). Al-Qurtubi asks how a camel-load could be guaranteed if it is unknown, and answers that it was known to them, like a measure; but since it was payment to the thief, \"perhaps it was valid in their law, or this was a *ju'alah*\" (a reward promised for a task) (al-Qurtubi, *al-Jami' li-Ahkam al-Qur'an*, on Qur'an 12:72, second point, this manual's translation). Some scholars, as al-Qurtubi reports, take from the verse the validity of guarantee, since the herald who guaranteed was not Joseph (fifth point). Ibn Qudamah also cites Jacob's words to his sons, for surety for a person: \"He said: I will not send him with you until you give me a pledge before God that you will bring him back to me, unless you are surrounded\" (Qur'an 12:66, this manual's translation of the verse as Ibn Qudamah quotes it, *al-Mughni* 4:415). Al-Kasani uses 12:72 for guarantees of a thing, as a rule reported of earlier nations and left unchanged (*Bada'i'* 6:8)."
+  },
+  {
+   "t": "p",
+   "x": "**The Prophet.**"
+  },
+  {
+   "t": "ul",
+   "i": [
+    "**\"The guarantor is liable.\"** Abu Umamah heard the Prophet say in the sermon of the Farewell Pilgrimage: \"The borrowed is to be returned, and the guarantor is responsible, and the debt is to be repaid\" (al-Tirmidhi, no. 1265). Al-Tirmidhi: \"The Hadith of Abu Umamah is a Hasan Gharib Hadith\"; al-Albani: *sahih*; Zai: chain *hasan* (al-Tirmidhi, no. 1265). Ibn Qudamah reports al-Tirmidhi's grade of \"the guarantor is liable\" as *hasan* (*al-Mughni* 4:400); the English al-Tirmidhi used here reads \"Hasan Gharib\". Both are given as they stand. In Ibn Majah: \"The guarantor is responsible and the debt must be repaid\" (Ibn Majah, no. 2405; al-Albani: *sahih*; Zai: *hasan*).",
+    "**Abu Qatadah and the dead man's debt.** A body was brought for the funeral prayer; the Prophet said, \"'Pray for your companion, for he owes a debt.' Abu Qatadah ... said: 'I will stand surely for him?' The Prophet (ﷺ) said: 'In full?' He said: 'In full.'\" (Ibn Majah, no. 2407; al-Albani: *sahih*; Zai: chain *sahih*). BNM gives Jabir's version, in which Abu Qatadah al-Ansari said \"I shall pay them\" (BNM, App. 1, citing Abu Dawud, no. 3343; al-Albani: *sahih*). In Abu Dawud's Arabic the debt is two dinars; the English copy used reads \"two dirhams\" (Abu Dawud, no. 3343). Ibn Qudamah gives al-Bukhari's version from Salamah ibn al-Akwa' (*al-Mughni* 4:400). Al-Kasani gives the guarantor as \"Ali or Abu Qatadah\" (*Bada'i'* 6:2).",
+    "**The Prophet as guarantor.** A creditor would not let his debtor go \"until you pay the debt or you bring me a guarantor\"; the Prophet said, \"I will be a guarantor for him\", and later paid the debt himself (Ibn Majah, no. 2406; al-Albani: *sahih*; Zai: chain *hasan*)."
+   ]
+  },
+  {
+   "t": "p",
+   "x": "**Consensus.** \"The Muslims agreed on the permissibility of guarantee in general; they differed only on branches\" (*al-Mughni* 4:400, this manual's translation). AAOIFI: \"The Fuqaha are unanimous on the permissibility of personal guarantees\" (SS 5, App. B). BNM cites Ibn Qudamah for the consensus (BNM, App. 1)."
+  },
+  {
+   "t": "p",
+   "x": "**The Ja'fari reports.** *Man la yahduruh al-faqih* has a \"Chapter on Guarantee\" (reports 3400-3405). In *al-Kafi*, vol. 5, the Book of Commerce has a chapter \"Bail out and Assignment or Referral\", whose reports nos. 1, 3, 5 and 6 are on guarantee (nos. 2 and 4 are on transfer of debt), and other reports in other chapters. The reports of *al-Faqih* are graded here by al-Behbudi; those of *al-Kafi* by al-Majlisi and al-Behbudi."
+  },
+  {
+   "t": "ul",
+   "i": [
+    "**Guarantee in sales.** Asked about \"a guarantor (kafil) and a pledge (rahn) in a deferred sale (bay' al-nasi'ah)\", Abu Abd Allah said \"There is no harm in it\" (*al-Faqih*, no. 3404, asked by Dawud ibn Sirhan; al-Behbudi: *sahih*, *Sahih al-Faqih*, p. 194). Abu Ja'far, asked about the pledge (*al-rahn*) and the guarantor (*al-kafil*) in a deferred sale (*bay' al-nasi'ah*), said: \"There is no harm in it\" (al-Kafi 5, Book of Commerce, chapter \"Security Deposit (al-Rahn) Mortgage\", no. 1, this manual's translation of the Arabic; al-Majlisi: *sahih*; al-Behbudi: not included in his *Sahih al-Kafi*). The English copy used gives the question as \"security deposit, mortgage and guarantor in transaction on credit\"; the Arabic names only the pledge and the guarantor, and this manual follows the Arabic.",
+    "**Warnings about standing surety.** Ja'far ibn Muhammad al-Sadiq (as the report names him) asked Abu al-Abbas al-Fadl ibn Abd al-Malik why he had not gone on pilgrimage; he said a guarantee held him back; the Imam said: \"What do you have to do with guarantees? Do you not know that guarantees were what destroyed the earlier generations?\" (*al-Faqih*, no. 3401; al-Behbudi: *sahih*, p. 194; the parallel in al-Kafi 5, Book of Commerce, chapter \"Bail out and Assignment or Referral\", no. 1: al-Majlisi: *hasan* like *sahih*; al-Behbudi: *sahih*). And: \"Guarantorship (kafalah) is loss, liability, and regret\" (*al-Faqih*, no. 3405; al-Behbudi: not included).",
+    "**The guaranteed debt of a dead man.** Abu Abd Allah: when a man dies in debt and someone guarantees it to the creditors, \"If the creditors agree with such guarantees, the deceased becomes free of his responsibility for payment of debts he owed\" (al-Kafi 5, Book of Commerce, chapter \"When a Man Dies Payment of his Debts becomes Due\", no. 2; al-Majlisi: *sahih*; al-Behbudi: *sahih*). Told of the man of the Ansar (the Muslims of Medina) who died owing two dinars, whose debt a relative guaranteed so that the Prophet would pray over him, Abu Abd Allah said: \"That is the right\" (al-Kafi 5, Book of Commerce, chapter \"Debts and Borrowing\", no. 2; al-Majlisi: *sahih*; al-Behbudi: not included). A report also tells that Ali ibn al-Husayn, whom the report calls Imam, guaranteed the debts of the dying Abdullah ibn al-Hasan \"until the harvest comes\", the creditors agreed, and he paid (*al-Faqih*, no. 3407; al-Behbudi: not included); in the English copy used, this report is printed after the heading of the next chapter, on transfer of debt."
+   ]
+  },
+  {
+   "t": "p",
+   "x": "One Ja'fari report qualifies the saying \"the guarantor is liable\": told by al-Husayn ibn Khalid that people say \"The guarantor (al-damin) is liable (gharim)\", Abu al-Hasan said: \"There is no liability (ghurm) upon the guarantor. The liability is upon the one who consumed the wealth.\" (*al-Faqih*, no. 3402; al-Behbudi: not included; the parallel in al-Kafi 5, Book of Commerce, chapter \"Bail out and Assignment or Referral\", no. 5: al-Majlisi: *mursal majhul*; al-Behbudi: not included). The report does not explain itself further. Set beside it the report in al-Kafi's chapter \"When a Man Dies Payment of his Debts becomes Due\", no. 2, in which the dead debtor is freed once the creditors accept the guarantee. Teach both as reports to be discussed, not as a settled rule."
+  },
+  {
+   "t": "h",
+   "l": 2,
+   "x": "2.2 A benevolent contract",
+   "id": "crs-9"
+  },
+  {
+   "t": "p",
+   "x": "The guarantor gives a free service. AAOIFI: \"giving a guarantee is one of the charitable acts that should be offered without consideration, and this ruling has generated consensus among the Fuqaha\" (SS 5, App. B). Ibn Qudamah calls it \"a donation of undertaking property\" when he argues that the guarantor need not know the creditor, as a person making a vow need not know the beneficiary (*al-Mughni* 4:400, this manual's translation). AAOIFI also reports that \"The majority of Fuqaha agree that it is prohibited to take consideration for guarantee\" (SS 5, App. B). This is the root of the fee question (4.1)."
+  },
+  {
+   "t": "h",
+   "l": 2,
+   "x": "2.3 Binding on the guarantor",
+   "id": "crs-10"
+  },
+  {
+   "t": "p",
+   "x": "\"Kafalah is binding on the guarantor\" (BNM 9.2). Ibn Qudamah: once valid, the guarantor must pay what he guaranteed and the creditor may claim from him; \"we know of no disagreement in this\", and it is \"the benefit of the guarantee\" (*al-Mughni* 4:401, this manual's translation)."
+  },
+  {
+   "t": "hr"
+  },
+  {
+   "t": "h",
+   "l": 1,
+   "x": "Part 3. The rules, with every school's position",
+   "id": "crs-11"
+  },
+  {
+   "t": "h",
+   "l": 2,
+   "x": "3.1 Whose consent is needed?",
+   "id": "crs-12"
+  },
+  {
+   "t": "table",
+   "h": [
+    "Position",
+    "Holder",
+    "Source"
+   ],
+   "r": [
+    [
+     "The guarantor's consent is required; a guarantee under duress is void; the debtor's consent is not needed (\"we know of no disagreement\")",
+     "Hanbali",
+     "*al-Mughni* 4:400"
+    ],
+    [
+     "The creditor's consent is not needed",
+     "Hanbali",
+     "*al-Mughni* 4:400"
+    ],
+    [
+     "The creditor's consent is needed, since a guarantee establishes property for a person, like a sale",
+     "Abu Hanifah and Muhammad, as Ibn Qudamah reports",
+     "*al-Mughni* 4:400"
+    ],
+    [
+     "Both views, \"like the two schools\"",
+     "al-Shafi'i's companions",
+     "*al-Mughni* 4:400 (this manual's translation)"
+    ],
+    [
+     "The pillar is offer (from the guarantor) and acceptance (from the creditor)",
+     "Abu Hanifah, Muhammad, and Abu Yusuf's later view",
+     "*Bada'i'* 6:2"
+    ],
+    [
+     "The pillar is the guarantor's offer alone",
+     "Abu Yusuf's earlier view; one of al-Shafi'i's two views",
+     "*Bada'i'* 6:2"
+    ],
+    [
+     "Effected \"by an offer from the guarantor\"",
+     "BNM",
+     "BNM 12.1"
+    ],
+    [
+     "A guarantee to a creditor absent from the session is void unless someone present accepts for him",
+     "Abu Hanifah; Muhammad",
+     "*Bada'i'* 6:6"
+    ],
+    [
+     "The same: two reports",
+     "Abu Yusuf",
+     "*Bada'i'* 6:6"
+    ],
+    [
+     "Valid (the apparent words of Muhammad in *al-Asl*, as al-Kasani reads them, on Abu Yusuf's later view)",
+     "Abu Yusuf, later view",
+     "*Bada'i'* 6:6"
+    ]
+   ]
+  },
+  {
+   "t": "p",
+   "x": "Those who need no acceptance cite Abu Qatadah: he guaranteed the dead man's debt, and no acceptance by the creditor is reported (*Bada'i'* 6:2). Ibn Qudamah, holding that the creditor's consent is not needed, cites the same guarantee, which Abu Qatadah gave, in the words of the text, \"without the consent of the one guaranteed (*al-madmun 'anhu*)\", and the Prophet allowed it (*al-Mughni* 4:400, this manual's translation). Al-Kasani labels Abu Yusuf's views differently in two places: at 6:2 the need for acceptance is \"Abu Yusuf's later view\" and the offer alone his earlier view; at 6:6 he gives as the argument of \"Abu Yusuf's later view\" that the contract is complete with the guarantor's offer (*Bada'i'* 6:2, 6:6). Both are given here as he states them. Abu Hanifah and Muhammad argue that a guarantee is not a mere undertaking but carries a transfer of ownership, which needs offer and acceptance (*Bada'i'* 6:2)."
+  },
+  {
+   "t": "p",
+   "x": "**Must the guarantor know the parties?** Not required (Ibn Qudamah, citing Ali and Abu Qatadah, who guaranteed for people they did not know). Al-Qadi: he must know both; al-Qadi also gives a second view, that only the creditor must be known. Al-Shafi'i's followers hold three views like these (*al-Mughni* 4:400). Al-Kasani requires the debtor and the creditor to be known (*Bada'i'* 6:6)."
+  },
+  {
+   "t": "p",
+   "x": "**Who may be a guarantor.** Anyone free to dispose of his property, man or woman; not an insane person or a child without discernment, \"without disagreement\" (*al-Mughni* 4:405, this manual's translation). The views differ on others:"
+  },
+  {
+   "t": "table",
+   "h": [
+    "Guarantor",
+    "Positions",
+    "Source"
+   ],
+   "r": [
+    [
+     "A spendthrift under interdiction",
+     "Not valid (Abu al-Khattab; al-Shafi'i; Ibn Qudamah prefers this); valid, claimed after the interdiction ends (al-Qadi)",
+     "*al-Mughni* 4:405"
+    ],
+    [
+     "A child with discernment",
+     "Not valid (the correct of two views, Ibn Qudamah; al-Shafi'i); Hanbali teachers also derived two reports, from the two reports on his acts with his guardian's leave, a derivation Ibn Qudamah rejects",
+     "*al-Mughni* 4:405"
+    ],
+    [
+     "A child or an insane person",
+     "Not valid: puberty and sanity are conditions for forming it (Hanafi)",
+     "*Bada'i'* 6:5"
+    ],
+    [
+     "A slave without his master's leave",
+     "Not valid (Hanbali; Ibn Abi Layla; al-Thawri; Abu Hanifah); possibly valid, claimed after his freedom (a view Ibn Qudamah gives as possible; one view of al-Shafi'i's followers); valid if for trade (Abu Thawr)",
+     "*al-Mughni* 4:405-406"
+    ],
+    [
+     "A slave, for the Hanafis",
+     "Formed but not in force: claimed after his freedom; with his master's leave, valid if he has no debts",
+     "*Bada'i'* 6:6"
+    ],
+    [
+     "A person in his last illness",
+     "Valid, from a third of his estate",
+     "*al-Mughni* 4:406; *Bada'i'* 6:6"
+    ],
+    [
+     "BNM",
+     "\"The guarantor shall have the legal capacity to enter into the kafalah contract\"; a natural person or a legal entity; more than one guarantor allowed",
+     "BNM 11.2-11.4"
+    ]
+   ]
+  },
+  {
+   "t": "p",
+   "x": "The two books report the Hanafi position on a slave without his master's leave differently: Ibn Qudamah lists Abu Hanifah among those for whom it is not valid (*al-Mughni* 4:405); al-Kasani says it is formed and claimed after his freedom (*Bada'i'* 6:6). Both are given here."
+  },
+  {
+   "t": "h",
+   "l": 2,
+   "x": "3.2 Unknown and future debts",
+   "id": "crs-13"
+  },
+  {
+   "t": "table",
+   "h": [
+    "Position",
+    "Holder",
+    "Source"
+   ],
+   "r": [
+    [
+     "A guarantee of an unknown amount (\"whatever you give him is on me\") is valid",
+     "Hanbali; Abu Hanifah; Malik",
+     "*al-Mughni* 4:401"
+    ],
+    [
+     "Not valid, as an undertaking of property must be known",
+     "al-Thawri; al-Layth; Ibn Abi Layla; al-Shafi'i; Ibn al-Mundhir",
+     "*al-Mughni* 4:401"
+    ],
+    [
+     "A guarantee of a debt not yet due (a future debt) is valid",
+     "Hanbali",
+     "*al-Mughni* 4:401"
+    ],
+    [
+     "Not valid: there is nothing yet to join to",
+     "The same holders as for an unknown debt (al-Thawri, al-Layth, Ibn Abi Layla, al-Shafi'i, Ibn al-Mundhir), as Ibn Qudamah says the dispute is the same; though al-Shafi'i's followers accept, in one view, a guarantee of a reward (*ja'alah*) before the work is done",
+     "*al-Mughni* 4:401"
+    ],
+    [
+     "A guarantee added to a future cause (\"whatever you lend him\", \"whatever he usurps from you\", \"the price of whatever you sell him\") is valid",
+     "Hanafi",
+     "*Bada'i'* 6:5"
+    ],
+    [
+     "Valid for unknown and future debts; the guarantor may withdraw from a future-debt guarantee before the debt arises, after notice",
+     "AAOIFI",
+     "SS 5, 3/2"
+    ],
+    [
+     "A guarantee may cover a liability \"already established or that will be established in the future\"",
+     "BNM",
+     "BNM 13.3(a)"
+    ],
+    [
+     "An unknown debtor (\"whoever kills you\", \"whoever buys from you\") makes it invalid",
+     "Hanafi",
+     "*Bada'i'* 6:4, 6:6"
+    ]
+   ]
+  },
+  {
+   "t": "p",
+   "x": "The Hanbali evidence: the camel-load in the verse is not a known quantity, and the hadith \"the guarantor is liable\" is general (*al-Mughni* 4:401). AAOIFI's basis is the same verse and hadith (SS 5, App. B). The IFSB notes that a \"blanket\" guarantee of an unknown amount or a future receivable \"is revocable at any time prior to the existence of the future receivable and does not qualify as an eligible CRM\" (IFSB-23, para. 251)."
+  },
+  {
+   "t": "p",
+   "x": "**Conditions and time.** AAOIFI: a guarantee may be for a fixed duration, with a ceiling, conditional, or effective from a future date (SS 5, 3/1/4). Al-Kasani: a guarantee may be made conditional on a cause of the right arising or a means to payment, such as \"if so-and-so kills you, or wounds you, or usurps from you, or if you trade with so-and-so, I am liable\", or \"if the thing sold is claimed by another\"; not on an unrelated event such as rain. \"If so-and-so usurps your estate\" is not valid for Abu Hanifah and Abu Yusuf, who hold that land cannot be usurped, and valid for Muhammad. A surety for a person may be tied to a set time (*Bada'i'* 6:4, this manual's translation). BNM: a restricted kafalah may specify \"time, effective date, trigger events, amount\" (BNM 14.3), and its terms must be consistent with the original liability (BNM 14.4)."
+  },
+  {
+   "t": "p",
+   "x": "**A guarantee to an uncertain date.** A guarantee deferred to a customary but uncertain date, such as the harvest, threshing or Nawruz: valid for the Hanafis; not valid for al-Shafi'i. To an event such as rain or wind: the term is void and the guarantee stands (*Bada'i'* 6:3). A Ja'fari report tells of a guarantee \"until the harvest comes\" which the creditors accepted (*al-Faqih*, no. 3407; al-Behbudi: not included)."
+  },
+  {
+   "t": "p",
+   "x": "**A debt due now, guaranteed to a later date.** Valid: due now from the debtor, deferred for the guarantor (Hanbali; al-Shafi'i; Ahmad, on a guarantee payable over three years), citing the report in which the Prophet said \"I will be a guarantor\" for a debtor given a month (*al-Mughni* 4:406). For the Hanafis, a deferral agreed in the guarantee itself defers the debt for both, in the apparent report; Ibn Sama'ah reports from Muhammad that it defers it for the guarantor only (*Bada'i'* 6:3). A deferred debt guaranteed as due now does not become due on the guarantor (Ibn Qudamah; another view holds it possible) (*al-Mughni* 4:407). If the guarantor of a deferred debt dies and his heirs pay, they may not claim from the debtor before the term (Hanbali; al-Shafi'i); Zufar is reported to allow it (*al-Mughni* 4:407-408)."
+  },
+  {
+   "t": "p",
+   "x": "**No option.** There is no option to withdraw in a guarantee (Hanbali; Abu Hanifah; al-Shafi'i: \"we know of no one who differs\"). If an option is stipulated: the guarantee is void (al-Qadi; al-Shafi'i's school), or possibly the condition is void and the guarantee stands (*al-Mughni* 4:414-415, this manual's translation)."
+  },
+  {
+   "t": "h",
+   "l": 2,
+   "x": "3.3 The debt of a dead debtor",
+   "id": "crs-14"
+  },
+  {
+   "t": "table",
+   "h": [
+    "Position",
+    "Holder",
+    "Source"
+   ],
+   "r": [
+    [
+     "Valid, alive or dead, solvent or bankrupt; \"the view of most of the people of knowledge\"",
+     "Hanbali; most",
+     "*al-Mughni* 4:401 (this manual's translation)"
+    ],
+    [
+     "Not valid for a dead debtor unless he left assets; if he left some, valid to that extent",
+     "Abu Hanifah, as Ibn Qudamah reports",
+     "*al-Mughni* 4:401"
+    ],
+    [
+     "Not valid for a dead bankrupt; valid if he died wealthy or left a guarantor",
+     "Abu Hanifah, as al-Kasani reports",
+     "*Bada'i'* 6:6"
+    ],
+    [
+     "Valid",
+     "Abu Yusuf and Muhammad",
+     "*Bada'i'* 6:6"
+    ],
+    [
+     "Valid; a relative's guarantee of a dead man's two dinars is \"the right\"",
+     "A report from Abu Abd Allah",
+     "al-Kafi 5, Book of Commerce, \"Debts and Borrowing\", no. 2 (al-Majlisi: *sahih*; al-Behbudi: not included)"
+    ]
+   ]
+  },
+  {
+   "t": "p",
+   "x": "Abu Hanifah's reason: a debt is a duty to act, and the dead cannot act, so it is a guarantee of a debt that has fallen (*Bada'i'* 6:6). The others cite Abu Qatadah and Ali, who guaranteed the debts of dead men who left nothing (*al-Mughni* 4:401)."
+  },
+  {
+   "t": "h",
+   "l": 2,
+   "x": "3.4 Is the debtor released by the guarantee?",
+   "id": "crs-15"
+  },
+  {
+   "t": "table",
+   "h": [
+    "Position",
+    "Holder",
+    "Source"
+   ],
+   "r": [
+    [
+     "No: the debt is in both liabilities; the debtor is released only by payment, in life and after death",
+     "Hanbali; al-Thawri; al-Shafi'i; Ishaq; Abu Ubayd; the *ashab al-ra'y*",
+     "*al-Mughni* 4:408"
+    ],
+    [
+     "A living debtor is not released, in one report only; a dead debtor has two reports: released by the guarantee alone (stated by Ahmad in the report of Yusuf ibn Musa), or only by payment",
+     "Abu Bakr Abd al-Aziz (Hanbali)",
+     "*al-Mughni* 4:409"
+    ],
+    [
+     "Yes: kafalah and transfer of debt (*hawalah*) are the same; both move the right away from the debtor",
+     "Abu Thawr; reported from Ibn Abi Layla, Ibn Shubrumah and Dawud",
+     "*al-Mughni* 4:408"
+    ],
+    [
+     "\"the debt is on one, and the claimants are two\": the guarantee gives the right to claim the guarantor, and the debt stays on the debtor; the debtor is not released \"for the generality of scholars\"",
+     "Most Hanafi teachers (*'ammat mashayikhina*)",
+     "*Bada'i'* 6:10 (this manual's translation)"
+    ],
+    [
+     "The debt itself becomes due on the guarantor, so the debt is doubled with the claim; al-Kasani reports that \"his shaykh, Imam al-Shafi'i\" (so the text reads) took this view and concluded that only debts can be guaranteed, and calls it unsound",
+     "Some Hanafi teachers; al-Shafi'i, as al-Kasani reports",
+     "*Bada'i'* 6:10"
+    ],
+    [
+     "A guarantee made on condition that the debtor is released, or \"restricted to the debt that is on him\" (the page does not say whose debt; read here as the guarantor's debt to the debtor), is a transfer of debt in substance",
+     "Hanafi",
+     "*Bada'i'* 6:10"
+    ],
+    [
+     "The guarantee releases the debtor",
+     "Ibn Abi Layla, as al-Kasani states and Ibn Qudamah reports",
+     "*Bada'i'* 6:10; *al-Mughni* 4:408"
+    ],
+    [
+     "The debt moves to the guarantor and the debtor is released, unless the creditor stipulated that he may take either; Abu Thawr held much the same",
+     "Ibn Abi Layla, as al-Qurtubi reports",
+     "al-Qurtubi, on Qur'an 12:72, sixth point"
+    ],
+    [
+     "\"If the creditors agree with such guarantees, the deceased becomes free\"",
+     "A report from Abu Abd Allah",
+     "al-Kafi 5, Book of Commerce, \"When a Man Dies Payment of his Debts becomes Due\", no. 2 (al-Majlisi: *sahih*; al-Behbudi: *sahih*)"
+    ],
+    [
+     "By implication, no: the guarantor \"conjoins\" the guaranteed party in his liability (8.1), and discharging the guarantor \"shall not affect the responsibility of the guaranteed party\" (18.1)",
+     "BNM",
+     "BNM 8.1, 18.1"
+    ]
+   ]
+  },
+  {
+   "t": "p",
+   "x": "Those who hold the debtor released cite two reports: Abu Sa'id al-Khudri's, in which the Prophet told Ali, who had guaranteed a dead man's two dirhams, \"may God free your pledge as you freed your brother's\" (from al-Daraqutni); and Jabir's, in which, after Abu Qatadah took on two dinars, the Prophet asked \"the creditor's right is due and the dead man is released from them?\" (from Ahmad's *Musnad*) (*al-Mughni* 4:408, this manual's translation). Ibn Qudamah answers with the Prophet's words when Abu Qatadah later paid: \"Now his skin has cooled\", and reads \"released\" as \"you have become the one claimed\" (*al-Mughni* 4:408, this manual's translation)."
+  },
+  {
+   "t": "h",
+   "l": 2,
+   "x": "3.5 Whom may the creditor claim first?",
+   "id": "crs-16"
+  },
+  {
+   "t": "table",
+   "h": [
+    "Position",
+    "Holder",
+    "Source"
+   ],
+   "r": [
+    [
+     "Whichever he wishes",
+     "Hanbali",
+     "*al-Mughni* 4:399"
+    ],
+    [
+     "Either, for the whole or in parts",
+     "BNM",
+     "BNM 14.6"
+    ],
+    [
+     "Either; but the guarantor may stipulate that the creditor claim first from the debtor",
+     "AAOIFI",
+     "SS 5, 3/3/1"
+    ],
+    [
+     "Not the guarantor while the debtor is present and solvent, unless the debtor has many debts (so that other creditors may compete) or is absent; if the debtor cannot pay, then the guarantor",
+     "Malik, in the Mudawwana",
+     "*al-Mudawwana* 3:110"
+    ],
+    [
+     "The guarantor is claimed only if claiming the debtor is impossible",
+     "Malik, in one of two reports from him, as Ibn Qudamah reports; Ibn Qudamah gives no second report",
+     "*al-Mughni* 4:409"
+    ],
+    [
+     "AAOIFI's basis for the first-claim condition: \"an opinion in the Maliki school of law and it is also an opinion of the Hanafis\"",
+     "AAOIFI",
+     "SS 5, App. B"
+    ],
+    [
+     "The guarantor \"may stipulate a condition that the beneficiary shall first claim from the guaranteed party\"",
+     "BNM",
+     "BNM 14.7"
+    ],
+    [
+     "As beneficiary, the bank \"should not commence any action against the guarantor, unless the IFI has first claimed the guaranteed liability against the guaranteed party and the guaranteed party is unable to settle his liability\"",
+     "BNM (guidance)",
+     "BNM 27.3"
+    ],
+    [
+     "Whichever he wishes, until he has his right",
+     "al-Thawri, the Kufans, al-Awza'i, al-Shafi'i, Ahmad and Ishaq, as al-Qurtubi reports; Malik's earlier view",
+     "al-Qurtubi, on Qur'an 12:72, sixth point"
+    ],
+    [
+     "The guarantor is taken only if the debtor is bankrupt or absent; al-Qurtubi calls this \"a good view\", while saying that analogy gives a claim on either",
+     "Malik, after he went back on his earlier view, as al-Qurtubi reports",
+     "al-Qurtubi, on Qur'an 12:72, sixth point (this manual's translation)"
+    ],
+    [
+     "\"a claim should first be made against the obligor, and then against the guarantor, unless an option is provided to make the claim against either\"",
+     "IFSB",
+     "IFSB-23, para. 250"
+    ],
+    [
+     "For capital relief, the bank must be able to pursue the guarantor \"without first having to take legal action in order to pursue the counterparty\"",
+     "IFSB",
+     "IFSB-23, para. 252(h)"
+    ]
+   ]
+  },
+  {
+   "t": "p",
+   "x": "This manual's note: para. 250 describes first claim against the debtor, \"unless an option is provided to make the claim against either\", while para. 252(h) requires direct recourse to the guarantor for capital relief; a guarantee that gives such an option may meet both."
+  },
+  {
+   "t": "h",
+   "l": 2,
+   "x": "3.6 The guarantor's recourse against the debtor",
+   "id": "crs-17"
+  },
+  {
+   "t": "p",
+   "x": "**When he may recover.** Ibn Qudamah's four cases (*al-Mughni* 4:410-411):"
+  },
+  {
+   "t": "table",
+   "h": [
+    "Case",
+    "Hanbali",
+    "Others"
+   ],
+   "r": [
+    [
+     "Guaranteed and paid at the debtor's request",
+     "Recovers",
+     "Malik, al-Shafi'i, Abu Yusuf agree; Abu Hanifah and Muhammad: only if the debtor said \"guarantee for me\" and \"pay for me\", or if they deal regularly together"
+    ],
+    [
+     "Guaranteed at his request, paid without it",
+     "Recovers",
+     "Malik; al-Shafi'i, in one of the views reported from him; a second view: no; a third view (holder not named): recovers only if recovery from the debtor was impossible"
+    ],
+    [
+     "Guaranteed without his request, paid at it",
+     "Recovers",
+     "Al-Shafi'i's apparent view: no"
+    ],
+    [
+     "Neither at his request",
+     "Two reports: recovers (Malik, Abd Allah ibn al-Hasan, Ishaq) or not (Abu Hanifah, al-Shafi'i, Ibn al-Mundhir)",
+     ""
+    ]
+   ]
+  },
+  {
+   "t": "p",
+   "x": "A guarantor who pays as a gift, not intending to recover, recovers nothing (*al-Mughni* 4:410). He recovers the lesser of what he paid and the debt; if he paid in goods, the lesser of their value and the debt; if he paid a deferred debt early, not before its term (*al-Mughni* 4:411-412). A guarantor who guaranteed at the debtor's request may require the debtor to free him once he is claimed, but not before (Ibn Qudamah's preferred view; another view allows it earlier) (*al-Mughni* 4:412). Ali and Abu Qatadah are cited for the second report in the fourth case (neither at the debtor's request), but Ibn Qudamah answers that they paid as a gift (*al-Mughni* 4:411)."
+  },
+  {
+   "t": "p",
+   "x": "**The frameworks.** AAOIFI distinguishes a guarantee with recourse, given \"at the request or with the consent of the debtor\", from a non-recourse \"voluntary guarantee\" given without it (SS 5, 3/1/2); a bank may not give a non-recourse guarantee unless its shareholders and investors have authorised donations (3/1/3). BNM: \"The guarantor shall have the right of recourse against the guaranteed party even though the kafalah is given on a voluntary basis\" (BNM 16.1)."
+  },
+  {
+   "t": "p",
+   "x": "**How much.** Only what he paid. AAOIFI: if the guarantor obtains a discount, \"the guarantor is entitled to recover only the amount he has actually paid to the creditor; he cannot demand that the debtor pay the debt in full ignoring the discount\", a rule meant to prevent a procedure that \"potentially leads to\" riba (SS 5, 3/3/2). AAOIFI adds: if he settles the debt with a commodity of a different type, he recovers \"the exact amount of the commodity provided as consideration for the debt, or the exact amount of the debt, whichever is less\" (SS 5, 3/3/2). BNM: \"only entitled to recourse up to the amount he has paid\" (16.2, a standard), though he may also recover \"the total cost associated with payment\" (16.3, guidance); his recourse may be set off against a debt he owes the debtor (16.4); and it \"arises subsequent to the payment to the beneficiary or at such times as agreed\" (16.5). Late payment of the recourse amount attracts late payment charges as the authorities set them (BNM 16.6, 26.1). Subject to the creditor's consent, the guarantor may settle by paying an agreed amount (BNM 13.4). Ja'fari: asked about a man who gave a guarantee for another and then made a settlement on it, Abu Abd Allah said: \"He has only what he settled for\" (al-Kafi 5, Book of Commerce, chapter \"Mutual Settlement\", no. 7, this manual's translation of the Arabic; al-Majlisi: *muwaththaq* like *sahih*; al-Behbudi: not included). The English copy used reads \"He can only have the actual amount the man owes to him\", which does not match the Arabic; this manual follows the Arabic."
+  },
+  {
+   "t": "p",
+   "x": "**A guarantor's discount before maturity.** In the Mudawwana, a guarantor of a 1,000-dirham debt due later may not settle it with the creditor for 100 paid before the term: \"Malik said: this is not right from the debtor himself, so how from the guarantor\", because it is a form of \"reduce for me and I will pay early\". After the term falls due, the same settlement for 100 \"is allowed in Malik's view\", and the guarantor recovers only the 100 he paid (*al-Mudawwana* 3:111, this manual's translation)."
+  },
+  {
+   "t": "h",
+   "l": 2,
+   "x": "3.7 Surety for a person (*kafalah bil-nafs*)",
+   "id": "crs-18"
+  },
+  {
+   "t": "table",
+   "h": [
+    "Position",
+    "Holder",
+    "Source"
+   ],
+   "r": [
+    [
+     "Valid, \"in the view of most of the people of knowledge\"",
+     "Shurayh, Malik, al-Thawri, al-Layth, Abu Hanifah; Hanbali",
+     "*al-Mughni* 4:415 (this manual's translation)"
+    ],
+    [
+     "\"Weak\", in some of his statements. His followers differ: some say it is valid, with one view only, and that he meant weak by analogy though established by consensus and report; others give two views, one that it is not valid",
+     "al-Shafi'i and his followers, as Ibn Qudamah reports",
+     "*al-Mughni* 4:415"
+    ],
+    [
+     "Surety for a person, a thing or an act is not valid",
+     "al-Shafi'i, as al-Kasani reports",
+     "*Bada'i'* 6:8"
+    ],
+    [
+     "Valid, as a guarantee of an act (handing over the person)",
+     "Hanafi",
+     "*Bada'i'* 6:7-6:8"
+    ],
+    [
+     "If the surety does not produce the person, he owes what the person owes",
+     "Hanbali (citing \"the guarantor is liable\")",
+     "*al-Mughni* 4:415"
+    ],
+    [
+     "He does not pay",
+     "\"Most of them\", as Ibn Qudamah words it (the page does not say whom he means)",
+     "*al-Mughni* 4:415"
+    ],
+    [
+     "If he does not produce him, he pays the money and recovers it from the debtor, unless he stipulated that he guarantees only the person",
+     "Malik, al-Layth and al-Awza'i, as al-Qurtubi reports",
+     "al-Qurtubi, on Qur'an 12:72, fifth point"
+    ],
+    [
+     "He does not owe the debt if the person dies",
+     "the Kufans; al-Shafi'i, in the better-known of his two views, as al-Qurtubi reports",
+     "al-Qurtubi, on Qur'an 12:72, fifth point"
+    ],
+    [
+     "The surety is detained and told to bring his man",
+     "Ali, as reported",
+     "*al-Faqih*, no. 3400 (al-Behbudi: not included); al-Kafi 5, Book of Commerce, \"Bail out and Assignment or Referral\", no. 6 (al-Majlisi: *muwaththaq*; al-Behbudi: not included)"
+    ],
+    [
+     "A surety for an absent person is given time to bring him; if he does not and his inability is not shown, he is imprisoned until it is; then released and given time",
+     "Hanafi",
+     "*Bada'i'* 6:10"
+    ],
+    [
+     "A surety who promised to produce a man by a date, or else \"he will owe such-and-such amount of dirhams\": if he produces him, he owes nothing; he owes the dirhams only if he began with them",
+     "A report from Abu Abd Allah",
+     "*al-Faqih*, no. 3403 (al-Behbudi: *sahih*, p. 194); parallel, al-Kafi 5, Book of Commerce, \"Bail out and Assignment or Referral\", no. 3: where the creditor said \"bring him, or else you owe five hundred dirhams\", the surety owes the person and not the dirhams; where the surety said \"I owe five hundred dirhams if I do not hand him over to you\", the dirhams bind him (al-Majlisi: *muwaththaq*; al-Behbudi: *sahih*; this manual's translation of the Arabic)"
+    ],
+    [
+     "\"Surety for his person; if I do not bring him tomorrow I owe 1,000\", without saying it is the 1,000 he owes: binding",
+     "Abu Hanifah; Abu Yusuf",
+     "*Bada'i'* 6:4"
+    ],
+    [
+     "Not binding",
+     "Muhammad",
+     "*Bada'i'* 6:4"
+    ],
+    [
+     "Not valid for a person liable to a fixed punishment, God's or a person's",
+     "Most (Shurayh, al-Hasan, Ishaq, Abu Ubayd, Abu Thawr, the *ashab al-ra'y*); Hanbali",
+     "*al-Mughni* 4:416"
+    ],
+    [
+     "Not valid in God's punishments; in punishments due to a person, two statements: \"no kafalah in hudud of a human\", and \"kafalah is allowed for one who owes a right or a hadd\"",
+     "al-Shafi'i",
+     "*al-Mughni* 4:416 (this manual's translation)"
+    ],
+    [
+     "No guarantee of the punishment itself; but a surety for the person of one who owes retaliation, or the fixed punishment for slander or theft, is valid if he offers it, \"without dispute among our companions\"; whether the judge may compel him to give one: no (Abu Hanifah), yes (Abu Yusuf, Muhammad)",
+     "Hanafi",
+     "*Bada'i'* 6:8 (this manual's translation)"
+    ],
+    [
+     "\"There is no guarantee (kafalah) in matters involving prescribed punishments (hudud)\"",
+     "Ali, as reported",
+     "*al-Faqih*, no. 3400 (al-Behbudi: not included)"
+    ],
+    [
+     "No surety in hudud; the accused is held until his case is looked into",
+     "al-Qurtubi",
+     "al-Qurtubi, on Qur'an 12:72, seventh point"
+    ],
+    [
+     "Surety allowed in hudud and retaliation (for three days, where the claimant says his proof is at hand); al-Qurtubi calls this an irregular view",
+     "Abu Yusuf and Muhammad, as al-Qurtubi reports",
+     "al-Qurtubi, on Qur'an 12:72, seventh point"
+    ],
+    [
+     "Valid for an absent or imprisoned person",
+     "Hanbali",
+     "*al-Mughni* 4:416"
+    ],
+    [
+     "Valid; in such cases the guarantee is \"most allowable\"",
+     "Hanafi, as al-Kasani gives it",
+     "*Bada'i'* 6:6 (this manual's translation)"
+    ],
+    [
+     "Not valid for an absent or imprisoned person",
+     "Abu Hanifah, as Ibn Qudamah reports",
+     "*al-Mughni* 4:416"
+    ],
+    [
+     "If the absent person's whereabouts are unknown, the surety owes what he owes",
+     "al-Qadi",
+     "*al-Mughni* 4:416"
+    ],
+    [
+     "He owes it only after the time to bring him has passed",
+     "Apparently al-Qadi again (the page says \"and he said in another place\")",
+     "*al-Mughni* 4:416"
+    ]
+   ]
+  },
+  {
+   "t": "p",
+   "x": "Ibn Qudamah and al-Kasani report the Hanafi position on surety for one liable to a fixed punishment differently: Ibn Qudamah lists the *ashab al-ra'y* among those who forbid it; al-Kasani allows surety for the person, though not for the punishment itself. Both are given here."
+  },
+  {
+   "t": "h",
+   "l": 2,
+   "x": "3.8 What may be guaranteed",
+   "id": "crs-19"
+  },
+  {
+   "t": "ul",
+   "i": [
+    "**Only lawful obligations.** \"The subject matter of the kafalah shall not be any obligation arising from Shariah non-compliant contracts or activities\" (BNM 13.1). AAOIFI: a bank may not issue a letter of guarantee for an applicant who will use it \"to acquire an interest-based loan or to conclude a prohibited transaction\" (SS 5, 6/1/3).",
+    "**Not the capital of a trust or partnership** (3.10). Ibn Qudamah: things held in trust (a deposit, a leased thing, partnership or mudarabah property, goods given to a fuller or tailor) may not be guaranteed if no fault is done; a guarantee against the holder's fault is valid on the apparent words of Ahmad (*al-Mughni* 4:403). Al-Kasani: things held in trust may not be guaranteed (*Bada'i'* 6:7).",
+    "**Other debts.** A reward under *ja'alah*: valid (Hanbali); not, in one view of al-Shafi'i's followers. The price of freedom under *kitabah*: not valid (one Hanbali report; al-Shafi'i and most), valid (another report). The goods owed in salam: two Hanbali reports, valid (Ibn Qudamah calls it more correct) or not (*al-Mughni* 4:402).",
+    "**The price paid in salam.** In the Mudawwana, a guarantee of the price (*ra's al-mal*) of a salam, to be returned if the goods are not delivered, is \"not good in this sale, and this is forbidden\" (*al-Mudawwana* 3:111, this manual's translation). On guarantees of the goods in salam, see the salam manual, 3.10."
+   ]
+  },
+  {
+   "t": "h",
+   "l": 2,
+   "x": "3.9 How the guarantee ends",
+   "id": "crs-20"
+  },
+  {
+   "t": "ul",
+   "i": [
+    "**Payment** by the debtor, his agent or the guarantor; set-off between creditor and debtor; the creditor's waiver of the whole debt; or expiry of the guarantee period (BNM 19.1).",
+    "**Release.** If the creditor releases the debtor, the guarantor is released (\"we know of no disagreement\"); if he releases the guarantor, the debt remains (AAOIFI SS 5, 3/3/2; *al-Mughni* 4:409). BNM: release of the guarantor \"shall not affect the responsibility of the guaranteed party\"; but if the debtor paid a fee for the guarantee, it may not be dissolved without his consent (BNM 18.1-18.2).",
+    "**The guarantor's death.** Before the obligation is due, the liability ends unless the contract allows a claim on his estate; after it is due, the creditor may claim from the debtor first and then from the estate (BNM 14.14-14.15).",
+    "**The debtor's death or early acceleration.** The kafalah \"remains enforceable unless otherwise specified\" (BNM 14.8).",
+    "**More time for the debtor.** An extension to the debtor may extend the guarantee, but only with the guarantor's consent; an extension to the guarantor alone does not extend the debtor (BNM 14.10-14.12).",
+    "**Other BNM rules.** The offer may be oral, written or by any method that can be evidenced (12.2); the guarantor may ask for collateral (14.9); several guarantors may agree priority, limits and joint or several liability (14.13); a guarantor who fails to pay \"shall be subjected to the same actions as may be taken against the guaranteed party\" (16.7)."
+   ]
+  },
+  {
+   "t": "h",
+   "l": 2,
+   "x": "3.10 No guarantee in trust contracts",
+   "id": "crs-21"
+  },
+  {
+   "t": "p",
+   "x": "AAOIFI gives the reason: such a guarantee is against the nature of trust contracts (SS 5, 2/2/1)."
+  },
+  {
+   "t": "ul",
+   "i": [
+    "**AAOIFI:** it is not permissible to stipulate a guarantee or mortgage \"in trust (fiduciary) contracts, e.g. agency contracts or contracts of deposits\", unless it covers misconduct, negligence or breach of conditions; the prohibition \"is more stringent in Musharakah and Mudarabah contracts\", where it is not permitted to require a manager, investment agent or partner to guarantee the capital or a profit, nor may these contracts \"be marketed or operated as a guaranteed investment\" (SS 5, 2/2/1).",
+    "**Agency and guarantee together.** \"It is not permissible to combine agency and personal guarantees in one contract at the same time\"; a guarantee by an investment agent \"turns the transaction into an interest-based loan\"; a voluntary guarantee given separately makes him a guarantor \"in a different capacity\" (SS 5, 2/2/2).",
+    "**Currency risk.** A bank managing mudarabah, musharakah or investment agency funds may not guarantee investors against exchange-rate movements (SS 5, 3/3/4).",
+    "**Leased assets.** A lessor may not require the lessee to guarantee the leased asset, except for misconduct, negligence or breach (SS 5, 2/3).",
+    "**A third party may.** A third party, other than the mudarib, the investment agent or a partner, may \"undertake voluntarily that he will compensate the investment losses\", if the undertaking is not linked to the financing contract (SS 5, 6/6). The IFSB: such an undertaking should be \"a free-of-charge Sharīʻah-compliant undertaking (whether in the form of kafālah in the case of debts or in the form of a promise to donate)\" (IFSB-23, footnote 97).",
+    "**BNM:** an agent may separately guarantee a third party's obligation to the principal, but \"must not guarantee his own performance under a wakalah contract or the investment capital or return\" (BNM Wakalah PD 18.1-18.3); \"the agent must not guarantee the capital or return on the investment in any form\" (20.2). The principal may require \"an independent third party guarantee on the capital\" (20.6), executed as a separate contract, and \"where the third party guarantor is an entity, it shall not be a related party to the agent\" (20.7).",
+    "**Who may be the third party: the frameworks differ.** AAOIFI quotes the Fiqh Academy: the third party must be \"independent personally and in terms of financial liability from the two parties to the contract\" (SS 5, App. B). BNM bars a related-party guarantor of capital in investment agency (Wakalah PD 20.7(b)). The SC Guidelines allow guarantees \"By third party, companies with common shareholders with the issuer or associate company of the issuer\": in sukuk musharakah and mudharabah, of \"the capital and profit amount\" (SC 26.22(a)(i)); in sukuk wakalah bi al-istithmar, of \"the nominal amount of the sukuk, profit or rental\" arising from sale and lease contracts and of \"the capital and profit amount\" arising from musharakah, mudharabah and wakalah contracts (SC 26.23(a)(i)-(ii)); and a guarantee by the wakil of amounts due under sale and lease contracts in wakalah sukuk (26.23(b)). See 4.5."
+   ]
+  },
+  {
+   "t": "h",
+   "l": 2,
+   "x": "3.11 Summary: where the sources differ",
+   "id": "crs-22"
+  },
+  {
+   "t": "p",
+   "x": "Every disagreement set out in Parts 1 to 3, with every holder named there. The section number shows where the sources are given."
+  },
+  {
+   "t": "table",
+   "h": [
+    "Question",
+    "Positions (holders)",
+    "See"
+   ],
+   "r": [
+    [
+     "Guarantee of title",
+     "Valid before and after the price is received (Ibn Qudamah); allowed in general (Abu Hanifah; Malik; al-Shafi'i, as Ibn Qudamah reports); only after receipt (al-Shafi'i); forbidden (some of al-Shafi'i's followers). The word *'uhdah*: void, since it may mean the deed (Abu Yusuf, as Ibn Qudamah reports; Abu Hanifah, as al-Kasani reports), valid by custom (Ibn Qudamah), valid (\"the two\", as al-Kasani reports). *Khalas*: void (Abu Bakr; Ahmad's question)",
+     "1.3"
+    ],
+    [
+     "Reading of *za'im* in Qur'an 12:72",
+     "Guarantor (Ibn Abbas; Sa'id ibn Jubayr; Qatadah; al-Dahhak; Ibn Ishaq; Mujahid, in one report; al-Tabari); the herald (Mujahid, in other reports). Evidence for guarantee (some scholars, as al-Qurtubi reports; al-Kasani, for a guarantee of a thing); perhaps valid in their law, or a *ju'alah* (al-Qurtubi)",
+     "2.1"
+    ],
+    [
+     "Reading of \"the guarantor is liable\"",
+     "The guarantor is liable (the hadith as al-Tirmidhi and Ibn Majah give it); \"There is no liability (ghurm) upon the guarantor. The liability is upon the one who consumed the wealth\" (Abu al-Hasan, in the Ja'fari report: al-Faqih 3402; al-Kafi 5, Book of Commerce, \"Bail out and Assignment or Referral\", no. 5)",
+     "2.1"
+    ],
+    [
+     "The creditor's consent or acceptance",
+     "Not needed (Hanbali; Abu Yusuf's earlier view; one of al-Shafi'i's views; BNM: \"by an offer from the guarantor\"); needed (Abu Hanifah; Muhammad; Abu Yusuf's later view); both views (al-Shafi'i's followers). A creditor absent from the session: void unless someone accepts for him (Abu Hanifah; Muhammad), two reports (Abu Yusuf), valid (Abu Yusuf's later view, on Muhammad's words in *al-Asl*). Al-Kasani gives \"Abu Yusuf's later view\" on both sides (*Bada'i'* 6:2, 6:6)",
+     "3.1"
+    ],
+    [
+     "Must the guarantor know the parties?",
+     "No (Ibn Qudamah); both (al-Qadi); only the creditor (al-Qadi's second view); three views (al-Shafi'i's followers); both must be known (al-Kasani)",
+     "3.1"
+    ],
+    [
+     "A spendthrift, a discerning child or a slave as guarantor",
+     "Spendthrift: not valid (Abu al-Khattab; al-Shafi'i; Ibn Qudamah), valid later (al-Qadi). Discerning child: not valid (Ibn Qudamah; al-Shafi'i; the Hanafis); two reports derived by Hanbali teachers, a derivation Ibn Qudamah rejects. Slave without leave: not valid (Hanbali; Ibn Abi Layla; al-Thawri; Abu Hanifah, as Ibn Qudamah reports), possibly valid after freedom (a view Ibn Qudamah gives as possible; one view of al-Shafi'i's followers), formed and claimed after freedom (the Hanafis, as al-Kasani reports), valid if for trade (Abu Thawr)",
+     "3.1"
+    ],
+    [
+     "An unknown debt",
+     "Valid (Hanbali; Abu Hanifah; Malik; AAOIFI 3/2); not valid (al-Thawri; al-Layth; Ibn Abi Layla; al-Shafi'i; Ibn al-Mundhir)",
+     "3.2"
+    ],
+    [
+     "A future debt",
+     "Valid (Hanbali; AAOIFI 3/2; BNM 13.3(a); the Hanafis, for a guarantee added to a future cause); not valid (the same holders as for an unknown debt, as Ibn Qudamah says); \"blanket\" guarantees of future receivables not eligible for capital relief (IFSB 251)",
+     "3.2"
+    ],
+    [
+     "An unknown debtor",
+     "Not valid (the Hanafis)",
+     "3.2"
+    ],
+    [
+     "\"If so-and-so usurps your estate\"",
+     "Not valid (Abu Hanifah; Abu Yusuf); valid (Muhammad)",
+     "3.2"
+    ],
+    [
+     "A guarantee to an uncertain date",
+     "Harvest, threshing, Nawruz: valid (the Hanafis; a Ja'fari report of a guarantee \"until the harvest\"), not valid (al-Shafi'i)",
+     "3.2"
+    ],
+    [
+     "A debt due now, guaranteed to a later date",
+     "Deferred for the guarantor only (Hanbali; al-Shafi'i; Ahmad); deferred for both (the Hanafis' apparent report); for the guarantor only (Muhammad, in Ibn Sama'ah's report)",
+     "3.2"
+    ],
+    [
+     "A deferred debt guaranteed as due now",
+     "Does not become due on the guarantor (Ibn Qudamah); possible (another view, holder not named)",
+     "3.2"
+    ],
+    [
+     "Heirs of a dead guarantor of a deferred debt",
+     "May not claim the debtor before the term (Hanbali; al-Shafi'i); may (Zufar, as reported)",
+     "3.2"
+    ],
+    [
+     "An option stipulated in a guarantee",
+     "Guarantee void (al-Qadi; al-Shafi'i's school); possibly only the condition void (Ibn Qudamah)",
+     "3.2"
+    ],
+    [
+     "The debt of a dead debtor who left nothing",
+     "Valid (Hanbali; \"most of the people of knowledge\"; Abu Yusuf; Muhammad; a Ja'fari report, al-Kafi 5, Book of Commerce, \"Debts and Borrowing\", no. 2); not valid unless he left assets, and valid to the extent of what he left (Abu Hanifah, as Ibn Qudamah reports); valid if he left assets or a guarantor (Abu Hanifah, as al-Kasani reports)",
+     "3.3"
+    ],
+    [
+     "Is the debtor released by the guarantee?",
+     "No (Hanbali; al-Thawri; al-Shafi'i; Ishaq; Abu Ubayd; the *ashab al-ra'y*; most Hanafi teachers, with the debt on the debtor only; BNM 8.1 and 18.1, by implication); the debt itself due on both (some Hanafi teachers; al-Shafi'i, as al-Kasani reports); a dead debtor released by the guarantee alone (Ahmad, in Yusuf ibn Musa's report, as Abu Bakr Abd al-Aziz gives it), or only by payment (the other report); yes (Abu Thawr; Ibn Abi Layla, stated by al-Kasani and reported by Ibn Qudamah, and, unless the creditor stipulated that he may take either, as al-Qurtubi reports; reported from Ibn Shubrumah and Dawud); a dead debtor freed if the creditors accept the guarantee (a Ja'fari report, al-Kafi 5, Book of Commerce, \"When a Man Dies Payment of his Debts becomes Due\", no. 2); a guarantee on condition of release is a transfer of debt (Hanafi)",
+     "3.4"
+    ],
+    [
+     "Whom the creditor may claim first",
+     "Either (Hanbali; BNM 14.6; AAOIFI 3/3/1; al-Thawri, the Kufans, al-Awza'i, al-Shafi'i, Ahmad, Ishaq and Malik's earlier view, as al-Qurtubi reports); only if the debtor is bankrupt or absent (Malik's later view, as al-Qurtubi reports, who calls it \"a good view\"); the guarantor may stipulate that the debtor be claimed first (AAOIFI 3/3/1; BNM 14.7; and, as AAOIFI reports its basis, an opinion in the Maliki school and of the Hanafis); not the guarantor while the debtor is present and solvent (Malik, in the Mudawwana); only if claiming the debtor is impossible (Malik, in one of two reports, as Ibn Qudamah reports); the bank as beneficiary claims the debtor first (BNM 27.3, guidance); the debtor first, unless an option to claim either is given (IFSB 250); direct claim on the guarantor required for capital relief (IFSB 252(h))",
+     "3.5"
+    ],
+    [
+     "Recourse when guaranteed and paid at the debtor's request",
+     "Recovers (Hanbali; Malik; al-Shafi'i; Abu Yusuf); only if the debtor said \"guarantee for me\" and \"pay for me\", or they deal regularly (Abu Hanifah; Muhammad)",
+     "3.6"
+    ],
+    [
+     "Recourse when guaranteed at his request, paid without it",
+     "Recovers (Hanbali; Malik; al-Shafi'i, in one view); does not (a second view); only if recovery from the debtor was impossible (a third view, holder not named)",
+     "3.6"
+    ],
+    [
+     "Recourse when guaranteed without his request, paid at it",
+     "Recovers (Hanbali); does not (al-Shafi'i's apparent view)",
+     "3.6"
+    ],
+    [
+     "Recourse when neither at his request",
+     "Recovers (one Hanbali report; Malik; Abd Allah ibn al-Hasan; Ishaq); does not (the other Hanbali report; Abu Hanifah; al-Shafi'i; Ibn al-Mundhir; AAOIFI 3/1/2-3/1/3, which calls this a non-recourse voluntary guarantee); always a right of recourse, even if voluntary (BNM 16.1)",
+     "3.6"
+    ],
+    [
+     "May the guarantor make the debtor free him before he is claimed?",
+     "Not before he is claimed (Ibn Qudamah's preferred view); he may (another view, holder not named)",
+     "3.6"
+    ],
+    [
+     "How much the guarantor recovers",
+     "What he paid, or the lesser of that and the debt (Ibn Qudamah; AAOIFI 3/3/2; BNM 16.2); plus the cost of payment (BNM 16.3); a settlement before the term not allowed, after it allowed, recovering what was paid (Malik, in the Mudawwana); a guarantor who settled has only what he settled for (a Ja'fari report, al-Kafi 5, Book of Commerce, \"Mutual Settlement\", no. 7)",
+     "3.6"
+    ],
+    [
+     "Surety for a person",
+     "Valid (Shurayh; Malik; al-Thawri; al-Layth; Abu Hanifah; Hanbali; the Hanafis, as al-Kasani gives it); \"weak\" (al-Shafi'i, in some statements), with his followers divided; not valid (al-Shafi'i, as al-Kasani reports)",
+     "3.7"
+    ],
+    [
+     "A surety who fails to produce the person",
+     "Owes what the person owes (Hanbali); pays the money and recovers it, unless he guaranteed only the person (Malik, al-Layth and al-Awza'i, as al-Qurtubi reports); not liable for the debt if the person dies (the Kufans; al-Shafi'i, in the better-known view, as al-Qurtubi reports); does not (\"most of them\", as Ibn Qudamah words it); is detained and told to bring him (Ali, in the Ja'fari reports); is given time, then imprisoned until his inability is shown (Hanafi); owes a stated sum only if he undertook it himself (reports from Abu Abd Allah: al-Faqih 3403; al-Kafi 5, Book of Commerce, \"Bail out and Assignment or Referral\", no. 3); \"if I do not bring him I owe 1,000\": binding (Abu Hanifah; Abu Yusuf), not (Muhammad)",
+     "3.7"
+    ],
+    [
+     "Surety for one liable to a fixed punishment",
+     "Not valid (Shurayh; al-Hasan; Ishaq; Abu Ubayd; Abu Thawr; the *ashab al-ra'y*, as Ibn Qudamah reports; Hanbali; al-Shafi'i, in God's punishments; Ali, in a Ja'fari report); in punishments due to a person, two statements of al-Shafi'i (not valid / valid); surety for the person valid if he offers it, not for the punishment itself (the Hanafis, as al-Kasani reports), with Abu Hanifah against compelling him and Abu Yusuf and Muhammad for it; no surety in hudud (al-Qurtubi); allowed in hudud and retaliation (Abu Yusuf and Muhammad, as al-Qurtubi reports, who calls it irregular)",
+     "3.7"
+    ],
+    [
+     "Surety for an absent or imprisoned person",
+     "Valid (Hanbali; the Hanafis, as al-Kasani gives it); not valid (Abu Hanifah, as Ibn Qudamah reports); whereabouts unknown: owes at once (al-Qadi), or only after time has passed (apparently al-Qadi again, \"in another place\")",
+     "3.7"
+    ],
+    [
+     "A guarantee of goods owed in salam, of a *ja'alah* reward, of *kitabah*",
+     "Salam goods: two Hanbali reports. *Ja'alah*: valid (Hanbali), not (one view of al-Shafi'i's followers). *Kitabah*: not valid (one Hanbali report; al-Shafi'i and most), valid (another report)",
+     "3.8"
+    ],
+    [
+     "Who may be the third-party guarantor of capital",
+     "Independent of both parties (AAOIFI, quoting the Fiqh Academy); not a related party of the agent (BNM Wakalah PD 20.7(b)); companies with common shareholders, or associate companies, may guarantee capital and profit in musharakah and mudharabah sukuk, and the nominal amount, profit or rental and the capital and profit in wakalah sukuk (SC 26.22(a)(i), 26.23(a)(i)-(ii))",
+     "3.10"
+    ],
+    [
+     "Fee for a guarantee",
+     "Not allowed: Usmani says the classical literature is \"almost unanimous\", AAOIFI that \"The majority of Fuqaha agree\" (App. B); costs only (AAOIFI 3/1/5, 6/1/1-6/1/2; IFSB fn 97, in its context); no fee for a letter of guarantee, administrative expenses up to actual cost (Fiqh Academy Res. 12 (12/2)); \"without any consideration being received by the guarantor\" for capital relief (IFSB 250); no fee until a larger forum of scholars rules, expenses only (Usmani's own position); being reconsidered by some contemporary scholars (as Usmani reports); a fee allowed (BNM 15.1-15.2, guidance; SC 26.18)",
+     "4.1"
+    ]
+   ]
+  },
+  {
+   "t": "hr"
+  },
+  {
+   "t": "h",
+   "l": 1,
+   "x": "Part 4. Kafalah in practice",
+   "id": "crs-23"
+  },
+  {
+   "t": "h",
+   "l": 2,
+   "x": "4.1 The fee question",
+   "id": "crs-24"
+  },
+  {
+   "t": "p",
+   "x": "**The classical rule.** Usmani: \"The classical Fiqh literature is almost unanimous on the point that the guarantee is a voluntary transaction and no fee can be charged on a guarantee. The most the guarantor can do is to claim his actual secretarial expenses ...\" (Usmani, p. 90). His reason, with an example: a lender who actually pays out money may not charge for it, since that is interest, so a guarantor who only promises to pay should not either; in his example, A has borrowed 100 dollars from B; C, who pays B now and asks A for 110 later, may not charge the 10 dollars, since it is interest, so D, who merely stands as guarantor, should not be able to charge 10 dollars for it either (Usmani, pp. 90-91). AAOIFI: a guarantee \"indicates a readiness to give away the amount of a loan\", so taking a fee for it is like taking a fee for the loan itself, \"considered to be Riba\"; and \"The majority of Fuqaha agree that it is prohibited to take consideration for guarantee\" (SS 5, App. B)."
+  },
+  {
+   "t": "p",
+   "x": "**Some contemporary scholars, as Usmani reports.** They \"feel that guarantee has become a necessity, especially in international trade\"; they say the prohibition \"is not based on any specific injunction of the Holy Qur'an or the Sunnah\", but deduced from the ban on usury; and that modern guarantees need \"a number of studies and a lot of secretarial work\" (Usmani, p. 91)."
+  },
+  {
+   "t": "p",
+   "x": "**Usmani's own position.** \"The question still needs further research and should be placed before a larger forum of scholars. However, unless a definite ruling is given by such a forum, no guarantee fee should be charged or paid by an Islamic financial institution. Instead, they can charge or pay a fee to cover expenses incurred in the process of issuing a guarantee\" (Usmani, p. 91)."
+  },
+  {
+   "t": "p",
+   "x": "**The frameworks.**"
+  },
+  {
+   "t": "table",
+   "h": [
+    "Position",
+    "Holder",
+    "Source"
+   ],
+   "r": [
+    [
+     "\"It is not permissible to take any remuneration whatsoever for providing a personal guarantee per se\", nor to pay a commission for obtaining one; actual expenses may be claimed",
+     "AAOIFI",
+     "SS 5, 3/1/5"
+    ],
+    [
+     "No fee for a letter of guarantee as consideration for the guarantee itself, since amount and duration are what such fees price; administrative expenses allowed, not above what others charge for the service",
+     "AAOIFI",
+     "SS 5, 6/1/1-6/1/2"
+    ],
+    [
+     "A third-party undertaking \"for a fee is not Sharīʻah-compliant unless the fee is based on actual and direct costs\" (said of a third-party undertaking to make good impairment losses in a diminishing musharakah)",
+     "IFSB",
+     "IFSB-23, footnote 97 (to para. 206)"
+    ],
+    [
+     "Guarantee eligible for capital relief \"without any consideration being received by the guarantor\"",
+     "IFSB",
+     "IFSB-23, para. 250"
+    ],
+    [
+     "\"The guarantor may impose a fee for providing the kafalah service\", fixed or \"a percentage of the guaranteed amount\"",
+     "BNM (guidance paragraphs)",
+     "BNM 15.1-15.2"
+    ],
+    [
+     "\"Kafalah may be provided with or without the imposition of fee\"",
+     "SC",
+     "SC Guidelines, 26.18"
+    ],
+    [
+     "No fee for issuing a letter of guarantee, \"whether it is with or without a coverage\"; administrative expenses allowed \"provided that they do not exceed the actual costs for the services of the same kind\"; in its preamble: where there is cover, the relationship between applicant and issuer \"is that of an agency; and an agency may exist with or without a fee\"",
+     "International Islamic Fiqh Academy",
+     "Res. 12 (12/2), 2nd session, Jeddah, 10-16 Rabi' al-Awwal 1406 AH (22-28 December 1985)"
+    ]
+   ]
+  },
+  {
+   "t": "p",
+   "x": "The teacher should present this as an open difference between frameworks, not settle it."
+  },
+  {
+   "t": "h",
+   "l": 2,
+   "x": "4.2 Bank guarantees and letters of guarantee",
+   "id": "crs-25"
+  },
+  {
+   "t": "p",
+   "x": "BNM's examples of the bank as guarantor: \"bank guarantee, standby letter of credit and shipping guarantee\"; as beneficiary, it accepts third-party guarantees for financing (BNM 20.1). Requirements include credit appraisal of the guaranteed party (26.2) and periodic valuation of collateral that is not cash (26.4); the bank \"may require\" collateral (26.3, guidance); clear terms where several guarantors are involved (26.6), disclosure (26.7-26.8), and honouring valid claims (26.9). As beneficiary, the bank must ensure the guarantee is effective as a risk mitigant and explain its terms to the guarantor (27.1-27.2)."
+  },
+  {
+   "t": "p",
+   "x": "AAOIFI: letters of guarantee may be \"preliminary or final\", with cover or without it, the cover full or partial; the expenses charged may reflect the actual service of providing cover (SS 5, 6/1/1-6/1/2). Documentary credits are covered by AAOIFI SS 14 (SS 5, 6/2)."
+  },
+  {
+   "t": "h",
+   "l": 2,
+   "x": "4.3 Guarantees alongside other contracts",
+   "id": "crs-26"
+  },
+  {
+   "t": "ul",
+   "i": [
+    "Several securities may be combined, \"such as incorporating a personal guarantee together with a mortgage of security in the same contract\" (AAOIFI SS 5, 2/1/2).",
+    "A guarantee may be a separate contract or concluded \"together with, or before, or after\" the credit transaction (SS 5, 3/3/3).",
+    "If the debtor fails to provide a guarantor he promised, the bank may sue to force one or end the contract (SS 5, 3/3/5).",
+    "BNM: kafalah may be arranged with exchange, agency, partnership and benevolent contracts and with *wa'd* (promise) (BNM 17.1); with wakalah, \"the contracts shall be entered into independently and separately\" (BNM 22.5).",
+    "In salam: see the salam manual, 3.10."
+   ]
+  },
+  {
+   "t": "h",
+   "l": 2,
+   "x": "4.4 Other securities in AAOIFI SS 5",
+   "id": "crs-27"
+  },
+  {
+   "t": "table",
+   "h": [
+    "Security",
+    "Rule",
+    "Clause"
+   ],
+   "r": [
+    [
+     "Acceleration",
+     "Future instalments may fall due on default, unless caused by force majeure, after a reminder and a reasonable period",
+     "5/1"
+    ],
+    [
+     "Repossession",
+     "A deferred-payment seller may stipulate the right to revoke and repossess on non-payment",
+     "5/2"
+    ],
+    [
+     "Cheques and promissory notes",
+     "May be taken as security \"(unless not allowed by law)\", to be returned when paid",
+     "6/3"
+    ],
+    [
+     "Insurance of debts",
+     "By Islamic insurance only",
+     "6/4"
+    ],
+    [
+     "Freezing deposits",
+     "An investment account may be frozen or a sum blocked; a current account only with the customer's free consent",
+     "6/5"
+    ],
+    [
+     "Underwriting shares",
+     "At the offer value, without a fee for the underwriting itself; a fee is allowed for other services, such as a feasibility study or marketing",
+     "6/7"
+    ],
+    [
+     "Tender bonds, *hamish jiddiyyah*, *'arboun*",
+     "Tender amounts held on trust; *hamish jiddiyyah* not kept as such, only actual damage deducted; *'arboun* may be kept, though it is preferable to refund the balance after actual damage",
+     "6/8"
+    ],
+    [
+     "Priority",
+     "The bank may first recover identifiable goods it sold or made that are unpaid; it may protect a mortgaged asset; secured creditors before unsecured; liquidators' costs first",
+     "6/9"
+    ]
+   ]
+  },
+  {
+   "t": "p",
+   "x": "AAOIFI's basis for the repossession clause: \"the opinion of the majority of Fuqaha, as opposed to the Hanafis who have confined the creditor's right to litigation, unless he has stipulated the right to terminate the contract\" (SS 5, App. B)."
+  },
+  {
+   "t": "h",
+   "l": 2,
+   "x": "4.5 Sukuk guarantees in Malaysia",
+   "id": "crs-28"
+  },
+  {
+   "t": "p",
+   "x": "SC Guidelines, Chapter 26:"
+  },
+  {
+   "t": "ul",
+   "i": [
+    "**With or without fee** (26.18); \"executed separately from the underlying contract of the sukuk, whereby any termination of the underlying contract would not affect the kafalah arrangement and vice versa\" (26.19).",
+    "**Conventional guarantee:** \"Where a guarantee based on the principle of kafalah cannot be procured from Islamic banks or kafalah providers, conventional guarantee is allowed to be procured\" (26.20).",
+    "**Sale and lease sukuk:** \"kafalah may be provided by any party\", limited to the amount due and payable, including *ta`widh*, fees and expenses (26.21).",
+    "**Partnership sukuk:** a guarantee of capital and profit may be given \"By third party, companies with common shareholders with the issuer or associate company of the issuer\"; a parent or subsidiary may guarantee only payments due on dissolution and *ta`widh*, fees and expenses (26.22).",
+    "**Wakalah sukuk:** the same parties may guarantee sale, lease and partnership amounts; the wakil or sub-wakil may guarantee amounts due under sale and lease contracts; a parent or subsidiary, limited amounts (26.23). See also the wakalah manual, 4.5.",
+    "**A difference between the frameworks.** AAOIFI quotes the Fiqh Academy requiring a third party who guarantees capital to be independent of both parties (its own clause 6/6 names only a third party other than the mudarib, the investment agent or a partner), and BNM bars a related-party guarantor in investment agency (Wakalah PD 20.7(b)); the SC allows companies with common shareholders and associate companies (3.10)."
+   ]
+  },
+  {
+   "t": "h",
+   "l": 2,
+   "x": "4.6 Capital relief: IFSB-23",
+   "id": "crs-29"
+  },
+  {
+   "t": "p",
+   "x": "A third-party guarantee is one of the credit risk mitigants the IFSB lists (IFSB-23, para. 246, item (c); rules at paras. 250-253). It may be with or without recourse, for a fixed period and amount, \"without any consideration being received by the guarantor\" (para. 250). For capital relief it must be a direct claim, irrevocable, unconditional, clearly referenced, explicitly documented, cover all expected payments, and allow timely pursuit of the guarantor (para. 252). \"Guarantees issued by parties with a lower risk weight than the counterparty will result in a reduction of the capital charge because the credit exposure covered by the guarantee is assigned the risk weight of the guarantor\" (para. 253). Blanket guarantees of future receivables do not qualify (para. 251)."
+  },
+  {
+   "t": "hr"
+  },
+  {
+   "t": "h",
+   "l": 1,
+   "x": "Part 5. Governance: what six frameworks require",
+   "id": "crs-30"
+  },
+  {
+   "t": "table",
+   "h": [
+    "#",
+    "Framework",
+    "Who",
+    "Kafalah texts used here"
+   ],
+   "r": [
+    [
+     "1",
+     "**AAOIFI**",
+     "Accounting and Auditing Organization for Islamic Financial Institutions (Bahrain)",
+     "SS 5 Guarantees (issued 29 Safar 1422 AH, 23 May 2001; current amended version adopted at meeting no. 38, 2014)"
+    ],
+    [
+     "2",
+     "**IFSB**",
+     "Islamic Financial Services Board (Kuala Lumpur)",
+     "IFSB-23 (December 2021): paras. 246(c), 250-253, footnote 97"
+    ],
+    [
+     "3",
+     "**BNM**",
+     "Bank Negara Malaysia",
+     "Policy Document on Kafalah (issued 13 April 2017; in force 1 January 2018; financial guarantees only, 1.7); Policy Document on Wakalah (paras. 18, 20); *Shariah Governance* policy document (issued 20 September 2019)"
+    ],
+    [
+     "4",
+     "**CBUAE**",
+     "Central Bank of the UAE",
+     "Standard re. Shari'ah Governance for Islamic Financial Institutions (issued 21 April 2020; no kafalah-specific text)"
+    ],
+    [
+     "5",
+     "**SAMA**",
+     "Saudi Central Bank",
+     "Shariah Governance Framework for Local Banks (February 2020) (no kafalah-specific text)"
+    ],
+    [
+     "6",
+     "**SC**",
+     "Securities Commission Malaysia",
+     "Guidelines on Islamic Capital Market Products and Services, Chapter 26: paras. 26.18-26.23"
+    ]
+   ]
+  },
+  {
+   "t": "h",
+   "l": 2,
+   "x": "5.1 AAOIFI",
+   "id": "crs-31"
+  },
+  {
+   "t": "p",
+   "x": "**Shari'ah Standard 5, Guarantees.** \"This Standard was issued on 29 Safar 1422 A.H., corresponding to 23 May 2001 A.D.\" (SS 5, clause 7), adopted at Board meeting no. 6 (25-29 Safar 1422 AH, 19-23 May 2001). App. A: the Board gave it priority at meeting no. 2 in Mecca (10-14 Ramadan 1420 AH, 18-22 December 1999); a consultant was commissioned on 27 Ramadan 1420 AH (4 January 2000); committee meetings in Bahrain in June, September and November 2000; Board meeting no. 5 in Mecca (4-8 December 2000); public hearing in Bahrain (27-28 February 2001). The Board \"unanimously adopted some of the items of the standard and some items were adopted by the majority vote\" (App. A). Reviewed in November 2011 in Qatar; adopted in its current amended version at meeting no. 38 in Madinah, 28 Sha'ban - 1 Ramadan 1435 AH, corresponding to 26-28 June 2014 (App. A)."
+  },
+  {
+   "t": "p",
+   "x": "Scope: securities to protect debts \"against procrastination and default\", including documents, attestation, personal guarantees, mortgages, cheques and promissory notes; not guarantees against torts (SS 5, clause 1)."
+  },
+  {
+   "t": "table",
+   "h": [
+    "Clauses",
+    "Rule",
+    "See"
+   ],
+   "r": [
+    [
+     "2/1-2/4",
+     "Securities permitted in contracts; several in one contract; none in trust contracts (except for fault); not agency plus guarantee; leased assets; documentation and witnesses",
+     "3.10, 4.3"
+    ],
+    [
+     "3/1-3/3",
+     "Personal guarantees: with and without recourse; bank may not give non-recourse guarantees without authority; time, ceiling, conditions; no fee; unknown and future debts; *daman al-dark*; claim from either; discharge; recourse limited to what was paid; no currency guarantees in investment contracts",
+     "3.2, 3.5, 3.6, 3.9, 3.10, 4.1"
+    ],
+    [
+     "4",
+     "Mortgage (see SS 39)",
+     "rahn manual"
+    ],
+    [
+     "5/1-5/2",
+     "Acceleration; repossession",
+     "4.4"
+    ],
+    [
+     "6/1-6/9",
+     "Letters of guarantee; documentary credits; cheques; debt insurance; frozen deposits; third-party undertakings; underwriting; tender bonds and deposits; priority",
+     "4.1, 4.2, 4.4"
+    ]
+   ]
+  },
+  {
+   "t": "h",
+   "l": 2,
+   "x": "5.2 IFSB",
+   "id": "crs-32"
+  },
+  {
+   "t": "p",
+   "x": "Guarantees as credit risk mitigation (IFSB-23, paras. 246(c), 250-253) and the free-of-charge undertaking (footnote 97, in the diminishing musharakah context): see 3.5, 4.1 and 4.6."
+  },
+  {
+   "t": "h",
+   "l": 2,
+   "x": "5.3 Bank Negara Malaysia",
+   "id": "crs-33"
+  },
+  {
+   "t": "p",
+   "x": "The Policy Document on Kafalah (BNM/RH/PD 028-4) was issued on 13 April 2017 and \"comes into effect on 1 January 2018 except for Part E which shall take effect immediately upon the issuance\" (BNM 4.1). Paragraphs are marked **S** (standard) or **G** (guidance)."
+  },
+  {
+   "t": "p",
+   "x": "**Part B, Shari'ah requirements**: definition and nature (8-9); components, parties, offer, subject matter (10-13); rights and responsibilities, restricted and unrestricted kafalah, order of claims, collateral, extensions, several guarantors, the guarantor's death (14); fees (15); recourse and recovery (16); arrangement with other contracts (17); dissolution and completion (18-19)."
+  },
+  {
+   "t": "p",
+   "x": "**Part C, general operational requirements**: background (20); governance and oversight (21); structuring and documentation (22); risk management (23); business and market conduct (24); financial disclosure (25). **Part D**: the bank as guarantor (26) and as beneficiary (27). **Part E**: submission (28)."
+  },
+  {
+   "t": "p",
+   "x": "**Points to discuss.** BNM differs from AAOIFI on the fee (15.1-15.2 against SS 5, 3/1/5) and on recourse for a voluntary guarantee (16.1 against SS 5, 3/1/2-3/1/3). The SC differs from AAOIFI and BNM on related-party guarantors of capital (SC 26.22-26.23 against AAOIFI SS 5, App. B and BNM Wakalah PD 20.7(b))."
+  },
+  {
+   "t": "p",
+   "x": "**Shari'ah governance.** BNM's Shariah Governance Policy Document (issued 20 September 2019; in force from 1 April 2020, except para. 12.5, from 1 April 2023; paras. 4.1-4.2) is applicable to Islamic financial institutions (2.1). Where BNM's Shariah Advisory Council has made no ruling, or the Shariah committee cannot decide, the institution refers the matter to that Council (10.6). It must manage Shariah non-compliance risk through Shariah risk management, Shariah review and Shariah audit (16.3)."
+  },
+  {
+   "t": "h",
+   "l": 2,
+   "x": "5.4 Central Bank of the UAE",
+   "id": "crs-34"
+  },
+  {
+   "t": "p",
+   "x": "The CBUAE's Standard re. Shari'ah Governance for Islamic Financial Institutions was \"Issued in Abu Dhabi on 21/04/2020\". It has no rules specific to kafalah. It requires the standard to be read with the standards and resolutions of the **Higher Shari'ah Authority** (the HSA) (3.2), and requires a Shari'ah governance framework built on \"the three lines of defense approach comprising the business line, the support and control functions, and internal Shari'ah audit function\" (6.1). It names AAOIFI as one of the bodies whose professional certificates qualify the heads of internal Shari'ah control and audit (10.2(c), 11.2(c))."
+  },
+  {
+   "t": "h",
+   "l": 2,
+   "x": "5.5 Saudi Central Bank (SAMA)",
+   "id": "crs-35"
+  },
+  {
+   "t": "p",
+   "x": "SAMA's Shariah Governance Framework (February 2020) sets \"a minimum set of regulations and guidelines\" (Art. 1) so that Islamic banking transactions in Saudi Arabia are Shariah compliant. It contains no rules specific to kafalah and names no contract standard for it."
+  },
+  {
+   "t": "h",
+   "l": 2,
+   "x": "5.6 Securities Commission Malaysia",
+   "id": "crs-36"
+  },
+  {
+   "t": "p",
+   "x": "See 4.5 (26.18-26.23) and 3.10. The SC's Shariah Advisory Council resolutions are not covered here."
+  },
+  {
+   "t": "h",
+   "l": 2,
+   "x": "5.7 A compliance checklist for a kafalah product",
+   "id": "crs-37"
+  },
+  {
+   "t": "table",
+   "h": [
+    "#",
+    "Check",
+    "Source"
+   ],
+   "r": [
+    [
+     "1",
+     "The guaranteed obligation arises from a lawful contract",
+     "BNM 13.1; AAOIFI SS 5, 6/1/3"
+    ],
+    [
+     "2",
+     "The guarantor has legal capacity and consents; the guarantee is a financial guarantee if BNM's policy document is relied on",
+     "BNM 1.7, 11.2-11.3; *al-Mughni* 4:400"
+    ],
+    [
+     "3",
+     "Fee treatment follows the applicable framework (expenses only under AAOIFI; the IFSB's footnote 97 for third-party undertakings in its context; a fee allowed under BNM guidance and the SC); a fee for a separate service (such as a feasibility study) kept apart from the guarantee (drawn from 6/7/2, which says this of underwriting)",
+     "AAOIFI SS 5, 3/1/5, 6/1/1-6/1/2, 6/7/2; IFSB-23, fn 97; BNM 15; SC 26.18"
+    ],
+    [
+     "4",
+     "No guarantee of capital or profit by a partner, mudarib or investment agent",
+     "AAOIFI SS 5, 2/2/1-2/2/2; BNM Wakalah PD 18.3, 20.2"
+    ],
+    [
+     "5",
+     "Any third-party loss undertaking is separate from the financing contract; under AAOIFI it is given \"voluntarily\" (6/6), while under BNM the principal \"may require the agent to arrange\" it (Wakalah PD 20.6, guidance); who may give it differs: independent of both parties (AAOIFI), not a related party (BNM), common-shareholder or associate companies allowed (SC)",
+     "AAOIFI SS 5, 6/6, App. B; BNM Wakalah PD 20.6-20.7; SC 26.22-26.23"
+    ],
+    [
+     "6",
+     "Terms state the amount, period, claim procedure, order of claims and recourse",
+     "BNM 22.7"
+    ],
+    [
+     "7",
+     "Recourse is limited to what the guarantor paid (plus costs, under BNM)",
+     "AAOIFI SS 5, 3/3/2; BNM 16.2-16.3"
+    ],
+    [
+     "8",
+     "Extensions to the debtor are agreed with the guarantor",
+     "BNM 14.11"
+    ],
+    [
+     "9",
+     "Credit appraisal of the guaranteed party; non-cash collateral valued periodically",
+     "BNM 26.2-26.4"
+    ],
+    [
+     "10",
+     "The bank knows its right to recover first identifiable goods it sold or made that are unpaid (drawn from the clause)",
+     "AAOIFI SS 5, 6/9/1"
+    ],
+    [
+     "11",
+     "A non-recourse guarantee by the bank only with authority to make donations",
+     "AAOIFI SS 5, 3/1/3"
+    ],
+    [
+     "12",
+     "For capital relief: direct, irrevocable, unconditional, documented guarantee",
+     "IFSB-23, para. 252"
+    ],
+    [
+     "13",
+     "In sukuk: kafalah separate from the underlying contract; limits on who guarantees what",
+     "SC 26.19-26.23"
+    ]
+   ]
+  },
+  {
+   "t": "hr"
+  },
+  {
+   "t": "h",
+   "l": 1,
+   "x": "Part 6. Teaching aids",
+   "id": "crs-38"
+  },
+  {
+   "t": "h",
+   "l": 2,
+   "x": "6.1 Case studies",
+   "id": "crs-39"
+  },
+  {
+   "t": "p",
+   "x": "**Case 1. The 1% fee.** A bank issues a performance guarantee for a contractor and charges 1% a year of the guaranteed amount."
+  },
+  {
+   "t": "ul",
+   "i": [
+    "*Discussion:* Not allowed under AAOIFI (SS 5, 3/1/5, 6/1/1), except actual costs; the IFSB's footnote 97 says the same of a third-party undertaking in its diminishing musharakah context; allowed under BNM guidance (15.1-15.2) and the SC (26.18). Usmani: no fee until a larger forum rules; expenses only (p. 91)."
+   ]
+  },
+  {
+   "t": "p",
+   "x": "**Case 2. The guaranteed mudarabah.** A bank's mudarabah fund promises investors their capital back, guaranteed by the bank as mudarib."
+  },
+  {
+   "t": "ul",
+   "i": [
+    "*Discussion:* Not allowed (AAOIFI SS 5, 2/2/1). A third party may give a voluntary, unlinked undertaking (SS 5, 6/6)."
+   ]
+  },
+  {
+   "t": "p",
+   "x": "**Case 3. Claim the guarantor first.** A debtor misses a payment; the bank writes straight to the guarantor."
+  },
+  {
+   "t": "ul",
+   "i": [
+    "*Discussion:* Allowed for the Hanbalis (*al-Mughni* 4:399), BNM 14.6 and AAOIFI 3/3/1 unless the guarantor stipulated otherwise; Malik: not while the debtor is present and solvent (*al-Mudawwana* 3:110), or, in one of two reports Ibn Qudamah gives, only if claiming the debtor is impossible (*al-Mughni* 4:409); BNM 27.3 guidance and IFSB 250 point to the debtor first."
+   ]
+  },
+  {
+   "t": "p",
+   "x": "**Case 4. The discount.** The guarantor settles a 100,000 debt with the bank for 80,000 and then claims 100,000 from the debtor."
+  },
+  {
+   "t": "ul",
+   "i": [
+    "*Discussion:* He recovers only 80,000 (AAOIFI SS 5, 3/3/2; BNM 16.2), plus, under BNM guidance, the cost of making the payment (BNM 16.3). In the Mudawwana, if the debt was not yet due, the guarantor may not settle it for less before the term; after the term he may, and recovers only what he paid (*al-Mudawwana* 3:111). In a Ja'fari report, a guarantor who settled has only what he settled for (al-Kafi 5, Book of Commerce, \"Mutual Settlement\", no. 7)."
+   ]
+  },
+  {
+   "t": "p",
+   "x": "**Case 5. The dead debtor.** A man dies owing 10,000 and leaving nothing. His friend offers to guarantee the debt."
+  },
+  {
+   "t": "ul",
+   "i": [
+    "*Discussion:* Valid for the Hanbalis and \"most of the people of knowledge\" (*al-Mughni* 4:401), for Abu Yusuf and Muhammad (*Bada'i'* 6:6), and in a Ja'fari report (al-Kafi 5, Book of Commerce, \"Debts and Borrowing\", no. 2); not for Abu Hanifah, since he left nothing (*Bada'i'* 6:6; *al-Mughni* 4:401). On whether the dead man is then released, see 3.4."
+   ]
+  },
+  {
+   "t": "p",
+   "x": "**Case 6. Producing the person.** A surety undertakes to bring a debtor to court and fails."
+  },
+  {
+   "t": "ul",
+   "i": [
+    "*Discussion:* First, whether such a surety is valid at all: valid for most, as Ibn Qudamah reports, and for the Hanafis; \"weak\" in some of al-Shafi'i's statements, with his followers divided (*al-Mughni* 4:415); not valid for al-Shafi'i, as al-Kasani reports (*Bada'i'* 6:8). For those who hold it valid: the Hanbalis make him pay the debt; \"most of them\", as Ibn Qudamah words it, do not (*al-Mughni* 4:415). Malik, al-Layth and al-Awza'i make him pay the money and recover it, unless he guaranteed only the person; the Kufans and al-Shafi'i, in his better-known view, do not make him liable for the debt if the person dies (al-Qurtubi, on Qur'an 12:72, fifth point). The Hanafis give him time, then imprison him until his inability is shown (*Bada'i'* 6:10). In the Ja'fari reports, Ali detains the surety and tells him to bring the man (*al-Faqih*, no. 3400; al-Kafi 5, Book of Commerce, \"Bail out and Assignment or Referral\", no. 6), and a stated sum is owed only if the surety undertook it (*al-Faqih*, no. 3403; same chapter, no. 3)."
+   ]
+  },
+  {
+   "t": "h",
+   "l": 2,
+   "x": "6.2 Review questions (with answers)",
+   "id": "crs-40"
+  },
+  {
+   "t": "ol",
+   "i": [
+    "**Define kafalah in Ibn Qudamah's words.** Joining the guarantor's liability to the debtor's, so the creditor may claim from either (*al-Mughni* 4:399).",
+    "**Is the debtor released by a guarantee?** No for the Hanbalis, al-Thawri, al-Shafi'i, Ishaq, Abu Ubayd and the *ashab al-ra'y* (*al-Mughni* 4:408) and most Hanafi teachers (*Bada'i'* 6:10); yes for Abu Thawr and Ibn Abi Layla, and as reported from Ibn Shubrumah and Dawud; a dead debtor is released in one Hanbali report and, if the creditors accept, in a Ja'fari report (3.4).",
+    "**May a guarantee cover an unknown amount?** Yes for the Hanbalis, Abu Hanifah, Malik, AAOIFI; no for al-Shafi'i and others (3.2).",
+    "**What did Malik hold about claiming the guarantor?** In the Mudawwana, not while the debtor is present and solvent (*al-Mudawwana* 3:110); Ibn Qudamah reports, as one of two reports from him, only if claiming the debtor is impossible (*al-Mughni* 4:409).",
+    "**How much may a guarantor recover?** What he paid (AAOIFI SS 5, 3/3/2; BNM 16.2), or the lesser of that and the debt (*al-Mughni* 4:411); under BNM guidance, also the cost of payment (BNM 16.3).",
+    "**May a bank charge for a guarantee?** AAOIFI: costs only; the Fiqh Academy: no fee for a letter of guarantee, administrative expenses up to actual cost (Res. 12 (12/2)); the IFSB, for a third-party undertaking in its context, costs only, and for capital relief a guarantee without consideration; BNM (guidance) and the SC: a fee. Usmani: no fee until a larger forum of scholars rules, expenses only; some contemporary scholars, as he reports, are reconsidering the rule (Usmani, p. 91) (4.1).",
+    "**Why may a mudarib not guarantee the capital?** AAOIFI does not permit requiring a manager, investment agent or partner to guarantee capital, against the nature of trust contracts (SS 5, 2/2/1); of the investment agent it adds that a guarantee \"turns the transaction into an interest-based loan\" (2/2/2).",
+    "**What must a guarantee meet for capital relief under IFSB-23?** Direct, irrevocable, unconditional, documented, covering all payments (para. 252).",
+    "**Does a blanket guarantee of future receivables qualify?** No (IFSB-23, para. 251).",
+    "**What happens if the guarantor dies before the debt is due, under BNM?** His liability ends unless the contract allows a claim on his estate (BNM 14.14)."
+   ]
+  },
+  {
+   "t": "h",
+   "l": 2,
+   "x": "6.3 Common mistakes",
+   "id": "crs-41"
+  },
+  {
+   "t": "table",
+   "h": [
+    "Mistake",
+    "Correction"
+   ],
+   "r": [
+    [
+     "\"A guarantee moves the debt to the guarantor.\"",
+     "For the Hanbalis, al-Shafi'i, the Hanafis and others, the debtor stays liable (*al-Mughni* 4:408; *Bada'i'* 6:10); that is the difference from *hawalah*. Abu Thawr and Ibn Abi Layla held otherwise, and a guarantee on condition of release is a *hawalah* for the Hanafis (3.4)."
+    ],
+    [
+     "\"All frameworks ban guarantee fees.\"",
+     "BNM, in guidance paragraphs, and the SC allow them (BNM 15.1-15.2, guidance; SC 26.18)."
+    ],
+    [
+     "\"The bank can guarantee its own investment products.\"",
+     "Not as mudarib, partner or agent (AAOIFI SS 5, 2/2/1)."
+    ],
+    [
+     "\"The guarantor can recover the full debt even if he paid less.\"",
+     "Only what he paid (AAOIFI SS 5, 3/3/2)."
+    ],
+    [
+     "\"Every school lets the creditor sue the guarantor first.\"",
+     "Malik did not, while the debtor is present and solvent (*al-Mudawwana* 3:110; and see 3.5 for Ibn Qudamah's report)."
+    ],
+    [
+     "\"Kafalah is only for money.\"",
+     "It may cover a thing, a person's appearance, or title (1.3)."
+    ]
+   ]
+  },
+  {
+   "t": "hr"
+  },
+  {
+   "t": "h",
+   "l": 1,
+   "x": "Part 7. Scholars and works quoted",
+   "id": "crs-42"
+  },
+  {
+   "t": "table",
+   "h": [
+    "#",
+    "Scholar",
+    "Dates",
+    "School",
+    "Work quoted",
+    "Used in"
+   ],
+   "r": [
+    [
+     "1",
+     "The Mudawwana (questions of Sahnun; the answers are given as Malik's or unnamed)",
+     "Sahnun d. 854",
+     "Maliki",
+     "*al-Mudawwana* 3:110-111",
+     "3.5, 3.6, 3.8, 3.11, 6"
+    ],
+    [
+     "2",
+     "Al-Kasani",
+     "d. 1191",
+     "Hanafi",
+     "*Bada'i' al-Sana'i'* 6:2-10",
+     "1, 2.1, 3, 6"
+    ],
+    [
+     "3",
+     "Ibn Qudamah",
+     "1147-1223",
+     "Hanbali",
+     "*al-Mughni* 4:399-416",
+     "1, 2, 3, 5.7, 6"
+    ],
+    [
+     "4",
+     "Al-Tirmidhi",
+     "824-892",
+     "(hadith)",
+     "*Jami'*, no. 1265 (English)",
+     "2.1, 3.11"
+    ],
+    [
+     "5",
+     "Ibn Majah",
+     "824-887",
+     "(hadith)",
+     "*Sunan*, nos. 2405-2407 (English)",
+     "2.1, 3.11"
+    ],
+    [
+     "5a",
+     "Abu Dawud",
+     "817-889",
+     "(hadith)",
+     "*Sunan*, no. 3343 (Arabic and English, as cited by BNM)",
+     "2.1"
+    ],
+    [
+     "6",
+     "Ibn Babawayh (al-Shaykh al-Saduq)",
+     "d. 991",
+     "Ja'fari",
+     "*Man la yahduruh al-faqih*, vol. 3, nos. 3400-3405, 3407 (English)",
+     "2.1, 3.2, 3.7, 3.11, 6.1"
+    ],
+    [
+     "6a",
+     "Al-Kulayni",
+     "c. 864-941",
+     "Ja'fari",
+     "*al-Kafi*, vol. 5, Book of Commerce: \"Debts and Borrowing\", no. 2; \"When a Man Dies Payment of his Debts becomes Due\", no. 2; \"Bail out and Assignment or Referral\", nos. 1, 3, 5, 6; \"Security Deposit (al-Rahn) Mortgage\", no. 1; \"Mutual Settlement\", no. 7 (English and Arabic)",
+     "2.1, 3.3, 3.4, 3.6, 3.7, 3.11, 6.1"
+    ],
+    [
+     "7",
+     "Muhammad Taqi Usmani",
+     "b. 1943",
+     "Hanafi",
+     "*An Introduction to Islamic Finance*, pp. 90-91",
+     "1.4, 3.11, 4.1, 6.1, 6.2"
+    ],
+    [
+     "8",
+     "Al-Tabari",
+     "839-923",
+     "(Qur'an commentary)",
+     "*Jami' al-Bayan*, on Qur'an 12:72, nos. 19543-19554",
+     "2.1, 3.11"
+    ],
+    [
+     "9",
+     "Al-Qurtubi",
+     "c. 1214-1273",
+     "(Qur'an commentary)",
+     "*al-Jami' li-Ahkam al-Qur'an*, on Qur'an 12:72, points 2, 5, 6 and 7",
+     "2.1, 3.4, 3.5, 3.7, 3.11, 6.1"
+    ]
+   ]
+  },
+  {
+   "t": "p",
+   "x": "**Others named, as the authors give them:** the Prophet; Jacob (in the verse); Abu Umamah, Abu Qatadah, Salamah ibn al-Akwa', Jabir, Abu Sa'id al-Khudri, Ali and Ibn Abbas (in the reports); al-Bukhari, Abu Dawud, al-Daraqutni and Ahmad ibn Hanbal (as compilers cited by Ibn Qudamah and BNM); Abu Hanifah, Malik and al-Shafi'i (as holders of views); Ja'far ibn Muhammad al-Sadiq, Abu Abd Allah, Abu Ja'far, Abu al-Hasan, Ali ibn al-Husayn, Abdullah ibn al-Hasan and Abdullah ibn Ja'far (in the Ja'fari reports, with the askers Abu al-Abbas al-Fadl ibn Abd al-Malik, Dawud ibn Sirhan, al-Husayn ibn Khalid and Abu al-Abbas); Abu Yusuf, Muhammad, Zufar and Ibn Sama'ah (named by al-Kasani and Ibn Qudamah); al-Qadi, Abu al-Khattab, Abu Bakr Abd al-Aziz, Yusuf ibn Musa, al-Thawri, al-Layth, Ibn Abi Layla, Ibn al-Mundhir, Abu Thawr, Ibn Shubrumah, Dawud, Ishaq, Abu Ubayd, Shurayh, al-Hasan and Abd Allah ibn al-Hasan (named by Ibn Qudamah); Mujahid, Sa'id ibn Jubayr, Qatadah, al-Dahhak and Ibn Ishaq (named by al-Tabari); al-Awza'i, the Kufans and Ishaq, with al-Thawri, al-Layth, Ahmad, Ibn Abi Layla, Abu Thawr, Abu Yusuf and Muhammad (named by al-Qurtubi)."
+  },
+  {
+   "t": "p",
+   "x": "**Hadith graders cited:** al-Tirmidhi; al-Albani (for Abu Dawud 3343, as sunnah.com gives his grade); Zubair Ali Zai; al-Behbudi (*Sahih al-Faqih*, *Sahih al-Kafi*); al-Majlisi (*Mir'at al-'Uqul*)."
+  },
+  {
+   "t": "p",
+   "x": "**Institutions:** AAOIFI, IFSB, Bank Negara Malaysia, Central Bank of the UAE and its Higher Shari'ah Authority, Saudi Central Bank, Securities Commission Malaysia, the International Islamic Fiqh Academy (its Resolution 12 (12/2), and as AAOIFI cites it)."
+  },
+  {
+   "t": "hr"
+  },
+  {
+   "t": "h",
+   "l": 1,
+   "x": "Part 8. Glossary",
+   "id": "crs-43"
+  },
+  {
+   "t": "table",
+   "h": [
+    "Word",
+    "Plain meaning"
+   ],
+   "r": [
+    [
+     "AH",
+     "A year of the Islamic lunar calendar, counted from the Prophet's emigration to Medina in 622 CE"
+    ],
+    [
+     "Ansar",
+     "\"Helpers\": the Muslims of Medina"
+    ],
+    [
+     "'Arboun ('urbun)",
+     "Earnest money, kept by the seller if the buyer does not proceed"
+    ],
+    [
+     "Ashab al-ra'y",
+     "\"The people of opinion\": a name Ibn Qudamah uses for a group of jurists; he does not list them here"
+    ],
+    [
+     "Asil",
+     "The principal debtor"
+    ],
+    [
+     "Daman",
+     "Guarantee; also liability"
+    ],
+    [
+     "Daman al-dark",
+     "A guarantee to refund the price if the goods turn out to belong to another"
+    ],
+    [
+     "Damin / kafil / za'im / hamil / qabil",
+     "Words for a guarantor"
+    ],
+    [
+     "Dhimmah",
+     "\"Liability\": the legal capacity to owe"
+    ],
+    [
+     "Fuqaha",
+     "Jurists (singular *faqih*)"
+    ],
+    [
+     "Gharib",
+     "\"Unusual\": a word al-Tirmidhi adds to some of his grades"
+    ],
+    [
+     "Gharim",
+     "Liable; one who must pay"
+    ],
+    [
+     "Hamish jiddiyyah",
+     "A security deposit given with a promise"
+    ],
+    [
+     "Hasan",
+     "\"Good\": a hadith grade; \"chain hasan\" means the grade is given to the chain only"
+    ],
+    [
+     "Hasan like sahih (*hasan ka-l-sahih*)",
+     "\"Good, like sound\": a grade word al-Majlisi uses"
+    ],
+    [
+     "Hawalah",
+     "Transfer of a debt to another debtor, which releases the first"
+    ],
+    [
+     "Hudud",
+     "Fixed punishments of Islamic criminal law"
+    ],
+    [
+     "Ja'alah (ju'alah)",
+     "A reward promised for doing a task"
+    ],
+    [
+     "Kafalah",
+     "Guarantee, suretyship"
+    ],
+    [
+     "Kafalah bil-dayn / bil-'ayn / bil-nafs",
+     "Guarantee of a debt / of a thing / of a person's appearance"
+    ],
+    [
+     "Khalas",
+     "\"Freeing\": a guarantee to secure the thing sold itself for the buyer"
+    ],
+    [
+     "Kufans",
+     "The jurists of Kufa, as al-Qurtubi names them"
+    ],
+    [
+     "Makful 'anhu",
+     "The guaranteed party, the debtor"
+    ],
+    [
+     "Makful lahu",
+     "The beneficiary, the creditor"
+    ],
+    [
+     "Mudarabah / mudarib",
+     "A profit-sharing partnership / its working partner"
+    ],
+    [
+     "Murabahah",
+     "A sale at cost plus a disclosed profit"
+    ],
+    [
+     "Mursal majhul",
+     "\"Loosened, unknown\": a grade word al-Majlisi uses"
+    ],
+    [
+     "Musharakah",
+     "A partnership"
+    ],
+    [
+     "Muwaththaq",
+     "\"Made trustworthy\": a grade word al-Majlisi uses; \"muwaththaq like sahih\" adds \"like sound\""
+    ],
+    [
+     "Rahn",
+     "A pledge or mortgage"
+    ],
+    [
+     "Sahih",
+     "\"Sound\": a hadith grade"
+    ],
+    [
+     "Salam",
+     "A sale with the price paid now and the goods delivered later"
+    ],
+    [
+     "Sukuk",
+     "Islamic investment certificates"
+    ],
+    [
+     "Ta`widh",
+     "Compensation for actual loss"
+    ],
+    [
+     "'Uhdah",
+     "A guarantee of the price if the goods turn out to belong to another; the word may also mean the deed of sale"
+    ],
+    [
+     "Wa'd",
+     "A promise"
+    ],
+    [
+     "Wakalah",
+     "Agency"
+    ]
+   ]
+  },
+  {
+   "t": "hr"
+  },
+  {
+   "t": "h",
+   "l": 1,
+   "x": "Sources",
+   "id": "crs-44"
+  },
+  {
+   "t": "p",
+   "x": "**Books**"
+  },
+  {
+   "t": "ul",
+   "i": [
+    "Muhammad Taqi Usmani, *An Introduction to Islamic Finance*, Quranic Studies Publishers (Maktaba Ma'ariful Qur'an), Karachi, as on the cover of the PDF copy used (pages as printed on the page footers); pp. 90-91.",
+    "Ibn Qudamah, *al-Mughni*, Maktabat al-Qahirah, 1388-1389 AH, vol. 4, pp. 399-416.",
+    "Al-Kasani, *Bada'i' al-Sana'i' fi Tartib al-Shara'i'*, first edition, Cairo, 1327-1328 AH, vol. 6, pp. 2-10.",
+    "Sahnun, *al-Mudawwana* (catalogued under Malik ibn Anas), Dar al-Kutub al-'Ilmiyyah, first edition, 1415 AH / 1994, vol. 3, pp. 110-111.",
+    "Al-Tirmidhi, *Jami'*, no. 1265, in English translation.",
+    "Ibn Majah, *Sunan*, nos. 2405-2407, in English translation.",
+    "Abu Dawud, *Sunan*, no. 3343, Arabic and English, with al-Albani's grade, https://sunnah.com/abudawud:3343.",
+    "Al-Tabari, *Jami' al-Bayan*, on Qur'an 12:72, nos. 19543-19554, https://quran.ksu.edu.sa/tafseer/tabary/sura12-aya72.html.",
+    "Al-Qurtubi, *al-Jami' li-Ahkam al-Qur'an*, on Qur'an 12:72, https://quran.ksu.edu.sa/tafseer/qortobi/sura12-aya72.html.",
+    "Ibn Babawayh (al-Shaykh al-Saduq), *Man la yahduruh al-faqih*, vol. 3, Chapter on Guarantee, nos. 3400-3405, and no. 3407, in English translation.",
+    "Al-Kulayni, *al-Kafi*, vol. 5, Book of Commerce, chapters \"Debts and Borrowing\" (no. 2), \"When a Man Dies Payment of his Debts becomes Due\" (no. 2), \"Bail out and Assignment or Referral\" (nos. 1, 3, 5, 6), \"Security Deposit (al-Rahn) Mortgage\" (no. 1) and \"Mutual Settlement\" (no. 7), in English translation, with the Arabic.",
+    "Hadith grades: al-Albani, *Sahih wa Da'if Sunan al-Tirmidhi* and *Sahih wa Da'if Sunan Ibn Majah*; Zubair Ali Zai, his checked editions; al-Behbudi, *Sahih al-Faqih* and *Sahih al-Kafi*; al-Majlisi, *Mir'at al-'Uqul*."
+   ]
+  },
+  {
+   "t": "p",
+   "x": "**Standards and regulators**"
+  },
+  {
+   "t": "ul",
+   "i": [
+    "AAOIFI Shari'ah Standard 5, Guarantees (issued 23 May 2001; current amended version adopted at meeting no. 38, June 2014).",
+    "IFSB-23, Revised Capital Adequacy Standard for Institutions Offering Islamic Financial Services [Banking Segment] (December 2021).",
+    "Bank Negara Malaysia, Policy Document on Kafalah, BNM/RH/PD 028-4, issued 13 April 2017, in force 1 January 2018.",
+    "Bank Negara Malaysia, Policy Document on Wakalah, BNM/RH/PD 028-3 (paras. 18, 20).",
+    "Bank Negara Malaysia, *Shariah Governance* (policy document), BNM/RH/PD 028-100, issued 20 September 2019.",
+    "Central Bank of the UAE, Standard re. Shari'ah Governance for Islamic Financial Institutions, issued 21 April 2020.",
+    "Saudi Central Bank, Shariah Governance Framework for Local Banks Operating in Saudi Arabia, February 2020.",
+    "International Islamic Fiqh Academy, Resolution No. 12 (12/2), The Letter of Guarantee, 2nd session, Jeddah, 22-28 December 1985, https://iifa-aifi.org/en/32241.html.",
+    "Securities Commission Malaysia, Guidelines on Islamic Capital Market Products and Services, SC-GL/1-2022 (R2-2026), Chapter 26, https://www.sc.com.my/regulation/guidelines/islamic-capital-market-products-and-services."
+   ]
+  }
+ ]
+}
