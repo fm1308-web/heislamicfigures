@@ -156,6 +156,7 @@ function _typeColor(p){
   if(typeof _markerTypeColor==='function') return _markerTypeColor(p);
   var t=p.type||'';
   if(t==='Prophet'||t==='Genealogy'||t==='Founder') return '#D4AF37';
+  if(typeof gaIsGoldException==='function'&&gaIsGoldException(p)) return '#D4AF37';   // Hawwa F2077, Adam 18 Dec 2026
   if(t==='Sahaba'||t==='Sahabiyya') return '#d4784a';
   if(t==="Tabi'un") return '#c08850';
   if(t==='Mystic') return '#a855f7';

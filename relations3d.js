@@ -349,7 +349,7 @@ function _isProphet(fig){
   var t=(fig.type||'').toLowerCase();
   return t==='prophet'||tags.indexOf('prophet')!==-1||tags.indexOf('Prophet')!==-1;
 }
-function _figColor(fig,kind){ return _isProphet(fig)?new THREE.Color(GOLD):new THREE.Color(CONN_COLOR[kind]||'#888888'); }
+function _figColor(fig,kind){ return (_isProphet(fig)||(typeof gaIsGoldException==='function'&&gaIsGoldException(fig)))?new THREE.Color(GOLD):new THREE.Color(CONN_COLOR[kind]||'#888888'); }
 function _focusSpineColor(fig){ return _isProphet(fig)?GOLD:0xb0c0d4; }
 function _yearStr(y){ return y<0?Math.abs(y)+' BCE':y+' CE'; }
 function _esc(s){ return String(s||'').replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;'); }

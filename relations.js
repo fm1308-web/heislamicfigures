@@ -999,7 +999,8 @@ function renderBlock(f, seq, lvl, connKind){
   var isActive = (lvl != null) || (ACTIVE_BLOCK === slug);
   var activeCls = isActive ? ' rl-block-active' : '';
   var isProphet = (f.type === 'Prophet') || (Array.isArray(f.types) && f.types.indexOf('Prophet') !== -1);
-  var prophetCls = isProphet ? ' rl-block-prophet' : '';
+  // gold card treatment also for the one exception by id: Hawwa F2077 (Adam, 18 Dec 2026)
+  var prophetCls = (isProphet || (typeof gaIsGoldException === 'function' && gaIsGoldException(f))) ? ' rl-block-prophet' : '';
   var connCls = (!isProphet && connKind) ? ' rl-conn-' + connKind : '';
   var areesCls = (f && f.arees_id != null) ? ' rl-arees' : '';
 

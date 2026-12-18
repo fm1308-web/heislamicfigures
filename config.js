@@ -5,10 +5,20 @@ window.GOLD_ARK_CONFIG = {
   // FALLBACK: old workers.dev URL kept for 30 days
   // CDN_BASE: 'https://gold-ark-data.hooman-92b.workers.dev',
   USE_CDN: (location.search.indexOf('cdn=1') >= 0) || (location.hostname !== 'localhost' && location.hostname !== '127.0.0.1'),
-  FIXTURE_VERSION: 'fixture45',
+  FIXTURE_VERSION: 'fixture46',
   // Tier-B/C narrator figures. LIVE for every visitor (batch 2, 2026-09-19).
   // Data still loads lazily (never at boot, never into core.json). See narrators.js.
   NARRATORS_ON: true
+};
+
+// GOLD RULE: gold (#D4AF37) is for type "Prophet" (the 25 Quranic prophets). ONE EXCEPTION
+// (Adam, 18 Dec 2026: "make her Gold colored in any case across whole app (AS the ONLY Exception
+// to the GOld RULE)" ... "make sure that we have hawwa in Gold Ark as well with the same gold color"):
+// Hawwa (Eve), F2077, is drawn gold by her id in every view that colours a figure. She is not a
+// prophet (type "Pre-Islamic"), not in the prophets filter, not in any prophet count.
+window.GA_GOLD_EXCEPTIONS = { 'F2077': 1 };
+window.gaIsGoldException = function(p){
+  return !!(p && p.slug && window.GA_GOLD_EXCEPTIONS[p.slug]);
 };
 
 // dataUrl(relPath) — builds the final URL for a data fetch.

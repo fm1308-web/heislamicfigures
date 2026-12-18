@@ -1507,7 +1507,8 @@ function renderAll(filtered){
   visible.forEach((p, vi) => {
     const isGold = p.slug === 'adam' || p.slug === 'F0172'
                  || p.famous === 'Prophet Muhammad'
-                 || p.type === 'Genealogy';
+                 || p.type === 'Genealogy'
+                 || (typeof gaIsGoldException === 'function' && gaIsGoldException(p));   // Hawwa F2077, Adam 18 Dec 2026
     window._tlColorMap[p.famous] = isGold ? '#D4AF37' : TL_PALETTE[vi % TL_PALETTE.length];
   });
   renderRows(sorted);
@@ -1567,9 +1568,11 @@ function _tlNarratorsReady(){
 
 // Sacred-rule single source of truth (retained post-wipe for the left-list name colour).
 // Only type:'Prophet' figures — plus Adam explicitly — render in soft gold.
+// ONE EXCEPTION by id: Hawwa (Eve), F2077 (Adam, 18 Dec 2026; GA_GOLD_EXCEPTIONS in config.js).
 function _tlIsSacred(p){
   if(!p) return false;
   if(p.slug === 'adam' || p.slug === 'F0172') return true;
+  if(typeof gaIsGoldException === 'function' && gaIsGoldException(p)) return true;
   return p.type === 'Prophet';
 }
 

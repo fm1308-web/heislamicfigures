@@ -230,6 +230,7 @@ function _drawEmpires(){
 function _markerTypeColor(p){
   const t=p.type||'';
   if(t==='Prophet'||t==='Genealogy'||t==='Founder') return '#D4AF37';
+  if(typeof gaIsGoldException==='function'&&gaIsGoldException(p)) return '#D4AF37';   // Hawwa F2077, Adam 18 Dec 2026
   if(t==='Sahaba')    return '#d4784a';
   if(t==='Sahabiyya') return '#d4784a';
   if(t==="Tabi'un")   return '#c08850';
@@ -283,7 +284,7 @@ function _makeMarker(p, showLabel){
   const dotGlow=isProphet?`0 0 0 2px ${col}55,0 0 8px ${col}88`:`0 0 0 1px ${col}`;
   const anchor=Math.round(dotSz/2);
   const labelSize=isProphet?'12.5px':'10.5px';
-  const labelColor=isProphet?'#D4AF37':'#FFFFFF';
+  const labelColor=(isProphet||(typeof gaIsGoldException==='function'&&gaIsGoldException(p)))?'#D4AF37':'#FFFFFF';
   const labelVisible=(isTheProphet||showLabel)?'flex':'none';
   const icon = L.divIcon({
     html: `<div class="map-marker-wrap">

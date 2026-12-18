@@ -284,6 +284,7 @@ function _evTradColor(tag){
 function _evNameColor(p){
   var ptypes = _evFigTags(p.slug, 'type');
   if(ptypes.indexOf('prophet') !== -1) return '#D4AF37';
+  if(typeof gaIsGoldException === 'function' && gaIsGoldException(p)) return '#D4AF37';   // Hawwa F2077, Adam 18 Dec 2026
   if(typeof PROPHET_CHAIN!=='undefined' && PROPHET_CHAIN.has(p.famous)) return 'rgba(212,175,55,0.65)';
   if(ptypes.length) return _evTypeColor(ptypes[0]);
   var ptrads = _evFigTags(p.slug, 'tradition');
