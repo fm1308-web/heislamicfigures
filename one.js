@@ -47,14 +47,14 @@ window.OneView = (function(){
         return '<button class="quran-chip" data-surah="'+surah+'" data-vstart="'+vstart+'" data-vend="'+ve+'" style="display:inline;padding:1px 6px;margin:0 2px;font-size:inherit;line-height:inherit;background:rgba(212,175,55,.08);border:1px solid rgba(212,175,55,.4);border-radius:3px;color:#D4AF37;cursor:pointer;font-family:inherit">'+label+'</button>';
       }
       // Pattern A: "Quran X:Y" or "Quran X:Y-Z"
-      html = html.replace(/\bQuran\s+\(?(\d{1,3}):(\d{1,3})(?:[–—-](\d{1,3}))?\)?/g, function(m, surah, vstart, vend){
+      html = html.replace(/\bQuran\s+(\()?(\d{1,3}):(\d{1,3})(?:[–—-](\d{1,3}))?(\))?/g, function(m, open, surah, vstart, vend, close){
         var chip = makeChip(surah, vstart, vend, 'Quran '+surah+':'+vstart+(vend?'-'+vend:''));
-        return chip || m;
+        return chip ? ((open && !close) ? '(' + chip : (!open && close) ? chip + ')' : chip) : m;   // a lone bracket stays with the text
       });
       // Pattern B: bare "(X:Y)" or "(X:Y-Z)"
       html = html.replace(/\((\d{1,3}):(\d{1,3})(?:[–—\-](\d{1,3}))?\)/g, function(m, surah, vstart, vend){
         var chip = makeChip(surah, vstart, vend, surah+':'+vstart+(vend?'-'+vend:''));
-        return chip ? '('+chip+')' : m;
+        return chip || m;   // Adam, 19 Dec 2026: no brackets round a verse chip
       });
       // Pattern C: "Surah-Name X:Y"
       var reC = new RegExp('\\b('+SURAH_NAMES+')\\s+(\\d{1,3}):(\\d{1,3})(?:[\\u2013\\u2014-](\\d{1,3}))?', 'g');
@@ -62,6 +62,7 @@ window.OneView = (function(){
         var chip = makeChip(surah, vstart, vend, name+' '+surah+':'+vstart+(vend?'-'+vend:''));
         return chip || m;
       });
+      html = html.replace(/\(\s*((?:<button class="quran-chip"[^>]*>[^<]*<\/button>)(?:\s*(?:;|,|and|&amp;)\s*<button class="quran-chip"[^>]*>[^<]*<\/button>)*)\s*\)/g, '$1');   // Adam, 19 Dec 2026: brackets that held only verse chips go; the chips stay
       return html;
     };
   }
