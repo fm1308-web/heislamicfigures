@@ -3297,16 +3297,18 @@
 "slug": "arees-38265-swyd-bin-nsr-bin-swyd",
 "tier": "B",
 "arees_id": 38265,
-"famous": "Swyd bin Nsr bin Swyd",
+"famous": "Suwayd ibn Nasr",
 "type": "Narrator",
 "relations": [],
-"full": "Swyd bin Nsr bin Swyd",
+"full": "Suwayd ibn Nasr ibn Suwayd al-Marwazi",
 "full_name_ar": "سويد بن نصر بن سويد",
 "generation": "3rd Century AH [10th generation]",
 "reliability_grade": "Thiqah",
 "source": "http://muslimscholars.info/manage.php?submit=scholar&ID=38265",
 "sources": [
-"http://muslimscholars.info/manage.php?submit=scholar&ID=38265"
+"http://muslimscholars.info/manage.php?submit=scholar&ID=38265",
+"https://ar.wikisource.org/wiki/التاريخ_الكبير/باب_سويد",
+"https://hadithtransmitters.hawramani.com/سويد-بن-نصر-المروزي/"
 ],
 "record_origin": "chain-only: built from the isnad data in the app's hadith collections (no separate biography record)",
 "classif": [
@@ -3321,9 +3323,10 @@
 "dod": 854,
 "_dodFromAH": true,
 "dod_s": "240 AH / c. 854 CE",
-"dob": 789,
-"_dobFromDod": true,
-"dob_s": "c. 789 CE (estimated)",
+"dob": 766,
+"birth_date_hijri": 149,
+"dob_s": "c. 766 CE (149 AH: died in 240 AH aged 91, al-Bukhari, al-Tarikh al-kabir)",
+"city": "Marw (Merv)",
 "teachers_links": {
 "F0018": "F0018"
 },
