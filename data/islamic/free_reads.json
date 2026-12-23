@@ -1,6 +1,6 @@
 {
-  "total": 555,
-  "with_links": 555,
+  "total": 542,
+  "with_links": 542,
   "books": [
     {
       "t": "The horses of the Sahara and the manners of the desert",
@@ -16,15 +16,17 @@
       "y": 1492,
       "u": "https://archive.org/details/in.ernet.dli.2015.412722",
       "slug": "F0012",
-      "book_id": "F0012-B01"
+      "book_id": "F0012-B01",
+      "date_text": "Author died 1492"
     },
     {
       "t": "Baharistan (Garden of Spring)",
       "a": "Abd al-Rahman Jami",
-      "y": 1595,
+      "y": 1492,
       "u": "https://archive.org/details/baharistanghaybi031110mbp",
       "slug": "F0012",
-      "book_id": "F0012-B02"
+      "book_id": "F0012-B02",
+      "date_text": "Author died 1492"
     },
     {
       "t": "Diwan-i-Jami",
@@ -32,7 +34,8 @@
       "y": 1492,
       "u": "https://archive.org/details/dli.ministry.25629",
       "slug": "F0012",
-      "book_id": "F0012-B03"
+      "book_id": "F0012-B03",
+      "date_text": "Collection, many years. The author died in 1492."
     },
     {
       "t": "Haft Awrang",
@@ -40,23 +43,26 @@
       "y": 1492,
       "u": "https://archive.org/details/sultanibrahimmir00simp",
       "slug": "F0012",
-      "book_id": "F0012-B04"
+      "book_id": "F0012-B04",
+      "date_text": "Author died 1492"
     },
     {
       "t": "Lawa'ih (Flashes of Light)",
       "a": "Abd al-Rahman Jami",
-      "y": 1492,
+      "y": 1466,
       "u": "https://archive.org/details/lawaih00jaamuoft",
       "slug": "F0012",
-      "book_id": "F0012-B05"
+      "book_id": "F0012-B05",
+      "date_text": "1465-66"
     },
     {
       "t": "Lawaih-i-Jami",
       "a": "Abd al-Rahman Jami",
-      "y": 1492,
+      "y": 1466,
       "u": "https://archive.org/details/LawaihVolXVI",
       "slug": "F0012",
-      "book_id": "F0012-B06"
+      "book_id": "F0012-B06",
+      "date_text": "1465-66"
     },
     {
       "t": "Yusuf and Zulaykha",
@@ -64,15 +70,17 @@
       "y": 1492,
       "u": "https://archive.org/details/or-4122",
       "slug": "F0012",
-      "book_id": "F0012-B07"
+      "book_id": "F0012-B07",
+      "date_text": "Author died 1492"
     },
     {
       "t": "al-Ṭabaqāt al-Kubrá",
       "a": "Abd al-Wahhab al-Sha'rani",
-      "y": 2022,
+      "y": 1565,
       "u": "https://raw.githubusercontent.com/OpenITI/0250AH/master/data/0230IbnSacd/0230IbnSacd.TabaqatKubra/0230IbnSacd.TabaqatKubra.JK000530-ara2",
       "slug": "F0015",
-      "book_id": "F0015-B02"
+      "book_id": "F0015-B02",
+      "date_text": "Author died 1565"
     },
     {
       "t": "Al-Fath Ar-Rabbani",
@@ -80,15 +88,17 @@
       "y": 1166,
       "u": "https://archive.org/details/in.ernet.dli.2015.360980",
       "slug": "F0031",
-      "book_id": "F0031-B01"
+      "book_id": "F0031-B01",
+      "date_text": "Author died 1166"
     },
     {
       "t": "Al-Fuyudat al-Rabbaniyya",
-      "a": "Abdul Qadir al-Jilani",
+      "a": "Attributed to Abdul Qadir Gilani",
       "y": 1166,
       "u": "https://archive.org/details/alfuyudatalrabbaniyyaemanationsoflordlygracebyshaikhabdulqadirjilanitranslatedby",
       "slug": "F0031",
-      "book_id": "F0031-B02"
+      "book_id": "F0031-B02",
+      "date_text": "Collection, many years. The author died in 1166."
     },
     {
       "t": "Futuh al-Ghaib (Revelations of the Unseen)",
@@ -96,23 +106,26 @@
       "y": 1166,
       "u": "https://archive.org/details/FutuhAlGhaib",
       "slug": "F0031",
-      "book_id": "F0031-B04"
+      "book_id": "F0031-B04",
+      "date_text": "Author died 1166"
     },
     {
       "t": "The Secret of Secrets (Sirr al-Asrar)",
-      "a": "Abdul Qadir al-Jilani",
-      "y": 1166,
+      "a": "Attributed to Abdul Qadir Gilani; disputed",
+      "y": null,
       "u": "https://archive.org/details/bwb_KT-093-685",
       "slug": "F0031",
-      "book_id": "F0031-B06"
+      "book_id": "F0031-B06",
+      "date_text": "Year not known"
     },
     {
       "t": "Tanwir al-Miqbas",
-      "a": "Abdullah ibn Abbas",
-      "y": 687,
+      "a": "Attributed to Ibn Abbas; disputed",
+      "y": null,
       "u": "https://archive.org/details/TanwirAl-MiqbasMinTafsirIbnAbbasEng",
       "slug": "F0078",
-      "book_id": "F0078-B02"
+      "book_id": "F0078-B02",
+      "date_text": "Year not known"
     },
     {
       "t": "Kitab al-Aghani",
@@ -120,15 +133,17 @@
       "y": 967,
       "u": "https://archive.org/details/aljuzalhadiwaali00abuauoft",
       "slug": "F0104",
-      "book_id": "F0104-B02"
+      "book_id": "F0104-B02",
+      "date_text": "Author died 967"
     },
     {
       "t": "The Doctrine of the Sufis",
       "a": "Abu Bakr al-Kalabadhi",
-      "y": 2000,
+      "y": 1000,
       "u": "https://archive.org/details/x-sufis",
       "slug": "F0112",
-      "book_id": "F0112-B01"
+      "book_id": "F0112-B01",
+      "date_text": "Author died about 1000"
     },
     {
       "t": "Sunan Abu Dawood",
@@ -136,7 +151,8 @@
       "y": 889,
       "u": "https://archive.org/details/SunanAbuDawood1_201610",
       "slug": "F0117",
-      "book_id": "F0117-B02"
+      "book_id": "F0117-B02",
+      "date_text": "Author died 889"
     },
     {
       "t": "Sunan Abu Dawud",
@@ -144,7 +160,8 @@
       "y": 889,
       "u": "https://islamicbulletin.org/en/ebooks/resources/sunan_abu_dawud.pdf",
       "slug": "F0117",
-      "book_id": "F0117-B03"
+      "book_id": "F0117-B03",
+      "date_text": "Author died 889"
     },
     {
       "t": "Qūt al-qulūb",
@@ -152,7 +169,8 @@
       "y": 996,
       "u": "https://archive.org/details/qutalqulub12makk",
       "slug": "F0162",
-      "book_id": "F0162-B01"
+      "book_id": "F0162-B01",
+      "date_text": "Author died 996"
     },
     {
       "t": "Kitab al-Kharaj",
@@ -160,7 +178,8 @@
       "y": 798,
       "u": "https://archive.org/details/TOOBAA-muwatta-imam-malik-ka-kutub-ahadith-mein-maqam-aur-kitab-al-bayua-wa-al-qaraiz-k",
       "slug": "F0168",
-      "book_id": "F0168-B03"
+      "book_id": "F0168-B03",
+      "date_text": "Author died 798"
     },
     {
       "t": "Al-Ibana",
@@ -168,7 +187,8 @@
       "y": 936,
       "u": "https://archive.org/details/ProblemsWithAlIbanaFiUsulAlDiyanaOfImamAlAsshari",
       "slug": "F0209",
-      "book_id": "F0209-B01"
+      "book_id": "F0209-B01",
+      "date_text": "Author died 935 or 936"
     },
     {
       "t": "Al-Luma",
@@ -176,15 +196,17 @@
       "y": 936,
       "u": "https://archive.org/details/kitaballuma00sarruoft",
       "slug": "F0209",
-      "book_id": "F0209-B03"
+      "book_id": "F0209-B03",
+      "date_text": "Author died 935 or 936"
     },
     {
       "t": "al-Masālik wa-al-mamālik (Dār al-Gharb al-Islāmī, 1992m)",
       "a": "Al-Bakri",
-      "y": 1992,
+      "y": 1094,
       "u": "https://raw.githubusercontent.com/OpenITI/0300AH/master/data/0300IbnKhurdadhbih/0300IbnKhurdadhbih.MasalikWaMamalik/0300IbnKhurdadhbih.MasalikWaMamalik.JK009210-ara1",
       "slug": "F0215",
-      "book_id": "F0215-B01"
+      "book_id": "F0215-B01",
+      "date_text": "Author died 1094"
     },
     {
       "t": "Book of Roads and Kingdoms (al-Bakrī)",
@@ -192,7 +214,8 @@
       "y": 1094,
       "u": "https://archive.org/details/newmapofgeorgiaw00mitc",
       "slug": "F0215",
-      "book_id": "F0215-B02"
+      "book_id": "F0215-B02",
+      "date_text": "Author died 1094"
     },
     {
       "t": "Futuh al-Buldan",
@@ -200,7 +223,8 @@
       "y": 892,
       "u": "https://archive.org/details/originsislamics00hittgoog",
       "slug": "F0216",
-      "book_id": "F0216-B02"
+      "book_id": "F0216-B02",
+      "date_text": "Author died about 892"
     },
     {
       "t": "Genealogies of the Nobles",
@@ -208,7 +232,8 @@
       "y": 892,
       "u": "https://raw.githubusercontent.com/OpenITI/0300AH/master/data/0279Baladhuri/0279Baladhuri.AnsabAshraf/0279Baladhuri.AnsabAshraf.Shamela0009773-ara1.mARkdown",
       "slug": "F0216",
-      "book_id": "F0216-B03"
+      "book_id": "F0216-B03",
+      "date_text": "Author died about 892"
     },
     {
       "t": "De motu stellarum",
@@ -216,7 +241,8 @@
       "y": 929,
       "u": "https://archive.org/details/bub_gb_ukyxnOi_v6wC",
       "slug": "F0221",
-      "book_id": "F0221-B01"
+      "book_id": "F0221-B01",
+      "date_text": "Author died 929"
     },
     {
       "t": "Opus astronomicum",
@@ -224,7 +250,8 @@
       "y": 929,
       "u": "https://archive.org/details/albattnsivealbat03battuoft",
       "slug": "F0221",
-      "book_id": "F0221-B02"
+      "book_id": "F0221-B02",
+      "date_text": "Author died 929"
     },
     {
       "t": "Al-Biruni's India",
@@ -232,7 +259,8 @@
       "y": 1030,
       "u": "https://archive.org/details/in.ernet.dli.2015.403160",
       "slug": "F0222",
-      "book_id": "F0222-B01"
+      "book_id": "F0222-B01",
+      "date_text": "completed around 1030"
     },
     {
       "t": "al-Qānūn al-Maʻsudī",
@@ -240,7 +268,8 @@
       "y": 1048,
       "u": "https://archive.org/details/kitabalqanunalma01biru",
       "slug": "F0222",
-      "book_id": "F0222-B02"
+      "book_id": "F0222-B02",
+      "date_text": "Author died 1048"
     },
     {
       "t": "Al-Tafhim",
@@ -248,23 +277,26 @@
       "y": 1048,
       "u": "https://archive.org/details/Maududi-Tafhim-al-Quran-The_Meaning_of_the_Quran",
       "slug": "F0222",
-      "book_id": "F0222-B03"
+      "book_id": "F0222-B03",
+      "date_text": "Author died 1048"
     },
     {
       "t": "Alberuni's India (Kitab al-Hind)",
       "a": "Al-Biruni",
-      "y": 1048,
+      "y": 1030,
       "u": "https://archive.org/details/alberunisindiaac01biru",
       "slug": "F0222",
-      "book_id": "F0222-B05"
+      "book_id": "F0222-B05",
+      "date_text": "completed around 1030"
     },
     {
       "t": "The Chronology of Ancient Nations",
       "a": "Al-Biruni",
-      "y": 1048,
+      "y": 1000,
       "u": "https://archive.org/details/chronologyofanci00biru",
       "slug": "F0222",
-      "book_id": "F0222-B11"
+      "book_id": "F0222-B11",
+      "date_text": "about 1000, later revised"
     },
     {
       "t": "al-Qasida al-Hamziyya",
@@ -272,7 +304,8 @@
       "y": 1294,
       "u": "https://archive.org/details/HAMZIYAOFBUSIRI",
       "slug": "F0223",
-      "book_id": "F0223-B01"
+      "book_id": "F0223-B01",
+      "date_text": "Author died 1294"
     },
     {
       "t": "Ḥayāt al-ḥayawān al-kubrā",
@@ -285,50 +318,56 @@
     {
       "t": "Akhbār al-Dajjāl (Dār al-ṣaḥābah lil-Turāth, 1413h)",
       "a": "Al-Dhahabi",
-      "y": 1993,
+      "y": 1348,
       "u": "https://raw.githubusercontent.com/OpenITI/0600AH/master/data/0600CabdGhaniMaqdisi/0600CabdGhaniMaqdisi.AkhbarDajjal/0600CabdGhaniMaqdisi.AkhbarDajjal.Shamela0001441-ara1",
       "slug": "F0227",
-      "book_id": "F0227-B01"
+      "book_id": "F0227-B01",
+      "date_text": "Author died 1348"
     },
     {
       "t": "Al – Mustamlah Min Kitab Al – Takmila",
       "a": "Al-Dhahabi",
-      "y": null,
+      "y": 1348,
       "u": "https://raw.githubusercontent.com/OpenITI/0750AH/master/data/0748Dhahabi/0748Dhahabi.Mustamlah/0748Dhahabi.Mustamlah.ShamAY0034658-ara1.completed",
       "slug": "F0227",
-      "book_id": "F0227-B02"
+      "book_id": "F0227-B02",
+      "date_text": "Author died 1348"
     },
     {
       "t": "al-Kabāʾir",
       "a": "Al-Dhahabi",
-      "y": 1400,
+      "y": 1348,
       "u": "https://archive.org/details/20230101_20230101_1040",
       "slug": "F0227",
-      "book_id": "F0227-B04"
+      "book_id": "F0227-B04",
+      "date_text": "Author died 1348"
     },
     {
       "t": "al-Kāshif fī maʻrifat min la-hu riwāyah fī al-Kutub al-sittah (Dār al-Qiblah lil-Thaqāfah al-Islāmīyah, 1413h)",
       "a": "Al-Dhahabi",
-      "y": 1992,
+      "y": 1348,
       "u": "https://raw.githubusercontent.com/OpenITI/0750AH/master/data/0748Dhahabi/0748Dhahabi.Kashif/0748Dhahabi.Kashif.JK000111-ara1",
       "slug": "F0227",
-      "book_id": "F0227-B05"
+      "book_id": "F0227-B05",
+      "date_text": "Author died 1348"
     },
     {
       "t": "al-Muntaqā min minhāj al-iʿtidāl",
       "a": "Al-Dhahabi",
-      "y": null,
+      "y": 1348,
       "u": "https://raw.githubusercontent.com/OpenITI/0750AH/master/data/0748Dhahabi/0748Dhahabi.MuntaqaMinMinhajIctidal/0748Dhahabi.MuntaqaMinMinhajIctidal.JK001173-ara1",
       "slug": "F0227",
-      "book_id": "F0227-B06"
+      "book_id": "F0227-B06",
+      "date_text": "Author died 1348"
     },
     {
       "t": "al-ʻIbar fī khabar man ghabar (Dāʼirat al-Maṭbuʻat wa-al-Nashr, 1960)",
       "a": "Al-Dhahabi",
-      "y": 1960,
+      "y": 1348,
       "u": "https://raw.githubusercontent.com/OpenITI/0750AH/master/data/0748Dhahabi/0748Dhahabi.CibarFiKhabar/0748Dhahabi.CibarFiKhabar.JK004500-ara1",
       "slug": "F0227",
-      "book_id": "F0227-B11"
+      "book_id": "F0227-B11",
+      "date_text": "Author died 1348"
     },
     {
       "t": "al-Ṭibb al-nabawī",
@@ -336,47 +375,53 @@
       "y": 1348,
       "u": "https://raw.githubusercontent.com/OpenITI/0750AH/master/data/0748Dhahabi/0748Dhahabi.TibbNabawi/0748Dhahabi.TibbNabawi.ShamAY0033562BK1-ara1",
       "slug": "F0227",
-      "book_id": "F0227-B13"
+      "book_id": "F0227-B13",
+      "date_text": "Author died 1348"
     },
     {
       "t": "Almqtná fī Sard al-kuná",
       "a": "Al-Dhahabi",
-      "y": null,
+      "y": 1348,
       "u": "https://raw.githubusercontent.com/OpenITI/0750AH/master/data/0748Dhahabi/0748Dhahabi.Muqtana/0748Dhahabi.Muqtana.JK001489-ara1",
       "slug": "F0227",
-      "book_id": "F0227-B14"
+      "book_id": "F0227-B14",
+      "date_text": "Author died 1348"
     },
     {
       "t": "Duwal Islam",
       "a": "Al-Dhahabi",
-      "y": 1999,
+      "y": 1348,
       "u": "https://raw.githubusercontent.com/OpenITI/0725AH/master/data/0709IbnTiqtaqa/0709IbnTiqtaqa.FakhriFiAdab/0709IbnTiqtaqa.FakhriFiAdab.Shamela0012400-ara1.completed",
       "slug": "F0227",
-      "book_id": "F0227-B15"
+      "book_id": "F0227-B15",
+      "date_text": "Author died 1348"
     },
     {
       "t": "Ithbāt al-Shafāʻah (Dār Aḍwāʼ al-Salaf, 1420h)",
       "a": "Al-Dhahabi",
-      "y": 2000,
+      "y": 1348,
       "u": "https://raw.githubusercontent.com/OpenITI/0750AH/master/data/0748Dhahabi/0748Dhahabi.IthbatShafaca/0748Dhahabi.IthbatShafaca.Shamela0026890-ara1",
       "slug": "F0227",
-      "book_id": "F0227-B16"
+      "book_id": "F0227-B16",
+      "date_text": "Author died 1348"
     },
     {
       "t": "Maʻrifat al-qurrāʼ al-kibār ʻalá al-Ṭabaqāt wālʼʻṣār",
       "a": "Al-Dhahabi",
-      "y": null,
+      "y": 1348,
       "u": "https://raw.githubusercontent.com/OpenITI/0750AH/master/data/0748Dhahabi/0748Dhahabi.MacrifaQurraKibar/0748Dhahabi.MacrifaQurraKibar.JK000443-ara1.mARkdown",
       "slug": "F0227",
-      "book_id": "F0227-B19"
+      "book_id": "F0227-B19",
+      "date_text": "Author died 1348"
     },
     {
       "t": "Muʻīn fī ṭabaqāt al-muḥaddithīn",
       "a": "Al-Dhahabi",
-      "y": null,
+      "y": 1348,
       "u": "https://raw.githubusercontent.com/OpenITI/0750AH/master/data/0748Dhahabi/0748Dhahabi.MucinFiTabaqatMuhaddithin/0748Dhahabi.MucinFiTabaqatMuhaddithin.JK000658-ara1.mARkdown",
       "slug": "F0227",
-      "book_id": "F0227-B22"
+      "book_id": "F0227-B22",
+      "date_text": "Author died 1348"
     },
     {
       "t": "Siyar A'lam al-Nubala",
@@ -384,39 +429,44 @@
       "y": 1348,
       "u": "https://raw.githubusercontent.com/OpenITI/0750AH/master/data/0748Dhahabi/0748Dhahabi.SiyarAclamNubala/0748Dhahabi.SiyarAclamNubala.Shamela0010906-ara1.mARkdown",
       "slug": "F0227",
-      "book_id": "F0227-B24"
+      "book_id": "F0227-B24",
+      "date_text": "Author died 1348"
     },
     {
       "t": "Siyar Aʻlām al-nubalāʼ (Dār al-ḥadīth-al-Qāhirah, 1427h)",
       "a": "Al-Dhahabi",
-      "y": 2006,
+      "y": 1348,
       "u": "https://raw.githubusercontent.com/OpenITI/0750AH/master/data/0748Dhahabi/0748Dhahabi.SiyarAclamNubala/0748Dhahabi.SiyarAclamNubala.JK000151-ara1",
       "slug": "F0227",
-      "book_id": "F0227-B25"
+      "book_id": "F0227-B25",
+      "date_text": "Author died 1348"
     },
     {
       "t": "Tadhkirat al-ḥuffāẓ",
       "a": "Al-Dhahabi",
-      "y": null,
+      "y": 1348,
       "u": "https://raw.githubusercontent.com/OpenITI/0525AH/master/data/0507IbnQaysarani/0507IbnQaysarani.TadhkiratHuffaz/0507IbnQaysarani.TadhkiratHuffaz.Shamela0001578-ara1",
       "slug": "F0227",
-      "book_id": "F0227-B26"
+      "book_id": "F0227-B26",
+      "date_text": "Author died 1348"
     },
     {
       "t": "Talkhis al-Mustadrak",
       "a": "Al-Dhahabi",
-      "y": null,
+      "y": 1348,
       "u": "https://raw.githubusercontent.com/OpenITI/0425AH/master/data/0405HakimNaysaburi/0405HakimNaysaburi.Mustadrak/0405HakimNaysaburi.Mustadrak.Shia001750Vols-ara1",
       "slug": "F0227",
-      "book_id": "F0227-B28"
+      "book_id": "F0227-B28",
+      "date_text": "Author died 1348"
     },
     {
       "t": "Tarjamat shaykh al-Islam Ibn Taymiyah",
       "a": "Al-Dhahabi",
-      "y": null,
+      "y": 1348,
       "u": "https://raw.githubusercontent.com/OpenITI/0750AH/master/data/0728IbnTaymiyya/0728IbnTaymiyya.MinTurathShaykh/0728IbnTaymiyya.MinTurathShaykh.Shamela0013088-ara1",
       "slug": "F0227",
-      "book_id": "F0227-B29"
+      "book_id": "F0227-B29",
+      "date_text": "Author died 1348"
     },
     {
       "t": "Al-Farabi on the Perfect State (Mabadi')",
@@ -424,15 +474,17 @@
       "y": 950,
       "u": "https://archive.org/details/al-farabi-perfect-state-walzer-selections",
       "slug": "F0229",
-      "book_id": "F0229-B01"
+      "book_id": "F0229-B01",
+      "date_text": "Author died 950"
     },
     {
       "t": "al-Wasit fi al-madhhab",
       "a": "Al-Ghazali",
-      "y": null,
+      "y": 1111,
       "u": "https://raw.githubusercontent.com/OpenITI/0525AH/master/data/0505Ghazali/0505Ghazali.Wasit/0505Ghazali.Wasit.JK000309-ara1",
       "slug": "F0238",
-      "book_id": "F0238-B03"
+      "book_id": "F0238-B03",
+      "date_text": "Author died 1111"
     },
     {
       "t": "Ihya Ulum al-Din (English)",
@@ -440,39 +492,44 @@
       "y": 1111,
       "u": "https://archive.org/details/IhyaUlumAlDinVol3",
       "slug": "F0238",
-      "book_id": "F0238-B04"
+      "book_id": "F0238-B04",
+      "date_text": "Author died 1111"
     },
     {
       "t": "Iḥyāʼ ʻulūm al-Dīn (Dār al-Maʻrifah)",
       "a": "Al-Ghazali",
-      "y": null,
+      "y": 1111,
       "u": "https://raw.githubusercontent.com/OpenITI/0525AH/master/data/0505Ghazali/0505Ghazali.IhyaCulumDin/0505Ghazali.IhyaCulumDin.JK000001-ara1",
       "slug": "F0238",
-      "book_id": "F0238-B05"
+      "book_id": "F0238-B05",
+      "date_text": "Author died 1111"
     },
     {
       "t": "Kitāb fī aḥkām al-nisāʼ wālmwlwdyn qiṭʻah minhā",
       "a": "Al-Ghazali",
-      "y": 1692,
+      "y": 1111,
       "u": "https://raw.githubusercontent.com/OpenITI/0425AH/master/data/0413ShaykhMufid/0413ShaykhMufid.AhkamNisa/0413ShaykhMufid.AhkamNisa.Shia000005-ara1",
       "slug": "F0238",
-      "book_id": "F0238-B06"
+      "book_id": "F0238-B06",
+      "date_text": "Author died 1111"
     },
     {
       "t": "Minhāj al-ʻābidīn",
       "a": "Al-Ghazali",
-      "y": null,
+      "y": 1111,
       "u": "https://raw.githubusercontent.com/OpenITI/0525AH/master/data/0505Ghazali/0505Ghazali.MinhajCabidin/0505Ghazali.MinhajCabidin.Kraken220414225509-ara1",
       "slug": "F0238",
-      "book_id": "F0238-B07"
+      "book_id": "F0238-B07",
+      "date_text": "Author died 1111"
     },
     {
       "t": "Mishkāt al-Anwār",
       "a": "Al-Ghazali",
-      "y": null,
+      "y": 1111,
       "u": "https://raw.githubusercontent.com/OpenITI/0525AH/master/data/0505Ghazali/0505Ghazali.MishkatAnwar/0505Ghazali.MishkatAnwar.JK009401-ara1",
       "slug": "F0238",
-      "book_id": "F0238-B08"
+      "book_id": "F0238-B08",
+      "date_text": "Author died 1111"
     },
     {
       "t": "Some Religious and Moral Teachings of Al-Ghazzali",
@@ -480,15 +537,17 @@
       "y": 1111,
       "u": "https://www.gutenberg.org/ebooks/73140",
       "slug": "F0238",
-      "book_id": "F0238-B10"
+      "book_id": "F0238-B10",
+      "date_text": "Author died 1111"
     },
     {
       "t": "The Alchemy of Happiness",
       "a": "Al-Ghazali",
-      "y": 1873,
+      "y": 1111,
       "u": "https://sacred-texts.com/isl/tah/index.htm",
       "slug": "F0238",
-      "book_id": "F0238-B12"
+      "book_id": "F0238-B12",
+      "date_text": "Author died 1111"
     },
     {
       "t": "The Confessions of Al-Ghazali",
@@ -496,15 +555,17 @@
       "y": 1111,
       "u": "https://archive.org/details/confessionsofalg00ghaziala",
       "slug": "F0238",
-      "book_id": "F0238-B14"
+      "book_id": "F0238-B14",
+      "date_text": "Author died 1111"
     },
     {
       "t": "The Incoherence of the Philosophers (Tahafut al-Falasifa)",
       "a": "Al-Ghazali",
-      "y": 1111,
+      "y": 1095,
       "u": "https://archive.org/details/the-incoherence-of-the-philosophers-2nd-edition-brigham-young-university-islamic",
       "slug": "F0238",
-      "book_id": "F0238-B16"
+      "book_id": "F0238-B16",
+      "date_text": "around 1095"
     },
     {
       "t": "The Mishkat al-Anwar (Niche of Lights)",
@@ -512,23 +573,17 @@
       "y": 1111,
       "u": "https://sacred-texts.com/isl/mishkat/index.htm",
       "slug": "F0238",
-      "book_id": "F0238-B17"
+      "book_id": "F0238-B17",
+      "date_text": "Author died 1111"
     },
     {
       "t": "The Revival of the Religious Sciences",
       "a": "Al-Ghazali",
-      "y": 1105,
+      "y": 1111,
       "u": "https://archive.org/details/alghazalionpatienceandthankfulnesskitabalsabrwalshukrbookxxxiioftherevivalofther",
       "slug": "F0238",
-      "book_id": "F0238-B19"
-    },
-    {
-      "t": "The Mystics of Islam (chapter on al-Hallaj)",
-      "a": "Al-Hallaj",
-      "y": 922,
-      "u": "https://sacred-texts.com/isl/moi/moi.htm",
-      "slug": "F0241",
-      "book_id": "F0241-B02"
+      "book_id": "F0238-B19",
+      "date_text": "Author died 1111"
     },
     {
       "t": "The Tawasin",
@@ -536,15 +591,17 @@
       "y": 922,
       "u": "https://www.holybooks.com/wp-content/uploads/The-Tawasin-of-Mansur-Al-Hallaj.pdf",
       "slug": "F0241",
-      "book_id": "F0241-B03"
+      "book_id": "F0241-B03",
+      "date_text": "Author died 922"
     },
     {
       "t": "Nuzhat al-mushtāq fī ikhtirāq al-Āfāq (ʻĀlam al-Kutub, 1409H)",
       "a": "Al-Idrisi",
-      "y": 1989,
+      "y": 1154,
       "u": "https://archive.org/details/gographiededrisi02idri",
       "slug": "F0265",
-      "book_id": "F0265-B02"
+      "book_id": "F0265-B02",
+      "date_text": "1154"
     },
     {
       "t": "Masalik al-Mamalik",
@@ -552,7 +609,8 @@
       "y": 957,
       "u": "https://archive.org/details/in.ernet.dli.2015.323190",
       "slug": "F0266",
-      "book_id": "F0266-B01"
+      "book_id": "F0266-B01",
+      "date_text": "Author died about 957"
     },
     {
       "t": "al-Rasāʼil",
@@ -560,23 +618,26 @@
       "y": 868,
       "u": "https://archive.org/details/alwasilaladabyah00abyr",
       "slug": "F0267",
-      "book_id": "F0267-B02"
+      "book_id": "F0267-B02",
+      "date_text": "Collection, many years. The author died in 868."
     },
     {
       "t": "al-Ḥayawān (Dār al-Kutub al-ʻIlmīyah, 1424h)",
       "a": "Al-Jahiz",
-      "y": 2003,
+      "y": 868,
       "u": "https://archive.org/details/b30093843",
       "slug": "F0267",
-      "book_id": "F0267-B03"
+      "book_id": "F0267-B03",
+      "date_text": "Author died 868"
     },
     {
       "t": "Pros and Cons",
       "a": "Al-Jahiz",
-      "y": null,
+      "y": 868,
       "u": "https://raw.githubusercontent.com/OpenITI/0275AH/master/data/0255Jahiz/0255Jahiz.MahasinWaAddad/0255Jahiz.MahasinWaAddad.JK009364-ara1.mARkdown",
       "slug": "F0267",
-      "book_id": "F0267-B06"
+      "book_id": "F0267-B06",
+      "date_text": "Author died 868"
     },
     {
       "t": "The Book of eloquence and demonstration",
@@ -584,7 +645,8 @@
       "y": 868,
       "u": "https://archive.org/details/babylongreatadi00mudigoog",
       "slug": "F0267",
-      "book_id": "F0267-B07"
+      "book_id": "F0267-B07",
+      "date_text": "Author died 868"
     },
     {
       "t": "The Book of Misers (Kitab al-Bukhala)",
@@ -592,7 +654,8 @@
       "y": 868,
       "u": "https://archive.org/details/bookofmisersalbu0000jahi",
       "slug": "F0267",
-      "book_id": "F0267-B08"
+      "book_id": "F0267-B08",
+      "date_text": "Author died 868"
     },
     {
       "t": "The Book of Knowledge of Ingenious Mechanical Devices",
@@ -600,15 +663,17 @@
       "y": 1206,
       "u": "https://archive.org/details/cover_20200113_2057",
       "slug": "F0268",
-      "book_id": "F0268-B03"
+      "book_id": "F0268-B03",
+      "date_text": "Author died 1206"
     },
     {
       "t": "Kitāb al-taʻrīfāt",
       "a": "Al-Jurjani",
-      "y": 2003,
+      "y": 1413,
       "u": "https://archive.org/details/hdhkitbaltarft00jurj",
       "slug": "F0269",
-      "book_id": "F0269-B02"
+      "book_id": "F0269-B02",
+      "date_text": "Author died 1413"
     },
     {
       "t": "Miftah al-hisab",
@@ -616,15 +681,17 @@
       "y": 1429,
       "u": "https://archive.org/details/dli.ministry.26383",
       "slug": "F0270",
-      "book_id": "F0270-B01"
+      "book_id": "F0270-B01",
+      "date_text": "Author died 1429"
     },
     {
       "t": "The Compendious Book on Calculation by Completion and Balancing",
       "a": "Al-Khwarizmi",
-      "y": 1830,
+      "y": 850,
       "u": "https://archive.org/details/20241227_20241227_1503",
       "slug": "F0273",
-      "book_id": "F0273-B04"
+      "book_id": "F0273-B04",
+      "date_text": "Author died about 850"
     },
     {
       "t": "De Gradibus",
@@ -637,18 +704,20 @@
     {
       "t": "Die philosophischen Abhandlungen des Jaʿqūb ben Isḥāq al-Kindī",
       "a": "Al-Kindi",
-      "y": 1897,
+      "y": 873,
       "u": "http://play.google.com/books/reader?id=y1qW4AF5nVYC&hl=&as_brr=7&as_pt=BOOKS&source=gbs_api",
       "slug": "F0274",
-      "book_id": "F0274-B03"
+      "book_id": "F0274-B03",
+      "date_text": "Collection, many years. The author died about 873."
     },
     {
       "t": "On the Five Essences",
       "a": "Al-Kindi",
-      "y": null,
+      "y": 873,
       "u": "https://archive.org/details/cooksownbookhous00leen",
       "slug": "F0274",
-      "book_id": "F0274-B07"
+      "book_id": "F0274-B07",
+      "date_text": "Author died about 873"
     },
     {
       "t": "Kitab al-Kafi",
@@ -656,23 +725,26 @@
       "y": 941,
       "u": "https://archive.org/details/alkafi_201601",
       "slug": "F0275",
-      "book_id": "F0275-B01"
+      "book_id": "F0275-B01",
+      "date_text": "Author died 941"
     },
     {
       "t": "Muruj al-Dhahab (Meadows of Gold)",
       "a": "Al-Masudi",
-      "y": 956,
+      "y": 947,
       "u": "https://archive.org/details/meadowsofgold00masu",
       "slug": "F0280",
-      "book_id": "F0280-B03"
+      "book_id": "F0280-B03",
+      "date_text": "first version reported 947; revised for the rest of his life"
     },
     {
       "t": "The Meadows of Gold",
       "a": "Al-Masudi",
-      "y": 956,
+      "y": 947,
       "u": "https://archive.org/details/historicalencycl00masrich",
       "slug": "F0280",
-      "book_id": "F0280-B05"
+      "book_id": "F0280-B05",
+      "date_text": "first version reported 947; revised for the rest of his life"
     },
     {
       "t": "Adab al-dunyā wa-al-dīn",
@@ -680,7 +752,8 @@
       "y": 1058,
       "u": "https://archive.org/details/kitabadabaldunya00mwar",
       "slug": "F0282",
-      "book_id": "F0282-B01"
+      "book_id": "F0282-B01",
+      "date_text": "Author died 1058"
     },
     {
       "t": "Adab al-Wazīr",
@@ -688,7 +761,8 @@
       "y": 1058,
       "u": "https://raw.githubusercontent.com/OpenITI/0450AH/master/data/0450AbuHasanMawardi/0450AbuHasanMawardi.AdabWazir/0450AbuHasanMawardi.AdabWazir.AOCP202411031215-ara1",
       "slug": "F0282",
-      "book_id": "F0282-B02"
+      "book_id": "F0282-B02",
+      "date_text": "Author died 1058"
     },
     {
       "t": "Al-Ahkam al-Sultaniyyah (The Laws of Islamic Governance)",
@@ -696,15 +770,17 @@
       "y": 1058,
       "u": "https://archive.org/details/TheOrdinancesOfGovernmentAlAhkamAsSultaniyyah",
       "slug": "F0282",
-      "book_id": "F0282-B04"
+      "book_id": "F0282-B04",
+      "date_text": "Author died 1058"
     },
     {
       "t": "Al-Aḥkām Al-Sulṭānīyah (Dar Al-Kotob Al-Ilmiyah)",
       "a": "Al-Mawardi",
-      "y": 2022,
+      "y": 1058,
       "u": "http://play.google.com/books/reader?id=MoApAAAAYAAJ&hl=&as_brr=7&as_pt=BOOKS&source=gbs_api",
       "slug": "F0282",
-      "book_id": "F0282-B05"
+      "book_id": "F0282-B05",
+      "date_text": "Author died 1058"
     },
     {
       "t": "Aḥsan al-taqāsīm fī maʻrifat al-aqālīm",
@@ -717,10 +793,11 @@
     {
       "t": "The Diwan (Complete Poems) of al-Mutanabbi",
       "a": "Al-Mutanabbi",
-      "y": 1313,
+      "y": 965,
       "u": "https://archive.org/details/510241252-the-diwan-of-abu-tayyib-ahmad-ibn-al-husain-ibn-al-hasan-al-kindi-al-j",
       "slug": "F0293",
-      "book_id": "F0293-B02"
+      "book_id": "F0293-B02",
+      "date_text": "Collection, many years. The author died in 965."
     },
     {
       "t": "Al-Sunan al-Kubra / Al-Mujtaba",
@@ -728,7 +805,8 @@
       "y": 915,
       "u": "https://sunnah.com/nasai",
       "slug": "F0300",
-      "book_id": "F0300-B01"
+      "book_id": "F0300-B01",
+      "date_text": "Author died 915"
     },
     {
       "t": "al-Ilma",
@@ -736,7 +814,8 @@
       "y": 1149,
       "u": "https://archive.org/details/dli.ernet.246550",
       "slug": "F0314",
-      "book_id": "F0314-B01"
+      "book_id": "F0314-B01",
+      "date_text": "Author died 1149"
     },
     {
       "t": "al-Shifa",
@@ -744,15 +823,17 @@
       "y": 1149,
       "u": "https://archive.org/details/RuqyahFaisal",
       "slug": "F0314",
-      "book_id": "F0314-B02"
+      "book_id": "F0314-B02",
+      "date_text": "Author died 1149"
     },
     {
       "t": "Tartīb al-madārik wa-taqrīb al-masālik (Maṭbaʻat Faḍālah, 1965)",
       "a": "Al-Qadi Iyad",
-      "y": 1965,
+      "y": 1149,
       "u": "https://raw.githubusercontent.com/OpenITI/0550AH/master/data/0544QadiCiyad/0544QadiCiyad.TartibMadarik/0544QadiCiyad.TartibMadarik.JK009277-ara1",
       "slug": "F0314",
-      "book_id": "F0314-B07"
+      "book_id": "F0314-B07",
+      "date_text": "Author died 1149"
     },
     {
       "t": "Tafsir al-Qurtubi",
@@ -760,15 +841,17 @@
       "y": 1273,
       "u": "https://archive.org/details/TafsirAlQurtubiVolI",
       "slug": "F0315",
-      "book_id": "F0315-B06"
+      "book_id": "F0315-B06",
+      "date_text": "Author died 1273"
     },
     {
       "t": "Epistle on Sufism (al-Risala al-Qushayriyya)",
       "a": "Al-Qushayri",
-      "y": 1072,
+      "y": 1046,
       "u": "https://archive.org/details/QushayriRisala",
       "slug": "F0316",
-      "book_id": "F0316-B01"
+      "book_id": "F0316-B01",
+      "date_text": "1046"
     },
     {
       "t": "Al-Mabsut",
@@ -776,87 +859,98 @@
       "y": 1090,
       "u": "https://archive.org/details/in.ernet.dli.2015.361687",
       "slug": "F0333",
-      "book_id": "F0333-B01"
+      "book_id": "F0333-B01",
+      "date_text": "Author died about 1090"
     },
     {
       "t": "Al-Ashbah wa-al-Nazair",
       "a": "Al-Suyuti",
-      "y": null,
+      "y": 1505,
       "u": "https://raw.githubusercontent.com/OpenITI/0775AH/master/data/0771TajDinSubki/0771TajDinSubki.AshbahWaNazair/0771TajDinSubki.AshbahWaNazair.Shamela0008634-ara1.completed",
       "slug": "F0344",
-      "book_id": "F0344-B01"
+      "book_id": "F0344-B01",
+      "date_text": "Author died 1505"
     },
     {
       "t": "Al-Itqan",
       "a": "Al-Suyuti",
-      "y": null,
+      "y": 1505,
       "u": "https://raw.githubusercontent.com/OpenITI/0825AH/master/data/0817MajdDinFiruzabadi/0817MajdDinFiruzabadi.TanwirMiqbas/0817MajdDinFiruzabadi.TanwirMiqbas.Tafsir02010-ara1",
       "slug": "F0344",
-      "book_id": "F0344-B05"
+      "book_id": "F0344-B05",
+      "date_text": "Author died 1505"
     },
     {
       "t": "Al-Itqān fī ʻUlūm al-Qurʼān",
       "a": "Al-Suyuti",
-      "y": 2011,
+      "y": 1505,
       "u": "https://raw.githubusercontent.com/OpenITI/0825AH/master/data/0817MajdDinFiruzabadi/0817MajdDinFiruzabadi.TanwirMiqbas/0817MajdDinFiruzabadi.TanwirMiqbas.Tafsir02010-ara1",
       "slug": "F0344",
-      "book_id": "F0344-B06"
+      "book_id": "F0344-B06",
+      "date_text": "Author died 1505"
     },
     {
       "t": "Al-Jami' as-Saghir",
       "a": "Al-Suyuti",
-      "y": null,
+      "y": 1505,
       "u": "https://archive.org/details/altaysirbisharha00unse",
       "slug": "F0344",
-      "book_id": "F0344-B07"
+      "book_id": "F0344-B07",
+      "date_text": "Author died 1505"
     },
     {
       "t": "Al-Khasais-ul-Kubra",
       "a": "Al-Suyuti",
-      "y": null,
+      "y": 1505,
       "u": "https://archive.org/details/AlKhasaisUlKubraVol2",
       "slug": "F0344",
-      "book_id": "F0344-B08"
+      "book_id": "F0344-B08",
+      "date_text": "Author died 1505"
     },
     {
       "t": "al-Muhadhdhab fīmā waqaʻa fī al-Qurʼān min al-Muʻarrab (al-Lajnah al-mushtarakah li-Nashr al-Turāth al-Islāmī)",
       "a": "Al-Suyuti",
-      "y": null,
+      "y": 1505,
       "u": "https://raw.githubusercontent.com/OpenITI/0500AH/master/data/0481IbnBarrajTarabulusi/0481IbnBarrajTarabulusi.Muhadhdhib/0481IbnBarrajTarabulusi.Muhadhdhib.Shia000043Vols-ara1",
       "slug": "F0344",
-      "book_id": "F0344-B11"
+      "book_id": "F0344-B11",
+      "date_text": "Author died 1505"
     },
     {
       "t": "Al-Muzhir",
       "a": "Al-Suyuti",
-      "y": null,
+      "y": 1505,
       "u": "https://archive.org/details/SuyutiAlMuzhirFiUlumAl-lugha",
       "slug": "F0344",
-      "book_id": "F0344-B12"
+      "book_id": "F0344-B12",
+      "date_text": "Author died 1505"
     },
     {
       "t": "ar-Raud al-aniq fi fadl al-Siddiq",
       "a": "Al-Suyuti",
-      "y": null,
+      "y": 1505,
       "u": "https://raw.githubusercontent.com/OpenITI/0925AH/master/data/0911Suyuti/0911Suyuti.RawdAniqFiFadlSiddiq/0911Suyuti.RawdAniqFiFadlSiddiq.JK010194-ara1",
       "slug": "F0344",
-      "book_id": "F0344-B20"
+      "book_id": "F0344-B20",
+      "date_text": "Author died 1505"
     },
     {
       "t": "Asrār tartīb al-Qurʼān",
       "a": "Al-Suyuti",
-      "y": 2002,
+      "y": 1505,
       "u": "https://raw.githubusercontent.com/OpenITI/0825AH/master/data/0817MajdDinFiruzabadi/0817MajdDinFiruzabadi.TanwirMiqbas/0817MajdDinFiruzabadi.TanwirMiqbas.Tafsir02010-ara1",
       "slug": "F0344",
-      "book_id": "F0344-B21"
+      "book_id": "F0344-B21",
+      "date_text": "Author died 1505"
     },
     {
       "t": "Bughyat al-wuʻāh fī ṭabaqāt al-lughawīyīn wa-al-nuḥāh",
       "a": "Al-Suyuti",
-      "y": null,
+      "y": 1505,
       "u": "https://raw.githubusercontent.com/OpenITI/0925AH/master/data/0911Suyuti/0911Suyuti.BughyatWucat/0911Suyuti.BughyatWucat.JK009145-ara1",
       "slug": "F0344",
-      "book_id": "F0344-B22"
+      "book_id": "F0344-B22",
+      "date_text": "Author died 1505"
     },
     {
       "t": "Dur al-Manthur",
@@ -864,71 +958,80 @@
       "y": 1505,
       "u": "https://archive.org/details/quran-tafsir-dur-al-manthur-suyuti-surah-2-al-baqarah-pdf",
       "slug": "F0344",
-      "book_id": "F0344-B23"
+      "book_id": "F0344-B23",
+      "date_text": "Author died 1505"
     },
     {
       "t": "History of the Caliphs",
       "a": "Al-Suyuti",
-      "y": 1600,
+      "y": 1505,
       "u": "https://archive.org/details/cu31924023164654",
       "slug": "F0344",
-      "book_id": "F0344-B25"
+      "book_id": "F0344-B25",
+      "date_text": "Author died 1505"
     },
     {
       "t": "Itmām al-dirāyah li-qurrāʼ al-Nuqāyah",
       "a": "Al-Suyuti",
-      "y": null,
+      "y": 1505,
       "u": "https://raw.githubusercontent.com/OpenITI/0925AH/master/data/0911Suyuti/0911Suyuti.ItmamDiraya/0911Suyuti.ItmamDiraya.JK001046-ara1",
       "slug": "F0344",
-      "book_id": "F0344-B27"
+      "book_id": "F0344-B27",
+      "date_text": "Author died 1505"
     },
     {
       "t": "Kitāb al-Iqtirāḥ fī ʻilm uṣwli alnnaḥw wa-jadalih",
       "a": "Al-Suyuti",
-      "y": 1600,
+      "y": 1505,
       "u": "https://raw.githubusercontent.com/OpenITI/0325AH/master/data/0316IbnSarrajNahwi/0316IbnSarrajNahwi.UsulFiNahw/0316IbnSarrajNahwi.UsulFiNahw.JK001130-ara1",
       "slug": "F0344",
-      "book_id": "F0344-B28"
+      "book_id": "F0344-B28",
+      "date_text": "Author died 1505"
     },
     {
       "t": "Lubāb al-nuqūl fī asbāb al-nuzūl (al-Kitāb al-ʻArabī, 2006)",
       "a": "Al-Suyuti",
-      "y": 2006,
+      "y": 1505,
       "u": "https://raw.githubusercontent.com/OpenITI/0925AH/master/data/0911Suyuti/0911Suyuti.LubabNuqul/0911Suyuti.LubabNuqul.JK000436-ara1",
       "slug": "F0344",
-      "book_id": "F0344-B30"
+      "book_id": "F0344-B30",
+      "date_text": "Author died 1505"
     },
     {
       "t": "Mīzān al-muʻaddalah fī shaʼn al-Basmalah (al-Bashāʼir al-Islāmīyah, 2010)",
       "a": "Al-Suyuti",
-      "y": 2010,
+      "y": 1505,
       "u": "https://raw.githubusercontent.com/OpenITI/0925AH/master/data/0911Suyuti/0911Suyuti.MizanMacdala/0911Suyuti.MizanMacdala.ShamAY0034341-ara1",
       "slug": "F0344",
-      "book_id": "F0344-B31"
+      "book_id": "F0344-B31",
+      "date_text": "Author died 1505"
     },
     {
       "t": "Tabaqat al-huffaz",
       "a": "Al-Suyuti",
-      "y": null,
+      "y": 1505,
       "u": "https://raw.githubusercontent.com/OpenITI/0750AH/master/data/0748Dhahabi/0748Dhahabi.ManzumatTabaqatHuffaz/0748Dhahabi.ManzumatTabaqatHuffaz.ShamAY0034579-ara1",
       "slug": "F0344",
-      "book_id": "F0344-B37"
+      "book_id": "F0344-B37",
+      "date_text": "Author died 1505"
     },
     {
       "t": "Tadrib al-Rawi",
       "a": "Al-Suyuti",
-      "y": null,
+      "y": 1505,
       "u": "https://raw.githubusercontent.com/OpenITI/0925AH/master/data/0911Suyuti/0911Suyuti.TadribRawi/0911Suyuti.TadribRawi.JK000138-ara1",
       "slug": "F0344",
-      "book_id": "F0344-B38"
+      "book_id": "F0344-B38",
+      "date_text": "Author died 1505"
     },
     {
       "t": "Tadrīb al-Rāwī fī sharḥ Taqrīb al-Nawāwī (Maktabat al-Kawthar, 1995)",
       "a": "Al-Suyuti",
-      "y": 1995,
+      "y": 1505,
       "u": "https://raw.githubusercontent.com/OpenITI/0925AH/master/data/0911Suyuti/0911Suyuti.TadribRawi/0911Suyuti.TadribRawi.JK000138-ara1",
       "slug": "F0344",
-      "book_id": "F0344-B39"
+      "book_id": "F0344-B39",
+      "date_text": "Author died 1505"
     },
     {
       "t": "Tafsir al-Jalalayn",
@@ -936,39 +1039,44 @@
       "y": 1505,
       "u": "https://archive.org/details/AlJalalainEng",
       "slug": "F0344",
-      "book_id": "F0344-B40"
+      "book_id": "F0344-B40",
+      "date_text": "begun 1459 by al-Mahalli, completed 1505 by al-Suyuti"
     },
     {
       "t": "The Book of Exposition",
       "a": "Al-Suyuti",
-      "y": null,
+      "y": 1505,
       "u": "http://play.google.com/books/reader?id=srlAAAAAYAAJ&hl=&as_brr=7&as_pt=BOOKS&source=gbs_api",
       "slug": "F0344",
-      "book_id": "F0344-B43"
+      "book_id": "F0344-B43",
+      "date_text": "Author died 1505"
     },
     {
       "t": "Ṭabaqāt al-mufassirīn al-ʻishrīn (Maktabat Wahbah, 1396h)",
       "a": "Al-Suyuti",
-      "y": 1976,
+      "y": 1505,
       "u": "https://raw.githubusercontent.com/OpenITI/0950AH/master/data/0945ShamsDinDawudi/0945ShamsDinDawudi.TabaqatMufassirin/0945ShamsDinDawudi.TabaqatMufassirin.Shamela0027084-ara1.mARkdown",
       "slug": "F0344",
-      "book_id": "F0344-B48"
+      "book_id": "F0344-B48",
+      "date_text": "Author died 1505"
     },
     {
       "t": "The History of al-Tabari (SUNY translation)",
       "a": "Al-Tabari",
-      "y": 923,
+      "y": 915,
       "u": "https://archive.org/details/TabariVolume08",
       "slug": "F0345",
-      "book_id": "F0345-B04"
+      "book_id": "F0345-B04",
+      "date_text": "completed 915"
     },
     {
       "t": "Tārīkh Al-Rusul Wa-Al-Mulūk (Dār al-Maʻārif, 1387 H.)",
       "a": "Al-Tabari",
-      "y": 1967,
+      "y": 915,
       "u": "https://archive.org/details/tarkhalrusulwaal01abaruoft",
       "slug": "F0345",
-      "book_id": "F0345-B05"
+      "book_id": "F0345-B05",
+      "date_text": "completed 915"
     },
     {
       "t": "Al-Aqidah al-Tahawiyyah",
@@ -976,7 +1084,8 @@
       "y": 935,
       "u": "https://archive.org/details/SharhAl-aqeedahAt-tahawiyyah-Part1",
       "slug": "F0347",
-      "book_id": "F0347-B01"
+      "book_id": "F0347-B01",
+      "date_text": "Author died 935"
     },
     {
       "t": "Mukhtasar al-Tahawi",
@@ -984,7 +1093,8 @@
       "y": 935,
       "u": "https://archive.org/details/SharhTahawi",
       "slug": "F0347",
-      "book_id": "F0347-B03"
+      "book_id": "F0347-B03",
+      "date_text": "Author died 935"
     },
     {
       "t": "Kashf al-Mahjub (Unveiling of the Hidden)",
@@ -992,15 +1102,17 @@
       "y": 1072,
       "u": "https://www.gutenberg.org/files/64786/64786-h/64786-h.htm",
       "slug": "F0363",
-      "book_id": "F0363-B01"
+      "book_id": "F0363-B01",
+      "date_text": "Author died 1072"
     },
     {
       "t": "Al-Sahifa al-Sajjadiyya",
       "a": "Ali ibn al-Husayn",
-      "y": 713,
+      "y": 711,
       "u": "https://archive.org/details/alsahifaalsajjadiyya",
       "slug": "F0367",
-      "book_id": "F0367-B01"
+      "book_id": "F0367-B01",
+      "date_text": "Author died 711"
     },
     {
       "t": "Risalat al-Huquq",
@@ -1024,7 +1136,8 @@
       "y": 1977,
       "u": "https://archive.org/details/hajjreflectionso00shar",
       "slug": "F0370",
-      "book_id": "F0370-B04"
+      "book_id": "F0370-B04",
+      "date_text": "Author died 1977"
     },
     {
       "t": "Kavir",
@@ -1032,63 +1145,71 @@
       "y": 1977,
       "u": "https://archive.org/details/SiavashGhomeishiShokoofehHayeKavirPersianMusic2Video.Ir",
       "slug": "F0370",
-      "book_id": "F0370-B06"
+      "book_id": "F0370-B06",
+      "date_text": "Author died 1977"
     },
     {
       "t": "On the Sociology of Islam: Lectures",
       "a": "Ali Shariati",
-      "y": 1979,
+      "y": 1977,
       "u": "https://archive.org/details/onsociologyofisl0000shar",
       "slug": "F0370",
-      "book_id": "F0370-B09"
+      "book_id": "F0370-B09",
+      "date_text": "Author died 1977"
     },
     {
       "t": "Religion vs religion",
       "a": "Ali Shariati",
-      "y": 1989,
+      "y": 1977,
       "u": "https://islamicbulletin.org/en/ebooks/new_muslim/the_true_religion_of_god.pdf",
       "slug": "F0370",
-      "book_id": "F0370-B11"
+      "book_id": "F0370-B11",
+      "date_text": "Author died 1977"
     },
     {
       "t": "The Philosophy of Supplication",
       "a": "Ali Shariati",
-      "y": null,
+      "y": 1977,
       "u": "http://play.google.com/books/reader?id=Dw4DAAAAQAAJ&hl=&as_brr=7&as_pt=BOOKS&source=gbs_api",
       "slug": "F0370",
-      "book_id": "F0370-B12"
+      "book_id": "F0370-B12",
+      "date_text": "Author died 1977"
     },
     {
       "t": "Farhad and Shirin",
       "a": "Ali Shir Nava'i",
-      "y": 1501,
+      "y": 1484,
       "u": "https://archive.org/details/unset0000unse_t1f3",
       "slug": "F0371",
-      "book_id": "F0371-B02"
+      "book_id": "F0371-B02",
+      "date_text": "1484"
     },
     {
       "t": "Hikmatlar (Navoiy)",
       "a": "Ali Shir Nava'i",
-      "y": 1968,
+      "y": 1501,
       "u": "https://archive.org/details/hikmatlar-alisher-navoiy",
       "slug": "F0371",
-      "book_id": "F0371-B03"
+      "book_id": "F0371-B03",
+      "date_text": "Collection, many years. The author died in 1501."
     },
     {
       "t": "Khamsa",
       "a": "Ali Shir Nava'i",
-      "y": 1501,
+      "y": 1485,
       "u": "https://archive.org/details/DarsENizamiDarjaKhamsa5thYear",
       "slug": "F0371",
-      "book_id": "F0371-B04"
+      "book_id": "F0371-B04",
+      "date_text": "1483-85"
     },
     {
       "t": "Allahabad Address",
       "a": "Allama Iqbal",
-      "y": 1938,
+      "y": 1930,
       "u": "https://archive.org/details/allindiamuslimle00nade",
       "slug": "F0373",
-      "book_id": "F0373-B01"
+      "book_id": "F0373-B01",
+      "date_text": "29 December 1930"
     },
     {
       "t": "Javid Nama",
@@ -1104,23 +1225,26 @@
       "y": 1938,
       "u": "https://archive.org/details/ShikwaAndJawab-e-shikwa",
       "slug": "F0373",
-      "book_id": "F0373-B10"
+      "book_id": "F0373-B10",
+      "date_text": "Author died 1938"
     },
     {
       "t": "The Development of Metaphysics in Persia",
       "a": "Allama Iqbal",
-      "y": 1938,
+      "y": 1908,
       "u": "https://archive.org/details/developmentofmet032082mbp",
       "slug": "F0373",
-      "book_id": "F0373-B12"
+      "book_id": "F0373-B12",
+      "date_text": "1908"
     },
     {
       "t": "The Reconstruction of Religious Thought in Islam",
       "a": "Allama Iqbal",
-      "y": 1938,
+      "y": 1930,
       "u": "https://archive.org/details/cover_201501",
       "slug": "F0373",
-      "book_id": "F0373-B13"
+      "book_id": "F0373-B13",
+      "date_text": "1930; Oxford edition 1934"
     },
     {
       "t": "The Secrets of the Self (Asrar-i-Khudi)",
@@ -1128,15 +1252,17 @@
       "y": 1938,
       "u": "https://archive.org/details/magnetism1small",
       "slug": "F0373",
-      "book_id": "F0373-B15"
+      "book_id": "F0373-B15",
+      "date_text": "Author died 1938"
     },
     {
       "t": "Aina-i-Sikandari",
       "a": "Amir Khusrow",
-      "y": 1325,
+      "y": 1298,
       "u": "https://archive.org/details/in.ernet.dli.2015.286803",
       "slug": "F0383",
-      "book_id": "F0383-B01"
+      "book_id": "F0383-B01",
+      "date_text": "1298, when the set of five poems was completed"
     },
     {
       "t": "Bagbahar",
@@ -1152,23 +1278,26 @@
       "y": 1325,
       "u": "https://archive.org/details/dli.ernet.352025",
       "slug": "F0383",
-      "book_id": "F0383-B03"
+      "book_id": "F0383-B03",
+      "date_text": "Collection, many years. The author died in 1325."
     },
     {
       "t": "Hasht-Bihisht",
       "a": "Amir Khusrow",
-      "y": 1301,
+      "y": 1302,
       "u": "https://archive.org/details/hashtbihisht00amrkuoft",
       "slug": "F0383",
-      "book_id": "F0383-B04"
+      "book_id": "F0383-B04",
+      "date_text": "about 1302; also given as 1298, with the set of five poems"
     },
     {
       "t": "Khamsa",
       "a": "Amir Khusrow",
-      "y": 1325,
+      "y": 1298,
       "u": "https://archive.org/details/DarsENizamiDarjaKhamsa5thYear",
       "slug": "F0383",
-      "book_id": "F0383-B06"
+      "book_id": "F0383-B06",
+      "date_text": "completed 1298; its last poem is also dated about 1302"
     },
     {
       "t": "Selected Poetry (Rekhta.org)",
@@ -1176,23 +1305,26 @@
       "y": 1325,
       "u": "https://www.rekhta.org/poets/amir-khusrau/couplets",
       "slug": "F0383",
-      "book_id": "F0383-B09"
+      "book_id": "F0383-B09",
+      "date_text": "Collection, many years. The author died in 1325."
     },
     {
       "t": "Imam Mālik — al-Muwaṭṭaʾ",
-      "a": "Amrah bint Abd al-Rahman",
-      "y": 717,
+      "a": "Imam Malik ibn Anas",
+      "y": 795,
       "u": "https://sunnah.com/malik",
-      "slug": "F0436",
-      "book_id": "F0436-B01"
+      "slug": "F0778",
+      "book_id": "F0436-B01",
+      "date_text": "Author died 795"
     },
     {
       "t": "Letters of Aurungzebe",
       "a": "Aurangzeb",
-      "y": 1908,
+      "y": 1707,
       "u": "https://archive.org/details/rukaatialamgirio00aurarich",
       "slug": "F0489",
-      "book_id": "F0489-B01"
+      "book_id": "F0489-B01",
+      "date_text": "Collection, many years. The author died in 1707."
     },
     {
       "t": "Ruka’at-i-Alamgiri",
@@ -1200,7 +1332,8 @@
       "y": 1707,
       "u": "https://archive.org/details/in.ernet.dli.2015.82770",
       "slug": "F0489",
-      "book_id": "F0489-B02"
+      "book_id": "F0489-B02",
+      "date_text": "Collection, many years. The author died in 1707."
     },
     {
       "t": "Forty Hadith",
@@ -1216,15 +1349,17 @@
       "y": 1989,
       "u": "https://archive.org/details/WallStreetTheBolshevikRevolution",
       "slug": "F0495",
-      "book_id": "F0495-B02"
+      "book_id": "F0495-B02",
+      "date_text": "Author died 1989"
     },
     {
       "t": "Kashf al-Asrar",
       "a": "Ayatollah Khomeini",
-      "y": 1943,
+      "y": 1942,
       "u": "https://archive.org/details/KashfUlAsrarAlManar",
       "slug": "F0495",
-      "book_id": "F0495-B04"
+      "book_id": "F0495-B04",
+      "date_text": "1942 or 1943"
     },
     {
       "t": "Baburnama",
@@ -1232,7 +1367,8 @@
       "y": 1530,
       "u": "https://archive.org/details/Baburnama-ZaheeruddinMuhammadBaburAzarbaijaniTurki",
       "slug": "F0506",
-      "book_id": "F0506-B01"
+      "book_id": "F0506-B01",
+      "date_text": "Author died 1530"
     },
     {
       "t": "Risale-i Nur",
@@ -1240,7 +1376,8 @@
       "y": 1960,
       "u": "https://archive.org/details/risaleinur-bediuzzaman-said-nursi-sadelestirilmis",
       "slug": "F0530",
-      "book_id": "F0530-B01"
+      "book_id": "F0530-B01",
+      "date_text": "Author died 1960"
     },
     {
       "t": "Bulleh Shah: Sufi Lyrics (Panjabi)",
@@ -1248,31 +1385,35 @@
       "y": 1757,
       "u": "https://www.rekhta.org/poets/bulleh-shah/couplets",
       "slug": "F0540",
-      "book_id": "F0540-B01"
+      "book_id": "F0540-B01",
+      "date_text": "Collection, many years. The author died in 1757."
     },
     {
       "t": "Majma-ul-Bahrain",
       "a": "Dara Shikoh",
-      "y": 1659,
+      "y": 1655,
       "u": "https://archive.org/details/MajmaUlBahrainUrduSharhAlTirmizi",
       "slug": "F0549",
-      "book_id": "F0549-B02"
+      "book_id": "F0549-B02",
+      "date_text": "1065 AH / 1654-55"
     },
     {
       "t": "Sirr-i-Akbar",
       "a": "Dara Shikoh",
-      "y": 1659,
+      "y": 1657,
       "u": "https://archive.org/details/burb_sirr-i-akbar-pratham-khand-of-shahzada-muhammad-dara-shikoh-farsi-hindi-tr.-dr.-",
       "slug": "F0549",
-      "book_id": "F0549-B04"
+      "book_id": "F0549-B04",
+      "date_text": "1657"
     },
     {
       "t": "Seyahatname of Evliya Çelebi",
       "a": "Evliya Celebi",
-      "y": 1848,
+      "y": 1682,
       "u": "https://archive.org/details/EvliyaCelebiSeyahatname",
       "slug": "F0568",
-      "book_id": "F0568-B01"
+      "book_id": "F0568-B01",
+      "date_text": "Author died 1682"
     },
     {
       "t": "Nala Damayanti",
@@ -1280,7 +1421,8 @@
       "y": 1595,
       "u": "https://archive.org/details/nalaanddamayant00rudogoog",
       "slug": "F0572",
-      "book_id": "F0572-B01"
+      "book_id": "F0572-B01",
+      "date_text": "Author died 1595"
     },
     {
       "t": "Divine Flashes (Lama'at)",
@@ -1288,7 +1430,8 @@
       "y": 1289,
       "u": "https://archive.org/details/divineflashes00iraq",
       "slug": "F0574",
-      "book_id": "F0574-B01"
+      "book_id": "F0574-B01",
+      "date_text": "Author died 1289"
     },
     {
       "t": "Tafsir al-Kabir",
@@ -1296,15 +1439,17 @@
       "y": 1209,
       "u": "https://archive.org/details/the-great-exegesis-tafsir-al-kabir-volume-i-the-fatiha",
       "slug": "F0575",
-      "book_id": "F0575-B05"
+      "book_id": "F0575-B05",
+      "date_text": "Author died 1209"
     },
     {
       "t": "Mantiq al-Tayr (Conference of the Birds)",
       "a": "Farid ud-Din Attar",
-      "y": 1221,
+      "y": 1177,
       "u": "https://traditionalhikma.com/wp-content/uploads/2015/06/Conference-of-the-Birds-by-Faridudin-Attar.pdf",
       "slug": "F0580",
-      "book_id": "F0580-B03"
+      "book_id": "F0580-B03",
+      "date_text": "c. 1177"
     },
     {
       "t": "Tadhkirat al-Awliya (Memorial of the Saints)",
@@ -1312,7 +1457,8 @@
       "y": 1221,
       "u": "https://archive.org/details/MuslimSaintsAndMystics",
       "slug": "F0580",
-      "book_id": "F0580-B06"
+      "book_id": "F0580-B06",
+      "date_text": "Author died 1221"
     },
     {
       "t": "Tazkirat al-Awliya",
@@ -1320,39 +1466,26 @@
       "y": 1221,
       "u": "https://archive.org/details/tazkiratulawliya_202003",
       "slug": "F0580",
-      "book_id": "F0580-B07"
+      "book_id": "F0580-B07",
+      "date_text": "Author died 1221"
     },
     {
       "t": "The Conference of the Birds (Mantiq al-Tayr)",
       "a": "Farid ud-Din Attar",
-      "y": 1221,
+      "y": 1177,
       "u": "https://archive.org/details/AttarTheConferenceOfTheBirdstr.C.S.Nott",
       "slug": "F0580",
-      "book_id": "F0580-B08"
+      "book_id": "F0580-B08",
+      "date_text": "c. 1177"
     },
     {
       "t": "Shaloks of Baba Farid (Punjabi verses)",
-      "a": "Fariduddin Ganjshakar",
+      "a": "Verses of Baba Farid; some stand in the Guru Granth Sahib",
       "y": 1266,
       "u": "https://www.srigranth.org/servlet/gurbani.gurbani?Action=MoreDetails&ID=488130",
       "slug": "F0581",
-      "book_id": "F0581-B01"
-    },
-    {
-      "t": "Foundation of Al-Qarawiyyin (historical records)",
-      "a": "Fatima al-Fihri",
-      "y": 880,
-      "u": "https://www.worldhistory.org/article/2662/fatima-al-fihri-and-al-qarawiyyin-university/",
-      "slug": "F0582",
-      "book_id": "F0582-B01"
-    },
-    {
-      "t": "Muhammad, the messenger of God",
-      "a": "Fethullah Gulen",
-      "y": 2015,
-      "u": "https://archive.org/details/muhammadmessenge0000kele",
-      "slug": "F0602",
-      "book_id": "F0602-B01"
+      "book_id": "F0581-B01",
+      "date_text": "Baba Farid died 1266"
     },
     {
       "t": "The Essentials of the Islamic Faith",
@@ -1360,23 +1493,26 @@
       "y": 2024,
       "u": "https://archive.org/details/FethullahGulenTheEssentialsOfTheIslamicFaith",
       "slug": "F0602",
-      "book_id": "F0602-B02"
+      "book_id": "F0602-B02",
+      "date_text": "Author died 2024"
     },
     {
       "t": "The Shah Nameh (Book of Kings)",
       "a": "Firdowsi",
-      "y": 1020,
+      "y": 1010,
       "u": "https://archive.org/details/shahnamehheroicp03fird",
       "slug": "F0605",
-      "book_id": "F0605-B01"
+      "book_id": "F0605-B01",
+      "date_text": "977-1010"
     },
     {
       "t": "The Transcendent Unity of Religions",
       "a": "Frithjof Schuon",
-      "y": 1998,
+      "y": 1948,
       "u": "https://archive.org/details/TheTranscendentUnityOfReligions",
       "slug": "F0606",
-      "book_id": "F0606-B03"
+      "book_id": "F0606-B03",
+      "date_text": "1948 (French)"
     },
     {
       "t": "The Transfiguration of Man",
@@ -1411,28 +1547,22 @@
       "book_id": "F0613-B04"
     },
     {
-      "t": "Manuscript copy of Diwan Hafiz",
-      "a": "Hafez",
-      "y": 1390,
-      "u": "https://archive.org/details/persianlyricsors00hafi",
-      "slug": "F0640",
-      "book_id": "F0640-B04"
-    },
-    {
       "t": "The Divan of Hafiz",
       "a": "Hafez",
       "y": 1390,
       "u": "https://archive.org/details/thedivan01hafiuoft",
       "slug": "F0640",
-      "book_id": "F0640-B05"
+      "book_id": "F0640-B05",
+      "date_text": "Collection, many years. The author died in 1390."
     },
     {
       "t": "The Divān of Hafez",
       "a": "Hafez",
-      "y": 1368,
+      "y": 1390,
       "u": "https://archive.org/details/divanihafizkhush0000hafi",
       "slug": "F0640",
-      "book_id": "F0640-B06"
+      "book_id": "F0640-B06",
+      "date_text": "Collection, many years. The author died in 1390."
     },
     {
       "t": "Four Doors",
@@ -1440,15 +1570,17 @@
       "y": 1271,
       "u": "https://archive.org/details/citycountrybuild00lang",
       "slug": "F0645",
-      "book_id": "F0645-B01"
+      "book_id": "F0645-B01",
+      "date_text": "Author died about 1271"
     },
     {
       "t": "Syair Hamzah Fansuri",
       "a": "Hamza Fansuri",
-      "y": 1704,
+      "y": 1600,
       "u": "https://archive.org/details/NaskahSyairPerahuHamzahFansuriPasamanSumateraBarat",
       "slug": "F0651",
-      "book_id": "F0651-B01"
+      "book_id": "F0651-B01",
+      "date_text": "Author died about 1600"
     },
     {
       "t": "Understanding the Qur'an (Book)",
@@ -1456,7 +1588,8 @@
       "y": 857,
       "u": "https://archive.org/details/BeliefInAllahInTheLightOfTheQurAnAndSunnah",
       "slug": "F0657",
-      "book_id": "F0657-B04"
+      "book_id": "F0657-B04",
+      "date_text": "Author died 857"
     },
     {
       "t": "Book of the Ten Treatises of the Eye",
@@ -1464,63 +1597,71 @@
       "y": 873,
       "u": "https://archive.org/details/b31362370_0002",
       "slug": "F0705",
-      "book_id": "F0705-B01"
+      "book_id": "F0705-B01",
+      "date_text": "Author died 873"
     },
     {
       "t": "al-Kāmil fī al-tārīkh, Ibn al-Athīr (Bayt al-afkār, 2005)",
       "a": "Ibn al-Athir",
-      "y": 2005,
+      "y": 1231,
       "u": "https://archive.org/details/al-kamil-fil-tarikh-of-ibn-al-athir",
       "slug": "F0718",
-      "book_id": "F0718-B01"
+      "book_id": "F0718-B01",
+      "date_text": "about 1231 / 628 AH"
     },
     {
       "t": "Asad al-ghābah fī maʻrifat al-ṣaḥābah",
       "a": "Ibn al-Athir",
-      "y": 1240,
+      "y": 1233,
       "u": "https://raw.githubusercontent.com/OpenITI/0650AH/master/data/0630IbnAthirCizzDin/0630IbnAthirCizzDin.UsdGhaba/0630IbnAthirCizzDin.UsdGhaba.Shamela0023700-ara1.completed",
       "slug": "F0718",
-      "book_id": "F0718-B03"
+      "book_id": "F0718-B03",
+      "date_text": "Author died 1233"
     },
     {
       "t": "The Complete History (Dār Al-Kitāb Al-Aʿrabī, 7th Vol. 1997)",
       "a": "Ibn al-Athir",
-      "y": 1997,
+      "y": 1231,
       "u": "http://play.google.com/books/reader?id=xnQvAAAAYAAJ&hl=&as_brr=7&as_pt=BOOKS&source=gbs_api",
       "slug": "F0718",
-      "book_id": "F0718-B04"
+      "book_id": "F0718-B04",
+      "date_text": "about 1231 / 628 AH"
     },
     {
       "t": "Usd al-ghābah fī maʻrifat al-ṣaḥābah (Dār al-Kutub al-ʻIlmīyah, 1995h)",
       "a": "Ibn al-Athir",
-      "y": 1994,
+      "y": 1233,
       "u": "https://raw.githubusercontent.com/OpenITI/0650AH/master/data/0630IbnAthirCizzDin/0630IbnAthirCizzDin.UsdGhaba/0630IbnAthirCizzDin.UsdGhaba.Shamela0023700-ara1.completed",
       "slug": "F0718",
-      "book_id": "F0718-B05"
+      "book_id": "F0718-B05",
+      "date_text": "Author died 1233"
     },
     {
       "t": "al-Ḍuʻafāʼ wa-al-matrūkūn",
       "a": "Ibn al-Jawzi",
-      "y": null,
+      "y": 1201,
       "u": "https://raw.githubusercontent.com/OpenITI/0325AH/master/data/0303Nasai/0303Nasai.AshabAbiHanifa/0303Nasai.AshabAbiHanifa.JK000510BK4-ara2",
       "slug": "F0722",
-      "book_id": "F0722-B06"
+      "book_id": "F0722-B06",
+      "date_text": "Author died 1201"
     },
     {
       "t": "Kitab Akhbar as-Sifat",
       "a": "Ibn al-Jawzi",
-      "y": null,
+      "y": 1201,
       "u": "https://raw.githubusercontent.com/OpenITI/0600AH/master/data/0597IbnJawzi/0597IbnJawzi.DafcShubahTashbih/0597IbnJawzi.DafcShubahTashbih.JK001469-ara1",
       "slug": "F0722",
-      "book_id": "F0722-B08"
+      "book_id": "F0722-B08",
+      "date_text": "Author died 1201"
     },
     {
       "t": "Nawāsikh al-Qurʼān",
       "a": "Ibn al-Jawzi",
-      "y": null,
+      "y": 1201,
       "u": "https://raw.githubusercontent.com/OpenITI/0600AH/master/data/0597IbnJawzi/0597IbnJawzi.NawasikhQuran/0597IbnJawzi.NawasikhQuran.JK000441-ara1",
       "slug": "F0722",
-      "book_id": "F0722-B10"
+      "book_id": "F0722-B10",
+      "date_text": "Author died 1201"
     },
     {
       "t": "Talbis Iblis (Devil's Deceptions)",
@@ -1528,31 +1669,35 @@
       "y": 1201,
       "u": "https://archive.org/details/talbis-iblis-les-ruses-de-satan-ibn-al-jawzy",
       "slug": "F0722",
-      "book_id": "F0722-B13"
+      "book_id": "F0722-B13",
+      "date_text": "Author died 1201"
     },
     {
       "t": "Talbīs Iblīs (Dār al-Fikr)",
       "a": "Ibn al-Jawzi",
-      "y": 2001,
+      "y": 1201,
       "u": "https://raw.githubusercontent.com/OpenITI/0600AH/master/data/0597IbnJawzi/0597IbnJawzi.TalbisIblis/0597IbnJawzi.TalbisIblis.JK000072-ara1.inProgress",
       "slug": "F0722",
-      "book_id": "F0722-B14"
+      "book_id": "F0722-B14",
+      "date_text": "Author died 1201"
     },
     {
       "t": "Taqwīm al-lisān",
       "a": "Ibn al-Jawzi",
-      "y": null,
+      "y": 1201,
       "u": "https://raw.githubusercontent.com/OpenITI/0600AH/master/data/0577IbnHishamLakhmi/0577IbnHishamLakhmi.Madkhal/0577IbnHishamLakhmi.Madkhal.Sham19Y0148096-ara1",
       "slug": "F0722",
-      "book_id": "F0722-B15"
+      "book_id": "F0722-B15",
+      "date_text": "Author died 1201"
     },
     {
       "t": "Al-Fihrist",
       "a": "Ibn al-Nadim",
-      "y": 990,
+      "y": 987,
       "u": "https://archive.org/details/KitabAlFihrist",
       "slug": "F0724",
-      "book_id": "F0724-B01"
+      "book_id": "F0724-B01",
+      "date_text": "377 AH / 987"
     },
     {
       "t": "Theologus Autodidactus",
@@ -1560,7 +1705,8 @@
       "y": 1288,
       "u": "https://archive.org/details/theologusautodid0000ibna",
       "slug": "F0725",
-      "book_id": "F0725-B02"
+      "book_id": "F0725-B02",
+      "date_text": "Author died 1288"
     },
     {
       "t": "Al-Fawaid: A Collection of Wise Sayings",
@@ -1568,39 +1714,44 @@
       "y": 1350,
       "u": "https://archive.org/details/al-fawaid_202007",
       "slug": "F0727",
-      "book_id": "F0727-B03"
+      "book_id": "F0727-B03",
+      "date_text": "Collection, many years. The author died in 1350."
     },
     {
       "t": "al-Fawāʼid (Dār ʻaṭāʼāt al-ʻIlm, 1440h)",
       "a": "Ibn al-Qayyim",
-      "y": 2019,
+      "y": 1350,
       "u": "https://archive.org/details/alsharalmawsmbia01jass",
       "slug": "F0727",
-      "book_id": "F0727-B04"
+      "book_id": "F0727-B04",
+      "date_text": "Collection, many years. The author died in 1350."
     },
     {
       "t": "al-Rūḥ (Dār ʻaṭāʼāt al-ʻIlm, 1440h)",
       "a": "Ibn al-Qayyim",
-      "y": 2019,
+      "y": 1350,
       "u": "http://play.google.com/books/reader?id=9vLfAAAAMAAJ&hl=&as_brr=7&as_pt=BOOKS&source=gbs_api",
       "slug": "F0727",
-      "book_id": "F0727-B09"
+      "book_id": "F0727-B09",
+      "date_text": "Author died 1350"
     },
     {
       "t": "al-Tibb al-Nabawi",
       "a": "Ibn al-Qayyim",
-      "y": null,
+      "y": 1350,
       "u": "https://raw.githubusercontent.com/OpenITI/0450AH/master/data/0430AbuNucaymIsbahani/0430AbuNucaymIsbahani.TibbNabawi/0430AbuNucaymIsbahani.TibbNabawi.Shamela0026429-ara1",
       "slug": "F0727",
-      "book_id": "F0727-B10"
+      "book_id": "F0727-B10",
+      "date_text": "Author died 1350"
     },
     {
       "t": "al-Ṣalāh (Dār ʻaṭāʼāt al-ʻIlm, 1440 AH)",
       "a": "Ibn al-Qayyim",
-      "y": 2019,
+      "y": 1350,
       "u": "https://archive.org/details/worshipinislam0000ghaz",
       "slug": "F0727",
-      "book_id": "F0727-B15"
+      "book_id": "F0727-B15",
+      "date_text": "Author died 1350"
     },
     {
       "t": "Inner Dimensions of the Prayer",
@@ -1608,7 +1759,8 @@
       "y": 1350,
       "u": "https://archive.org/details/InnerDimensionsOfThePrayer",
       "slug": "F0727",
-      "book_id": "F0727-B26"
+      "book_id": "F0727-B26",
+      "date_text": "Author died 1350"
     },
     {
       "t": "Kitab al-Ruh (Book of the Soul)",
@@ -1616,7 +1768,8 @@
       "y": 1350,
       "u": "https://archive.org/details/kitab-ar-ruh-by-imam-ibn-qayyim-translation-by-muhammad-husnain",
       "slug": "F0727",
-      "book_id": "F0727-B28"
+      "book_id": "F0727-B28",
+      "date_text": "Author died 1350"
     },
     {
       "t": "Paragons of the Quran",
@@ -1624,23 +1777,26 @@
       "y": 1350,
       "u": "https://archive.org/details/paragons-of-the-quran-by-ibn-qayyim-al-jawziyyah",
       "slug": "F0727",
-      "book_id": "F0727-B31"
+      "book_id": "F0727-B31",
+      "date_text": "Author died 1350"
     },
     {
       "t": "The runways of those who walk between the houses, You we worship, and You we seek help",
       "a": "Ibn al-Qayyim",
-      "y": null,
+      "y": 1350,
       "u": "https://raw.githubusercontent.com/OpenITI/0775AH/master/data/0751IbnQayyimJawziyya/0751IbnQayyimJawziyya.MadarijSalikin/0751IbnQayyimJawziyya.MadarijSalikin.JK000081-ara1",
       "slug": "F0727",
-      "book_id": "F0727-B36"
+      "book_id": "F0727-B36",
+      "date_text": "Author died 1350"
     },
     {
       "t": "Turukul Hikmiyat",
       "a": "Ibn al-Qayyim",
-      "y": null,
+      "y": 1350,
       "u": "https://raw.githubusercontent.com/OpenITI/0775AH/master/data/0751IbnQayyimJawziyya/0751IbnQayyimJawziyya.TuruqHukmiyya/0751IbnQayyimJawziyya.TuruqHukmiyya.JK000104-ara1",
       "slug": "F0727",
-      "book_id": "F0727-B37"
+      "book_id": "F0727-B37",
+      "date_text": "Author died 1350"
     },
     {
       "t": "Tuḥfat al-mawdūd bi-aḥkām al-mawlūd",
@@ -1648,23 +1804,26 @@
       "y": 1350,
       "u": "https://raw.githubusercontent.com/OpenITI/0775AH/master/data/0751IbnQayyimJawziyya/0751IbnQayyimJawziyya.TuhfatMawdud/0751IbnQayyimJawziyya.TuhfatMawdud.JK000095-ara1",
       "slug": "F0727",
-      "book_id": "F0727-B38"
+      "book_id": "F0727-B38",
+      "date_text": "Author died 1350"
     },
     {
       "t": "Ḥādī al-arwāḥ ilá bilād al-afrāḥ (Dār ʻaṭāʼāt al-ʻIlm, 1440h)",
       "a": "Ibn al-Qayyim",
-      "y": 2019,
+      "y": 1350,
       "u": "https://archive.org/details/dalarwhilbilda00ibnq",
       "slug": "F0727",
-      "book_id": "F0727-B42"
+      "book_id": "F0727-B42",
+      "date_text": "Author died 1350"
     },
     {
       "t": "Tarjuman al-Ashwaq (Nicholson translation)",
       "a": "Ibn Arabi",
-      "y": 1240,
+      "y": 1215,
       "u": "https://sacred-texts.com/isl/taa/index.htm",
       "slug": "F0728",
-      "book_id": "F0728-B01"
+      "book_id": "F0728-B01",
+      "date_text": "1215, with his commentary"
     },
     {
       "t": "The Alchemy of Human Happiness",
@@ -1672,31 +1831,35 @@
       "y": 1240,
       "u": "https://sufi.co.za/wp-content/uploads/2021/06/The-Alchemy-of-Human-Happiness-by-Ibn-al-Arabi-trans.-Stephen-Hirtenstein.pdf",
       "slug": "F0728",
-      "book_id": "F0728-B02"
+      "book_id": "F0728-B02",
+      "date_text": "Author died 1240"
     },
     {
       "t": "The Bezels of Wisdom (Fusus al-Hikam)",
-      "a": "Ibn Arabi",
-      "y": 1240,
+      "a": "Attributed to Ibn Arabi; disputed by some, accepted by many scholars",
+      "y": 1229,
       "u": "https://archive.org/details/TheBezelsOfWisdom_201806",
       "slug": "F0728",
-      "book_id": "F0728-B03"
+      "book_id": "F0728-B03",
+      "date_text": "1229"
     },
     {
       "t": "The Interpreter of Desires",
       "a": "Ibn Arabi",
-      "y": 1240,
+      "y": 1215,
       "u": "https://archive.org/details/TarjumanIbnAlArabiNicholson",
       "slug": "F0728",
-      "book_id": "F0728-B05"
+      "book_id": "F0728-B05",
+      "date_text": "1215, with his commentary"
     },
     {
       "t": "The Meccan Revelations",
       "a": "Ibn Arabi",
-      "y": 2006,
+      "y": 1240,
       "u": "https://archive.org/details/the-meccan-revelations/The%20Meccan%20Revelations%20I-of-II/",
       "slug": "F0728",
-      "book_id": "F0728-B06"
+      "book_id": "F0728-B06",
+      "date_text": "Author died 1240"
     },
     {
       "t": "Man la yahduruhu al-Faqih",
@@ -1704,47 +1867,53 @@
       "y": 991,
       "u": "https://archive.org/details/McGillLibrary-rbsc_isl_man-la-yahduruhu-al-faqih_MSISL0031-17614",
       "slug": "F0731",
-      "book_id": "F0731-B04"
+      "book_id": "F0731-B04",
+      "date_text": "Author died 991"
     },
     {
       "t": "The Travels of Ibn Battuta (4 vols)",
       "a": "Ibn Battuta",
-      "y": 1368,
+      "y": 1356,
       "u": "https://archive.org/details/travels-of-ibn-battuta",
       "slug": "F0734",
-      "book_id": "F0734-B03"
+      "book_id": "F0734-B03",
+      "date_text": "dictated after 1353, completed 1356 (also given as 1355)"
     },
     {
       "t": "al-Durar alkāmnh fī aʻyān al-miʼah al-thāminah (Dāʼirat al-Maʻārif al-ʻUthmānīyah, 1392h)",
       "a": "Ibn Hajar al-Asqalani",
-      "y": 1972,
+      "y": 1449,
       "u": "https://raw.githubusercontent.com/OpenITI/0225AH/master/data/0220AbuJacfarIskafi/0220AbuJacfarIskafi.NaqdCuthmaniyya/0220AbuJacfarIskafi.NaqdCuthmaniyya.Shia003459BK2-ara1.mARkdown",
       "slug": "F0735",
-      "book_id": "F0735-B01"
+      "book_id": "F0735-B01",
+      "date_text": "Author died 1449"
     },
     {
       "t": "al-Iṣābah fī Tamyīz al-ṣaḥābah",
       "a": "Ibn Hajar al-Asqalani",
-      "y": 2008,
+      "y": 1449,
       "u": "https://raw.githubusercontent.com/OpenITI/0875AH/master/data/0852IbnHajarCasqalani/0852IbnHajarCasqalani.IsabaFiTamyiz/0852IbnHajarCasqalani.IsabaFiTamyiz.JK000533-ara1.mARkdown",
       "slug": "F0735",
-      "book_id": "F0735-B02"
+      "book_id": "F0735-B02",
+      "date_text": "Author died 1449"
     },
     {
       "t": "al-Majmaʻ al-muʼassis lil-muʻjam al-mufahris",
       "a": "Ibn Hajar al-Asqalani",
-      "y": 1994,
+      "y": 1449,
       "u": "https://raw.githubusercontent.com/OpenITI/0875AH/master/data/0852IbnHajarCasqalani/0852IbnHajarCasqalani.MajmacMuassis/0852IbnHajarCasqalani.MajmacMuassis.Sham19Y0020861-ara1.completed",
       "slug": "F0735",
-      "book_id": "F0735-B03"
+      "book_id": "F0735-B03",
+      "date_text": "Author died 1449"
     },
     {
       "t": "al-Nukat ʻalá Kitāb Ibn al-Ṣalāḥ",
       "a": "Ibn Hajar al-Asqalani",
-      "y": null,
+      "y": 1449,
       "u": "https://raw.githubusercontent.com/OpenITI/0600AH/master/data/0586IbnMuhammadAbuNasrCattabi/0586IbnMuhammadAbuNasrCattabi.SharhNukat/0586IbnMuhammadAbuNasrCattabi.SharhNukat.JK000285-ara1",
       "slug": "F0735",
-      "book_id": "F0735-B05"
+      "book_id": "F0735-B05",
+      "date_text": "Author died 1449"
     },
     {
       "t": "Bulūgh al-marām min adillat al-aḥkām",
@@ -1752,47 +1921,53 @@
       "y": 1449,
       "u": "https://archive.org/details/bulghalmarmattai0000ibna",
       "slug": "F0735",
-      "book_id": "F0735-B07"
+      "book_id": "F0735-B07",
+      "date_text": "Author died 1449"
     },
     {
       "t": "Fath al-Bari",
       "a": "Ibn Hajar al-Asqalani",
-      "y": 1372,
+      "y": 1449,
       "u": "https://archive.org/details/FathAlBariVol01",
       "slug": "F0735",
-      "book_id": "F0735-B08"
+      "book_id": "F0735-B08",
+      "date_text": "Author died 1449"
     },
     {
       "t": "Fatḥ al-Bārī bi-sharḥ Ṣaḥīḥ al-Bukhārī (Dār al-Maʻrifah lil-Ṭibāʻah wa-al-Nashr, 1379h)",
       "a": "Ibn Hajar al-Asqalani",
-      "y": 1959,
+      "y": 1449,
       "u": "https://raw.githubusercontent.com/OpenITI/0875AH/master/data/0852IbnHajarCasqalani/0852IbnHajarCasqalani.FathBari/0852IbnHajarCasqalani.FathBari.JK000166-ara1",
       "slug": "F0735",
-      "book_id": "F0735-B09"
+      "book_id": "F0735-B09",
+      "date_text": "Author died 1449"
     },
     {
       "t": "Hady al-sārī : muqaddimat Fatḥ al-Bārī",
       "a": "Ibn Hajar al-Asqalani",
-      "y": 2001,
+      "y": 1449,
       "u": "https://raw.githubusercontent.com/OpenITI/0875AH/master/data/0852IbnHajarCasqalani/0852IbnHajarCasqalani.MuqaddimatFathBari/0852IbnHajarCasqalani.MuqaddimatFathBari.JK000136-ara1",
       "slug": "F0735",
-      "book_id": "F0735-B10"
+      "book_id": "F0735-B10",
+      "date_text": "Author died 1449"
     },
     {
       "t": "Lisān al-mīzān",
       "a": "Ibn Hajar al-Asqalani",
-      "y": null,
+      "y": 1449,
       "u": "https://raw.githubusercontent.com/OpenITI/0875AH/master/data/0852IbnHajarCasqalani/0852IbnHajarCasqalani.LisanMizan/0852IbnHajarCasqalani.LisanMizan.JK000534-ara2",
       "slug": "F0735",
-      "book_id": "F0735-B13"
+      "book_id": "F0735-B13",
+      "date_text": "Author died 1449"
     },
     {
       "t": "Nuzhetu'un-Naẓar fī tavżīḥi nuḫbeti'l-fiker",
       "a": "Ibn Hajar al-Asqalani",
-      "y": null,
+      "y": 1449,
       "u": "https://raw.githubusercontent.com/OpenITI/0875AH/master/data/0852IbnHajarCasqalani/0852IbnHajarCasqalani.NukhbatFikar/0852IbnHajarCasqalani.NukhbatFikar.Shia002248-ara1",
       "slug": "F0735",
-      "book_id": "F0735-B14"
+      "book_id": "F0735-B14",
+      "date_text": "Author died 1449"
     },
     {
       "t": "Tahdhīb al-Tahdhīb",
@@ -1800,23 +1975,26 @@
       "y": 1449,
       "u": "https://archive.org/details/taqrbaltahdhb00ibna",
       "slug": "F0735",
-      "book_id": "F0735-B15"
+      "book_id": "F0735-B15",
+      "date_text": "Author died 1449"
     },
     {
       "t": "taʿjīl al-manfaʿaẗ bizawāʾid rijāl al-ʾaʾimaẗ al-ʾarbaʿaẗ",
       "a": "Ibn Hajar al-Asqalani",
-      "y": 1763,
+      "y": 1449,
       "u": "https://raw.githubusercontent.com/OpenITI/0875AH/master/data/0852IbnHajarCasqalani/0852IbnHajarCasqalani.TacjilManfaca/0852IbnHajarCasqalani.TacjilManfaca.JK000536-ara2",
       "slug": "F0735",
-      "book_id": "F0735-B16"
+      "book_id": "F0735-B16",
+      "date_text": "Author died 1449"
     },
     {
       "t": "tʿǧīl al-mnfʿẗ bzwāʾid rǧāl al-ʾaʾimẗ al-ʾarbʿẗ (Dār al-Bashāʼir al-Islāmīyah)",
       "a": "Ibn Hajar al-Asqalani",
-      "y": 1996,
+      "y": 1449,
       "u": "https://raw.githubusercontent.com/OpenITI/0875AH/master/data/0852IbnHajarCasqalani/0852IbnHajarCasqalani.TacjilManfaca/0852IbnHajarCasqalani.TacjilManfaca.JK000536-ara2",
       "slug": "F0735",
-      "book_id": "F0735-B17"
+      "book_id": "F0735-B17",
+      "date_text": "Author died 1449"
     },
     {
       "t": "Kitāb al-Masālik wa-'l-mamālik",
@@ -1829,26 +2007,29 @@
     {
       "t": "Ṣūrat al-arḍ (Dār Ṣādir lil-Nashr, 1938)",
       "a": "Ibn Hawqal",
-      "y": 1938,
+      "y": 988,
       "u": "https://archive.org/details/razia_jafri",
       "slug": "F0736",
-      "book_id": "F0736-B02"
+      "book_id": "F0736-B02",
+      "date_text": "Author died about 988"
     },
     {
       "t": "Al-Muhalla",
       "a": "Ibn Hazm",
-      "y": 2016,
+      "y": 1064,
       "u": "https://archive.org/details/al-Saif-al-Mujalla-ala-al-Muhalla",
       "slug": "F0737",
-      "book_id": "F0737-B01"
+      "book_id": "F0737-B01",
+      "date_text": "Author died 1064"
     },
     {
       "t": "The Ring of the Dove (Tawq al-Hamama)",
       "a": "Ibn Hazm",
-      "y": 1064,
+      "y": 1022,
       "u": "https://archive.org/details/ringofdovetreati0000ibnh",
       "slug": "F0737",
-      "book_id": "F0737-B07"
+      "book_id": "F0737-B07",
+      "date_text": "1022"
     },
     {
       "t": "ِAl-Nāsikh Wa-Al-Mansūkh",
@@ -1856,7 +2037,8 @@
       "y": 1064,
       "u": "https://archive.org/details/alnsikhwaalmansk00nasa",
       "slug": "F0737",
-      "book_id": "F0737-B08"
+      "book_id": "F0737-B08",
+      "date_text": "Author died 1064"
     },
     {
       "t": "Sirat Ibn Hisham",
@@ -1864,7 +2046,8 @@
       "y": 833,
       "u": "https://islamicbulletin.org/en/ebooks/prophet/sirat_Ibn_Hisham.pdf",
       "slug": "F0738",
-      "book_id": "F0738-B02"
+      "book_id": "F0738-B02",
+      "date_text": "Author died 833"
     },
     {
       "t": "Al-Sirah al-Nabawiyyah (Ibn Ishaq)",
@@ -1872,7 +2055,8 @@
       "y": 767,
       "u": "https://archive.org/details/terjemah-fiqh-as-sirah-an-nabawiyyah-maa-mujaz-litarikh-al-khilafah",
       "slug": "F0739",
-      "book_id": "F0739-B01"
+      "book_id": "F0739-B01",
+      "date_text": "Author died 767"
     },
     {
       "t": "The Travels of Ibn Jubair",
@@ -1880,7 +2064,8 @@
       "y": 1217,
       "u": "https://archive.org/details/travelsofibnjuba05ibnjuoft",
       "slug": "F0740",
-      "book_id": "F0740-B02"
+      "book_id": "F0740-B02",
+      "date_text": "Author died 1217"
     },
     {
       "t": "Al-Bidaya wa'l-Nihaya",
@@ -1888,7 +2073,8 @@
       "y": 1373,
       "u": "https://archive.org/details/AlBidayaWaAnNihayaPart5",
       "slug": "F0741",
-      "book_id": "F0741-B02"
+      "book_id": "F0741-B02",
+      "date_text": "Author died 1373"
     },
     {
       "t": "Al-Sira Al-Nabawiyya",
@@ -1896,15 +2082,17 @@
       "y": 1373,
       "u": "https://archive.org/details/AlSiraAlNabawiyya4VolumeSet",
       "slug": "F0741",
-      "book_id": "F0741-B04"
+      "book_id": "F0741-B04",
+      "date_text": "Author died 1373"
     },
     {
       "t": "al-Sīrah al-Nabawīyah (Dār al-Maʻrifah, 1976)",
       "a": "Ibn Kathir",
-      "y": 1976,
+      "y": 1373,
       "u": "https://archive.org/details/sharalsrahalnab1v2abdh",
       "slug": "F0741",
-      "book_id": "F0741-B05"
+      "book_id": "F0741-B05",
+      "date_text": "Author died 1373"
     },
     {
       "t": "Stories of the Prophets",
@@ -1912,23 +2100,26 @@
       "y": 1373,
       "u": "https://islamicbulletin.org/en/ebooks/prophet/stories_of_the_prophets.pdf",
       "slug": "F0741",
-      "book_id": "F0741-B07"
+      "book_id": "F0741-B07",
+      "date_text": "Author died 1373"
     },
     {
       "t": "Tafsīr al-Qurʼān al-ʻAẓīm (Al-Fārūq Al-Ḥadīthah, 2000)",
       "a": "Ibn Kathir",
-      "y": 2000,
+      "y": 1373,
       "u": "https://raw.githubusercontent.com/OpenITI/0225AH/master/data/0211CabdRazzaqSancani/0211CabdRazzaqSancani.Tafsir/0211CabdRazzaqSancani.Tafsir.Shia002465Vols-ara1",
       "slug": "F0741",
-      "book_id": "F0741-B08"
+      "book_id": "F0741-B08",
+      "date_text": "Author died 1373"
     },
     {
       "t": "Al-Muqaddimah (Arabic)",
       "a": "Ibn Khaldun",
-      "y": 1406,
+      "y": 1377,
       "u": "https://archive.org/details/almuqaddimah00ibnk",
       "slug": "F0743",
-      "book_id": "F0743-B01"
+      "book_id": "F0743-B01",
+      "date_text": "1377"
     },
     {
       "t": "The book of lessons",
@@ -1936,31 +2127,35 @@
       "y": 1406,
       "u": "http://play.google.com/books/reader?id=3S1WAAAAcAAJ&hl=&as_brr=7&as_pt=BOOKS&source=gbs_api",
       "slug": "F0743",
-      "book_id": "F0743-B04"
+      "book_id": "F0743-B04",
+      "date_text": "Author died 1406"
     },
     {
       "t": "Wafayāt al-aʻyān wa-anbāʼ abnāʼ al-zamān (Dār Ṣādir's editon, Vol. V)",
       "a": "Ibn Khallikan",
-      "y": 1977,
+      "y": 1282,
       "u": "http://play.google.com/books/reader?id=RxMQAQAAMAAJ&hl=&as_brr=7&as_pt=BOOKS&source=gbs_api",
       "slug": "F0744",
-      "book_id": "F0744-B02"
+      "book_id": "F0744-B02",
+      "date_text": "Author died 1282"
     },
     {
       "t": "al-Masālik wa-al-mamālik (Dār Ṣādir lil-Nashr, 1889m)",
       "a": "Ibn Khordadbeh",
-      "y": 1889,
+      "y": 912,
       "u": "https://raw.githubusercontent.com/OpenITI/0300AH/master/data/0300IbnKhurdadhbih/0300IbnKhurdadhbih.MasalikWaMamalik/0300IbnKhurdadhbih.MasalikWaMamalik.JK009210-ara1",
       "slug": "F0745",
-      "book_id": "F0745-B02"
+      "book_id": "F0745-B02",
+      "date_text": "Author died about 912"
     },
     {
       "t": "Book of Roads and Kingdoms",
       "a": "Ibn Khordadbeh",
-      "y": 870,
+      "y": 912,
       "u": "https://archive.org/details/newmapofgeorgiaw00mitc",
       "slug": "F0745",
-      "book_id": "F0745-B03"
+      "book_id": "F0745-B03",
+      "date_text": "Author died about 912"
     },
     {
       "t": "Sunan Ibn Majah",
@@ -1968,7 +2163,8 @@
       "y": 887,
       "u": "https://sunnah.com/ibnmajah",
       "slug": "F0746",
-      "book_id": "F0746-B01"
+      "book_id": "F0746-B01",
+      "date_text": "Author died 887"
     },
     {
       "t": "Sunan Ibn Mājah (Dār Iḥyāʼ al-Kutub al-ʻArabīyah)",
@@ -1976,15 +2172,17 @@
       "y": 887,
       "u": "https://archive.org/details/SunanIbnMajah-1",
       "slug": "F0746",
-      "book_id": "F0746-B02"
+      "book_id": "F0746-B02",
+      "date_text": "Author died 887"
     },
     {
       "t": "al-Mughnī li-Ibn Qudāmah (Maktabat al-Qāhirah, 1389h)",
       "a": "Ibn Qudama al-Maqdisi",
-      "y": 1969,
+      "y": 1223,
       "u": "https://raw.githubusercontent.com/OpenITI/0625AH/master/data/0620IbnQudamaMaqdisi/0620IbnQudamaMaqdisi.Mughni/0620IbnQudamaMaqdisi.Mughni.Shamela0008463-ara1",
       "slug": "F0749",
-      "book_id": "F0749-B02"
+      "book_id": "F0749-B02",
+      "date_text": "Author died 1223"
     },
     {
       "t": "al-Muqni",
@@ -1992,7 +2190,8 @@
       "y": 1223,
       "u": "https://archive.org/details/AlMuqniFiMarifatiMarsum",
       "slug": "F0749",
-      "book_id": "F0749-B03"
+      "book_id": "F0749-B03",
+      "date_text": "Author died 1223"
     },
     {
       "t": "Kitab al-Mughni",
@@ -2000,7 +2199,8 @@
       "y": 1223,
       "u": "https://archive.org/details/al-mughni",
       "slug": "F0749",
-      "book_id": "F0749-B06"
+      "book_id": "F0749-B06",
+      "date_text": "Author died 1223"
     },
     {
       "t": "Kitab al-Tawwabin",
@@ -2008,7 +2208,8 @@
       "y": 1223,
       "u": "https://archive.org/details/kitab-ul-tawwabin",
       "slug": "F0749",
-      "book_id": "F0749-B07"
+      "book_id": "F0749-B07",
+      "date_text": "Author died 1223"
     },
     {
       "t": "ʻUmdat al-fiqh",
@@ -2016,23 +2217,26 @@
       "y": 1223,
       "u": "https://archive.org/details/relianceoftravel0000ibna",
       "slug": "F0749",
-      "book_id": "F0749-B10"
+      "book_id": "F0749-B10",
+      "date_text": "Author died 1223"
     },
     {
       "t": "Bidayat al-Mujtahid",
       "a": "Ibn Rushd",
-      "y": 1198,
+      "y": 1188,
       "u": "https://archive.org/details/BidayatAl-mujtahidTheDistinguishedJuristsPrimer",
       "slug": "F0751",
-      "book_id": "F0751-B01"
+      "book_id": "F0751-B01",
+      "date_text": "begun 1169, completed 1188"
     },
     {
       "t": "Bidāyat al-mujtahid wa-nihāyat al-muqtaṣid (Dār al-ḥadīth, 2004)",
       "a": "Ibn Rushd",
-      "y": 2004,
+      "y": 1188,
       "u": "https://raw.githubusercontent.com/OpenITI/0600AH/master/data/0595IbnRushdHafid/0595IbnRushdHafid.BidayatMujtahid/0595IbnRushdHafid.BidayatMujtahid.JK000222-ara1",
       "slug": "F0751",
-      "book_id": "F0751-B02"
+      "book_id": "F0751-B02",
+      "date_text": "begun 1169, completed 1188"
     },
     {
       "t": "Colliget",
@@ -2045,26 +2249,29 @@
     {
       "t": "Tahafut al-Tahafut (Incoherence of the Incoherence)",
       "a": "Ibn Rushd",
-      "y": 1198,
+      "y": 1181,
       "u": "https://archive.org/details/TheIncoherenceOfThePhilosophersTahafutAlFalasifa",
       "slug": "F0751",
-      "book_id": "F0751-B07"
+      "book_id": "F0751-B07",
+      "date_text": "1180/81"
     },
     {
       "t": "The Decisive Treatise (Fasl al-Maqal)",
       "a": "Ibn Rushd",
-      "y": 1198,
+      "y": 1179,
       "u": "https://archive.org/details/treatiseonright00dailgoog",
       "slug": "F0751",
-      "book_id": "F0751-B08"
+      "book_id": "F0751-B08",
+      "date_text": "1178/9"
     },
     {
       "t": "The Incoherence of the Incoherence",
       "a": "Ibn Rushd",
-      "y": 1100,
+      "y": 1181,
       "u": "https://archive.org/details/the-incoherence-of-the-philosophers-2nd-edition-brigham-young-university-islamic",
       "slug": "F0751",
-      "book_id": "F0751-B09"
+      "book_id": "F0751-B09",
+      "date_text": "1180/81"
     },
     {
       "t": "The Philosophy and Theology of Averroes",
@@ -2072,7 +2279,8 @@
       "y": 1198,
       "u": "https://archive.org/details/philosophytheolo00averuoft",
       "slug": "F0751",
-      "book_id": "F0751-B10"
+      "book_id": "F0751-B10",
+      "date_text": "Author died 1198"
     },
     {
       "t": "unity of the intellect",
@@ -2080,7 +2288,8 @@
       "y": 1198,
       "u": "https://archive.org/details/onunityofintel00thom",
       "slug": "F0751",
-      "book_id": "F0751-B11"
+      "book_id": "F0751-B11",
+      "date_text": "Author died 1198"
     },
     {
       "t": "Al-Nijat",
@@ -2088,143 +2297,161 @@
       "y": 1037,
       "u": "https://archive.org/details/AsnaAlMatalibFiNijatAbiTalib",
       "slug": "F0753",
-      "book_id": "F0753-B02"
+      "book_id": "F0753-B02",
+      "date_text": "Author died 1037"
     },
     {
       "t": "Al-Qanun fi al-Tibb (The Canon of Medicine)",
       "a": "Ibn Sina",
-      "y": 1037,
+      "y": 1025,
       "u": "https://archive.org/details/AvicennaCanonOfMedicine",
       "slug": "F0753",
-      "book_id": "F0753-B03"
+      "book_id": "F0753-B03",
+      "date_text": "completed 1025"
     },
     {
       "t": "Avicenna Canon (books I, V)",
       "a": "Ibn Sina",
-      "y": 1400,
+      "y": 1025,
       "u": "https://archive.org/details/AvicennasCanonOfMedicine",
       "slug": "F0753",
-      "book_id": "F0753-B04"
+      "book_id": "F0753-B04",
+      "date_text": "completed 1025"
     },
     {
       "t": "The Canon of Medicine (al-Qanun fi al-Tibb)",
       "a": "Ibn Sina",
-      "y": 1037,
+      "y": 1025,
       "u": "https://archive.org/details/CanonOfMedicine",
       "slug": "F0753",
-      "book_id": "F0753-B09"
+      "book_id": "F0753-B09",
+      "date_text": "completed 1025"
     },
     {
       "t": "Al-Aqidah al-Hamawiyyah",
       "a": "Ibn Taymiyya",
-      "y": null,
+      "y": 1328,
       "u": "https://raw.githubusercontent.com/OpenITI/0750AH/master/data/0728IbnTaymiyya/0728IbnTaymiyya.HamawiyyaKubra/0728IbnTaymiyya.HamawiyyaKubra.Shamela0018381-ara1",
       "slug": "F0755",
-      "book_id": "F0755-B02"
+      "book_id": "F0755-B02",
+      "date_text": "Author died 1328"
     },
     {
       "t": "Al-Aqidah Al-Waasitiyyah",
       "a": "Ibn Taymiyya",
-      "y": null,
+      "y": 1328,
       "u": "https://raw.githubusercontent.com/OpenITI/0525AH/master/data/0524IbnTumart/0524IbnTumart.Caqida/0524IbnTumart.Caqida.ALCorpus00028-ara1",
       "slug": "F0755",
-      "book_id": "F0755-B03"
+      "book_id": "F0755-B03",
+      "date_text": "Author died 1328"
     },
     {
       "t": "al-Arbaʻūn al-Taymīyah (Muʼassasat al-Rayyān, 1418h)",
       "a": "Ibn Taymiyya",
-      "y": 1997,
+      "y": 1328,
       "u": "https://raw.githubusercontent.com/OpenITI/0250AH/master/data/0242IbnAslamTusi/0242IbnAslamTusi.Arbacun/0242IbnAslamTusi.Arbacun.Shamela0010620-ara1",
       "slug": "F0755",
-      "book_id": "F0755-B04"
+      "book_id": "F0755-B04",
+      "date_text": "Author died 1328"
     },
     {
       "t": "al-Fatwá al-Ḥamawīyah al-Kubrá (Dār al-Ṣumayʻī, 1425h)",
       "a": "Ibn Taymiyya",
-      "y": 2004,
+      "y": 1328,
       "u": "https://raw.githubusercontent.com/OpenITI/0750AH/master/data/0728IbnTaymiyya/0728IbnTaymiyya.HamawiyyaKubra/0728IbnTaymiyya.HamawiyyaKubra.Shamela0018381-ara1",
       "slug": "F0755",
-      "book_id": "F0755-B06"
+      "book_id": "F0755-B06",
+      "date_text": "Author died 1328"
     },
     {
       "t": "al-Istighāthah fī al-radd ʻalá al-Bakrī (Maktabat Dār al-Minhāj, 1426)",
       "a": "Ibn Taymiyya",
-      "y": 2005,
+      "y": 1328,
       "u": "https://raw.githubusercontent.com/OpenITI/0375AH/master/data/0352IbnAhmadKufi/0352IbnAhmadKufi.Istighatha/0352IbnAhmadKufi.Istighatha.Shia003684Vols-ara1",
       "slug": "F0755",
-      "book_id": "F0755-B11"
+      "book_id": "F0755-B11",
+      "date_text": "Author died 1328"
     },
     {
       "t": "al-Istiqāmah (Jāmiʻat al-Imām Muḥammad ibn Saʻūd al-Islāmīyah, 1403h)",
       "a": "Ibn Taymiyya",
-      "y": 1983,
+      "y": 1328,
       "u": "https://archive.org/details/al-istiqamah-tariq-al-karamah_202205",
       "slug": "F0755",
-      "book_id": "F0755-B12"
+      "book_id": "F0755-B12",
+      "date_text": "Author died 1328"
     },
     {
       "t": "Al-Kalimu at-Tayyibu",
       "a": "Ibn Taymiyya",
-      "y": null,
+      "y": 1328,
       "u": "https://raw.githubusercontent.com/OpenITI/0750AH/master/data/0728IbnTaymiyya/0728IbnTaymiyya.KalimTayyib/0728IbnTaymiyya.KalimTayyib.JK001440-ara1",
       "slug": "F0755",
-      "book_id": "F0755-B15"
+      "book_id": "F0755-B15",
+      "date_text": "Author died 1328"
     },
     {
       "t": "al-Mustadrak ʻalá Majmūʻ Fatāwá Shaykh al-Islām (1418h)",
       "a": "Ibn Taymiyya",
-      "y": 1997,
+      "y": 1328,
       "u": "https://raw.githubusercontent.com/OpenITI/0425AH/master/data/0405HakimNaysaburi/0405HakimNaysaburi.Mustadrak/0405HakimNaysaburi.Mustadrak.Shia001750Vols-ara1",
       "slug": "F0755",
-      "book_id": "F0755-B16"
+      "book_id": "F0755-B16",
+      "date_text": "Collection, many years. The author died in 1328."
     },
     {
       "t": "al-Qawāʻid al-nūrānīyah al-fiqhīyah (Dār Ibn al-Jawzī, 1422h)",
       "a": "Ibn Taymiyya",
-      "y": 2001,
+      "y": 1328,
       "u": "https://raw.githubusercontent.com/OpenITI/0750AH/master/data/0728IbnTaymiyya/0728IbnTaymiyya.QawacidNuraniyya/0728IbnTaymiyya.QawacidNuraniyya.ShamAY0034365-ara1",
       "slug": "F0755",
-      "book_id": "F0755-B18"
+      "book_id": "F0755-B18",
+      "date_text": "Author died 1328"
     },
     {
       "t": "al-Qaṣīdah al-tāʼīyah fī al-qadar (Dār Ibn Khuzaymah, 1424h)",
       "a": "Ibn Taymiyya",
-      "y": 2003,
+      "y": 1328,
       "u": "https://raw.githubusercontent.com/OpenITI/0750AH/master/data/0728IbnTaymiyya/0728IbnTaymiyya.QasidaTaiyyaFiQadar/0728IbnTaymiyya.QasidaTaiyyaFiQadar.Shamela0000792-ara1",
       "slug": "F0755",
-      "book_id": "F0755-B19"
+      "book_id": "F0755-B19",
+      "date_text": "Author died 1328"
     },
     {
       "t": "al-Radd ʻalá al-Ikhnāʼī Qāḍī al-Mālikīyah (al-Maktabah al-ʻAṣrīyah, 1423h)",
       "a": "Ibn Taymiyya",
-      "y": 2002,
+      "y": 1328,
       "u": "https://raw.githubusercontent.com/OpenITI/0750AH/master/data/0728IbnTaymiyya/0728IbnTaymiyya.RaddCalaAkhnai/0728IbnTaymiyya.RaddCalaAkhnai.Shamela0037816-ara1",
       "slug": "F0755",
-      "book_id": "F0755-B20"
+      "book_id": "F0755-B20",
+      "date_text": "Author died 1328"
     },
     {
       "t": "Al-Siyasat al-Shari'ah fi 'Islahul Raee wal-Raiyyah",
       "a": "Ibn Taymiyya",
-      "y": null,
+      "y": 1328,
       "u": "https://raw.githubusercontent.com/OpenITI/0750AH/master/data/0728IbnTaymiyya/0728IbnTaymiyya.SiyasaSharciyya/0728IbnTaymiyya.SiyasaSharciyya.JK000008-ara1",
       "slug": "F0755",
-      "book_id": "F0755-B27"
+      "book_id": "F0755-B27",
+      "date_text": "Author died 1328"
     },
     {
       "t": "al-Tisʻīnīyah (Maktabat al-Maʻārif-al-Riyāḍ, 1420h)",
       "a": "Ibn Taymiyya",
-      "y": 1999,
+      "y": 1328,
       "u": "https://raw.githubusercontent.com/OpenITI/0300AH/master/data/0276IbnQutaybaDinawari/0276IbnQutaybaDinawari.Macarif/0276IbnQutaybaDinawari.Macarif.JK001136-ara1",
       "slug": "F0755",
-      "book_id": "F0755-B30"
+      "book_id": "F0755-B30",
+      "date_text": "Author died 1328"
     },
     {
       "t": "al-Tuḥfah al-ʻIrāqīyah fī al-Aʻmāl al-qalbīyah (al-Maṭbaʻah al-Salafīyah, 1399h)",
       "a": "Ibn Taymiyya",
-      "y": 1979,
+      "y": 1328,
       "u": "https://raw.githubusercontent.com/OpenITI/0750AH/master/data/0728IbnTaymiyya/0728IbnTaymiyya.TuhfaCiraqiyya/0728IbnTaymiyya.TuhfaCiraqiyya.JK000075-ara1",
       "slug": "F0755",
-      "book_id": "F0755-B31"
+      "book_id": "F0755-B31",
+      "date_text": "Author died 1328"
     },
     {
       "t": "Al-Uboodiyah (Being a True Slave of Allah)",
@@ -2232,79 +2459,89 @@
       "y": 1328,
       "u": "https://archive.org/details/al-uboodiyahBeingATrueSlaveOfAllahswt--",
       "slug": "F0755",
-      "book_id": "F0755-B32"
+      "book_id": "F0755-B32",
+      "date_text": "Author died 1328"
     },
     {
       "t": "al-ʻUbūdīyah (al-Maktab al-Islāmī, 1426)",
       "a": "Ibn Taymiyya",
-      "y": 2005,
+      "y": 1328,
       "u": "https://raw.githubusercontent.com/OpenITI/0750AH/master/data/0728IbnTaymiyya/0728IbnTaymiyya.Cubudiyya/0728IbnTaymiyya.Cubudiyya.Shamela0022647-ara1",
       "slug": "F0755",
-      "book_id": "F0755-B36"
+      "book_id": "F0755-B36",
+      "date_text": "Author died 1328"
     },
     {
       "t": "al-Ṣārim al-maslūl ʻalá shātim al-Rasūl (al-Ḥaras al-Waṭanī al-Saʻūdī)",
       "a": "Ibn Taymiyya",
-      "y": null,
+      "y": 1328,
       "u": "https://raw.githubusercontent.com/OpenITI/0750AH/master/data/0728IbnTaymiyya/0728IbnTaymiyya.SarimMaslul/0728IbnTaymiyya.SarimMaslul.JK000370-ara1",
       "slug": "F0755",
-      "book_id": "F0755-B38"
+      "book_id": "F0755-B38",
+      "date_text": "Author died 1328"
     },
     {
       "t": "Amrāḍ al-qalb wa-shifāʼuhā (al-Maṭbaʻah al-Salafīyah, 1399h)",
       "a": "Ibn Taymiyya",
-      "y": 1979,
+      "y": 1328,
       "u": "https://raw.githubusercontent.com/OpenITI/0750AH/master/data/0728IbnTaymiyya/0728IbnTaymiyya.AmradQulub/0728IbnTaymiyya.AmradQulub.Shamela0001512-ara1",
       "slug": "F0755",
-      "book_id": "F0755-B39"
+      "book_id": "F0755-B39",
+      "date_text": "Author died 1328"
     },
     {
       "t": "Ar-Raddu ʿAlā Man Qāla Bi-Fanāʾi l-Jannati Wa-n-Nār",
       "a": "Ibn Taymiyya",
-      "y": null,
+      "y": 1328,
       "u": "https://raw.githubusercontent.com/OpenITI/0750AH/master/data/0728IbnTaymiyya/0728IbnTaymiyya.RaddCalaManQalaBiFanaJanna/0728IbnTaymiyya.RaddCalaManQalaBiFanaJanna.Shamela0002908-ara1",
       "slug": "F0755",
-      "book_id": "F0755-B40"
+      "book_id": "F0755-B40",
+      "date_text": "Author died 1328"
     },
     {
       "t": "As-Sarim al-Maslul 'ala Shatim ar-Rasul",
       "a": "Ibn Taymiyya",
-      "y": 1294,
+      "y": 1328,
       "u": "https://raw.githubusercontent.com/OpenITI/0750AH/master/data/0728IbnTaymiyya/0728IbnTaymiyya.SarimMaslul/0728IbnTaymiyya.SarimMaslul.JK000370-ara1",
       "slug": "F0755",
-      "book_id": "F0755-B41"
+      "book_id": "F0755-B41",
+      "date_text": "Author died 1328"
     },
     {
       "t": "Aḥādīth al-Qaṣṣāṣ (al-Maktab al-Islāmī, 1408h)",
       "a": "Ibn Taymiyya",
-      "y": 1988,
+      "y": 1328,
       "u": "https://raw.githubusercontent.com/OpenITI/0750AH/master/data/0728IbnTaymiyya/0728IbnTaymiyya.AhadithQussas/0728IbnTaymiyya.AhadithQussas.JK005009-ara1",
       "slug": "F0755",
-      "book_id": "F0755-B42"
+      "book_id": "F0755-B42",
+      "date_text": "Author died 1328"
     },
     {
       "t": "Bayān Talbīs al-Jahmīyah fī taʼsīs bdʻhm al-kalāmīyah (Majmaʻ al-Malik Fahd li-Ṭibāʻat al-Muṣḥaf al-Sharīf, 1426)",
       "a": "Ibn Taymiyya",
-      "y": 2005,
+      "y": 1328,
       "u": "https://raw.githubusercontent.com/OpenITI/0750AH/master/data/0728IbnTaymiyya/0728IbnTaymiyya.BayanTalbisJahmiyya/0728IbnTaymiyya.BayanTalbisJahmiyya.JK000382-ara1",
       "slug": "F0755",
-      "book_id": "F0755-B43"
+      "book_id": "F0755-B43",
+      "date_text": "Author died 1328"
     },
     {
       "t": "Darʾ Taʿāruḍ Al-ʿAql Wa-n-Naql",
       "a": "Ibn Taymiyya",
-      "y": null,
+      "y": 1328,
       "u": "https://raw.githubusercontent.com/OpenITI/0750AH/master/data/0728IbnTaymiyya/0728IbnTaymiyya.DarTacarud/0728IbnTaymiyya.DarTacarud.JK000362-ara1",
       "slug": "F0755",
-      "book_id": "F0755-B45"
+      "book_id": "F0755-B45",
+      "date_text": "Author died 1328"
     },
     {
       "t": "Eqtedhaa Alseratt Almustaqeem",
       "a": "Ibn Taymiyya",
-      "y": 1999,
+      "y": 1328,
       "u": "https://raw.githubusercontent.com/OpenITI/0900AH/master/data/0877CaliNabatiCamili/0877CaliNabatiCamili.SiratMustaqim/0877CaliNabatiCamili.SiratMustaqim.Shia001392Vols-ara1",
       "slug": "F0755",
-      "book_id": "F0755-B46"
+      "book_id": "F0755-B46",
+      "date_text": "Author died 1328"
     },
     {
       "t": "Ibn Taymiyyah Expounds on Islam",
@@ -2312,39 +2549,44 @@
       "y": 1328,
       "u": "https://archive.org/details/IbnTaymiyyahExpoundsOnIslam-Alhamdulillah-library.blogspot.in.pdf",
       "slug": "F0755",
-      "book_id": "F0755-B47"
+      "book_id": "F0755-B47",
+      "date_text": "Author died 1328"
     },
     {
       "t": "Jāmiʻ al-rasāʼil (Dār al-ʻaṭāʼ, 1422h)",
       "a": "Ibn Taymiyya",
-      "y": 2001,
+      "y": 1328,
       "u": "https://raw.githubusercontent.com/OpenITI/0750AH/master/data/0728IbnTaymiyya/0728IbnTaymiyya.JamicRasail/0728IbnTaymiyya.JamicRasail.JK000377-ara1",
       "slug": "F0755",
-      "book_id": "F0755-B50"
+      "book_id": "F0755-B50",
+      "date_text": "Collection, many years. The author died in 1328."
     },
     {
       "t": "Majmūʻ Al-Fatāwā",
       "a": "Ibn Taymiyya",
-      "y": 2004,
+      "y": 1328,
       "u": "https://raw.githubusercontent.com/OpenITI/0750AH/master/data/0728IbnTaymiyya/0728IbnTaymiyya.MajmucFatawa/0728IbnTaymiyya.MajmucFatawa.Shamela0007289-ara1",
       "slug": "F0755",
-      "book_id": "F0755-B53"
+      "book_id": "F0755-B53",
+      "date_text": "Collection, many years. The author died in 1328."
     },
     {
       "t": "Sharḥ al-ʻaqīdah al-Aṣfahānīyah (al-Maktabah al-ʻAṣrīyah, 1425h)",
       "a": "Ibn Taymiyya",
-      "y": 2004,
+      "y": 1328,
       "u": "https://raw.githubusercontent.com/OpenITI/0525AH/master/data/0524IbnTumart/0524IbnTumart.Caqida/0524IbnTumart.Caqida.ALCorpus00028-ara1",
       "slug": "F0755",
-      "book_id": "F0755-B59"
+      "book_id": "F0755-B59",
+      "date_text": "Author died 1328"
     },
     {
       "t": "Sharḥ Ḥadīth al-nuzūl (al-Maktab al-Islāmī, 1397h)",
       "a": "Ibn Taymiyya",
-      "y": 1977,
+      "y": 1328,
       "u": "https://raw.githubusercontent.com/OpenITI/0750AH/master/data/0728IbnTaymiyya/0728IbnTaymiyya.SharhHadithNuzul/0728IbnTaymiyya.SharhHadithNuzul.Shamela0011258-ara1",
       "slug": "F0755",
-      "book_id": "F0755-B61"
+      "book_id": "F0755-B61",
+      "date_text": "Author died 1328"
     },
     {
       "t": "The Madinan Way",
@@ -2352,7 +2594,8 @@
       "y": 1328,
       "u": "https://archive.org/details/madinanwaysoundn0000ibnt",
       "slug": "F0755",
-      "book_id": "F0755-B63"
+      "book_id": "F0755-B63",
+      "date_text": "Author died 1328"
     },
     {
       "t": "Hayy ibn Yaqdhan",
@@ -2360,15 +2603,17 @@
       "y": 1185,
       "u": "https://archive.org/details/bim_eighteenth-century_hayy-ibn-yaqdhan-engli_abu-bakr-ibn-al-tufail-_1731",
       "slug": "F0756",
-      "book_id": "F0756-B01"
+      "book_id": "F0756-B01",
+      "date_text": "Author died 1185"
     },
     {
       "t": "The History of Hayy ibn Yaqzan",
       "a": "Ibn Tufayl",
-      "y": 1929,
+      "y": 1185,
       "u": "https://archive.org/details/historyofhayyibn00ibnu",
       "slug": "F0756",
-      "book_id": "F0756-B02"
+      "book_id": "F0756-B02",
+      "date_text": "Author died 1185"
     },
     {
       "t": "The Improvement of Human Reason (Hayy ibn Yaqdhan)",
@@ -2376,7 +2621,8 @@
       "y": 1185,
       "u": "https://www.gutenberg.org/ebooks/16831",
       "slug": "F0756",
-      "book_id": "F0756-B03"
+      "book_id": "F0756-B03",
+      "date_text": "Author died 1185"
     },
     {
       "t": "al-Taysīr fī al-Mudāwāh wa-al-Tadbīr",
@@ -2384,23 +2630,26 @@
       "y": 1162,
       "u": "https://raw.githubusercontent.com/OpenITI/0575AH/master/data/0557IbnZuhr/0557IbnZuhr.TaysirFiMudawat/0557IbnZuhr.TaysirFiMudawat.AOCP20251104042-ara1",
       "slug": "F0760",
-      "book_id": "F0760-B01"
+      "book_id": "F0760-B01",
+      "date_text": "Author died 1162"
     },
     {
       "t": "Al-Fiqh al-Absat",
-      "a": "Imam Abu Hanifa",
-      "y": 767,
+      "a": "Attributed to Abu Hanifa; disputed",
+      "y": null,
       "u": "https://archive.org/details/AlFiqhAlAbsat_201707",
       "slug": "F0772",
-      "book_id": "F0772-B01"
+      "book_id": "F0772-B01",
+      "date_text": "Year not known"
     },
     {
       "t": "Al-Fiqh al-Akbar",
-      "a": "Imam Abu Hanifa",
-      "y": 767,
+      "a": "Attributed to Abu Hanifa; disputed",
+      "y": null,
       "u": "https://raw.githubusercontent.com/OpenITI/0150AH/master/data/0150AbuHanifa/0150AbuHanifa.FiqhAkbar/0150AbuHanifa.FiqhAkbar.JK001085-ara1.mARkdown",
       "slug": "F0772",
-      "book_id": "F0772-B02"
+      "book_id": "F0772-B02",
+      "date_text": "Year not known"
     },
     {
       "t": "Musnad Ahmad",
@@ -2408,7 +2657,8 @@
       "y": 855,
       "u": "https://raw.githubusercontent.com/OpenITI/0600AH/master/data/0581AbuMusaMadini/0581AbuMusaMadini.KhasaisMusnadAhmad/0581AbuMusaMadini.KhasaisMusnadAhmad.JK000715-ara1",
       "slug": "F0773",
-      "book_id": "F0773-B02"
+      "book_id": "F0773-B02",
+      "date_text": "Author died 855"
     },
     {
       "t": "al-Adab al-mufrad",
@@ -2416,39 +2666,44 @@
       "y": 870,
       "u": "https://archive.org/details/al-adab-al-mufrad-english",
       "slug": "F0774",
-      "book_id": "F0774-B01"
+      "book_id": "F0774-B01",
+      "date_text": "Author died 870"
     },
     {
       "t": "al-Tārīkh al-kabīr (al-Nāshir al-Mutamayyiz, 1440h)",
       "a": "Imam al-Bukhari",
-      "y": 2019,
+      "y": 870,
       "u": "https://raw.githubusercontent.com/OpenITI/0275AH/master/data/0256Bukhari/0256Bukhari.TarikhKabir/0256Bukhari.TarikhKabir.JK000133-ara1",
       "slug": "F0774",
-      "book_id": "F0774-B04"
+      "book_id": "F0774-B04",
+      "date_text": "Author died 870"
     },
     {
       "t": "al-Tārīkh alkbyr-al-Bukhārī (Dāʼirat al-Maʻārif al-ʻUthmānīyah, 1378h)",
       "a": "Imam al-Bukhari",
-      "y": 1959,
+      "y": 870,
       "u": "https://raw.githubusercontent.com/OpenITI/0225AH/master/data/0220AbuJacfarIskafi/0220AbuJacfarIskafi.NaqdCuthmaniyya/0220AbuJacfarIskafi.NaqdCuthmaniyya.Shia003459BK2-ara1.mARkdown",
       "slug": "F0774",
-      "book_id": "F0774-B05"
+      "book_id": "F0774-B05",
+      "date_text": "Author died 870"
     },
     {
       "t": "Sahih al-Bukhari (The Authentic Collection)",
       "a": "Imam al-Bukhari",
-      "y": 870,
+      "y": 846,
       "u": "https://islamicbulletin.org/en/ebooks/resources/sahih_bukhari.pdf",
       "slug": "F0774",
-      "book_id": "F0774-B07"
+      "book_id": "F0774-B07",
+      "date_text": "completed around 846 CE (232 AH)"
     },
     {
       "t": "Ṣaḥīḥ al-Bukhārī (Dār Ibn Kathīr, 2002)",
       "a": "Imam al-Bukhari",
-      "y": 2002,
+      "y": 846,
       "u": "https://raw.githubusercontent.com/OpenITI/0275AH/master/data/0256Bukhari/0256Bukhari.Sahih/0256Bukhari.Sahih.JK000110-ara1.completed",
       "slug": "F0774",
-      "book_id": "F0774-B10"
+      "book_id": "F0774-B10",
+      "date_text": "completed around 846 CE (232 AH)"
     },
     {
       "t": "Kitab al-Umm",
@@ -2456,7 +2711,8 @@
       "y": 820,
       "u": "https://archive.org/details/KitabalUmm",
       "slug": "F0776",
-      "book_id": "F0776-B03"
+      "book_id": "F0776-B03",
+      "date_text": "Author died 820"
     },
     {
       "t": "Musnad al-Shafi'i",
@@ -2464,7 +2720,8 @@
       "y": 820,
       "u": "https://archive.org/details/606HijriAlShafiAlMubarakIbnJawziFiSharhMusnadAlShafaiArabicJild1ByFactofislamsms",
       "slug": "F0776",
-      "book_id": "F0776-B04"
+      "book_id": "F0776-B04",
+      "date_text": "Author died 820"
     },
     {
       "t": "Al-Muwatta (The Well-Trodden Path)",
@@ -2472,7 +2729,8 @@
       "y": 795,
       "u": "https://sunnah.com/malik",
       "slug": "F0778",
-      "book_id": "F0778-B01"
+      "book_id": "F0778-B01",
+      "date_text": "Author died 795"
     },
     {
       "t": "Sahih Muslim (The Authentic Collection)",
@@ -2480,7 +2738,8 @@
       "y": 875,
       "u": "https://islamicbulletin.org/en/ebooks/resources/sahih_muslim.pdf",
       "slug": "F0779",
-      "book_id": "F0779-B02"
+      "book_id": "F0779-B02",
+      "date_text": "Author died 875"
     },
     {
       "t": "Al-Tawhid: Its Implications for Thought and Life",
@@ -2524,19 +2783,21 @@
     },
     {
       "t": "Book of the Composition of Alchemy",
-      "a": "Jabir ibn Hayyan",
-      "y": 815,
+      "a": "Attributed to Khalid ibn Yazid; disputed",
+      "y": null,
       "u": "https://archive.org/details/george-ripley-compund-of-alchemy-liber-secretissimus-and-the-marrow-of-alchemy",
       "slug": "F0809",
-      "book_id": "F0809-B01"
+      "book_id": "F0809-B01",
+      "date_text": "Year not known"
     },
     {
       "t": "Memoirs of the Emperor Jahangueir",
       "a": "Jahangir I",
-      "y": 1829,
+      "y": 1627,
       "u": "https://archive.org/details/memoirsofemperor00jaharich",
       "slug": "F0812",
-      "book_id": "F0812-B01"
+      "book_id": "F0812-B01",
+      "date_text": "Author died 1627"
     },
     {
       "t": "The Emperor Jahangir",
@@ -2544,15 +2805,17 @@
       "y": 1627,
       "u": "https://archive.org/details/jahangirnamamemo00jaha",
       "slug": "F0812",
-      "book_id": "F0812-B03"
+      "book_id": "F0812-B03",
+      "date_text": "Author died 1627"
     },
     {
       "t": "Tuzk-e-Jahangiri",
       "a": "Jahangir I",
-      "y": 1609,
+      "y": 1627,
       "u": "https://archive.org/details/TuzakEJahangiriUrdu",
       "slug": "F0812",
-      "book_id": "F0812-B04"
+      "book_id": "F0812-B04",
+      "date_text": "Author died 1627"
     },
     {
       "t": "Fihi Ma Fihi",
@@ -2560,7 +2823,8 @@
       "y": 1273,
       "u": "https://archive.org/details/fihi-ma-fihi",
       "slug": "F0814",
-      "book_id": "F0814-B02"
+      "book_id": "F0814-B02",
+      "date_text": "Author died 1273"
     },
     {
       "t": "Maktubat",
@@ -2568,7 +2832,8 @@
       "y": 1273,
       "u": "https://archive.org/details/MaktubatMujaddidAlfThani-UrduTranslation",
       "slug": "F0814",
-      "book_id": "F0814-B03"
+      "book_id": "F0814-B03",
+      "date_text": "Collection, many years. The author died in 1273."
     },
     {
       "t": "Masnavi (full Persian & English bilingual)",
@@ -2576,7 +2841,8 @@
       "y": 1273,
       "u": "https://archive.org/details/MasnaviByRumiEnglishTranslation",
       "slug": "F0814",
-      "book_id": "F0814-B04"
+      "book_id": "F0814-B04",
+      "date_text": "about 1258 to 1273, unfinished"
     },
     {
       "t": "The Mathnawi (Nicholson translation)",
@@ -2584,7 +2850,8 @@
       "y": 1273,
       "u": "https://archive.org/details/in.ernet.dli.2015.151299",
       "slug": "F0814",
-      "book_id": "F0814-B09"
+      "book_id": "F0814-B09",
+      "date_text": "about 1258 to 1273, unfinished"
     },
     {
       "t": "The Mesnevi (Masnavi)",
@@ -2592,15 +2859,17 @@
       "y": 1273,
       "u": "https://www.gutenberg.org/ebooks/61724",
       "slug": "F0814",
-      "book_id": "F0814-B10"
+      "book_id": "F0814-B10",
+      "date_text": "about 1258 to 1273, unfinished"
     },
     {
       "t": "The Persian Mystics: Jalalu'd-din Rumi",
-      "a": "Jalal ad-Din Rumi",
-      "y": 1273,
+      "a": "Selections from Rumi, with a life, by F. Hadland Davis",
+      "y": null,
       "u": "https://www.gutenberg.org/ebooks/45159",
       "slug": "F0814",
-      "book_id": "F0814-B11"
+      "book_id": "F0814-B11",
+      "date_text": "Year not known"
     },
     {
       "t": "Dīwān ul-Lughat al-Turk",
@@ -2616,7 +2885,8 @@
       "y": 1965,
       "u": "https://archive.org/details/autobiographyofm0000xmal",
       "slug": "F0969",
-      "book_id": "F0969-B02"
+      "book_id": "F0969-B02",
+      "date_text": "29 October 1965; with Alex Haley"
     },
     {
       "t": "The Diary of Malcolm X",
@@ -2632,7 +2902,8 @@
       "y": 2005,
       "u": "https://archive.org/details/sufisaintoftwent00ling",
       "slug": "F0986",
-      "book_id": "F0986-B01"
+      "book_id": "F0986-B01",
+      "date_text": "Author died 2005"
     },
     {
       "t": "Muhammad: His Life Based on the Earliest Sources",
@@ -2648,7 +2919,8 @@
       "y": 1869,
       "u": "https://www.rekhta.org/poets/mirza-ghalib/ghazals",
       "slug": "F1009",
-      "book_id": "F1009-B01"
+      "book_id": "F1009-B01",
+      "date_text": "Collection, many years. The author died in 1869."
     },
     {
       "t": "Rethinking Islam",
@@ -2659,20 +2931,13 @@
       "book_id": "F1015-B01"
     },
     {
-      "t": "The Mystics of Islam (Nicholson) - on Chishti tradition",
-      "a": "Moinuddin Chishti",
-      "y": 1230,
-      "u": "https://sacred-texts.com/isl/moi/moi.htm",
-      "slug": "F1016",
-      "book_id": "F1016-B01"
-    },
-    {
       "t": "The Theology of Unity (Risalat al-Tawhid)",
       "a": "Muhammad Abduh",
       "y": 1905,
       "u": "https://archive.org/details/unityofscienceth0000chan",
       "slug": "F1037",
-      "book_id": "F1037-B04"
+      "book_id": "F1037-B04",
+      "date_text": "Author died 1905"
     },
     {
       "t": "Dala'il al-Khayrat",
@@ -2680,7 +2945,8 @@
       "y": 1465,
       "u": "https://archive.org/details/kitabdalailalkha00jizu",
       "slug": "F1041",
-      "book_id": "F1041-B01"
+      "book_id": "F1041-B01",
+      "date_text": "Author died 1465"
     },
     {
       "t": "Jami al-Tirmidhi (Al-Sunan)",
@@ -2688,15 +2954,17 @@
       "y": 892,
       "u": "https://sunnah.com/tirmidhi",
       "slug": "F1044",
-      "book_id": "F1044-B01"
+      "book_id": "F1044-B01",
+      "date_text": "Author died 892"
     },
     {
       "t": "Sahih Muslim (3,033 hadiths — most authentic after Bukhari)",
-      "a": "Muslim ibn al-Hajjaj",
+      "a": "Imam Muslim",
       "y": 875,
       "u": "https://sunnah.com/muslim",
-      "slug": "F1080",
-      "book_id": "F1080-B02"
+      "slug": "F0779",
+      "book_id": "F1080-B02",
+      "date_text": "Author died 875"
     },
     {
       "t": "Akif Bey",
@@ -2736,7 +3004,8 @@
       "y": 1274,
       "u": "https://archive.org/details/dli.ministry.27008",
       "slug": "F1103",
-      "book_id": "F1103-B05"
+      "book_id": "F1103-B05",
+      "date_text": "Author died 1274"
     },
     {
       "t": "Diwan",
@@ -2744,7 +3013,8 @@
       "y": 1088,
       "u": "https://archive.org/details/diwan2",
       "slug": "F1104",
-      "book_id": "F1104-B01"
+      "book_id": "F1104-B01",
+      "date_text": "Collection, many years. The author died about 1088."
     },
     {
       "t": "Safarnama",
@@ -2752,7 +3022,8 @@
       "y": 1088,
       "u": "https://archive.org/details/SafarnamaEIbnEBatootaHissaEAwwalODuvumUrduTarjuma",
       "slug": "F1104",
-      "book_id": "F1104-B03"
+      "book_id": "F1104-B03",
+      "date_text": "Author died about 1088"
     },
     {
       "t": "Siyasatnama (Book of Government)",
@@ -2760,103 +3031,98 @@
       "y": 1092,
       "u": "https://archive.org/details/Siyasatnama-NizamUl-MulkToosiTajikFarsi",
       "slug": "F1113",
-      "book_id": "F1113-B01"
+      "book_id": "F1113-B01",
+      "date_text": "Author died 1092"
     },
     {
       "t": "Khamsa",
       "a": "Nizami Ganjavi",
-      "y": 1209,
+      "y": 1202,
       "u": "https://archive.org/details/DarsENizamiDarjaKhamsa5thYear",
       "slug": "F1114",
-      "book_id": "F1114-B03"
+      "book_id": "F1114-B03",
+      "date_text": "five poems, 1163-1202"
     },
     {
       "t": "Khosrow and Shirin",
       "a": "Nizami Ganjavi",
-      "y": 1175,
+      "y": 1180,
       "u": "https://raw.githubusercontent.com/OpenITI/1400AH/master/data/1387MuhammadFaridAbuHadid/1387MuhammadFaridAbuHadid.KhusrawWaShirin/1387MuhammadFaridAbuHadid.KhusrawWaShirin.Hindawi026915292-ara1",
       "slug": "F1114",
-      "book_id": "F1114-B04"
+      "book_id": "F1114-B04",
+      "date_text": "1177-1180"
     },
     {
       "t": "Layla and Majnun",
       "a": "Nizami Ganjavi",
-      "y": 1188,
+      "y": 1192,
       "u": "https://archive.org/details/LaylaMajnun",
       "slug": "F1114",
-      "book_id": "F1114-B06"
+      "book_id": "F1114-B06",
+      "date_text": "1192"
     },
     {
       "t": "Makhzan al-Asrar",
       "a": "Nizami Ganjavi",
-      "y": null,
+      "y": 1163,
       "u": "https://archive.org/details/MadanUlAnwarFiKashfulAsrarAlmaroofMakhzanUlSalatAlaNabiAlMukhtarVolume2",
       "slug": "F1114",
-      "book_id": "F1114-B07"
+      "book_id": "F1114-B07",
+      "date_text": "1163; some date it 1176"
     },
     {
       "t": "Sikandar Nama (Book of Alexander)",
       "a": "Nizami Ganjavi",
-      "y": 1209,
+      "y": 1202,
       "u": "https://archive.org/details/in.ernet.dli.2015.173384",
       "slug": "F1114",
-      "book_id": "F1114-B09"
+      "book_id": "F1114-B09",
+      "date_text": "1194, or 1196-1202"
     },
     {
       "t": "Goblet (Khayyám Ruba'i)",
-      "a": "Omar Khayyam",
-      "y": 1131,
+      "a": "Attributed to Omar Khayyam; disputed",
+      "y": null,
       "u": "https://archive.org/details/harrypottergoble0000rowl_o3u1",
       "slug": "F1127",
-      "book_id": "F1127-B02"
+      "book_id": "F1127-B02",
+      "date_text": "Year not known"
     },
     {
       "t": "Lapse of Time (37th Ruba'i, Khayyám)",
-      "a": "Omar Khayyam",
-      "y": 1131,
+      "a": "Attributed to Omar Khayyam; disputed",
+      "y": null,
       "u": "https://archive.org/details/lapseoftime00wang",
       "slug": "F1127",
-      "book_id": "F1127-B03"
+      "book_id": "F1127-B03",
+      "date_text": "Year not known"
     },
     {
       "t": "Mystery of Creation (7th Ruba'i, Khayyám)",
-      "a": "Omar Khayyam",
-      "y": 1131,
+      "a": "Attributed to Omar Khayyam; disputed",
+      "y": null,
       "u": "https://archive.org/details/mysteryofcreatio0000leal",
       "slug": "F1127",
-      "book_id": "F1127-B04"
+      "book_id": "F1127-B04",
+      "date_text": "Year not known"
     },
     {
       "t": "Rubaiyat (illustrated edition)",
-      "a": "Omar Khayyam",
-      "y": 1131,
+      "a": "Attributed to Omar Khayyam; disputed",
+      "y": null,
       "u": "https://archive.org/details/TheRubaiyatOfOmarKhayyam-FirstVersion-Illustrated",
       "slug": "F1127",
-      "book_id": "F1127-B05"
+      "book_id": "F1127-B05",
+      "date_text": "Year not known"
     },
     {
       "t": "Rubáiyát of Omar Khayyám",
-      "a": "Omar Khayyam",
-      "y": 1902,
+      "a": "Attributed to Omar Khayyam; disputed",
+      "y": null,
       "u": "https://archive.org/details/galliennerubaiya00omarrich",
       "slug": "F1127",
-      "book_id": "F1127-B06"
-    },
-    {
-      "t": "Solar Hijri calendar",
-      "a": "Omar Khayyam",
-      "y": 1131,
-      "u": "https://archive.org/details/HIJRICALENDAREN",
-      "slug": "F1127",
-      "book_id": "F1127-B07"
-    },
-    {
-      "t": "Osman's Dream",
-      "a": "Osman I",
-      "y": 1326,
-      "u": "https://archive.org/details/osmansdreamstory0000fink_u5p4",
-      "slug": "F1128",
-      "book_id": "F1128-B01"
+      "book_id": "F1127-B06",
+      "date_text": "Year not known"
     },
     {
       "t": "Twig of the wish",
@@ -2864,7 +3130,8 @@
       "y": 1941,
       "u": "https://archive.org/details/gov.uscourts.nyed.239606",
       "slug": "F1129",
-      "book_id": "F1129-B01"
+      "book_id": "F1129-B01",
+      "date_text": "Author died 1941"
     },
     {
       "t": "Kitab-ı Bahriye",
@@ -2888,23 +3155,17 @@
       "y": 735,
       "u": "https://archive.org/details/alnsikhwaalmansk00nasa",
       "slug": "F1138",
-      "book_id": "F1138-B01"
+      "book_id": "F1138-B01",
+      "date_text": "Author died 735"
     },
     {
       "t": "I detti di Rabi‘a",
       "a": "Rabia al-Basri",
-      "y": 1979,
+      "y": 801,
       "u": "https://archive.org/details/i-detti-di-rabi-a",
       "slug": "F1168",
-      "book_id": "F1168-B01"
-    },
-    {
-      "t": "Rabia the Mystic (Margaret Smith)",
-      "a": "Rabia al-Basri",
-      "y": 801,
-      "u": "https://archive.org/details/margart_smith_rabia",
-      "slug": "F1168",
-      "book_id": "F1168-B02"
+      "book_id": "F1168-B01",
+      "date_text": "Author died 801"
     },
     {
       "t": "Insights into Christian Esoterism",
@@ -2912,7 +3173,8 @@
       "y": 1954,
       "u": "https://archive.org/details/insights-into-christian-esoterism-rene-guenon-berserker-books-6x-9-final",
       "slug": "F1183",
-      "book_id": "F1183-B01"
+      "book_id": "F1183-B01",
+      "date_text": "1954 (French), after his death"
     },
     {
       "t": "Introduction to the Study of the Hindu Doctrines",
@@ -2925,10 +3187,11 @@
     {
       "t": "Man and his Becoming according to the Vedanta",
       "a": "Rene Guenon",
-      "y": 1951,
+      "y": 1925,
       "u": "https://archive.org/details/manandhisbecomingaccordingtothevedantareneguenon_202003_884_K",
       "slug": "F1183",
-      "book_id": "F1183-B03"
+      "book_id": "F1183-B03",
+      "date_text": "1925 (French); also given as 1927"
     },
     {
       "t": "The Lord of the World",
@@ -2949,10 +3212,11 @@
     {
       "t": "Bangala Golesta",
       "a": "Saadi Shirazi",
-      "y": 1895,
+      "y": 1258,
       "u": "https://archive.org/details/in.ernet.dli.2015.290100",
       "slug": "F1217",
-      "book_id": "F1217-B01"
+      "book_id": "F1217-B01",
+      "date_text": "1258; Saadi himself is reported to say 1256"
     },
     {
       "t": "Bostan",
@@ -2960,39 +3224,35 @@
       "y": 1257,
       "u": "https://archive.org/details/in.ernet.dli.2015.446341",
       "slug": "F1217",
-      "book_id": "F1217-B02"
+      "book_id": "F1217-B02",
+      "date_text": "completed 1257"
     },
     {
       "t": "Gulistan (Rose Garden)",
       "a": "Saadi Shirazi",
-      "y": 1291,
+      "y": 1258,
       "u": "https://archive.org/details/gulistanrosegard00sadi",
       "slug": "F1217",
-      "book_id": "F1217-B03"
+      "book_id": "F1217-B03",
+      "date_text": "1258; Saadi himself is reported to say 1256"
     },
     {
       "t": "Tales from the Gulistân",
       "a": "Saadi Shirazi",
-      "y": 1928,
+      "y": 1292,
       "u": "https://archive.org/details/talesfromgulista0000unse",
       "slug": "F1217",
-      "book_id": "F1217-B07"
+      "book_id": "F1217-B07",
+      "date_text": "Author died 1291 or 1292"
     },
     {
       "t": "The Bustan (Fruit Orchard)",
       "a": "Saadi Shirazi",
-      "y": 1291,
+      "y": 1257,
       "u": "https://archive.org/details/bustan00sadi",
       "slug": "F1217",
-      "book_id": "F1217-B08"
-    },
-    {
-      "t": "The Life of Saladin (Beha ed-Din)",
-      "a": "Salahuddin Ayyubi",
-      "y": 1193,
-      "u": "https://archive.org/details/phillips-life-and-legend-of-the-sultan-saladin",
-      "slug": "F1240",
-      "book_id": "F1240-B01"
+      "book_id": "F1217-B08",
+      "date_text": "completed 1257"
     },
     {
       "t": "The Enclosed Garden of the Truth (Hadiqat al-Haqiqa)",
@@ -3000,39 +3260,44 @@
       "y": 1131,
       "u": "https://archive.org/details/firstbookofhadiq00sanauoft",
       "slug": "F1266",
-      "book_id": "F1266-B01"
+      "book_id": "F1266-B01",
+      "date_text": "Author died about 1131"
     },
     {
       "t": "Fi Zilal al-Quran",
       "a": "Sayyid Qutb",
-      "y": 1966,
+      "y": 1965,
       "u": "https://archive.org/details/FiZilalAlQuran1",
       "slug": "F1279",
-      "book_id": "F1279-B02"
+      "book_id": "F1279-B02",
+      "date_text": "written 1951-1965"
     },
     {
       "t": "In the Shade of the Quran (selections)",
       "a": "Sayyid Qutb",
-      "y": 1966,
+      "y": 1965,
       "u": "https://archive.org/details/QuranTafsirInTheShadeOfTheQuranSayyidQutbEngAllVolIn1Pdf",
       "slug": "F1279",
-      "book_id": "F1279-B03"
+      "book_id": "F1279-B03",
+      "date_text": "written 1951-1965"
     },
     {
       "t": "Milestones (Ma'alim fi al-Tariq)",
       "a": "Sayyid Qutb",
-      "y": 1966,
+      "y": 1964,
       "u": "https://archive.org/details/milestones-syedqutb",
       "slug": "F1279",
-      "book_id": "F1279-B06"
+      "book_id": "F1279-B06",
+      "date_text": "1964"
     },
     {
       "t": "An Introduction to Islamic Cosmological Doctrines",
       "a": "Seyyed Hossein Nasr",
-      "y": 2025,
+      "y": 1964,
       "u": "https://archive.org/details/AnIntroductionToIslamicCosmologicalDoctrinesByNasr",
       "slug": "F1282",
-      "book_id": "F1282-B01"
+      "book_id": "F1282-B01",
+      "date_text": "1964"
     },
     {
       "t": "Islamic Philosophy from its Origin to the Present: Philosophy in the Land of Prophecy",
@@ -3045,18 +3310,20 @@
     {
       "t": "Knowledge and the Sacred",
       "a": "Seyyed Hossein Nasr",
-      "y": 2025,
+      "y": null,
       "u": "http://play.google.com/books/reader?id=HyIzAAAAYAAJ&hl=&as_brr=7&as_pt=BOOKS&source=gbs_api",
       "slug": "F1282",
-      "book_id": "F1282-B04"
+      "book_id": "F1282-B04",
+      "date_text": "Year not known"
     },
     {
       "t": "The Encounter of Man and Nature",
       "a": "Seyyed Hossein Nasr",
-      "y": 2025,
+      "y": null,
       "u": "https://archive.org/details/encounterofmanna0000nasr",
       "slug": "F1282",
-      "book_id": "F1282-B05"
+      "book_id": "F1282-B05",
+      "date_text": "Year not known"
     },
     {
       "t": "The Study Quran",
@@ -3069,26 +3336,20 @@
     {
       "t": "Three Muslim Sages",
       "a": "Seyyed Hossein Nasr",
-      "y": 2025,
+      "y": null,
       "u": "https://archive.org/details/threemuslimsages0000nasr",
       "slug": "F1282",
-      "book_id": "F1282-B08"
+      "book_id": "F1282-B08",
+      "date_text": "Year not known"
     },
     {
       "t": "Shah Jo Risalo",
       "a": "Shah Abdul Latif Bhittai",
-      "y": 1961,
+      "y": 1752,
       "u": "https://archive.org/details/Shah-Jo-Risalo_303",
       "slug": "F1285",
-      "book_id": "F1285-B01"
-    },
-    {
-      "t": "book",
-      "a": "Shah Waliullah",
-      "y": 1762,
-      "u": "https://archive.org/details/TheCompleteBookOfEnochStandardEnglishVersionJayWinter",
-      "slug": "F1293",
-      "book_id": "F1293-B03"
+      "book_id": "F1285-B01",
+      "date_text": "Collection, many years. The author died in 1752."
     },
     {
       "t": "Hujjat Allah al-Baligha",
@@ -3096,15 +3357,17 @@
       "y": 1762,
       "u": "https://archive.org/details/HujjatAllahAlBalighaByImamShahWaliullahMuhaddithDehlvi02",
       "slug": "F1293",
-      "book_id": "F1293-B05"
+      "book_id": "F1293-B05",
+      "date_text": "Author died 1762"
     },
     {
       "t": "Jame-e Abbasi",
       "a": "Shaykh Bahai",
-      "y": 1700,
+      "y": 1621,
       "u": "https://archive.org/details/in.ernet.dli.2015.295929",
       "slug": "F1300",
-      "book_id": "F1300-B02"
+      "book_id": "F1300-B02",
+      "date_text": "Author died 1621"
     },
     {
       "t": "The Essentials of Arithmetic",
@@ -3112,7 +3375,8 @@
       "y": 1621,
       "u": "https://archive.org/details/practicalmathema00palmiala",
       "slug": "F1300",
-      "book_id": "F1300-B03"
+      "book_id": "F1300-B03",
+      "date_text": "Author died 1621"
     },
     {
       "t": "Zij-i Sultani",
@@ -3128,7 +3392,8 @@
       "y": 1235,
       "u": "https://traditionalhikma.com/wp-content/uploads/2015/03/The-Wine-Song-of-Ibn-Farid.pdf",
       "slug": "F1432",
-      "book_id": "F1432-B01"
+      "book_id": "F1432-B01",
+      "date_text": "Author died 1235"
     },
     {
       "t": "Zuhd",
@@ -3136,15 +3401,17 @@
       "y": 812,
       "u": "https://archive.org/details/AzZuhdByIbnulQayyimAlJawzeeyah",
       "slug": "F1636",
-      "book_id": "F1636-B01"
+      "book_id": "F1636-B01",
+      "date_text": "Author died 812"
     },
     {
       "t": "Heer Ranjha",
       "a": "Waris Shah",
-      "y": null,
+      "y": 1798,
       "u": "https://archive.org/details/HeerRanjha",
       "slug": "F1640",
-      "book_id": "F1640-B02"
+      "book_id": "F1640-B02",
+      "date_text": "Author died about 1798"
     },
     {
       "t": "Heer Waris",
@@ -3152,7 +3419,8 @@
       "y": 1798,
       "u": "https://archive.org/details/HeerWarisShahPdf",
       "slug": "F1640",
-      "book_id": "F1640-B04"
+      "book_id": "F1640-B04",
+      "date_text": "Author died about 1798"
     },
     {
       "t": "Commentary on the Forty Hadith",
@@ -3160,7 +3428,8 @@
       "y": 1277,
       "u": "https://archive.org/details/CommentaryOnTheFortyHadithOfAlNawawi",
       "slug": "F1648",
-      "book_id": "F1648-B01"
+      "book_id": "F1648-B01",
+      "date_text": "Author died 1277"
     },
     {
       "t": "Forty Hadith of al-Nawawi (English)",
@@ -3168,7 +3437,8 @@
       "y": 1277,
       "u": "https://islamicbulletin.org/en/ebooks/resources/40_hadith_nawawi.pdf",
       "slug": "F1648",
-      "book_id": "F1648-B02"
+      "book_id": "F1648-B02",
+      "date_text": "Author died 1277"
     },
     {
       "t": "Forty Hadith of Imam Nawawi",
@@ -3176,7 +3446,8 @@
       "y": 1277,
       "u": "https://islamicbulletin.org/en/ebooks/resources/40_hadith_nawawi.pdf",
       "slug": "F1648",
-      "book_id": "F1648-B03"
+      "book_id": "F1648-B03",
+      "date_text": "Author died 1277"
     },
     {
       "t": "Riyad al-Salihin (Gardens of the Righteous)",
@@ -3184,7 +3455,8 @@
       "y": 1277,
       "u": "https://sunnah.com/riyadussalihin",
       "slug": "F1648",
-      "book_id": "F1648-B04"
+      "book_id": "F1648-B04",
+      "date_text": "Author died 1277"
     },
     {
       "t": "The Shape of Light (Hayakal al-Nur)",
@@ -3192,7 +3464,8 @@
       "y": 1191,
       "u": "https://archive.org/details/suhrawardi-the-shape-of-light",
       "slug": "F1649",
-      "book_id": "F1649-B02"
+      "book_id": "F1649-B02",
+      "date_text": "Author died 1191"
     },
     {
       "t": "The Lawful and the Prohibited in Islam",
@@ -3208,79 +3481,71 @@
       "y": 1702,
       "u": "https://archive.org/details/dli.ernet.431126",
       "slug": "F1705",
-      "book_id": "F1705-B01"
-    },
-    {
-      "t": "Muhammad, the messenger of God",
-      "a": "Fethullah Gülen",
-      "y": 2015,
-      "u": "https://archive.org/details/muhammadmessenge0000kele",
-      "slug": "F1729",
-      "book_id": "F1729-B01"
+      "book_id": "F1705-B01",
+      "date_text": "Collection, many years. The author died in 1702."
     },
     {
       "t": "The Essentials of the Islamic Faith",
-      "a": "Fethullah Gülen",
+      "a": "Fethullah Gulen",
       "y": 2024,
       "u": "https://archive.org/details/FethullahGulenTheEssentialsOfTheIslamicFaith",
-      "slug": "F1729",
-      "book_id": "F1729-B02"
-    },
-    {
-      "t": "The Lady of Heaven",
-      "a": "Yasser Al-Habib",
-      "y": 2021,
-      "u": "https://archive.org/details/TheMessageOfOurLadyOfFatimaWithPicture",
-      "slug": "F1745",
-      "book_id": "F1745-B01"
+      "slug": "F0602",
+      "book_id": "F1729-B02",
+      "date_text": "Author died 2024"
     },
     {
       "t": "Ibn Rushd (Hindāwī, 2014)",
       "a": "Abbas el-Akkad",
-      "y": 2014,
+      "y": 1964,
       "u": "https://archive.org/details/ibnrushdwafalsa00annf",
       "slug": "F1748",
-      "book_id": "F1748-B07"
+      "book_id": "F1748-B07",
+      "date_text": "Author died 1964"
     },
     {
       "t": "Islam and human civilization",
       "a": "Abbas el-Akkad",
-      "y": 2019,
+      "y": 1964,
       "u": "https://raw.githubusercontent.com/OpenITI/1400AH/master/data/1383CabbasMahmudCaqqad/1383CabbasMahmudCaqqad.IslamWaHadaraInsaniyya/1383CabbasMahmudCaqqad.IslamWaHadaraInsaniyya.Hindawi013920718-ara1",
       "slug": "F1748",
-      "book_id": "F1748-B08"
+      "book_id": "F1748-B08",
+      "date_text": "Author died 1964"
     },
     {
       "t": "Man in the Quran",
       "a": "Abbas el-Akkad",
-      "y": 2018,
+      "y": 1964,
       "u": "https://raw.githubusercontent.com/OpenITI/0825AH/master/data/0817MajdDinFiruzabadi/0817MajdDinFiruzabadi.TanwirMiqbas/0817MajdDinFiruzabadi.TanwirMiqbas.Tafsir02010-ara1",
       "slug": "F1748",
-      "book_id": "F1748-B10"
+      "book_id": "F1748-B10",
+      "date_text": "Author died 1964"
     },
     {
       "t": "Men I knew",
       "a": "Abbas el-Akkad",
-      "y": 2018,
+      "y": 1964,
       "u": "https://raw.githubusercontent.com/OpenITI/1400AH/master/data/1383CabbasMahmudCaqqad/1383CabbasMahmudCaqqad.RijalCaraftuhum/1383CabbasMahmudCaqqad.RijalCaraftuhum.Hindawi095950851-ara1",
       "slug": "F1748",
-      "book_id": "F1748-B11"
+      "book_id": "F1748-B11",
+      "date_text": "Author died 1964"
     },
     {
       "t": "Muawiyah bin Abi Sufyan",
       "a": "Abbas el-Akkad",
-      "y": 2018,
+      "y": 1964,
       "u": "https://archive.org/details/muawiyah-bin-abu-sufyan-raziallahuanhuma",
       "slug": "F1748",
-      "book_id": "F1748-B12"
+      "book_id": "F1748-B12",
+      "date_text": "Author died 1964"
     },
     {
       "t": "Quranic philosophy",
       "a": "Abbas el-Akkad",
-      "y": 2019,
+      "y": 1964,
       "u": "https://raw.githubusercontent.com/OpenITI/0825AH/master/data/0817MajdDinFiruzabadi/0817MajdDinFiruzabadi.TanwirMiqbas/0817MajdDinFiruzabadi.TanwirMiqbas.Tafsir02010-ara1",
       "slug": "F1748",
-      "book_id": "F1748-B13"
+      "book_id": "F1748-B13",
+      "date_text": "Author died 1964"
     },
     {
       "t": "Sarah",
@@ -3293,114 +3558,128 @@
     {
       "t": "Studies in the literary and social doctrines",
       "a": "Abbas el-Akkad",
-      "y": 2018,
+      "y": 1964,
       "u": "https://raw.githubusercontent.com/OpenITI/1400AH/master/data/1383CabbasMahmudCaqqad/1383CabbasMahmudCaqqad.DirasatFiMadhahibAdabiyyaWaIjtimaciyya/1383CabbasMahmudCaqqad.DirasatFiMadhahibAdabiyyaWaIjtimaciyya.Hindawi080940683-ara1",
       "slug": "F1748",
-      "book_id": "F1748-B18"
+      "book_id": "F1748-B18",
+      "date_text": "Author died 1964"
     },
     {
       "t": "The complex of the living",
       "a": "Abbas el-Akkad",
-      "y": 2018,
+      "y": 1964,
       "u": "https://raw.githubusercontent.com/OpenITI/1400AH/master/data/1383CabbasMahmudCaqqad/1383CabbasMahmudCaqqad.MajmacAhya/1383CabbasMahmudCaqqad.MajmacAhya.Hindawi062413524-ara1",
       "slug": "F1748",
-      "book_id": "F1748-B20"
+      "book_id": "F1748-B20",
+      "date_text": "Author died 1964"
     },
     {
       "t": "The doctrines of the thinkers",
       "a": "Abbas el-Akkad",
-      "y": 2019,
+      "y": 1964,
       "u": "https://raw.githubusercontent.com/OpenITI/1400AH/master/data/1383CabbasMahmudCaqqad/1383CabbasMahmudCaqqad.CaqaidMufakkirin/1383CabbasMahmudCaqqad.CaqaidMufakkirin.Hindawi073140837-ara1",
       "slug": "F1748",
-      "book_id": "F1748-B21"
+      "book_id": "F1748-B21",
+      "date_text": "Author died 1964"
     },
     {
       "t": "The facts of Islam and the falsehoods of its opponents",
       "a": "Abbas el-Akkad",
-      "y": 2018,
+      "y": 1964,
       "u": "https://raw.githubusercontent.com/OpenITI/1400AH/master/data/1383CabbasMahmudCaqqad/1383CabbasMahmudCaqqad.HaqaiqIslam/1383CabbasMahmudCaqqad.HaqaiqIslam.Hindawi013082050-ara1",
       "slug": "F1748",
-      "book_id": "F1748-B22"
+      "book_id": "F1748-B22",
+      "date_text": "Author died 1964"
     },
     {
       "t": "The gift of the crowne (A poetic collection)",
       "a": "Abbas el-Akkad",
-      "y": 2019,
+      "y": 1964,
       "u": "https://raw.githubusercontent.com/OpenITI/1400AH/master/data/1383CabbasMahmudCaqqad/1383CabbasMahmudCaqqad.HadiyyatKarawan/1383CabbasMahmudCaqqad.HadiyyatKarawan.Hindawi038624195-ara1",
       "slug": "F1748",
-      "book_id": "F1748-B25"
+      "book_id": "F1748-B25",
+      "date_text": "Collection, many years. The author died in 1964."
     },
     {
       "t": "The introduction of Shakespeare",
       "a": "Abbas el-Akkad",
-      "y": 2019,
+      "y": 1964,
       "u": "https://raw.githubusercontent.com/OpenITI/1400AH/master/data/1383CabbasMahmudCaqqad/1383CabbasMahmudCaqqad.Shakespeare/1383CabbasMahmudCaqqad.Shakespeare.Hindawi080382405-ara1",
       "slug": "F1748",
-      "book_id": "F1748-B26"
+      "book_id": "F1748-B26",
+      "date_text": "Author died 1964"
     },
     {
       "t": "The life of  the messiah",
       "a": "Abbas el-Akkad",
-      "y": 2018,
+      "y": 1964,
       "u": "https://raw.githubusercontent.com/OpenITI/1400AH/master/data/1383CabbasMahmudCaqqad/1383CabbasMahmudCaqqad.HayatMasih/1383CabbasMahmudCaqqad.HayatMasih.Hindawi052082590-ara1",
       "slug": "F1748",
-      "book_id": "F1748-B27"
+      "book_id": "F1748-B27",
+      "date_text": "Author died 1964"
     },
     {
       "t": "The opium of the people",
       "a": "Abbas el-Akkad",
-      "y": 2018,
+      "y": 1964,
       "u": "https://raw.githubusercontent.com/OpenITI/1400AH/master/data/1383CabbasMahmudCaqqad/1383CabbasMahmudCaqqad.AfyunShucub/1383CabbasMahmudCaqqad.AfyunShucub.Hindawi093626303-ara1",
       "slug": "F1748",
-      "book_id": "F1748-B29"
+      "book_id": "F1748-B29",
+      "date_text": "Author died 1964"
     },
     {
       "t": "The philosophy of Al-ghazali",
       "a": "Abbas el-Akkad",
-      "y": 2019,
+      "y": 1964,
       "u": "https://archive.org/details/AlGhazaliTheNinetyNineBeautifulNamesOfGod",
       "slug": "F1748",
-      "book_id": "F1748-B31"
+      "book_id": "F1748-B31",
+      "date_text": "Author died 1964"
     },
     {
       "t": "The woman in the Quran",
       "a": "Abbas el-Akkad",
-      "y": 2018,
+      "y": 1964,
       "u": "https://raw.githubusercontent.com/OpenITI/0825AH/master/data/0817MajdDinFiruzabadi/0817MajdDinFiruzabadi.TanwirMiqbas/0817MajdDinFiruzabadi.TanwirMiqbas.Tafsir02010-ara1",
       "slug": "F1748",
-      "book_id": "F1748-B34"
+      "book_id": "F1748-B34",
+      "date_text": "Author died 1964"
     },
     {
       "t": "The world of dams and restrictions",
       "a": "Abbas el-Akkad",
-      "y": 2019,
+      "y": 1964,
       "u": "https://raw.githubusercontent.com/OpenITI/1400AH/master/data/1383CabbasMahmudCaqqad/1383CabbasMahmudCaqqad.CalamSududWaQuyud/1383CabbasMahmudCaqqad.CalamSududWaQuyud.Hindawi041639790-ara1",
       "slug": "F1748",
-      "book_id": "F1748-B35"
+      "book_id": "F1748-B35",
+      "date_text": "Author died 1964"
     },
     {
       "t": "Gulistan-i Iram",
       "a": "Abbasgulu Bakikhanov",
-      "y": 1926,
+      "y": 1847,
       "u": "https://archive.org/details/GulistanEIram-AbbasquliAqaBakikhanovFarsi",
       "slug": "F1749",
-      "book_id": "F1749-B03"
+      "book_id": "F1749-B03",
+      "date_text": "Author died 1847"
     },
     {
       "t": "Al-Risala al-Qushayriyya",
-      "a": "Abd al-Karīm ibn Hawāzin Qushayri",
-      "y": 1072,
+      "a": "Al-Qushayri",
+      "y": 1046,
       "u": "https://archive.org/details/EpistleOnSufismAlRisalaAlQushayriyyaFiIlmAlTasawwuf1",
-      "slug": "F1751",
-      "book_id": "F1751-B01"
+      "slug": "F0316",
+      "book_id": "F1751-B01",
+      "date_text": "1046"
     },
     {
       "t": "Umm al-Qurá",
-      "a": "Abd al-Rahman al-Kawakibi",
+      "a": "Al-Kawakibi",
       "y": 1902,
       "u": "https://raw.githubusercontent.com/OpenITI/0900AH/master/data/0885IbnFahd/0885IbnFahd.IthafWura/0885IbnFahd.IthafWura.Masaha004387Vols-ara1.completed",
-      "slug": "F1753",
-      "book_id": "F1753-B03"
+      "slug": "F0271",
+      "book_id": "F1753-B03",
+      "date_text": "Author died 1902"
     },
     {
       "t": "The Book of Strangers",
@@ -3408,7 +3687,8 @@
       "y": 2021,
       "u": "https://archive.org/details/cu31924029785445",
       "slug": "F1755",
-      "book_id": "F1755-B01"
+      "book_id": "F1755-B01",
+      "date_text": "Author died 2021"
     },
     {
       "t": "Awarif ul-Maarif",
@@ -3416,79 +3696,89 @@
       "y": 1234,
       "u": "https://archive.org/details/Awarif-ul-maarifUrduTranslation",
       "slug": "F1757",
-      "book_id": "F1757-B01"
+      "book_id": "F1757-B01",
+      "date_text": "Author died 1234"
     },
     {
       "t": "Al-Ibana an Usul al-Diyana",
-      "a": "Abu al-Hasan al-Ash'ari",
-      "y": 935,
+      "a": "Al-Ash'ari",
+      "y": 936,
       "u": "https://archive.org/details/al-ibana",
-      "slug": "F1762",
-      "book_id": "F1762-B01"
+      "slug": "F0209",
+      "book_id": "F1762-B01",
+      "date_text": "Author died 935 or 936"
     },
     {
       "t": "Al-Luma",
-      "a": "Abu al-Hasan al-Ash'ari",
-      "y": 935,
+      "a": "Al-Ash'ari",
+      "y": 936,
       "u": "https://archive.org/details/kitaballuma00sarruoft",
-      "slug": "F1762",
-      "book_id": "F1762-B03"
+      "slug": "F0209",
+      "book_id": "F1762-B03",
+      "date_text": "Author died 935 or 936"
     },
     {
       "t": "al-Ḍuʻafāʼ wa-al-matrūkūn",
       "a": "",
-      "y": null,
+      "y": 1201,
       "u": "https://raw.githubusercontent.com/OpenITI/0325AH/master/data/0303Nasai/0303Nasai.AshabAbiHanifa/0303Nasai.AshabAbiHanifa.JK000510BK4-ara2",
-      "slug": "F1764",
-      "book_id": "F1764-B06"
+      "slug": "F0722",
+      "book_id": "F1764-B06",
+      "date_text": "Author died 1201"
     },
     {
       "t": "Kitab Akhbar as-Sifat",
       "a": "",
-      "y": null,
+      "y": 1201,
       "u": "https://raw.githubusercontent.com/OpenITI/0600AH/master/data/0597IbnJawzi/0597IbnJawzi.DafcShubahTashbih/0597IbnJawzi.DafcShubahTashbih.JK001469-ara1",
-      "slug": "F1764",
-      "book_id": "F1764-B08"
+      "slug": "F0722",
+      "book_id": "F1764-B08",
+      "date_text": "Author died 1201"
     },
     {
       "t": "Nawāsikh al-Qurʼān",
       "a": "",
-      "y": null,
+      "y": 1201,
       "u": "https://raw.githubusercontent.com/OpenITI/0600AH/master/data/0597IbnJawzi/0597IbnJawzi.NawasikhQuran/0597IbnJawzi.NawasikhQuran.JK000441-ara1",
-      "slug": "F1764",
-      "book_id": "F1764-B10"
+      "slug": "F0722",
+      "book_id": "F1764-B10",
+      "date_text": "Author died 1201"
     },
     {
       "t": "Talbis Iblis",
-      "a": "Abu'l-Faraj ibn al-Jawzi",
+      "a": "Ibn al-Jawzi",
       "y": 1201,
       "u": "https://raw.githubusercontent.com/OpenITI/0600AH/master/data/0597IbnJawzi/0597IbnJawzi.TalbisIblis/0597IbnJawzi.TalbisIblis.JK000072-ara1.inProgress",
-      "slug": "F1764",
-      "book_id": "F1764-B13"
+      "slug": "F0722",
+      "book_id": "F1764-B13",
+      "date_text": "Author died 1201"
     },
     {
       "t": "Talbīs Iblīs (Dār al-Fikr)",
       "a": "",
-      "y": 2001,
+      "y": 1201,
       "u": "https://raw.githubusercontent.com/OpenITI/0600AH/master/data/0597IbnJawzi/0597IbnJawzi.TalbisIblis/0597IbnJawzi.TalbisIblis.JK000072-ara1.inProgress",
-      "slug": "F1764",
-      "book_id": "F1764-B14"
+      "slug": "F0722",
+      "book_id": "F1764-B14",
+      "date_text": "Author died 1201"
     },
     {
       "t": "Taqwīm al-lisān",
       "a": "",
-      "y": null,
+      "y": 1201,
       "u": "https://raw.githubusercontent.com/OpenITI/0600AH/master/data/0577IbnHishamLakhmi/0577IbnHishamLakhmi.Madkhal/0577IbnHishamLakhmi.Madkhal.Sham19Y0148096-ara1",
-      "slug": "F1764",
-      "book_id": "F1764-B15"
+      "slug": "F0722",
+      "book_id": "F1764-B15",
+      "date_text": "Author died 1201"
     },
     {
       "t": "Tafsir al-Baydawi",
       "a": "Al-Baydawi",
-      "y": 2016,
+      "y": 1286,
       "u": "https://archive.org/details/hashiyatalatafsi00unse",
       "slug": "F1769",
-      "book_id": "F1769-B01"
+      "book_id": "F1769-B01",
+      "date_text": "Author died 1286"
     },
     {
       "t": "Tawali' al-Anwar",
@@ -3496,7 +3786,8 @@
       "y": 1286,
       "u": "https://archive.org/details/matale3",
       "slug": "F1769",
-      "book_id": "F1769-B02"
+      "book_id": "F1769-B02",
+      "date_text": "Author died 1286"
     },
     {
       "t": "Milal wa-al-niḥal",
@@ -3504,7 +3795,8 @@
       "y": 1153,
       "u": "https://raw.githubusercontent.com/OpenITI/0550AH/master/data/0548Shahrastani/0548Shahrastani.MilalWaNihal/0548Shahrastani.MilalWaNihal.JK000344-ara1.inProgress",
       "slug": "F1772",
-      "book_id": "F1772-B01"
+      "book_id": "F1772-B01",
+      "date_text": "Author died 1153"
     },
     {
       "t": "Muqaddimat al-Adab",
@@ -3512,7 +3804,8 @@
       "y": 1144,
       "u": "https://archive.org/details/McGillLibrary-118999-1442",
       "slug": "F1774",
-      "book_id": "F1774-B05"
+      "book_id": "F1774-B05",
+      "date_text": "Author died 1144"
     },
     {
       "t": "Rabi' al-Abrar",
@@ -3520,71 +3813,70 @@
       "y": 1144,
       "u": "https://archive.org/details/dli.ministry.26716",
       "slug": "F1774",
-      "book_id": "F1774-B06"
+      "book_id": "F1774-B06",
+      "date_text": "Author died 1144"
     },
     {
       "t": "Kitāb al-taʻrīfāt",
-      "a": "Ali ibn Mohammed al-Jurjani",
-      "y": 2003,
+      "a": "Al-Jurjani",
+      "y": 1413,
       "u": "https://archive.org/details/hdhkitbaltarft00jurj",
-      "slug": "F1777",
-      "book_id": "F1777-B02"
+      "slug": "F0269",
+      "book_id": "F1777-B02",
+      "date_text": "Author died 1413"
     },
     {
       "t": "Aina-i-Sikandari",
-      "a": "Amir Khusrau",
-      "y": 1325,
+      "a": "Amir Khusrow",
+      "y": 1298,
       "u": "https://archive.org/details/in.ernet.dli.2015.286803",
-      "slug": "F1780",
-      "book_id": "F1780-B01"
+      "slug": "F0383",
+      "book_id": "F1780-B01",
+      "date_text": "1298, when the set of five poems was completed"
     },
     {
       "t": "Bagbahar",
-      "a": "Amir Khusrau",
+      "a": "Amir Khusrow",
       "y": 1879,
       "u": "https://archive.org/details/dli.ministry.27876",
-      "slug": "F1780",
+      "slug": "F0383",
       "book_id": "F1780-B02"
     },
     {
       "t": "Diwan-i-Amir Khusru",
-      "a": "Amir Khusrau",
+      "a": "Amir Khusrow",
       "y": 1325,
       "u": "https://archive.org/details/dli.ernet.352025",
-      "slug": "F1780",
-      "book_id": "F1780-B03"
+      "slug": "F0383",
+      "book_id": "F1780-B03",
+      "date_text": "Collection, many years. The author died in 1325."
     },
     {
       "t": "Hasht-Bihisht",
-      "a": "Amir Khusrau",
-      "y": 1301,
+      "a": "Amir Khusrow",
+      "y": 1302,
       "u": "https://archive.org/details/hashtbihisht00amrkuoft",
-      "slug": "F1780",
-      "book_id": "F1780-B04"
+      "slug": "F0383",
+      "book_id": "F1780-B04",
+      "date_text": "about 1302; also given as 1298, with the set of five poems"
     },
     {
       "t": "Khamsa",
-      "a": "Amir Khusrau",
-      "y": 1325,
+      "a": "Amir Khusrow",
+      "y": 1298,
       "u": "https://archive.org/details/DarsENizamiDarjaKhamsa5thYear",
-      "slug": "F1780",
-      "book_id": "F1780-B06"
-    },
-    {
-      "t": "Soviet rock: 25 years in the underground + 5 years of freedom",
-      "a": "Geydar Dzhemal",
-      "y": 1990,
-      "u": "https://archive.org/details/sovietrock25year00zait",
-      "slug": "F1781",
-      "book_id": "F1781-B01"
+      "slug": "F0383",
+      "book_id": "F1780-B06",
+      "date_text": "completed 1298; its last poem is also dated about 1302"
     },
     {
       "t": "Sejarah Umat Islam",
       "a": "Hamka",
-      "y": 1997,
+      "y": 1981,
       "u": "https://archive.org/details/KerugianDuniaKarenaKemunduranUmatIslamAbulHasanAliAlHasanyAnNadwy",
       "slug": "F1784",
-      "book_id": "F1784-B04"
+      "book_id": "F1784-B04",
+      "date_text": "Author died 1981"
     },
     {
       "t": "Tafsir Al Azhar",
@@ -3612,19 +3904,21 @@
     },
     {
       "t": "Al-Wafi",
-      "a": "Mohsen Fayz Kashani",
+      "a": "Mulla Muhsin Fayd Kashani",
       "y": 1680,
       "u": "https://archive.org/details/AlWafi_201509",
-      "slug": "F1807",
-      "book_id": "F1807-B01"
+      "slug": "F1068",
+      "book_id": "F1807-B01",
+      "date_text": "Author died 1680"
     },
     {
       "t": "Tafsir Safi",
-      "a": "Mohsen Fayz Kashani",
+      "a": "Mulla Muhsin Fayd Kashani",
       "y": 1680,
       "u": "https://raw.githubusercontent.com/OpenITI/1100AH/master/data/1091MuhammadMuhsinFaydKashani/1091MuhammadMuhsinFaydKashani.TafsirSafi/1091MuhammadMuhsinFaydKashani.TafsirSafi.Shia002382Vols-ara1",
-      "slug": "F1807",
-      "book_id": "F1807-B02"
+      "slug": "F1068",
+      "book_id": "F1807-B02",
+      "date_text": "Author died 1680"
     },
     {
       "t": "Islam at the Crossroads",
@@ -3637,18 +3931,20 @@
     {
       "t": "Sahih Al-Bukhari: The Early Years of Islam",
       "a": "Muhammad Asad",
-      "y": 1992,
+      "y": 1938,
       "u": "https://islamicbulletin.org/en/ebooks/resources/sahih_bukhari.pdf",
       "slug": "F1810",
-      "book_id": "F1810-B02"
+      "book_id": "F1810-B02",
+      "date_text": "1938"
     },
     {
       "t": "The Message of The Qur'an",
       "a": "Muhammad Asad",
-      "y": 1992,
+      "y": 1980,
       "u": "https://archive.org/details/10011333761-the-message-of-the-qur-an",
       "slug": "F1810",
-      "book_id": "F1810-B03"
+      "book_id": "F1810-B03",
+      "date_text": "1980"
     },
     {
       "t": "The Road to Mecca",
@@ -3672,7 +3968,8 @@
       "y": 1981,
       "u": "https://archive.org/details/al-mizan-tabatabai-vols1-13",
       "slug": "F1811",
-      "book_id": "F1811-B03"
+      "book_id": "F1811-B03",
+      "date_text": "Author died 1981"
     },
     {
       "t": "Hak Dīni Kur'an Dili",
@@ -3680,15 +3977,17 @@
       "y": 1942,
       "u": "https://archive.org/details/hak-dini-kuran-dili",
       "slug": "F1816",
-      "book_id": "F1816-B01"
+      "book_id": "F1816-B01",
+      "date_text": "Author died 1942"
     },
     {
       "t": "Sahifah Hammam ibn Munabbih (earliest surviving hadith collection)",
       "a": "Hammam ibn Munabbih",
-      "y": 720,
+      "y": 748,
       "u": "https://archive.org/details/sahifahhammamibn0000hamm",
       "slug": "F1837",
-      "book_id": "F1837-B01"
+      "book_id": "F1837-B01",
+      "date_text": "Author died about 719 or 748"
     },
     {
       "t": "Jamharat al-Nasab",
@@ -3696,7 +3995,8 @@
       "y": 819,
       "u": "https://raw.githubusercontent.com/OpenITI/0225AH/master/data/0204IbnKalbi/0204IbnKalbi.JamharatAnsab/0204IbnKalbi.JamharatAnsab.JK010504-ara1",
       "slug": "F1924",
-      "book_id": "F1924-B01"
+      "book_id": "F1924-B01",
+      "date_text": "Author died 819"
     },
     {
       "t": "Kitab al-Tabaqat al-Kubra",
@@ -3704,7 +4004,8 @@
       "y": 845,
       "u": "https://raw.githubusercontent.com/OpenITI/0250AH/master/data/0230IbnSacd/0230IbnSacd.TabaqatKubra/0230IbnSacd.TabaqatKubra.ShamAY0035884-ara1.mARkdown",
       "slug": "F2046",
-      "book_id": "F2046-B01"
+      "book_id": "F2046-B01",
+      "date_text": "Author died 845"
     },
     {
       "t": "Epic of Gilgamesh",

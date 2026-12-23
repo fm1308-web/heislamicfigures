@@ -215,7 +215,7 @@ window.GA_Narrators = (function(){
   // Death-year label for a Timeline narrator row. Estimated years are prefixed
   // "c.", dimmed and dotted-underlined, and carry the full dod_s on hover.
   function rowYear(p){
-    if(!p || typeof p.dod !== 'number') return '';
+    if(!p || typeof p.dod !== 'number' || p.end_lines) return '';
     var est = isEstimatedDod(p);
     var title = (est && p.dod_s) ? ' title="' + _esc(p.dod_s) + '"' : '';
     var shade = est
@@ -653,7 +653,7 @@ window.GA_Narrators = (function(){
       // Only add the AH sub-line when no string already states the Hijri year.
       var sub = (!s && typeof hijri === 'number')
         ? '<span class="ds" style="font-style:normal;opacity:.75;display:block;margin-top:2px">' +
-          hijri + ' AH</span>' : '';
+          (hijri < 0 ? Math.abs(hijri) + ' BH' : hijri + ' AH') + '</span>' : '';
       return '<div class="i-di"><span class="dl">' + label + '</span>' +
         '<span class="dv" style="color:' + accent + '">' + _esc(val) + '</span>' +
         sub + '</div>';
@@ -670,7 +670,8 @@ window.GA_Narrators = (function(){
     // death_note sits full-width directly under the dates (BORN/DIED wrap row).
     var dateRows =
       _dateRow('BORN', p.dob_s, p.dob, p.birth_date_hijri) +
-      _dateRow('DIED', p.dod_s, p.dod, p.death_date_hijri) +
+      (p.end_lines ? p.end_lines.map(function(l){ return _dateRow(_esc(l.label), l.text); }).join('') + (p.end_note ? _noteBox(p.end_note, ';flex-basis:100%;margin:0') : '')
+                   : _dateRow('DIED', p.dod_s, p.dod, p.death_date_hijri)) +
       (p.death_note ? _noteBox('Death date: ' + p.death_note, ';flex-basis:100%;margin:0') : '');
 
     // Estimated-placement note when the birth year was derived from the death year.
@@ -932,7 +933,7 @@ window.GA_Narrators = (function(){
   // Adam 16 Nov 2026: one date style everywhere — CE first, AH in brackets.
   function _ahToCe(h){ return Math.round(h * 0.970229 + 621.5643); }
   function _ceDod(r){
-    if(!r) return null;
+    if(!r || r.end_lines) return null;
     if(typeof r.dod === 'number') return r.dod;
     if(typeof r.death_date_hijri === 'number') return _ahToCe(r.death_date_hijri);
     return null;
@@ -945,7 +946,7 @@ window.GA_Narrators = (function(){
   function _deathCore(r){
     var ce = _ceDod(r);
     if(ce == null) return '';
-    var h = (r && typeof r.death_date_hijri === 'number') ? ' (' + r.death_date_hijri + ' AH)' : '';
+    var h = (r && typeof r.death_date_hijri === 'number') ? ' (' + (r.death_date_hijri < 0 ? Math.abs(r.death_date_hijri) + ' BH' : r.death_date_hijri + ' AH') + ')' : '';
     return ((isEstimatedDod(r) && !h) ? 'c. ' : '') + ce + ' CE' + h;
   }
   function _deathText(r){

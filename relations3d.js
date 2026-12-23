@@ -392,7 +392,7 @@ function _buildSegmentedSpine(fig,focusDob,YSCALE,yMin,yMax){
   var spineBot=yMin-4.5,spineTop=yMax+4.5;
   _camTargetY=(spineBot+spineTop)*0.5;
   var dobY=fig.dob!=null?(fig.dob-focusDob)*YSCALE:null;
-  var dodY=fig.dod!=null?(fig.dod-focusDob)*YSCALE:null;
+  var dodY=(fig.dod!=null&&!fig.end_lines)?(fig.dod-focusDob)*YSCALE:null;
   if(dobY==null&&dodY==null){_addSpineSeg(spineBot,spineTop,0x666680,0.50);return;}
   var lifeTop=dobY!=null?dobY:spineTop,lifeBot=dodY!=null?dodY:spineBot;
   if(lifeTop<lifeBot){var _t=lifeTop;lifeTop=lifeBot;lifeBot=_t;}
@@ -517,7 +517,7 @@ function _buildGroupTube(angle,kyMin,kyMax,col,tubeR,focusSlug,kind,count){
 function _buildIndivWishbone(angle,fig,focusDob,YSCALE,col,kind,relWord,showLabel){
   var ca=Math.cos(angle),sa=Math.sin(angle);
   var dobY=fig.dob!=null?(fig.dob-focusDob)*YSCALE:null;
-  var dodY=fig.dod!=null?(fig.dod-focusDob)*YSCALE:null;
+  var dodY=(fig.dod!=null&&!fig.end_lines)?(fig.dod-focusDob)*YSCALE:null;
   var sphereY;
   if(dobY!=null&&dodY!=null) sphereY=(dobY+dodY)*0.5;
   else if(dobY!=null)         sphereY=dobY;
@@ -616,7 +616,8 @@ function _showInfo(fig,kind,relWord){
   _id('ip-name').textContent=fig.famous||fig.slug||'?';
   var ys='';
   if(fig.dob!=null) ys+='b. '+_yearStr(fig.dob);
-  if(fig.dod!=null) ys+=(ys?'  \u00b7  ':'')+'d. '+_yearStr(fig.dod);
+  if(fig.end_lines) ys+=(ys?'  ·  ':'')+window.personEndText(fig);
+  else if(fig.dod!=null) ys+=(ys?'  \u00b7  ':'')+'d. '+_yearStr(fig.dod);
   _id('ip-years').textContent=ys||'Dates unknown';
   _id('ip-title').textContent=fig.primaryTitle||'';
   var relEl=_id('ip-rel');

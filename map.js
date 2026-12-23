@@ -466,8 +466,8 @@ function _openMapCard(p, cx, cy){
 
   const _rDob=(p.dob_academic!=null)?p.dob_academic:null;
   const _rDod=(p.dod_academic!=null)?p.dod_academic:null;
-  const dob_s=(_rDob!=null)?(_rDob<0?`${Math.abs(_rDob)} BCE`:`${_rDob} CE`):(p.dob_s||'—');
-  const dod_s=(_rDod!=null)?(_rDod<0?`${Math.abs(_rDod)} BCE`:`${_rDod} CE`):(p.dod_s||'—');
+  const dob_s=p.born_text?esc(p.born_text):(_rDob!=null)?(_rDob<0?`${Math.abs(_rDob)} BCE`:`${_rDob} CE`):(p.dob_s||'—');
+  const dod_s=p.died_text?esc(p.died_text):(_rDod!=null)?(_rDod<0?`${Math.abs(_rDod)} BCE`:`${_rDod} CE`):(p.dod_s||'—');
   const studentsOf=PEOPLE.filter(s=>s.teachers?.includes(p.famous));
 
   let html=`<div style="display:flex;flex-wrap:wrap;gap:4px;margin-bottom:10px">
@@ -478,7 +478,7 @@ function _openMapCard(p, cx, cy){
   ${(()=>{if(!window._wikidata||!window._wikidata[p.slug]||!window._wikidata[p.slug].occupations||!window._WD_OCC_LABELS) return '';const chips=window._wikidata[p.slug].occupations.slice(0,5).map(q=>window._WD_OCC_LABELS[q]).filter(Boolean);if(!chips.length) return '';return '<div class="map-wd-occupations">'+chips.map(l=>'<span class="map-wd-occ">'+esc(l)+'</span>').join('')+'</div>';})()}
   <div style="display:flex;gap:14px;margin-bottom:10px">
     <div><span style="font-family:'Cinzel',serif;font-size:var(--fs-3);letter-spacing:.1em;color:var(--ip-muted);display:block">BORN</span><span style="font-size:var(--fs-3);font-weight:500;color:${col}">${dob_s}</span></div>
-    <div><span style="font-family:'Cinzel',serif;font-size:var(--fs-3);letter-spacing:.1em;color:var(--ip-muted);display:block">DIED</span><span style="font-size:var(--fs-3);font-weight:500;color:${col}">${dod_s}</span></div>
+    ${(p.end_lines||[{label:'DIED',html:dod_s}]).map(l=>`<div><span style="font-family:'Cinzel',serif;font-size:var(--fs-3);letter-spacing:.1em;color:var(--ip-muted);display:block">${esc(l.label.toUpperCase())}</span><span style="font-size:var(--fs-3);font-weight:500;color:${col}">${l.html||esc(l.text)}</span></div>`).join('')}
   </div>
   ${p.school?`<div style="font-family:'Cinzel',serif;font-size:var(--fs-3);letter-spacing:.14em;color:var(--ip-muted);display:flex;align-items:center;gap:6px;margin:12px 0 7px">BIOGRAPHY<span style="flex:1;height:1px;background:var(--ip-brd);display:inline-block"></span></div><p style="font-size:var(--fs-3);line-height:1.65;color:var(--ip-text)">${esc(p.school)}</p>`:''}`;
 

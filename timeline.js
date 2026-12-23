@@ -1746,7 +1746,7 @@ function _tlRenderCenter(visible){
              +  '</svg>';
 
     const matchesVisibleDob = visible.some(q => _dobOf(q) === endYear);
-    if(!matchesVisibleDob && !truncated) silverChips.push({ y: yEnd, year: endYear });
+    if(!matchesVisibleDob && !truncated && !p.end_lines) silverChips.push({ y: yEnd, year: endYear });
   }
 
   silverChips.sort((a, b) => a.y - b.y);
@@ -2044,6 +2044,7 @@ window._tlFocusFigure = _tlFocusFigure;
 // Slug-addressed variant — core figures first, then loaded narrators.
 window._tlFocusFigureBySlug = function(slug){
   if(!slug) return false;
+  slug = (window.OLD_SLUGS || {})[slug] || slug;
   for(var i=0;i<PEOPLE.length;i++){ if(PEOPLE[i] && PEOPLE[i].slug===slug) return _tlFocusFigure(PEOPLE[i]); }
   for(var j=0;j<_lastSortedPeople.length;j++){
     var q=_lastSortedPeople[j];
@@ -2148,8 +2149,8 @@ function renderInfo(p){
   const col = p.type==='Genealogy' ? '#D4AF37' : (CC[gc(p.dob)]||'#A0AEC0');
   const _dobMain = p.dob_academic!=null ? p.dob_academic : p.dob;
   const _dodMain = p.dod_academic!=null ? p.dod_academic : p.dod;
-  const dob_s=_dobMain!=null?(_dobMain<0?`${Math.abs(_dobMain)} ${_tlT('BCE')}`:`${_dobMain} ${_tlT('CE')}`):'Unknown';
-  const dod_s=_dodMain!=null?(_dodMain<0?`${Math.abs(_dodMain)} ${_tlT('BCE')}`:`${_dodMain} ${_tlT('CE')}`):'Unknown';
+  const dob_s=p.born_text?esc(_tlT(p.born_text)):_dobMain!=null?(_dobMain<0?`${Math.abs(_dobMain)} ${_tlT('BCE')}`:`${_dobMain} ${_tlT('CE')}`):'Unknown';
+  const dod_s=p.died_text?esc(_tlT(p.died_text)):_dodMain!=null?(_dodMain<0?`${Math.abs(_dodMain)} ${_tlT('BCE')}`:`${_dodMain} ${_tlT('CE')}`):'Unknown';
   const _ab=_isAssumedDate(p)?_assumedBadge:'';
   const _dodSL=(p.dod_s||'').toLowerCase(), _isLiving=_dodSL==='living', _isDisap=_dodSL.startsWith('disappeared');
 
@@ -2316,10 +2317,11 @@ function renderInfo(p){
     ${(()=>{if(!window._wikidata||!window._wikidata[p.slug]||!window._wikidata[p.slug].occupations||!window._WD_OCC_LABELS) return '';const chips=window._wikidata[p.slug].occupations.slice(0,5).map(q=>window._WD_OCC_LABELS[q]).filter(Boolean);if(!chips.length) return '';return '<div class="info-wd-occupations">'+chips.map(l=>'<span class="info-wd-occ">'+esc(l)+'</span>').join('')+'</div>';})()}
     ${window._journeyFigures&&window._journeyFigures.has(p.slug)?`<a class="info-follow-link" href="#follow" onclick="event.preventDefault();window._followShowFigure('${p.slug}');return false;">&#9654; ${_tlT('Follow their life on the map')}</a>`:''}
     <div class="i-dates">
-      <div class="i-di"><span class="dl">${_tlT('BORN')}</span><span style="white-space:nowrap"><span class="dv" style="color:${col}">${dob_s}</span>${_ab}${p.dob_s?`<span style="font-size:var(--fs-3);color:rgba(160,174,192,.75);margin-left:6px">${esc(_tlT(p.dob_s))}</span>`:''}</span>${p.dating_source?`<span class="ds" style="font-style:normal;opacity:.75;display:block;margin-top:2px">${esc(_tlFigField(p,'dating_source')||p.dating_source)}</span>`:''}</div>
-      <div class="i-di"><span class="dl">${_tlT(_isLiving?'LIVING':_isDisap?'DISAPPEARED':'DIED')}</span><span style="white-space:nowrap"><span class="dv" style="color:${col}">${_isLiving?'—':_isDisap?`${dod_s} · ${_tlT('fate unknown')}`:dod_s}</span>${_ab}${p.dod_s&&!_isLiving&&!_isDisap?`<span style="font-size:var(--fs-3);color:rgba(160,174,192,.75);margin-left:6px">${esc(_tlT(p.dod_s))}</span>`:''}</span>${p.dating_source?`<span class="ds" style="font-style:normal;opacity:.75;display:block;margin-top:2px">${esc(_tlFigField(p,'dating_source')||p.dating_source)}</span>`:''}</div>
+      <div class="i-di"><span class="dl">${_tlT('BORN')}</span><span style="white-space:${p.born_text?'normal':'nowrap'}"><span class="dv" style="color:${col}">${dob_s}</span>${_ab}${p.dob_s&&!p.born_text?`<span style="font-size:var(--fs-3);color:rgba(160,174,192,.75);margin-left:6px">${esc(_tlT(p.dob_s))}</span>`:''}</span>${p.dating_source?`<span class="ds" style="font-style:normal;opacity:.75;display:block;margin-top:2px">${esc(_tlFigField(p,'dating_source')||p.dating_source)}</span>`:''}</div>
+      ${p.end_lines?p.end_lines.map(l=>`<div class="i-di"><span class="dl">${esc(_tlT(l.label))}</span><span class="dv" style="color:${col}">${esc(l.text)}</span></div>`).join(''):`<div class="i-di"><span class="dl">${_tlT(_isLiving?'LIVING':_isDisap?'DISAPPEARED':'DIED')}</span><span style="white-space:${p.died_text?'normal':'nowrap'}"><span class="dv" style="color:${col}">${_isLiving?'—':_isDisap?`${dod_s} · ${_tlT('fate unknown')}`:dod_s}</span>${_ab}${p.dod_s&&!p.died_text&&!_isLiving&&!_isDisap?`<span style="font-size:var(--fs-3);color:rgba(160,174,192,.75);margin-left:6px">${esc(_tlT(p.dod_s))}</span>`:''}</span>${p.dating_source?`<span class="ds" style="font-style:normal;opacity:.75;display:block;margin-top:2px">${esc(_tlFigField(p,'dating_source')||p.dating_source)}</span>`:''}</div>`}
       ${p.dob>0&&p.dod?`<div class="i-di"><span class="dl">${_tlT('CENTURY')}</span><span class="dv" style="color:${col}">${centLabel(gc(p.dob))} C.</span></div>`:''}
     </div>
+    ${p.end_note?`<div style="font-size:var(--fs-3);color:rgba(160,174,192,.75);margin:-4px 0 10px 2px;line-height:1.4">${esc(p.end_note)}</div>`:''}
     ${((p.dob_s||'')+(p.dod_s||'')).toLowerCase().includes('legendary')?`<div style="font-size:var(--fs-3);color:rgba(160,174,192,.55);margin:-4px 0 10px 2px;line-height:1.4">${_tlT('Source:')} ${_tlT('Ibn Ishaq, Sirat Rasul Allah; al-Tabari, Tarikh al-Rusul wa al-Muluk')}</div>`:''}
     ${p.dateNote?`<div style="display:flex;align-items:flex-start;gap:5px;margin:-6px 0 13px;padding:5px 9px;background:rgba(212,175,55,.08);border:1px dashed rgba(212,175,55,.35);border-radius:3px;font-size:var(--fs-3);color:var(--ip-muted);font-style:normal;line-height:1.45"><span style="flex-shrink:0">⚠</span><span>${esc(p.dateNote)}</span></div>`:''}
     ${(function(){

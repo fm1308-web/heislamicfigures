@@ -27,7 +27,7 @@ window.YearView = (function(){
   function _esc(s){ return (s||'').replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;'); }
 
   function _getDob(p){ return (p && p.dob_academic != null) ? p.dob_academic : (p ? p.dob : null); }
-  function _getDod(p){ return (p && p.dod_academic != null) ? p.dod_academic : (p ? p.dod : null); }
+  function _getDod(p){ if(p && p.end_lines) return null; /* Isa: not listed as died in a year (Adam, 23 Dec 2026) */ return (p && p.dod_academic != null) ? p.dod_academic : (p ? p.dod : null); }
 
   function _asYear(v){
     if(v == null) return null;
@@ -216,6 +216,7 @@ window.YearView = (function(){
     var out = [];
     for(var i=0;i<arr.length;i++){
       var b = arr[i];
+      if(b.edition_of) continue;   // listed once, under its main book
       var y = (typeof b.year_display === 'number') ? b.year_display
             : (typeof b.year === 'number') ? b.year : null;
       if(y === year) out.push(b);
@@ -224,12 +225,13 @@ window.YearView = (function(){
   }
   function _bookChip(b){
     var title = _esc(b.title || 'Untitled');
-    var author = b.author_hidden ? '' : _esc(b.author_name || '');
+    var author = typeof b.author_line === 'string' ? _esc(b.author_line).split('\n').join(' · ') : b.author_hidden ? '' : _esc(b.author_name || '');
     var bid = _esc(b.id || '');
     // Gold + underline on the title to signal clickability, matching the
     // [event] place-link style. Cursor pointer applied to whole chip.
     var inner = '<span class="yr-bk-title" style="color:var(--gold,#c9a961);text-decoration:underline;text-decoration-color:rgba(201,169,97,0.45);text-underline-offset:3px">' + title + '</span>';
     if(author) inner += ' <span class="yr-bk-author">&middot; ' + author + '</span>';
+    if(b.date_text) inner += ' <span class="yr-bk-author">&middot; ' + _esc((b.book_kind ? b.book_kind + ', ' : '') + b.date_text) + '</span>';
     return '<span class="yr-bk-chip" data-bid="' + bid + '" style="cursor:pointer">' + inner + '</span>';
   }
 

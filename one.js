@@ -533,11 +533,11 @@ async function _renderPerson(p,container){
   var col=_typeColor(p);
   var _realDob = (p.dob_academic!=null) ? p.dob_academic : null;
   var _realDod = (p.dod_academic!=null) ? p.dod_academic : null;
-  var dob_s = (_realDob!=null) ? (_realDob<0?Math.abs(_realDob)+' BCE':_realDob+' CE') : (p.dob_s || '—');
+  var dob_s = p.born_text ? _e(p.born_text) : (_realDob!=null) ? (_realDob<0?Math.abs(_realDob)+' BCE':_realDob+' CE') : (p.dob_s || '—');
   var _dodSL = (p.dod_s||'').toLowerCase(), _isLiving = _dodSL==='living', _isDisap = _dodSL.indexOf('disappeared')===0;
   var _disY = (_realDod!=null) ? _realDod : p.dod;
-  var dod_s = _isLiving ? '—' : _isDisap ? ((_disY!=null ? (_disY<0?Math.abs(_disY)+' BCE':_disY+' CE') : '—')+' · fate unknown') : (_realDod!=null) ? (_realDod<0?Math.abs(_realDod)+' BCE':_realDod+' CE') : (p.dod_s || '—');
-  var age = (_realDob!=null && _realDod!=null && !_isLiving && !_isDisap) ? (_realDod - _realDob) : null;
+  var dod_s = p.died_text ? _e(p.died_text) : _isLiving ? '—' : _isDisap ? ((_disY!=null ? (_disY<0?Math.abs(_disY)+' BCE':_disY+' CE') : '—')+' · fate unknown') : (_realDod!=null) ? (_realDod<0?Math.abs(_realDod)+' BCE':_realDod+' CE') : (p.dod_s || '—');
+  var age = (_realDob!=null && _realDod!=null && !_isLiving && !_isDisap && !p.end_lines) ? (_realDod - _realDob) : null;
   var cent = (_realDob!=null) ? _centStr(Math.ceil(_realDob/100)) : (p.dob!=null ? _centStr(Math.ceil(p.dob/100)) : '');
   var isFav=APP.Favorites?APP.Favorites.has(p.famous):false;
 
@@ -580,10 +580,12 @@ async function _renderPerson(p,container){
   }
   h+='<div class="one-dates">';
   h+='<span class="one-date"><span class="one-dl">BORN</span><span class="one-dv" style="color:'+col+'">'+dob_s+'</span></span>';
-  h+='<span class="one-date"><span class="one-dl">'+(_isLiving?'LIVING':_isDisap?'DISAPPEARED':'DIED')+'</span><span class="one-dv" style="color:'+col+'">'+dod_s+'</span></span>';
+  if(p.end_lines) p.end_lines.forEach(function(l){ h+='<span class="one-date"><span class="one-dl">'+_e(l.label)+'</span><span class="one-dv" style="color:'+col+'">'+_e(l.text)+'</span></span>'; });
+  else h+='<span class="one-date"><span class="one-dl">'+(_isLiving?'LIVING':_isDisap?'DISAPPEARED':'DIED')+'</span><span class="one-dv" style="color:'+col+'">'+dod_s+'</span></span>';
   if(age!==null) h+='<span class="one-date"><span class="one-dl">AGE</span><span class="one-dv">'+age+'</span></span>';
   if(cent) h+='<span class="one-date"><span class="one-dl">CENTURY</span><span class="one-dv">'+cent+'</span></span>';
   h+='</div>';
+  if(p.end_note) h+='<div style="font-size:var(--fs-3);opacity:.8;margin:4px 0 8px">'+_e(p.end_note)+'</div>';
   h+='</div></div>';
 
   if(p.hadith_narrations_count && p.hadith_narrations_count > 0){
@@ -785,7 +787,9 @@ async function _renderPerson(p,container){
 
   var _catBooks=[];
   if(window._BOOKS_DATA&&window._BOOKS_DATA.books&&p.slug){
-    _catBooks=window._BOOKS_DATA.books.filter(function(b){return b.slug===p.slug;});
+    var _cbAll=window._BOOKS_DATA.books, _cbSlug={}; _cbAll.forEach(function(b){ _cbSlug[b.id]=b.slug; });
+    // another edition of a book already listed here is not listed twice (23 Dec 2026)
+    _catBooks=_cbAll.filter(function(b){return b.slug===p.slug && !(b.edition_of && _cbSlug[b.edition_of]===p.slug);});
   }
   if(!window._BOOKS_DATA && p.slug && !_booksDataLoaded){
     _booksDataLoaded = true;
@@ -803,7 +807,11 @@ async function _renderPerson(p,container){
       cbH+='<div class="one-catalog-row">';
       cbH+='<div class="one-catalog-title">'+_e(b.title)+'</div>';
       var cmeta=[];
-      if(b.year!=null) cmeta.push(b.year<0?Math.abs(b.year)+' BCE':b.year+' CE');
+      if(b.author_line) cmeta.push(b.author_line.split('\n').join(' · '));
+      if(b.book_kind) cmeta.push(b.book_kind);
+      if(b.date_text) cmeta.push(b.date_text);
+      else if(b.year!=null) cmeta.push(b.year<0?Math.abs(b.year)+' BCE':b.year+' CE');
+      else cmeta.push('Year not known');
       if(b.topics&&b.topics.length) cmeta.push(b.topics.slice(0,3).join(' · '));
       if(cmeta.length) cbH+='<div class="one-catalog-meta">'+_e(cmeta.join(' — '))+'</div>';
       if(b.url) cbH+='<a class="one-catalog-link" href="'+_e(b.url)+'" target="_blank" rel="noopener" onclick="event.stopPropagation()">READ ↗</a>';
@@ -914,7 +922,7 @@ async function _renderPerson(p,container){
   if(vars&&vars.length) vH+='<div class="one-variants">'+vars.join(' · ')+'</div>';
   vH+='<table class="one-facts"><tbody>';
   [['Slug',p.slug],['Type',p.type],['Tradition',p.tradition],
-   ['Born (text)',p.dob_s],['Died (text)',p.dod_s],
+   ['Born (text)',p.dob_s],[p.end_lines?'End of life (text)':'Died (text)',p.dod_s],
    ['Language',p.lang],['Source',p.source],['Date Note',p.dateNote]
   ].forEach(function(f){
     if(f[1]) vH+='<tr><td class="one-fact-key">'+_e(f[0])+'</td><td>'+_e(String(f[1]))+'</td></tr>';
@@ -1477,6 +1485,7 @@ window._oneJumpToHadiths = function(name){
 window._oneShowTafsirs = function(slug){
   if(!slug || !window.OneView) return;
   var ppl = (typeof PEOPLE !== 'undefined' && PEOPLE.length) ? PEOPLE : (window.PEOPLE || []);
+  slug = (window.OLD_SLUGS || {})[slug] || slug;
   var person = ppl.find(function(x){ return x.slug === slug; });
   var label = person ? (person.famous || slug) : slug;
   // Re-fetch (one.js IIFE-private cache may be inaccessible from here in some bundlings) —

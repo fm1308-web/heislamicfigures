@@ -35,13 +35,68 @@ window.BooksView = (function(){
   // ▼▼▼ VERBATIM LIFTED CODE FROM bv-app/books.js ▼▼▼
   // ═══════════════════════════════════════════════════════════
 
-const _BV_ROW_H = 52;
+const _BV_ROW_H = 82;
 const _BV_TOP_PAD = 40;
 const _BV_BOT_PAD = 80;
 const _BV_LEFT_W = 540;
 const _BV_STEM_X = 600;
 
 function _bYr(b){return b.year_display!=null?b.year_display:b.year;}
+// 23 Dec 2026 (Adam's date rulings): a book can carry date_text (the words for the reader), date_note, card_note, book_kind and
+// author_line (shown in place of the name; '' = no name). year = its place on the line; null = not known, listed last.
+function _bvHasLine(b){ return typeof b.author_line === 'string'; }
+function _bvDateLine(b){ return b.date_text || (_bYr(b) == null ? 'Year not known' : ''); }
+// The same book more than once = one row; the other editions are listed inside it (edition_of = id of the main one).
+var _bvEditionMain = {};
+function _bvFoldEditions(books){
+  var byId = {};
+  books.forEach(function(b){ byId[b.id] = b; });
+  var mains = books.filter(function(b){
+    var m = b.edition_of ? byId[b.edition_of] : null;
+    if(!m || m === b) return true;
+    (m._eds = m._eds || []).push(b); _bvEditionMain[b.id] = m.id;
+    return false;
+  });
+  // a main book without its own link takes the first link found among its editions
+  mains.forEach(function(b){
+    if(b._eds && !(b.is_free && b.url)) b._eds.some(function(e){ if(!(e.is_free && e.url)) return false; b.url = e.url; b.is_free = true; return true; });
+  });
+  return mains;
+}
+// Small window with the full date words, the notes and the other editions
+function _bvCloseAbout(){ var p = document.getElementById('bv-about-pop'); if(p) p.remove(); }
+function _bvOpenAbout(btn){
+  var was = document.getElementById('bv-about-pop'), same = was && was._btn === btn;
+  _bvCloseAbout(); if(same) return;
+  var id = btn.getAttribute('data-about'), b = ((_BOOKS_DATA && _BOOKS_DATA.books) || []).find(function(x){ return x.id === id; });
+  if(!b) return;
+  function br(s){ return _booksEscape(s).split('\n').join('<br>'); }
+  function row(t){ return '<div class="bv-about-row">' + t + '</div>'; }
+  var dl = _bvDateLine(b), h = '<div class="bv-about-hd">' + _booksEscape(b.title) + '</div>';
+  if(b.book_kind) h += row(_booksEscape(b.book_kind));
+  if(b.author_line) h += row(br(b.author_line));
+  if(dl) h += row('<b>' + _booksEscape(dl) + '</b>');
+  if(b.date_note) h += row(br(b.date_note));
+  if(b.card_note) h += row(br(b.card_note));
+  if(b._eds){
+    var own = _bvHasLine(b) ? b.author_line : b.author_name;
+    h += '<div class="bv-about-hd" style="margin-top:8px">Other editions of the same book (' + b._eds.length + ')</div>';
+    b._eds.forEach(function(e){
+      var who = _bvHasLine(e) ? e.author_line : (e.author_hidden ? '' : e.author_name);
+      h += row(_booksEscape(e.title) + (who && who !== own ? ' — ' + _booksEscape(who) : '') + (e.edition_printed ? ' — printed ' + _booksEscape(String(e.edition_printed)) : '') +
+        (e.is_free && e.url ? ' — <a href="' + _booksEscape(e.url) + '" target="_blank" rel="noopener" onclick="event.stopPropagation()">READ</a>' : ''));
+    });
+  }
+  var pop = document.createElement('div');
+  pop.id = 'bv-about-pop'; pop._btn = btn; pop.innerHTML = h;
+  document.body.appendChild(pop);
+  var r = btn.getBoundingClientRect();
+  pop.style.top = Math.max(10, Math.min(r.bottom + 4, window.innerHeight - pop.offsetHeight - 10)) + 'px';
+  pop.style.left = Math.max(10, Math.min(r.left, window.innerWidth - pop.offsetWidth - 10)) + 'px';
+  setTimeout(function(){
+    document.addEventListener('click', function off(e){ if(e.target.closest('#bv-about-pop')) return; document.removeEventListener('click', off); if(pop.parentNode && !e.target.closest('.bv-about-btn')) pop.remove(); });
+  }, 0);
+}
 
 let _BOOKS_DATA = null;
 var _ANCIENT_DATA = null;
@@ -325,6 +380,9 @@ async function _loadBooksData(){
     }catch(e){
       console.warn('[BOOKS] OpenITI fetch skipped:', e);
     }
+    var _nAll = _BOOKS_DATA.books.length;
+    _BOOKS_DATA.books = _bvFoldEditions(_BOOKS_DATA.books);
+    if(_BOOKS_DATA.topline) _BOOKS_DATA.topline.total = (_BOOKS_DATA.topline.total || 0) - (_nAll - _BOOKS_DATA.books.length);
     // Lazy-load name_variants for author → slug resolution. Cached on window.
     if(!window._NAME_VARIANTS){
       try{
@@ -411,6 +469,16 @@ function _booksInjectStyles(){
   .bv-row.hi{background:rgba(212,175,55,.16);box-shadow:inset 3px 0 0 var(--gold,#D4AF37)}
   .bv-row-main{text-align:right}
   .bv-row-title{font-family:'Crimson Pro','Lato',serif;font-size:var(--fs-3);color:var(--text1,#E4E4E7);line-height:1.28;margin-bottom:2px}
+  .bv-row-date{display:flex;justify-content:flex-end;align-items:center;gap:5px;margin:2px 0 0 auto;padding:0;max-width:100%;background:none;border:0;font-family:'Source Sans 3',sans-serif;font-size:var(--fs-3);line-height:1.25;color:#A0AEC0;text-align:right}
+  .bv-row-date span{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+  button.bv-row-date{cursor:pointer}
+  button.bv-row-date:hover,.bv-eds-btn:hover{color:#E4E4E7;text-decoration:underline dotted}
+  .bv-row-date i{flex-shrink:0;width:13px;height:13px;border:1px solid currentColor;border-radius:50%;font-size:9px;line-height:12px;text-align:center;font-style:normal;opacity:.7}
+  .bv-eds-btn{background:none;border:0;padding:0;margin-left:8px;color:#A0AEC0;font-size:var(--fs-3);cursor:pointer}
+  #bv-about-pop{position:fixed;z-index:10001;background:#16202e;border:1px solid rgba(212,175,55,.35);border-radius:3px;padding:8px 12px;max-width:420px;max-height:50vh;overflow-y:auto;box-shadow:0 6px 24px rgba(0,0,0,.5);font-family:'Source Sans 3',sans-serif;font-size:13px;color:#C9D1DC}
+  .bv-about-hd{font-size:13px;font-weight:600;color:#D4AF37;margin-bottom:5px}
+  .bv-about-row{padding:3px 0;line-height:1.4}
+  .bv-about-row a{color:#38bdf8}
   .bv-row-meta{font-family:'Source Sans 3',sans-serif;font-size:var(--fs-3);color:var(--muted,#6B7B8C);letter-spacing:.02em}
   .bv-read-btn{display:inline-block;margin-left:6px;padding:2px 8px;background:rgba(56,189,248,.14);border:1px solid #38bdf8;border-radius:2px;font-size:var(--fs-3);color:#38bdf8;letter-spacing:.08em;text-decoration:none;font-family:'Cinzel',serif;font-weight:600;vertical-align:middle}
   .bv-read-btn:hover{background:rgba(56,189,248,.3);color:#fff}
@@ -445,9 +513,9 @@ function _booksInjectStyles(){
   #bv-fr-srch{flex-shrink:0;padding:10px 16px;border-bottom:1px solid rgba(212,175,55,.10)}
   #bv-fr-sinp{width:100%;padding:7px 10px;background:#1a1a2e;border:1px solid #2D3748;color:#e0e0e0;font-family:Georgia,serif;font-size:13px;border-radius:2px;outline:none;box-sizing:border-box}
   #bv-fr-sinp:focus{border-color:#D4AF37}
-  #bv-fr-thd{flex-shrink:0;display:grid;grid-template-columns:40px 1fr 220px 64px minmax(180px,340px);gap:10px;padding:8px 20px;background:#080812;border-bottom:1px solid rgba(212,175,55,.22);font-size:10px;letter-spacing:.08em;color:#D4AF37;font-family:'Cinzel',serif}
+  #bv-fr-thd{flex-shrink:0;display:grid;grid-template-columns:40px 1fr 220px 130px minmax(180px,340px);gap:10px;padding:8px 20px;background:#080812;border-bottom:1px solid rgba(212,175,55,.22);font-size:10px;letter-spacing:.08em;color:#D4AF37;font-family:'Cinzel',serif}
   #bv-fr-body{flex:1;overflow-y:auto}
-  .bv-fr-row{display:grid;grid-template-columns:40px 1fr 220px 64px minmax(180px,340px);gap:10px;padding:9px 20px;border-bottom:1px solid rgba(255,255,255,.04);font-size:13px;align-items:center}
+  .bv-fr-row{display:grid;grid-template-columns:40px 1fr 220px 130px minmax(180px,340px);gap:10px;padding:9px 20px;border-bottom:1px solid rgba(255,255,255,.04);font-size:13px;align-items:center}
   .bv-fr-row:hover{background:rgba(212,175,55,.05)}
   .bv-fr-n{color:#D4AF37;font-size:11px;text-align:right}
   .bv-fr-ti{color:#E4E4E7;line-height:1.3}
@@ -482,6 +550,7 @@ function _booksCollectThemes(){
 function _booksCollectAuthors(){
   const books = (_BOOKS_DATA && _BOOKS_DATA.books) || [];
   const counts = {}, earliest = {};
+  books.forEach(m=>{ (m._eds||[]).forEach(e=>{ if(e.author_name && e.author_name!==m.author_name && !e.author_hidden) counts[e.author_name]=(counts[e.author_name]||0)+1; }); });
   books.forEach(b=>{ if(b.author_name && !b.author_hidden){ counts[b.author_name]=(counts[b.author_name]||0)+1; var y=_bYr(b); if(y!=null&&(earliest[b.author_name]==null||y<earliest[b.author_name])) earliest[b.author_name]=y; }});
   return Object.keys(counts).map(k=>({name:k,count:counts[k],_earliest:earliest[k]||9999})).sort((a,b)=>a._earliest-b._earliest);
 }
@@ -504,9 +573,9 @@ function _booksFiltered(){
       for(const t of thm){ if((b.themes||[]).includes(t)){ thmMatch=true; break; } }
       if(!thmMatch) return false;
     }
-    if(aut.size && !aut.has(b.author_name)) return false;
+    if(aut.size && !aut.has(b.author_name) && !(b._eds||[]).some(function(e){ return aut.has(e.author_name); })) return false;
     if(q){
-      const hay = ((b.title||'')+' '+(b.author_name||'')+' '+(b.revealed_to||'')+' '+((b.topics||[]).join(' '))+' '+((b.themes||[]).join(' '))).toLowerCase();
+      const hay = ((b.title||'')+' '+(b.author_name||'')+' '+(b.author_line||'')+' '+(b.book_kind||'')+' '+(b.revealed_to||'')+' '+((b.topics||[]).join(' '))+' '+((b.themes||[]).join(' '))+' '+(b._eds||[]).map(function(e){ return (e.title||'')+' '+(e.author_name||''); }).join(' ')).toLowerCase();
       if(hay.indexOf(q)===-1) return false;
     }
     return true;
@@ -595,7 +664,13 @@ function _booksBuildCanvas(){
     } else {
       const isScripture = b.is_scripture===true;
       let metaTxt='';
-      if(isScripture && b.revealed_to) metaTxt='revealed to '+_booksEscape(b.revealed_to);
+      if(_bvHasLine(b)){
+        var _ln = _booksEscape(b.author_line).split('\n').join(' · ');
+        // author_line stands in place of the name; it still opens the person's card where the book has one
+        if(_ln && b.author_name && !isScripture) metaTxt='<a class="bv-author-link" href="#timeline" data-person="'+_booksEscape(b.author_name)+'" onclick="event.stopPropagation();window._booksGoToTimeline(this.dataset.person);return false;">'+_ln+'</a>';
+        else metaTxt=_ln;
+      }
+      else if(isScripture && b.revealed_to) metaTxt='revealed to '+_booksEscape(b.revealed_to);
       else if(!b.author_hidden){
         var _aName = b.author_name||'';
         if(_aName){
@@ -612,21 +687,28 @@ function _booksBuildCanvas(){
         badgeHtml+='<a class="bv-read-btn" href="'+_booksEscape(b.url)+'" target="_blank" rel="noopener" onclick="event.stopPropagation()">READ</a>';
       }
       if(b.has_study) badgeHtml+='<span class="bv-study-badge">STUDY</span>';
+      if(b._eds) badgeHtml+='<button type="button" class="bv-about-btn bv-eds-btn" data-about="'+_booksEscape(b.id)+'">Other editions ('+b._eds.length+')</button>';
       const meta = metaTxt+badgeHtml;
       const nameAttr=_booksEscape(b.author_name||'');
       const idAttr=_booksEscape(b.id||'');
-      const yearTxt=_booksFmtYear(_bYr(b));
+      const yearTxt=(b.year_source==='author_dod'?'d. ':'')+_booksFmtYear(_bYr(b));
       const _titleAttr=(b.year!=null&&b.year!==_bYr(b)?' title="Published '+b.year+'"':'');
 
       html += '<div class="bv-row'+(isScripture?' is-scripture':'')+'" data-id="'+idAttr+'" data-name="'+nameAttr+'" data-year="'+(_bYr(b)==null?'':_bYr(b))+'"'+_titleAttr+' style="top:'+y+'px;height:'+_BV_ROW_H+'px">';
       html += '<div class="bv-row-main"><div class="bv-row-title">'+_booksEscape(b.title)+'</div>';
       if(meta) html += '<div class="bv-row-meta">'+meta+'</div>';
+      var _dl=_bvDateLine(b), _dt=(b.book_kind?b.book_kind+(_dl?' · ':''):'')+_dl;
+      if(_dt||b.card_note){
+        html += (b.date_note||b.card_note)
+          ? '<button type="button" class="bv-row-date bv-about-btn" data-about="'+idAttr+'" title="'+_booksEscape(_dt)+'"><span>'+_booksEscape(_dt||'Note')+'</span><i>i</i></button>'
+          : '<div class="bv-row-date"><span>'+_booksEscape(_dt)+'</span></div>';
+      }
       html += '</div></div>';
 
       var bkMulti = _bYr(b)!=null&&_yrCount[_bYr(b)]>1?' year-multi':'';
       var showYear = entry.ancient || (_bYr(b) > 610);
       if(showYear){
-        html += '<div class="bv-year-chip'+(isScripture?' scripture':'')+bkMulti+'" style="top:'+midY+'px;left:'+(_BV_STEM_X-36)+'px;'+(_bvShowCE?'':'display:none')+'">'+yearTxt+'</div>';
+        html += '<div class="bv-year-chip'+(isScripture?' scripture':'')+bkMulti+'" style="top:'+midY+'px;left:'+(_BV_STEM_X-36-(b.year_source==='author_dod'?18:0))+'px;'+(_bvShowCE?'':'display:none')+'">'+yearTxt+'</div>';
         var _bHij=_bvCeToHijri(_bYr(b)||0);
         var _bHijLabel=_bHij<0?Math.abs(_bHij)+'<span class="year-era">ق.هـ</span>':_bHij+'<span class="year-era">هـ</span>';
         html += '<div class="bv-hij-chip" style="top:'+midY+'px;left:'+(_BV_STEM_X+10)+'px;'+(_bvShowHijri?'':'display:none')+'">'+_bHijLabel+'</div>';
@@ -638,6 +720,8 @@ function _booksBuildCanvas(){
 
   canvas.querySelectorAll('.bv-row').forEach(row=>{
     row.addEventListener('click',function(e){
+      var _ab=e.target.closest('.bv-about-btn');
+      if(_ab){ e.stopPropagation(); _bvOpenAbout(_ab); return; }
       if(e.target.closest('.bv-read-btn')) return;
       if(row.classList.contains('bv-row-ancient')) return;
       const name=row.getAttribute('data-name');
@@ -1105,7 +1189,7 @@ async function initBooks(){
       var books = d.books;
       var ql = (q||'').toLowerCase().trim();
       var shown = ql ? books.filter(function(b){ return b.u && ((b.t||'').toLowerCase().indexOf(ql)!==-1||(b.a||'').toLowerCase().indexOf(ql)!==-1); }) : books.filter(function(b){ return !!b.u; });
-      shown.sort(function(a,b){ return (a.y||0)-(b.y||0); });
+      shown.sort(function(a,b){ return (a.y==null?99999:a.y)-(b.y==null?99999:b.y); });
       var html = '';
       for(var i=0;i<shown.length;i++){
         var b = shown[i];
@@ -1116,7 +1200,7 @@ async function initBooks(){
           +'<span class="bv-fr-n">'+(i+1)+'</span>'
           +'<span class="bv-fr-ti">'+_booksEscape(b.t||'')+'</span>'
           +'<span class="bv-fr-au">'+_booksEscape(b.a||'')+'</span>'
-          +'<span class="bv-fr-yr">'+(b.y||'—')+'</span>'
+          +'<span class="bv-fr-yr">'+(b.date_text?_booksEscape(b.date_text):(b.y||'—'))+'</span>'
           +'<span class="bv-fr-lk">'+lk+'</span>'
           +'</div>';
       }
@@ -1184,6 +1268,7 @@ async function initBooks(){
 function _booksInfoHtml(){
   return ''
     +'<p style="color:#ccc;font-size:var(--fs-3);line-height:1.6">A visual timeline of books by Islamic authors, drawn as leaf shapes positioned at their year of composition. Books with free online links are highlighted — click to read them.</p>'
+    +'<p style="color:#ccc;font-size:var(--fs-3);line-height:1.6;margin-top:12px"><b>Years.</b> Where a year is sourced, the book stands at that year; a collection made over many years stands at its last year. Where no year of the book was found, it stands at the year the author died, and its card says “Author died” with that year: it is not the year of the book. Where no year is known at all, the card says “Year not known” and the book stands at the end of the list. The same book in more than one edition is one row, with the other editions inside it. Books from the OpenITI collection stand at the year their author died.</p>'
     +'<p style="color:#999;font-size:var(--fs-3);font-style:normal;margin-top:16px">AI-generated · independently verify</p>';
 }
 
@@ -1340,6 +1425,7 @@ function _booksInfoHtml(){
         var jumpId = window._bkJumpId;
         if(!jumpId) return;
         window._bkJumpId = null;
+        jumpId = _bvEditionMain[jumpId] || jumpId;   // an edition opens the book it is listed in
         // Two rAFs so the absolutely-positioned rows have laid out before
         // we measure offsets for scrollIntoView.
         requestAnimationFrame(function(){
@@ -1381,6 +1467,7 @@ function _booksInfoHtml(){
 
     // Stop animation, drop methodology overlay if open.
     try { _booksAnimStop(); } catch(e) {}
+    _bvCloseAbout();
     var ov = document.getElementById('bv-method-overlay'); if(ov) ov.remove();
 
     // Remove the runtime-injected styles so re-mount injects fresh.

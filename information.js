@@ -58,7 +58,7 @@ window.InformationPanel = (function(){
       });
     },
     booksCurated: function(){
-      return _json('data/islamic/books.json').then(function(d){ return ((d && d.books) || []).length; });
+      return _json('data/islamic/books.json').then(function(d){ return ((d && d.books) || []).filter(function(b){ return !b.edition_of; }).length; });   // editions stand inside their main book
     },
     booksOpeniti: function(){
       return _json('data/openiti/books_openiti.json').then(function(d){ return ((d && d.books) || []).length; });

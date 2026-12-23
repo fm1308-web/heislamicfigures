@@ -47,7 +47,7 @@ var DIVE_TAFSIR_REGISTRY = [
   {id:"ur-tazkirul-quran",             work:"Tazkirul Quran",            work_id:"tazkirul",      author:"Wahiduddin Khan",      fcode:"F1970", lang:"UR", tradition:"sunni-modern"},
   {id:"en-tafsir-al-tustari",          work:"Tafsir al-Tustari",         work_id:"tustari",       author:"Sahl al-Tustari",      fcode:"F1231", lang:"EN", tradition:"sufi"},
   {id:"en-al-qushairi-tafsir",         work:"Lata'if al-Isharat",        work_id:"qushayri",      author:"al-Qushayri",          fcode:"F0316", lang:"EN", tradition:"sufi"},
-  {id:"en-kashani-tafsir",             work:"Ta'wilat al-Qur'an",        work_id:"kashani",       author:"al-Kashani",           fcode:"F2027", lang:"EN", tradition:"sufi"},
+  {id:"en-kashani-tafsir",             work:"Ta'wilat al-Qur'an",        work_id:"kashani",       author:"al-Kashani",           fcode:"F1078", lang:"EN", tradition:"sufi"},
   {id:"en-kashf-al-asrar-tafsir",      work:"Kashf al-Asrar",            work_id:"maybudi",       author:"al-Maybudi",           fcode:"F2026", lang:"EN", tradition:"sufi"},
   {id:"en-asbab-al-nuzul-by-al-wahidi",work:"Asbab al-Nuzul",            work_id:"wahidi",        author:"al-Wahidi",            fcode:"F2018", lang:"EN", tradition:"sunni-classical"},
   {id:"ur-tafsir-bayan-ul-quran",      work:"Bayan ul Quran",            work_id:"bayan-israr",   author:"Dr. Israr Ahmad",      fcode:"F2021", lang:"UR", tradition:"sunni-modern"},

@@ -1,3 +1,7 @@
+// 23 Dec 2026 (Adam's date rulings). end_lines = the end of a life in words, per tradition (Isa: Raised / Died*): the year in dod only
+// places him on a line and is never printed. OLD_SLUGS = joined cards: a link to the old id opens the kept card.
+window.personEndText = function(p){ return (p && Array.isArray(p.end_lines)) ? p.end_lines.map(function(l){ return l.label + ' ' + l.text; }).join('; ') : ''; };
+window.OLD_SLUGS = { F2027:'F1078', F1080:'F0779', F1759:'F0281', F1762:'F0209', F1764:'F0722', F1777:'F0269', F1780:'F0383', F1751:'F0316', F1753:'F0271', F1807:'F1068' };
 (function(){
 'use strict';
 
@@ -636,7 +640,7 @@ function _ensureViewScript(name, cb){
   if(_viewLoadWaiters[name]){ _viewLoadWaiters[name].push(cb); return; }
   _viewLoadWaiters[name] = [cb];
   // load CSS once (with cache-bust to defeat browser caching during dev)
-  var _cb = '?v=291';
+  var _cb = '?v=293';
   if(cfg.css){
     var l = document.createElement('link');
     l.rel = 'stylesheet';

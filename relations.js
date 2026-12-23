@@ -981,6 +981,7 @@ function renderChildGrid(f, kind, lvl){
 function figEn(f){ return f.english_name || f.famous || f.name || '(unnamed)'; }
 function figAr(f){ return f.arabic_name || f.name_ar || f.arabicName || ''; }
 function figYear(f){
+  if(f.end_lines) return window.personEndText(f);
   if(f.death) return trimYear(f.death);
   if(typeof f.dod === 'number') return f.dod + ' CE';
   if(f.dod){ var m = String(f.dod).match(/-?\d+/); if(m) return m[0] + ' CE'; }

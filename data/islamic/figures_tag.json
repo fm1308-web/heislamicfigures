@@ -111944,6 +111944,21 @@
         "t": "Central Asian",
         "cat": "demographic",
         "c": "m"
+      },
+      {
+        "t": "Quranic Sciences",
+        "cat": "tradition",
+        "c": "m"
+      },
+      {
+        "t": "Islamic Literature",
+        "cat": "tradition",
+        "c": "l"
+      },
+      {
+        "t": "Ethics",
+        "cat": "domain",
+        "c": "l"
       }
     ],
     "F1079": [
@@ -206815,128 +206830,6 @@
         "t": "Khorasani",
         "cat": "demographic",
         "c": "l"
-      },
-      {
-        "t": "Central Asian",
-        "cat": "demographic",
-        "c": "l"
-      }
-    ],
-    "F2027": [
-      {
-        "t": "Sufi",
-        "cat": "type",
-        "c": "h"
-      },
-      {
-        "t": "Mystic",
-        "cat": "type",
-        "c": "h"
-      },
-      {
-        "t": "Mysticism",
-        "cat": "domain",
-        "c": "h"
-      },
-      {
-        "t": "Sufism",
-        "cat": "tradition",
-        "c": "h"
-      },
-      {
-        "t": "Mufassir",
-        "cat": "type",
-        "c": "h"
-      },
-      {
-        "t": "Scholar",
-        "cat": "type",
-        "c": "h"
-      },
-      {
-        "t": "Theologian",
-        "cat": "type",
-        "c": "m"
-      },
-      {
-        "t": "Philosopher",
-        "cat": "type",
-        "c": "m"
-      },
-      {
-        "t": "Akbarian",
-        "cat": "tradition",
-        "c": "h"
-      },
-      {
-        "t": "Tafsir Tradition",
-        "cat": "tradition",
-        "c": "h"
-      },
-      {
-        "t": "Quranic Sciences",
-        "cat": "tradition",
-        "c": "m"
-      },
-      {
-        "t": "Islamic Literature",
-        "cat": "tradition",
-        "c": "l"
-      },
-      {
-        "t": "Tafsir",
-        "cat": "domain",
-        "c": "h"
-      },
-      {
-        "t": "Quran Studies",
-        "cat": "domain",
-        "c": "h"
-      },
-      {
-        "t": "Sufi Metaphysics",
-        "cat": "domain",
-        "c": "h"
-      },
-      {
-        "t": "Theology",
-        "cat": "domain",
-        "c": "m"
-      },
-      {
-        "t": "Philosophy",
-        "cat": "domain",
-        "c": "m"
-      },
-      {
-        "t": "Literature",
-        "cat": "domain",
-        "c": "l"
-      },
-      {
-        "t": "Ethics",
-        "cat": "domain",
-        "c": "l"
-      },
-      {
-        "t": "Spiritual Master",
-        "cat": "role",
-        "c": "m"
-      },
-      {
-        "t": "Male",
-        "cat": "demographic",
-        "c": "h"
-      },
-      {
-        "t": "Persian",
-        "cat": "demographic",
-        "c": "h"
-      },
-      {
-        "t": "Non-Arab",
-        "cat": "demographic",
-        "c": "h"
       },
       {
         "t": "Central Asian",

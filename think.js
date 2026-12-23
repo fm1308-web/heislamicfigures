@@ -333,9 +333,9 @@ function _thinkTransform(raw,rolesIdx,oldDataIdx){
   var missingRoles=[];
   var missingYear=[];
   var missingRolesOld=[];
-  var _ydById={};
+  var _ydById={}, _bkById={};
   if(_booksData&&_booksData.books){
-    _booksData.books.forEach(function(x){if(x&&x.id&&x.year_display!=null)_ydById[x.id]=x.year_display;});
+    _booksData.books.forEach(function(x){if(x&&x.id){_bkById[x.id]=x;if(x.year_display!=null)_ydById[x.id]=x.year_display;}});
   }
   (raw.concepts||[]).forEach(function(c){
     var figs=[];
@@ -346,12 +346,13 @@ function _thinkTransform(raw,rolesIdx,oldDataIdx){
       authorsWithBooks.add(sl);
       var role=(rolesIdx[c.slug]&&rolesIdx[c.slug][sl])||'transmitter';
       if(!(rolesIdx[c.slug]&&rolesIdx[c.slug][sl])) missingRoles.push(c.slug+'/'+sl);
-      var _rawYr=b.year;
+      var _bkE=b.book_id?_bkById[b.book_id]:null;
+      var _rawYr=_bkE?(_bkE.year!=null?_bkE.year:null):b.year;   // the book list decides; year not known stays not known
       var _yd=(b.book_id&&_ydById[b.book_id]!=null)?_ydById[b.book_id]:null;
       var by=(_yd!=null?_yd:_rawYr);
       var hasYear=(by!=null);
       if(!hasYear){
-        by=(b.author_dob!=null?b.author_dob+30:600);
+        by=9999;   // 23 Dec 2026: no made-up year. 9999 = listed last, never printed
         missingYear.push(c.slug+'/'+b.title);
       }
       figs.push({
@@ -370,7 +371,9 @@ function _thinkTransform(raw,rolesIdx,oldDataIdx){
           title_ar:b.title_ar||'',
           title_ur:b.title_ur||'',
           year:by,
-          hasYear:hasYear
+          hasYear:hasYear,
+          date_text:(_bkE&&_bkE.date_text)||(hasYear?'':'Year not known'),
+          kind:(_bkE&&_bkE.book_kind)||''
         }
       });
     });
@@ -415,7 +418,7 @@ function _thinkTransform(raw,rolesIdx,oldDataIdx){
     concepts_with_books:s.concepts_with_books||0
   };
   if(missingRoles.length) console.warn('[THINK] '+missingRoles.length+' book-author pairs missing role — defaulted. First 5:',missingRoles.slice(0,5));
-  if(missingYear.length) console.warn('[THINK] '+missingYear.length+' books missing year — fell back. First 5:',missingYear.slice(0,5));
+  if(missingYear.length) console.warn('[THINK] '+missingYear.length+' books without a known year (listed last). First 5:',missingYear.slice(0,5));
   if(missingRolesOld.length) console.warn('[THINK] '+missingRolesOld.length+' bookless authors from think.json.old missing from think_roles.json. First 5:',missingRolesOld.slice(0,5));
   return out;
 }
@@ -792,7 +795,7 @@ function _renderCanvas(){
     });
   }
   figs.forEach(function(f,i){
-    var yr=f._book?f._book.year:(f.dob||600);
+    var yr=f._book?f._book.year:(f.dob||9999);   // no made-up year for a person without one
     events.push({type:'fig',yr:yr,f:f,idx:i});
   });
   // Tafsir rows: one per work, only when at least one selected concept has verses.
@@ -881,7 +884,7 @@ function _renderCanvas(){
   var _connectedYrs={};
   events.forEach(function(ev){
     if(ev.type==='start') return;  // skip start rows from year axis
-    if(ev.type==='tagbook' && (!ev.yr || ev.yr>=9999)) return;  // undated tagged book — no axis mark
+    if(!ev.yr || ev.yr>=9999) return;  // no known year — no axis mark
     var yr=ev.yr;
     if(!_connectedYrs[yr]) _connectedYrs[yr]={count:0,midY:ev.y+ROW_H/2};
     _connectedYrs[yr].count++;
@@ -1019,7 +1022,7 @@ function _renderCanvas(){
     var _bm=ev.bmeta;
     var _btitle=(_bm&&_bm.title)||ev.tb.id;
     var _bauthor=_tkBkAuthor(_bm, ev.tb.id);
-    var _byr=(_bm&&_bm.year&&_bm.year<9999)?(_tkNum(_bm.year)+' '+_tkUI('CE')):'';
+    var _byr=(_bm&&_bm.date_text)?_esc(_bm.date_text):(_bm&&_bm.year&&_bm.year<9999)?(_tkNum(_bm.year)+' '+_tkUI('CE')):'Year not known';
     var midY=ev.y+ROW_H/2;
     var _tip=_esc((ev.tb.evidence?ev.tb.evidence+' · ':'')+'AI-tagged from book metadata · independently verify');
     var _tbTl=_tkTlName(_bauthor);
@@ -1046,7 +1049,8 @@ function _renderCanvas(){
     if(!b) return;
     var bkY=ev.y+(ROW_H-BOOK_ROW_H)/2;
     var midY=bkY+BOOK_ROW_H/2;
-    var marker=b.hasYear?'':'<span class="tk-no-yr">?</span> ';
+    var marker='', _bWhen=(b.kind?b.kind+(b.date_text?' · ':''):'')+(b.date_text||'');
+    var _bWhenH=_bWhen?'<span class="tk-book-when" style="margin-left:8px;color:#8B9AAF;font-size:var(--fs-3)">'+_esc(_bWhen)+'</span>':'';
     html+='<div class="tk-book-row tk-anim-el" data-author="'+_esc(f.slug)+'" data-y="'+midY+'" style="top:'+bkY+'px;height:'+BOOK_ROW_H+'px;align-items:center">';
     var _bid=_esc(b.id||'');
     var _bookFull=(_booksData&&_booksData.books)?_booksData.books.find(function(x){return x.id===b.id;}):null;
@@ -1055,7 +1059,7 @@ function _renderCanvas(){
     var _bDir=(_thinkLang!=='en'&&_bTitle!==b.title)?_tkDir():'ltr';
     var _bFont=(_thinkLang!=='en'&&_bTitle!==b.title)?_tkFontBody():'';
     var _bStyle=(_bFont?'font-family:'+_bFont+';':'')+(f._cColor?'color:'+f._cColor:'');
-    html+=marker+'<span class="tk-book-icon">📖</span><a class="tk-book-link" href="#books" data-book-id="'+_bid+'" dir="'+_bDir+'"'+(_bStyle?' style="'+_bStyle+'"':'')+' onclick="event.preventDefault();if(typeof setView===\'function\')setView(\'books\');setTimeout(function(){if(window._scrollToBookId)window._scrollToBookId(\''+_bid+'\');},350);return false;">'+_esc(_bTitle)+'</a>'+_readBtn;
+    html+=marker+'<span class="tk-book-icon">📖</span><a class="tk-book-link" href="#books" data-book-id="'+_bid+'" dir="'+_bDir+'"'+(_bStyle?' style="'+_bStyle+'"':'')+' onclick="event.preventDefault();if(typeof setView===\'function\')setView(\'books\');setTimeout(function(){if(window._scrollToBookId)window._scrollToBookId(\''+_bid+'\');},350);return false;">'+_esc(_bTitle)+'</a>'+_bWhenH+_readBtn;
     html+='</div>';
   });
 
@@ -1446,9 +1450,9 @@ function _tkYToYear(cursorY){
   if(!evts||!evts.length) return null;
   var PAD=_thinkAnim._PAD||30,ROW_H=_thinkAnim._ROW_H||44;
   for(var i=evts.length-1;i>=0;i--){
-    if(cursorY>=evts[i].y+ROW_H/2) return evts[i].yr;
+    if(cursorY>=evts[i].y+ROW_H/2) return evts[i].yr>=9999?null:evts[i].yr;
   }
-  return evts[0].yr;
+  return evts[0].yr>=9999?null:evts[0].yr;
 }
 function _tkUpdateYearLabel(yr){
   var el=document.getElementById('tkAnimateYear');
