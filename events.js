@@ -733,7 +733,7 @@ function _evStopAnimate(){
 
 function _eventsInfoHtml(){
   return ''
-    +'<p style="color:#ccc;font-size:var(--fs-3);line-height:1.6">A chronological feed of historical events. Each card shows what happened, who was involved, where it took place, and primary sources.</p>'
+    +'<p style="color:#ccc;font-size:var(--fs-3);line-height:1.6">A chronological feed of historical events. Each card shows what happened, who was involved, where it took place, and the sources we have for it.</p>'
     +'<p style="color:#999;font-size:var(--fs-3);font-style:normal;margin-top:16px">AI-generated · independently verify</p>';
 }
 

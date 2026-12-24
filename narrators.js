@@ -230,7 +230,7 @@ window.GA_Narrators = (function(){
 
   function tierText(tier){
     if(tier === 'B') return 'Linked narrator — appears in hadith held here; narrations cross-tagged';
-    if(tier === 'C') return 'Register narrator — listed in the classical registers; no hadith held here';
+    if(tier === 'C') return 'Register narrator — listed in the classical registers; no hadith matched here yet';
     return '';
   }
 
@@ -719,7 +719,7 @@ window.GA_Narrators = (function(){
                _esc(p.bio_auto) + '</div>' +
                '<div style="margin-top:6px;font-size:var(--fs-3);color:var(--ip-muted);font-style:italic">' +
                'Auto-generated from the chain data and narrator registers held in this app — ' +
-               'no biography text survives for this person.</div>')
+               'Limited sources. No biography found yet.</div>')
         : '';
     if(p.register_note) bioHtml += _noteBox(p.register_note);
 
@@ -848,6 +848,9 @@ window.GA_Narrators = (function(){
   // arrows at both ends. No images. No colour by grade.
   var GRAPH_FIRST = 30;                 // per side, then "show all N"
   var _links = null, _linksP = null, _redir = {};
+  // Links that scholars doubt or dispute: {'teacher|student': reader text}. Drawn dashed, name with *.
+  // Every other link is drawn as a thick solid line. (Adam, 24 Dec 2026)
+  var _doubt = {};
   var _graphOpen = {};                  // slug -> {t:bool, s:bool} "show all" state
 
   function ensureLinks(){
@@ -855,10 +858,12 @@ window.GA_Narrators = (function(){
     if(_linksP) return _linksP;
     _linksP = Promise.all([
       _getJson('narrator_chain_links.json'),
-      _getJson('narrator_redirects.json').catch(function(){ return {}; })
+      _getJson('narrator_redirects.json').catch(function(){ return {}; }),
+      _getJson('narrator_doubted_links.json').catch(function(e){ console.warn('[narrators] doubted links load failed', e); return {}; })
     ]).then(function(res){
       _links = (res[0] && typeof res[0] === 'object') ? res[0] : {};
       _redir = (res[1] && typeof res[1] === 'object') ? res[1] : {};
+      _doubt = (res[2] && typeof res[2] === 'object') ? res[2] : {};
       _linksP = null;
       return _links;
     }).catch(function(e){
@@ -993,6 +998,8 @@ window.GA_Narrators = (function(){
       '.nr-g-nm{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;word-break:break-word}' +
       '.nr-g-ar{display:block;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;opacity:.75;font-size:11px}' +
       '.nr-g-sub{display:block;font-size:10px;color:var(--ip-muted);overflow:hidden;text-overflow:ellipsis;white-space:nowrap}' +
+      '.nr-g-star{color:#D9A066;font-weight:700;margin-inline-start:2px}' +
+      '.nr-g-node[data-doubt]{border-style:dashed}' +
       '.nr-g-both{color:' + CARD_ACCENT + ';margin-inline-end:3px}' +
       '.nr-g-more{margin-top:6px;padding:3px 8px;background:none;border:1px dashed var(--ip-brd);' +
         'border-radius:2px;color:var(--ip-muted);font:inherit;font-size:10px;letter-spacing:.06em;cursor:pointer;width:100%}' +
@@ -1007,24 +1014,25 @@ window.GA_Narrators = (function(){
     document.head.appendChild(st);
   }
 
-  function _nodeHtml(id, kind, both){
+  function _nodeHtml(id, kind, both, doubt){
     var r = _personRec(id);
     var nm = r ? (r.famous || r.full || r.full_name_ar || id) : id;
     var ar = (r && r.full_name_ar && r.full_name_ar !== nm) ? r.full_name_ar : '';
     var grade = (r && typeof r.reliability_grade === 'string' && r.reliability_grade.trim()) ? r.reliability_grade : '';
     var sub = [_deathText(r), grade].filter(Boolean).join(' · ');
     return '<button type="button" class="nr-g-node" data-id="' + _esc(id) + '" data-kind="' + kind + '"' +
-      (both ? ' data-both="1"' : '') +
-      ' title="' + _esc(_personTitle(r)) + '"' +
+      (both ? ' data-both="1"' : '') + (doubt ? ' data-doubt="1"' : '') +
+      ' title="' + _esc(_personTitle(r) + (doubt ? ' · * Scholars doubt or dispute this link' : '')) + '"' +
       ' onclick="event.stopPropagation();' + _openCall(id) + '">' +
       '<span class="nr-g-nm" dir="auto">' + (both ? '<span class="nr-g-both" aria-label="both teacher and student">⇄</span>' : '') +
-      _esc(nm) + (r && !/^F/.test(id) ? tierChip(r.tier) : '') + '</span>' +
+      _esc(nm) + (doubt ? '<span class="nr-g-star" aria-label="scholars doubt or dispute this link">*</span>' : '') +
+      (r && !/^F/.test(id) ? tierChip(r.tier) : '') + '</span>' +
       (ar ? '<span class="nr-g-ar" dir="rtl" lang="ar">' + _esc(ar) + '</span>' : '') +
       (sub ? '<span class="nr-g-sub">' + _esc(sub) + '</span>' : '') +
       '</button>';
   }
 
-  function _listHtml(ids, label){
+  function _listHtml(ids, label, isDoubt){
     if(!ids.length) return '';
     return '<div><div style="font-size:10px;letter-spacing:.1em;text-transform:uppercase;color:var(--ip-muted);margin-top:6px">' +
       _esc(label) + ' (' + ids.length + ')</div><ol>' +
@@ -1034,7 +1042,7 @@ window.GA_Narrators = (function(){
         var extra = [r && r.full_name_ar && r.full_name_ar !== nm ? '<span dir="rtl" lang="ar">' + _esc(r.full_name_ar) + '</span>' : '',
                      _esc(_deathText(r))].filter(Boolean).join(' · ');
         return '<li><a href="#" dir="auto" onclick="event.stopPropagation();event.preventDefault();' +
-          _openCall(id) + ';return false;">' + _esc(nm) + '</a>' + (extra ? ' <span style="color:var(--ip-muted)">— ' + extra + '</span>' : '') + '</li>';
+          _openCall(id) + ';return false;">' + _esc(nm) + (isDoubt(id) ? '*' : '') + '</a>' + (extra ? ' <span style="color:var(--ip-muted)">— ' + extra + '</span>' : '') + '</li>';
       }).join('') + '</ol></div>';
   }
 
@@ -1077,7 +1085,7 @@ window.GA_Narrators = (function(){
   GRAPH_SHOW['F0164|arees-14212-abdullah-bin-saraqa-al-azdi'] = 1;
   GRAPH_SHOW['arees-11560-abd-al-wahd-bin-aymn|arees-20191-khallad-bin-yahya-bin-safwan'] = 1;
   GRAPH_SHOW['arees-28624-al-walid-bin-mazyad|arees-38288-al-abbas-bin-al-walid-bin-mazyad'] = 1;
-  GRAPH_SHOW['arees-617-ar-rubbayi-bint-mu-awwidh-bin-afra|arees-11158-khalid-bin-dhkwan'] = 1;
+  GRAPH_SHOW['F0453|arees-11158-khalid-bin-dhkwan'] = 1;
   GRAPH_SHOW['arees-15223-shbyb-bin-bashr|arees-20241-al-dahhak-bin-mukhlad-abu-asim-al-nabil'] = 1;
   GRAPH_SHOW['arees-11041-malik-al-ashtar|arees-10730-abu-hsan-al-a-rj'] = 1;
   GRAPH_SHOW['arees-10793-abd-h-bin-abi-lbabh|F1329'] = 1;
@@ -1086,6 +1094,8 @@ window.GA_Narrators = (function(){
     var key = teacherId + '|' + studentId;
     if(GRAPH_SHOW[key]) return false;
     if(GRAPH_HOLD[key]) return true;
+    // A link that scholars dispute is shown with its mark and text, not hidden: the text gives the dates too.
+    if(_doubt[key]) return false;
     var t = _personRec(teacherId), s = _personRec(studentId);
     var td = t && t.death_date_hijri, sd = s && s.death_date_hijri;
     if(typeof td === 'number' && typeof sd === 'number' && sd < td - IMPOSSIBLE_GAP) return true;
@@ -1141,6 +1151,11 @@ window.GA_Narrators = (function(){
     sAll.forEach(function(id){ inS[id] = 1; });
     var mutual = tAll.filter(function(id){ return inS[id]; });
     var sOnly  = sAll.filter(function(id){ return !inT[id]; });
+    var tDoubt = function(id){ return _doubt[id + '|' + g.me] || ''; };   // id teaches me
+    var sDoubt = function(id){ return _doubt[g.me + '|' + id] || ''; };   // I teach id
+    var nameOf = function(id){ var r = _personRec(id); return r ? (r.famous || r.full || r.full_name_ar || id) : id; };
+    var doubtRows = tAll.filter(tDoubt).map(function(id){ return [nameOf(id) + ' → ' + nameOf(g.me), tDoubt(id)]; })
+      .concat(sAll.filter(sDoubt).map(function(id){ return [nameOf(g.me) + ' → ' + nameOf(id), sDoubt(id)]; }));
     var st = _graphOpen[g.me] || {};
     var tShow = st.t ? tAll : tAll.slice(0, GRAPH_FIRST);
     var sShow = st.s ? sOnly : sOnly.slice(0, GRAPH_FIRST);
@@ -1155,12 +1170,12 @@ window.GA_Narrators = (function(){
       '<div class="nr-g-body">' +
         '<svg class="nr-g-lines" aria-hidden="true"></svg>' +
         MIDHTML +
-        '<div class="nr-g-col nr-g-t"><div class="nr-g-head">Teachers ' + tAll.length + '</div>' + tShow.map(function(id){ return _nodeHtml(id, 't', !!inS[id]); }).join('') +
+        '<div class="nr-g-col nr-g-t"><div class="nr-g-head">Teachers ' + tAll.length + '</div>' + tShow.map(function(id){ return _nodeHtml(id, 't', !!inS[id], !!(tDoubt(id) || (inS[id] && sDoubt(id)))); }).join('') +
           (tAll.length > GRAPH_FIRST
             ? '<button type="button" class="nr-g-more" onclick="event.stopPropagation();window.GA_Narrators._graphToggle(\'' +
               _jsq(g.me) + '\',\'t\')">' + (st.t ? 'Show first ' + GRAPH_FIRST : 'Show all ' + tAll.length) + '</button>' : '') +
         '</div>' +
-        '<div class="nr-g-col nr-g-s"><div class="nr-g-head">Students ' + sAll.length + '</div>' + sShow.map(function(id){ return _nodeHtml(id, 's', false); }).join('') +
+        '<div class="nr-g-col nr-g-s"><div class="nr-g-head">Students ' + sAll.length + '</div>' + sShow.map(function(id){ return _nodeHtml(id, 's', false, !!sDoubt(id)); }).join('') +
           (sOnly.length > GRAPH_FIRST
             ? '<button type="button" class="nr-g-more" onclick="event.stopPropagation();window.GA_Narrators._graphToggle(\'' +
               _jsq(g.me) + '\',\'s\')">' + (st.s ? 'Show first ' + GRAPH_FIRST : 'Show all ' + sAll.length + (mutual.length ? ' (' + mutual.length + ' ⇄ on teachers side)' : '')) + '</button>' : '') +
@@ -1174,10 +1189,17 @@ window.GA_Narrators = (function(){
         (dropped ? ' ' + dropped + ' listed ' + (dropped === 1 ? 'link is' : 'links are') +
           ' not shown: the recorded dates do not fit (being checked).' : '') +
       '</div>' +
+      (doubtRows.length
+        ? '<div class="nr-g-key"><svg width="26" height="6" aria-hidden="true"><path d="M0,3 H26" stroke="rgba(160,174,192,.6)" stroke-width="2"/></svg> thick line: a link in our sources. ' +
+          '<svg width="26" height="6" aria-hidden="true"><path d="M0,3 H26" stroke="#D9A066" stroke-width="1.5" stroke-dasharray="5 4"/></svg> dashed line and * : scholars doubt or dispute this link.</div>' +
+          '<details class="nr-g-list nr-g-doubt"><summary>* Who says what (' + doubtRows.length + ')</summary>' +
+          doubtRows.map(function(q){ return '<p style="margin:6px 0 8px;line-height:1.55"><strong dir="auto">* ' + _esc(q[0]) + '</strong><br>' + _esc(q[1]) + '</p>'; }).join('') +
+          '</details>'
+        : '') +
       '<details class="nr-g-list"><summary>Full list as text</summary>' +
-        _listHtml(tAll, 'Teachers') + _listHtml(sAll, 'Students') +
+        _listHtml(tAll, 'Teachers', tDoubt) + _listHtml(sAll, 'Students', sDoubt) +
       '</details>' +
-      '<div class="nr-g-src">Links: the muslimscholars.info narrator register, plus the teacher lists on main-figure cards. Dates in CE, AH in brackets.</div>' +
+      '<div class="nr-g-src">A link means that one is named as reporting from the other, in a hadith chain of the six main books, in the muslimscholars.info narrator register, or in the teacher lists on main-figure cards. It does not prove that they met. Scholars differ on some links. The ones we know of are marked *; there may be more. Dates in CE, AH in brackets.</div>' +
       '</div>';
     return html;
   }
@@ -1196,7 +1218,7 @@ window.GA_Narrators = (function(){
     var col = 'rgba(160,174,192,.45)';
     var acc = 'rgba(143,179,176,.9)';
     var parts = ['<defs>' +
-      '<marker id="nrgA" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="6" markerHeight="6" orient="auto-start-reverse">' +
+      '<marker id="nrgA" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="7" markerHeight="7" markerUnits="userSpaceOnUse" orient="auto-start-reverse">' +
       '<path d="M0,0 L8,4 L0,8 z" fill="' + acc + '"/></marker></defs>'];
     var mcx = m.left - b.left + m.width / 2, my = m.bottom - b.top;
     root.querySelectorAll('.nr-g-node').forEach(function(n){
@@ -1204,6 +1226,7 @@ window.GA_Narrators = (function(){
       var y = r.top - b.top + Math.min(r.height / 2, 14);
       var kind = n.getAttribute('data-kind');
       var both = n.getAttribute('data-both') === '1';
+      var doubt = n.getAttribute('data-doubt') === '1';
       // Lines drop from under the centre box down the middle gutter, then
       // turn into the side of the node that faces the gutter.
       var nodeLeft = (r.left + r.width / 2) < (m.left + m.width / 2);
@@ -1213,7 +1236,7 @@ window.GA_Narrators = (function(){
       // Path runs centre -> node. Student: arrow at node end. Teacher: arrow at centre end.
       var mk = both ? ' marker-start="url(#nrgA)" marker-end="url(#nrgA)"'
              : (kind === 's' ? ' marker-end="url(#nrgA)"' : ' marker-start="url(#nrgA)"');
-      parts.push('<path d="' + d + '" fill="none" stroke="' + (both ? acc : col) + '" stroke-width="1"' + mk + '/>');
+      parts.push('<path d="' + d + '" fill="none" stroke="' + (doubt ? '#D9A066' : both ? acc : col) + '" stroke-width="' + (doubt ? '1.5" stroke-dasharray="5 4' : '2') + '"' + mk + '/>');
     });
     svg.setAttribute('viewBox', '0 0 ' + b.width + ' ' + b.height);
     svg.setAttribute('width', b.width);

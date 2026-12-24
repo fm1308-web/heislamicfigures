@@ -18,8 +18,7 @@
 ],
 "hadith_narrations_count": 4,
 "hadith_source_collections": [
-"abu-dawood",
-"al-tirmidhi"
+"abu-dawood"
 ],
 "hadith_narrated": [
 {
@@ -88,7 +87,7 @@
 "dob_s": "c. 731 CE (estimated)",
 "teachers_links": {},
 "students_links": {},
-"hadith_chain_count": 4,
+"hadith_chain_count": 1,
 "hadith_narrated_count": 0,
 "tier_research": "C",
 "bio_sourced": true
@@ -134,7 +133,7 @@
 "ref": "508"
 }
 ],
-"citations_in_chains": 1,
+"citations_in_chains": 0,
 "city": "Basra",
 "bio": "Al-Mizzi's Tahdhib al-Kamal (islamweb edition) has a distinguishing entry for Muhammad ibn al-Mughira al-Qurashi, Abu 'Ali al-Basri, a seller of Sabiri cloth and a client of 'Uthman. He narrated from Hawshab, a companion of al-Hasan al-Basri, and Musa ibn Isma'il narrated from him. Ibn Hibban listed him in al-Thiqat. No death year is given.",
 "bio_full_source": "https://www.islamweb.net/ar/library/content/1001/6821/",
@@ -162,8 +161,7 @@
 "hadith_narrated_count": 0,
 "hadith_source_collections": [],
 "tier_research": "C",
-"bio_sourced": true,
-"register_note": "None of this person's narrations appear in the 39 hadith collections held here; the entry comes from the classical narrator registers."
+"bio_sourced": true
 },
 {
 "slug": "arees-24423-al-mstmr-al-najy-balnwn",
@@ -201,7 +199,7 @@
 "ref": "527"
 }
 ],
-"citations_in_chains": 1,
+"citations_in_chains": 0,
 "bio": "Al-Mizzi's Tahdhib al-Kamal (islamweb edition) has a short entry for al-Mustamirr al-Naji, father of Ibrahim ibn al-Mustamirr al-'Uruqi al-Basri. The page summary links him with 'Ubays ibn Maymun al-Taymi and notes his hadith is given in another narrator's entry. No death year is given.",
 "bio_full_source": "https://www.islamweb.net/ar/library/content/1001/7125/",
 "classif": [
@@ -221,13 +219,12 @@
 "hadith_source_collections": [],
 "tier_research": "C",
 "bio_sourced": true,
-"register_note": "None of this person's narrations appear in the 39 hadith collections held here; the entry comes from the classical narrator registers.",
 "famous_register": "al-Mstmr al-Najy Balnwn",
 "name_respelled": "from Arabic, high confidence — dropped note \"bil-nun\""
 },
 {
 "slug": "arees-24425-mas-ud-bin-wasl",
-"tier": "C",
+"tier": "B",
 "arees_id": 24425,
 "famous": "Mas'ud bin Wasl",
 "type": "Narrator",
@@ -292,16 +289,17 @@
 "dob_s": "c. 751 CE (estimated)",
 "teachers_links": {},
 "students_links": {},
-"hadith_chain_count": 0,
+"hadith_chain_count": 1,
 "hadith_narrated_count": 0,
-"hadith_source_collections": [],
+"hadith_source_collections": [
+"ibn-e-majah"
+],
 "tier_research": "C",
-"bio_sourced": true,
-"register_note": "None of this person's narrations appear in the 39 hadith collections held here; the entry comes from the classical narrator registers."
+"bio_sourced": true
 },
 {
 "slug": "arees-24443-al-mufadl-bin-fadala-bin-abi-umayya",
-"tier": "C",
+"tier": "B",
 "arees_id": 24443,
 "famous": "al-Mufadl bin Fadala bin Abi Umayya",
 "type": "Narrator",
@@ -342,7 +340,7 @@
 "ref": "544"
 }
 ],
-"citations_in_chains": 1,
+"citations_in_chains": 2,
 "city": "Basra",
 "bio": "Al-Mizzi's Tahdhib al-Kamal names him al-Mufaddal ibn Fadala ibn Abi Umayya al-Qurashi, Abu Malik al-Basri, brother of al-Mubarak ibn Fadala and a client of the family of 'Umar ibn al-Khattab. He narrates in Abu Dawud, al-Tirmidhi and Ibn Majah, and the entry quotes al-Khatib calling him 'a truthful shaykh' (shaykh saduq). No death year is given.",
 "bio_full_source": "https://shamela.ws/book/3722/15389",
@@ -374,12 +372,14 @@
 "Fadala bin Abi Umayya": "arees-17421-fadala-bin-abi-umayya"
 },
 "students_links": {},
-"hadith_chain_count": 0,
+"hadith_chain_count": 2,
 "hadith_narrated_count": 0,
-"hadith_source_collections": [],
+"hadith_source_collections": [
+"abu-dawood",
+"al-tirmidhi"
+],
 "tier_research": "C",
-"bio_sourced": true,
-"register_note": "None of this person's narrations appear in the 39 hadith collections held here; the entry comes from the classical narrator registers."
+"bio_sourced": true
 },
 {
 "slug": "arees-24460-nhshl-bin-sa-id-bin-wrdan",
@@ -424,7 +424,7 @@
 "ref": "566"
 }
 ],
-"citations_in_chains": 1,
+"citations_in_chains": 0,
 "city": "Basra",
 "bio": "Al-Mizzi's Tahdhib al-Kamal (islamweb edition) names him Nahshal ibn Sa'id ibn Wardan al-Qurashi al-Wardani, of Basran origin, also called Abu Sa'id or al-Tirmidhi. The entry records him as weak in hadith, and says Abu Dawud al-Tayalisi and Ishaq ibn Rahwayh called him a liar. Ibn Majah includes his reports. No death year is given.",
 "bio_full_source": "https://www.islamweb.net/ar/library/content/1001/7766/",
@@ -449,13 +449,12 @@
 "hadith_source_collections": [],
 "tier_research": "C",
 "bio_sourced": true,
-"register_note": "None of this person's narrations appear in the 39 hadith collections held here; the entry comes from the classical narrator registers.",
 "famous_register": "Nhshl bin Sa'id bin Wrdan",
 "name_respelled": "from Arabic, high confidence"
 },
 {
 "slug": "arees-24495-yahya-bin-amr-bin-malik",
-"tier": "B",
+"tier": "C",
 "arees_id": 24495,
 "famous": "Yahya bin 'Amr bin Malik",
 "type": "Narrator",
@@ -471,9 +470,7 @@
 "arees-24495-yahya-bin-amr-bin-malik"
 ],
 "hadith_narrations_count": 1,
-"hadith_source_collections": [
-"al-tirmidhi"
-],
+"hadith_source_collections": [],
 "hadith_narrated": [
 {
 "book": "Jami' al-Tirmidhi",
@@ -504,7 +501,7 @@
 "core_slug": "F0793",
 "core_famous": "Itban bin Malik bin 'Amr"
 },
-"citations_in_chains": 1,
+"citations_in_chains": 0,
 "city": "Basra",
 "bio": "Al-Mizzi's Tahdhib al-Kamal lists him as Yahya ibn 'Amr ibn Malik al-Nukri of Basra, marked as a narrator in al-Tirmidhi, narrating from his father. The entry gives a chain for a hadith on the Prophet forbidding domestic donkey meat at Khaybar. No death year is given.",
 "bio_full_source": "https://shamela.ws/book/3722/17026",
@@ -523,14 +520,14 @@
 "dob_s": "c. 712 CE (estimated)",
 "teachers_links": {},
 "students_links": {},
-"hadith_chain_count": 1,
+"hadith_chain_count": 0,
 "hadith_narrated_count": 0,
 "tier_research": "C",
 "bio_sourced": true
 },
 {
 "slug": "arees-24500-yahya-bin-maymun-bin-ata-a",
-"tier": "B",
+"tier": "C",
 "arees_id": 24500,
 "famous": "Yahya bin Maymun bin Ata'a",
 "type": "Narrator",
@@ -547,10 +544,7 @@
 "arees-24500-yahya-bin-maymun-bin-ata-a"
 ],
 "hadith_narrations_count": 2,
-"hadith_source_collections": [
-"abu-dawood",
-"sunan-nasai"
-],
+"hadith_source_collections": [],
 "hadith_narrated": [
 {
 "book": "Sunan Abi Da'ud",
@@ -593,7 +587,7 @@
 "ref": "597"
 }
 ],
-"citations_in_chains": 1,
+"citations_in_chains": 0,
 "dod": 806,
 "_dodFromAH": true,
 "dob": 741,
@@ -601,9 +595,9 @@
 "dob_s": "c. 741 CE (estimated)",
 "teachers_links": {},
 "students_links": {},
-"hadith_chain_count": 2,
+"hadith_chain_count": 0,
 "hadith_narrated_count": 0,
-"bio_auto": "Named as a transmitter in 2 hadith across 2 collections (Abu Dawud, Nasa'i). A narrator of the generation after the Successors. Death year recorded as 190 AH. Entry 24500 at muslimscholars.info.",
+"bio_auto": "Listed in the classical narrator registers; no hadith held here has been matched to this person. A narrator of the generation after the Successors. Death year recorded as 190 AH. Entry 24500 at muslimscholars.info.",
 "tier_research": "C",
 "bio_sourced": false
 },
@@ -653,7 +647,7 @@
 "ref": "610"
 }
 ],
-"citations_in_chains": 1,
+"citations_in_chains": 0,
 "city": "Basra",
 "bio": "Al-Mizzi's Tahdhib al-Kamal names him Yusuf ibn Khalid ibn 'Umayr al-Samti, Abu Khalid al-Basri, father of Khalid ibn Yusuf al-Samti. It quotes Yahya ibn Ma'in calling him weak and a bad man from whom no good narrator transmits. It quotes Abu Musa Muhammad ibn al-Muthanna that he died in 189 AH (continuation page https://shamela.ws/book/3722/17539).",
 "bio_full_source": "https://shamela.ws/book/3722/17536",
@@ -686,8 +680,7 @@
 "hadith_narrated_count": 0,
 "hadith_source_collections": [],
 "tier_research": "B",
-"bio_sourced": true,
-"register_note": "None of this person's narrations appear in the 39 hadith collections held here; the entry comes from the classical narrator registers."
+"bio_sourced": true
 },
 {
 "slug": "arees-36-sa-d-ibn-ar-rabi",
@@ -745,8 +738,7 @@
 "hadith_narrated_count": 0,
 "hadith_source_collections": [],
 "tier_research": "B",
-"bio_sourced": true,
-"register_note": "None of this person's narrations appear in the 39 hadith collections held here; the entry comes from the classical narrator registers."
+"bio_sourced": true
 },
 {
 "slug": "arees-64-liala-bint-abi-hathmah",
@@ -802,8 +794,7 @@
 "hadith_narrated_count": 0,
 "hadith_source_collections": [],
 "tier_research": "C",
-"bio_sourced": true,
-"register_note": "None of this person's narrations appear in the 39 hadith collections held here; the entry comes from the classical narrator registers."
+"bio_sourced": true
 },
 {
 "slug": "arees-65-sehlah-bint-suhayl",
@@ -857,8 +848,7 @@
 "hadith_narrated_count": 0,
 "hadith_source_collections": [],
 "tier_research": "C",
-"bio_sourced": true,
-"register_note": "None of this person's narrations appear in the 39 hadith collections held here; the entry comes from the classical narrator registers."
+"bio_sourced": true
 },
 {
 "slug": "arees-67-al-nahdiya",
@@ -890,10 +880,9 @@
 "hadith_chain_count": 0,
 "hadith_narrated_count": 0,
 "hadith_source_collections": [],
-"bio_auto": "Recorded in the classical narrator registers; none of his hadith appear in the 39 collections held here. Listed among the Companions. No recorded death year survives; the timeline position is an estimate. Entry 67 at muslimscholars.info.",
+"bio_auto": "Listed in the classical narrator registers; no hadith held here has been matched to this person. Listed among the Companions. No recorded death year survives; the timeline position is an estimate. Entry 67 at muslimscholars.info.",
 "tier_research": "C",
-"bio_sourced": false,
-"register_note": "None of this person's narrations appear in the 39 hadith collections held here; the entry comes from the classical narrator registers."
+"bio_sourced": false
 },
 {
 "slug": "arees-75-ruqayqa-bint-abi-sayfi-bin-hashim",
@@ -955,8 +944,7 @@
 "hadith_narrated_count": 0,
 "hadith_source_collections": [],
 "tier_research": "C",
-"bio_sourced": true,
-"register_note": "None of this person's narrations appear in the 39 hadith collections held here; the entry comes from the classical narrator registers."
+"bio_sourced": true
 },
 {
 "slug": "arees-80-najiyah-atika-fakhta-bint-al-walid",
@@ -996,8 +984,7 @@
 "hadith_narrated_count": 0,
 "hadith_source_collections": [],
 "tier_research": "C",
-"bio_sourced": true,
-"register_note": "None of this person's narrations appear in the 39 hadith collections held here; the entry comes from the classical narrator registers."
+"bio_sourced": true
 },
 {
 "slug": "arees-81-qaraybah-bint-abi-umayyah-al-sugra",
@@ -1047,8 +1034,7 @@
 "hadith_narrated_count": 0,
 "hadith_source_collections": [],
 "tier_research": "C",
-"bio_sourced": true,
-"register_note": "None of this person's narrations appear in the 39 hadith collections held here; the entry comes from the classical narrator registers."
+"bio_sourced": true
 },
 {
 "slug": "arees-92-umamah-bint-zainab",
@@ -1098,10 +1084,9 @@
 "hadith_chain_count": 0,
 "hadith_narrated_count": 0,
 "hadith_source_collections": [],
-"bio_auto": "Recorded in the classical narrator registers; none of his hadith appear in the 39 collections held here. Listed among the Companions. Death year recorded as 66 AH. Entry 92 at muslimscholars.info.",
+"bio_auto": "Listed in the classical narrator registers; no hadith held here has been matched to this person. Listed among the Companions. Death year recorded as 66 AH. Entry 92 at muslimscholars.info.",
 "tier_research": "C",
-"bio_sourced": false,
-"register_note": "None of this person's narrations appear in the 39 hadith collections held here; the entry comes from the classical narrator registers."
+"bio_sourced": false
 },
 {
 "slug": "arees-93-umm-hakim",
@@ -1152,8 +1137,7 @@
 "hadith_narrated_count": 0,
 "hadith_source_collections": [],
 "tier_research": "C",
-"bio_sourced": true,
-"register_note": "None of this person's narrations appear in the 39 hadith collections held here; the entry comes from the classical narrator registers."
+"bio_sourced": true
 },
 {
 "slug": "arees-109-bukayr-bin-shaddakh-al-laithi",
@@ -1189,8 +1173,7 @@
 "hadith_narrated_count": 0,
 "hadith_source_collections": [],
 "tier_research": "C",
-"bio_sourced": true,
-"register_note": "None of this person's narrations appear in the 39 hadith collections held here; the entry comes from the classical narrator registers."
+"bio_sourced": true
 },
 {
 "slug": "arees-118-ja-far-ibn-abi-sufyan",
@@ -1248,8 +1231,7 @@
 "hadith_narrated_count": 0,
 "hadith_source_collections": [],
 "tier_research": "B",
-"bio_sourced": true,
-"register_note": "None of this person's narrations appear in the 39 hadith collections held here; the entry comes from the classical narrator registers."
+"bio_sourced": true
 },
 {
 "slug": "arees-126-zinira",
@@ -1286,8 +1268,7 @@
 "hadith_narrated_count": 0,
 "hadith_source_collections": [],
 "tier_research": "C",
-"bio_sourced": true,
-"register_note": "None of this person's narrations appear in the 39 hadith collections held here; the entry comes from the classical narrator registers."
+"bio_sourced": true
 },
 {
 "slug": "arees-127-abdur-rahman-ibn-shaddad",
@@ -1327,8 +1308,7 @@
 "hadith_narrated_count": 0,
 "hadith_source_collections": [],
 "tier_research": "C",
-"bio_sourced": true,
-"register_note": "None of this person's narrations appear in the 39 hadith collections held here; the entry comes from the classical narrator registers."
+"bio_sourced": true
 },
 {
 "slug": "arees-129-malik-bin-mas-ud-bin-badiy",
@@ -1382,8 +1362,7 @@
 "hadith_narrated_count": 0,
 "hadith_source_collections": [],
 "tier_research": "C",
-"bio_sourced": true,
-"register_note": "None of this person's narrations appear in the 39 hadith collections held here; the entry comes from the classical narrator registers."
+"bio_sourced": true
 },
 {
 "slug": "arees-131-abdullah-abd-rabb-bin-haq",
@@ -1429,8 +1408,7 @@
 "hadith_narrated_count": 0,
 "hadith_source_collections": [],
 "tier_research": "C",
-"bio_sourced": true,
-"register_note": "None of this person's narrations appear in the 39 hadith collections held here; the entry comes from the classical narrator registers."
+"bio_sourced": true
 },
 {
 "slug": "arees-134-amina-bint-amr-bin-harb",
@@ -1470,8 +1448,7 @@
 "hadith_narrated_count": 0,
 "hadith_source_collections": [],
 "tier_research": "C",
-"bio_sourced": true,
-"register_note": "None of this person's narrations appear in the 39 hadith collections held here; the entry comes from the classical narrator registers."
+"bio_sourced": true
 },
 {
 "slug": "arees-137-jariyya-bint-amr-bin-mu-mil",
@@ -1521,8 +1498,7 @@
 "hadith_narrated_count": 0,
 "hadith_source_collections": [],
 "tier_research": "C",
-"bio_sourced": true,
-"register_note": "None of this person's narrations appear in the 39 hadith collections held here; the entry comes from the classical narrator registers."
+"bio_sourced": true
 },
 {
 "slug": "arees-140-abdullah-bin-abi-umayyah",
@@ -1553,10 +1529,9 @@
 "hadith_chain_count": 0,
 "hadith_narrated_count": 0,
 "hadith_source_collections": [],
-"bio_auto": "Recorded in the classical narrator registers; none of his hadith appear in the 39 collections held here. Listed among the Companions. Death year recorded as 8 AH. Entry 140 at muslimscholars.info.",
+"bio_auto": "Listed in the classical narrator registers; no hadith held here has been matched to this person. Listed among the Companions. Death year recorded as 8 AH. Entry 140 at muslimscholars.info.",
 "tier_research": "C",
-"bio_sourced": false,
-"register_note": "None of this person's narrations appear in the 39 hadith collections held here; the entry comes from the classical narrator registers."
+"bio_sourced": false
 },
 {
 "slug": "arees-141-lubaba-sughra-bint-al-harith",
@@ -1606,10 +1581,7 @@
 "students_links": {},
 "hadith_chain_count": 0,
 "hadith_narrated_count": 0,
-"hadith_source_collections": [
-"abu-dawood",
-"ibn-e-majah"
-],
+"hadith_source_collections": [],
 "merged_from": [
 "arees-17635-lbabh-bint-al-harith-trwa-an"
 ],
@@ -1622,8 +1594,7 @@
 }
 ],
 "tier_research": "C",
-"bio_sourced": true,
-"register_note": "None of this person's narrations appear in the 39 hadith collections held here; the entry comes from the classical narrator registers."
+"bio_sourced": true
 },
 {
 "slug": "arees-142-ziyad-bin-ka-b-bin-amr",
@@ -1674,8 +1645,7 @@
 "hadith_narrated_count": 0,
 "hadith_source_collections": [],
 "tier_research": "C",
-"bio_sourced": true,
-"register_note": "None of this person's narrations appear in the 39 hadith collections held here; the entry comes from the classical narrator registers."
+"bio_sourced": true
 },
 {
 "slug": "arees-143-muhammad-bin-abu-hudhayfah-ibn-utbah",
@@ -1727,8 +1697,7 @@
 "hadith_narrated_count": 0,
 "hadith_source_collections": [],
 "tier_research": "C",
-"bio_sourced": true,
-"register_note": "None of this person's narrations appear in the 39 hadith collections held here; the entry comes from the classical narrator registers."
+"bio_sourced": true
 },
 {
 "slug": "arees-146-buzay-a-bint-abi-kharija-bin-aws",
@@ -1778,8 +1747,7 @@
 "hadith_narrated_count": 0,
 "hadith_source_collections": [],
 "tier_research": "C",
-"bio_sourced": true,
-"register_note": "None of this person's narrations appear in the 39 hadith collections held here; the entry comes from the classical narrator registers."
+"bio_sourced": true
 },
 {
 "slug": "arees-153-mandwas-bint-ubada-b-dulaim",
@@ -1829,8 +1797,7 @@
 "hadith_narrated_count": 0,
 "hadith_source_collections": [],
 "tier_research": "C",
-"bio_sourced": true,
-"register_note": "None of this person's narrations appear in the 39 hadith collections held here; the entry comes from the classical narrator registers."
+"bio_sourced": true
 },
 {
 "slug": "arees-154-layla-bint-ubada-b-dulaim",
@@ -1880,8 +1847,7 @@
 "hadith_narrated_count": 0,
 "hadith_source_collections": [],
 "tier_research": "C",
-"bio_sourced": true,
-"register_note": "None of this person's narrations appear in the 39 hadith collections held here; the entry comes from the classical narrator registers."
+"bio_sourced": true
 },
 {
 "slug": "arees-155-fukayha-bint-ubayd-b-dulaim",
@@ -1931,8 +1897,7 @@
 "hadith_narrated_count": 0,
 "hadith_source_collections": [],
 "tier_research": "C",
-"bio_sourced": true,
-"register_note": "None of this person's narrations appear in the 39 hadith collections held here; the entry comes from the classical narrator registers."
+"bio_sourced": true
 },
 {
 "slug": "arees-159-malik-bin-al-dukhsham",
@@ -1983,8 +1948,7 @@
 "hadith_narrated_count": 0,
 "hadith_source_collections": [],
 "tier_research": "C",
-"bio_sourced": true,
-"register_note": "None of this person's narrations appear in the 39 hadith collections held here; the entry comes from the classical narrator registers."
+"bio_sourced": true
 },
 {
 "slug": "arees-160-al-furay-a-bint-malik-bin-al-dukhsham",
@@ -2034,8 +1998,7 @@
 "hadith_narrated_count": 0,
 "hadith_source_collections": [],
 "tier_research": "C",
-"bio_sourced": true,
-"register_note": "None of this person's narrations appear in the 39 hadith collections held here; the entry comes from the classical narrator registers."
+"bio_sourced": true
 },
 {
 "slug": "arees-161-qurratu-l-ayn-bint-ubada-bin-nadla",
@@ -2085,8 +2048,7 @@
 "hadith_narrated_count": 0,
 "hadith_source_collections": [],
 "tier_research": "C",
-"bio_sourced": true,
-"register_note": "None of this person's narrations appear in the 39 hadith collections held here; the entry comes from the classical narrator registers."
+"bio_sourced": true
 },
 {
 "slug": "arees-162-al-fa-rah-bint-abi-sufyan",
@@ -2126,8 +2088,7 @@
 "hadith_narrated_count": 0,
 "hadith_source_collections": [],
 "tier_research": "C",
-"bio_sourced": true,
-"register_note": "None of this person's narrations appear in the 39 hadith collections held here; the entry comes from the classical narrator registers."
+"bio_sourced": true
 },
 {
 "slug": "arees-164-talib-ibn-abi-talib",
@@ -2159,10 +2120,9 @@
 "hadith_chain_count": 0,
 "hadith_narrated_count": 0,
 "hadith_source_collections": [],
-"bio_auto": "Recorded in the classical narrator registers; none of his hadith appear in the 39 collections held here. Listed among the Companions. No recorded death year survives; the timeline position is an estimate. Entry 164 at muslimscholars.info.",
+"bio_auto": "Listed in the classical narrator registers; no hadith held here has been matched to this person. Listed among the Companions. No recorded death year survives; the timeline position is an estimate. Entry 164 at muslimscholars.info.",
 "tier_research": "C",
-"bio_sourced": false,
-"register_note": "None of this person's narrations appear in the 39 hadith collections held here; the entry comes from the classical narrator registers."
+"bio_sourced": false
 },
 {
 "slug": "arees-175-amir-ibn-abi-waqqas",
@@ -2213,8 +2173,7 @@
 "hadith_narrated_count": 0,
 "hadith_source_collections": [],
 "tier_research": "C",
-"bio_sourced": true,
-"register_note": "None of this person's narrations appear in the 39 hadith collections held here; the entry comes from the classical narrator registers."
+"bio_sourced": true
 },
 {
 "slug": "arees-178-ghaziyya-bint-sa-d-ibn-khalifa",
@@ -2264,8 +2223,7 @@
 "hadith_narrated_count": 0,
 "hadith_source_collections": [],
 "tier_research": "C",
-"bio_sourced": true,
-"register_note": "None of this person's narrations appear in the 39 hadith collections held here; the entry comes from the classical narrator registers."
+"bio_sourced": true
 },
 {
 "slug": "arees-179-abdullah-ibn-al-harith",
@@ -2310,10 +2268,9 @@
 "hadith_chain_count": 0,
 "hadith_narrated_count": 0,
 "hadith_source_collections": [],
-"bio_auto": "Recorded in the classical narrator registers; none of his hadith appear in the 39 collections held here. Listed among the Companions. Death year recorded as 2 AH. Entry 179 at muslimscholars.info.",
+"bio_auto": "Listed in the classical narrator registers; no hadith held here has been matched to this person. Listed among the Companions. Death year recorded as 2 AH. Entry 179 at muslimscholars.info.",
 "tier_research": "C",
-"bio_sourced": false,
-"register_note": "None of this person's narrations appear in the 39 hadith collections held here; the entry comes from the classical narrator registers."
+"bio_sourced": false
 },
 {
 "slug": "arees-186-umm-kulthum-bint-amr-jarwal",
@@ -2346,8 +2303,7 @@
 "hadith_narrated_count": 0,
 "hadith_source_collections": [],
 "tier_research": "C",
-"bio_sourced": true,
-"register_note": "None of this person's narrations appear in the 39 hadith collections held here; the entry comes from the classical narrator registers."
+"bio_sourced": true
 },
 {
 "slug": "arees-188-umm-ubays",
@@ -2375,10 +2331,9 @@
 "hadith_chain_count": 0,
 "hadith_narrated_count": 0,
 "hadith_source_collections": [],
-"bio_auto": "Recorded in the classical narrator registers; none of his hadith appear in the 39 collections held here. Listed among the Companions. No recorded death year survives; the timeline position is an estimate. Entry 188 at muslimscholars.info.",
+"bio_auto": "Listed in the classical narrator registers; no hadith held here has been matched to this person. Listed among the Companions. No recorded death year survives; the timeline position is an estimate. Entry 188 at muslimscholars.info.",
 "tier_research": "C",
-"bio_sourced": false,
-"register_note": "None of this person's narrations appear in the 39 hadith collections held here; the entry comes from the classical narrator registers."
+"bio_sourced": false
 },
 {
 "slug": "arees-190-urwah-ibn-mas-ud-al-thaqafi",
@@ -2442,8 +2397,7 @@
 "hadith_narrated_count": 0,
 "hadith_source_collections": [],
 "tier_research": "B",
-"bio_sourced": true,
-"register_note": "None of this person's narrations appear in the 39 hadith collections held here; the entry comes from the classical narrator registers."
+"bio_sourced": true
 },
 {
 "slug": "arees-193-mulayl-bin-wabara-bin-khalid",
@@ -2494,8 +2448,7 @@
 "hadith_narrated_count": 0,
 "hadith_source_collections": [],
 "tier_research": "C",
-"bio_sourced": true,
-"register_note": "None of this person's narrations appear in the 39 hadith collections held here; the entry comes from the classical narrator registers."
+"bio_sourced": true
 },
 {
 "slug": "arees-194-habiba-bint-mulayl-bin-wabara",
@@ -2545,8 +2498,7 @@
 "hadith_narrated_count": 0,
 "hadith_source_collections": [],
 "tier_research": "C",
-"bio_sourced": true,
-"register_note": "None of this person's narrations appear in the 39 hadith collections held here; the entry comes from the classical narrator registers."
+"bio_sourced": true
 },
 {
 "slug": "arees-195-bushra-bint-mulayl-bin-wabara",
@@ -2596,8 +2548,7 @@
 "hadith_narrated_count": 0,
 "hadith_source_collections": [],
 "tier_research": "C",
-"bio_sourced": true,
-"register_note": "None of this person's narrations appear in the 39 hadith collections held here; the entry comes from the classical narrator registers."
+"bio_sourced": true
 },
 {
 "slug": "arees-196-atikah-bint-zayd",
@@ -2653,8 +2604,7 @@
 "hadith_narrated_count": 0,
 "hadith_source_collections": [],
 "tier_research": "C",
-"bio_sourced": true,
-"register_note": "None of this person's narrations appear in the 39 hadith collections held here; the entry comes from the classical narrator registers."
+"bio_sourced": true
 },
 {
 "slug": "arees-199-jumanah-bint-abi-talib",
@@ -2704,8 +2654,7 @@
 "hadith_narrated_count": 0,
 "hadith_source_collections": [],
 "tier_research": "C",
-"bio_sourced": true,
-"register_note": "None of this person's narrations appear in the 39 hadith collections held here; the entry comes from the classical narrator registers."
+"bio_sourced": true
 },
 {
 "slug": "arees-201-basbas-bin-amr-bin-tha-laba",
@@ -2756,8 +2705,7 @@
 "hadith_narrated_count": 0,
 "hadith_source_collections": [],
 "tier_research": "C",
-"bio_sourced": true,
-"register_note": "None of this person's narrations appear in the 39 hadith collections held here; the entry comes from the classical narrator registers."
+"bio_sourced": true
 },
 {
 "slug": "arees-207-mahabba-bint-ar-rabi-ibn-amr",
@@ -2807,8 +2755,7 @@
 "hadith_narrated_count": 0,
 "hadith_source_collections": [],
 "tier_research": "C",
-"bio_sourced": true,
-"register_note": "None of this person's narrations appear in the 39 hadith collections held here; the entry comes from the classical narrator registers."
+"bio_sourced": true
 },
 {
 "slug": "arees-208-muhammad-bin-abdur-rahman",
@@ -2859,8 +2806,7 @@
 "hadith_narrated_count": 0,
 "hadith_source_collections": [],
 "tier_research": "C",
-"bio_sourced": true,
-"register_note": "None of this person's narrations appear in the 39 hadith collections held here; the entry comes from the classical narrator registers."
+"bio_sourced": true
 },
 {
 "slug": "arees-210-huzayla-bint-utba-ibn-amr",
@@ -2910,8 +2856,7 @@
 "hadith_narrated_count": 0,
 "hadith_source_collections": [],
 "tier_research": "C",
-"bio_sourced": true,
-"register_note": "None of this person's narrations appear in the 39 hadith collections held here; the entry comes from the classical narrator registers."
+"bio_sourced": true
 },
 {
 "slug": "arees-215-amra-bint-hazm-ibn-zayd",
@@ -2965,8 +2910,7 @@
 "hadith_narrated_count": 0,
 "hadith_source_collections": [],
 "tier_research": "C",
-"bio_sourced": true,
-"register_note": "None of this person's narrations appear in the 39 hadith collections held here; the entry comes from the classical narrator registers."
+"bio_sourced": true
 },
 {
 "slug": "arees-219-abu-umair-bin-abi-talha",
@@ -3006,8 +2950,7 @@
 "hadith_narrated_count": 0,
 "hadith_source_collections": [],
 "tier_research": "C",
-"bio_sourced": true,
-"register_note": "None of this person's narrations appear in the 39 hadith collections held here; the entry comes from the classical narrator registers."
+"bio_sourced": true
 },
 {
 "slug": "arees-220-umama-bint-as-samit",
@@ -3057,8 +3000,7 @@
 "hadith_narrated_count": 0,
 "hadith_source_collections": [],
 "tier_research": "C",
-"bio_sourced": true,
-"register_note": "None of this person's narrations appear in the 39 hadith collections held here; the entry comes from the classical narrator registers."
+"bio_sourced": true
 },
 {
 "slug": "arees-222-umm-khultum-bint-suhayl",
@@ -3114,7 +3056,6 @@
 "hadith_narrated_count": 0,
 "hadith_source_collections": [],
 "tier_research": "C",
-"bio_sourced": true,
-"register_note": "None of this person's narrations appear in the 39 hadith collections held here; the entry comes from the classical narrator registers."
+"bio_sourced": true
 }
 ]

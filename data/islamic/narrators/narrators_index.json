@@ -1,18 +1,18 @@
 {
  "version": "batch17-names-20261005",
- "count": 18100,
+ "count": 18051,
  "hidden": 245,
  "shards": {
-  "narrators_001.json": 500,
-  "narrators_002.json": 499,
-  "narrators_003.json": 500,
-  "narrators_004.json": 456,
-  "narrators_005.json": 500,
-  "narrators_006.json": 499,
-  "narrators_007.json": 467,
-  "narrators_008.json": 499,
-  "narrators_009.json": 499,
-  "narrators_010.json": 497,
+  "narrators_001.json": 488,
+  "narrators_002.json": 491,
+  "narrators_003.json": 496,
+  "narrators_004.json": 449,
+  "narrators_005.json": 497,
+  "narrators_006.json": 487,
+  "narrators_007.json": 463,
+  "narrators_008.json": 498,
+  "narrators_009.json": 497,
+  "narrators_010.json": 493,
   "narrators_011.json": 498,
   "narrators_012.json": 58,
   "narrators_013.json": 499,
@@ -42,13 +42,13 @@
   "narrators_037.json": 499,
   "narrators_038.json": 499,
   "narrators_039.json": 435,
-  "narrators_040.json": 485,
+  "narrators_040.json": 479,
   "narrators_041.json": 485,
-  "narrators_042.json": 57
+  "narrators_042.json": 71
  },
  "tiers": {
-  "B": 3710,
-  "C": 14119,
+  "B": 3481,
+  "C": 14325,
   "C-thin": 245
  }
 }

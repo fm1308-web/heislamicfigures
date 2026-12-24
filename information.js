@@ -36,6 +36,15 @@ window.InformationPanel = (function(){
   }
 
   // ── Live counts ──────────────────────────────────────────
+  function _verseTags(){
+    return _json('data/islamic/concepts/concept_tags_quran.json').then(function(d){
+      var seen = {}, n = 0;
+      Object.keys(d || {}).forEach(function(v){
+        (Array.isArray(d[v]) ? d[v] : []).forEach(function(it){ n++; seen[Array.isArray(it) ? it[0] : (it && (it.slug || it.concept_id))] = 1; });
+      });
+      return { links: n, concepts: Object.keys(seen).length };
+    });
+  }
   // Each loader resolves to a number, or null when the file can't be read.
   var COUNTS = {
     figures: function(){
@@ -63,6 +72,9 @@ window.InformationPanel = (function(){
     booksOpeniti: function(){
       return _json('data/openiti/books_openiti.json').then(function(d){ return ((d && d.books) || []).length; });
     },
+    // Quran verse links that passed the meaning check, and the concepts that have one.
+    verseLinks: function(){ return _verseTags().then(function(t){ return t.links; }); },
+    verseLinkConcepts: function(){ return _verseTags().then(function(t){ return t.concepts; }); },
     // Narrator records per tier — reads every shard, so only on the CHECKED page.
     narratorTiers: function(){
       var N = window.GA_Narrators;
@@ -146,6 +158,43 @@ window.InformationPanel = (function(){
     });
   }
 
+  // ── How this page is made ────────────────────────────────
+  // Short notes at the foot of every view page: what is special to that page first,
+  // then the lines that hold for all pages. Keep each line true for the page it is on.
+  var MADE = {
+    START:     'A concept chip is a study aid, not a ruling on what a verse means. Commentators differ: EXPLAIN has their books side by side.',
+    TIMELINE:  'A year marked △ is an estimate, used to place the person on the line. In the teachers and students graph on a card, a thick line is a link in our sources; a dashed line and an asterisk (*) mark a link that scholars doubt or dispute, and the card says who says what.',
+    YEAR:      'Some birth and death years are estimates. The person’s card on TIMELINE marks these with △.',
+    RELATIONS: 'A teacher or student link means that one is named as reporting or learning from the other. It does not prove that they met, and scholars differ on some links. The graph on a person’s card marks the ones we know of with a dashed line and an asterisk (*).',
+    FOLLOW:    'Each stop says how exact its date is (day, month, year or approximate) and names its source.',
+    STUDY:     'The slides, summaries and videos are study aids. They are not sources themselves.',
+    ERAS:      'Some birth and death years are estimates. The person’s card on TIMELINE marks these with △.',
+    EVENTS:    'Entries called “Deaths in …” were put together by computer from the death years on our own cards, and some of those years are estimates.',
+    THINK:     'A link between a person and an idea is a study aid. HIGH, MED and LOW say how strong the evidence is.',
+    MAP:       'A marker shows the main place on a person’s card, not every place they lived. Empire outlines are broad, not exact borders.',
+    ONE:       'A field with no data is left out, not filled in.',
+    EXPLAIN:   'Each tafsir gives the reading of its own author. They stand side by side, and none is preferred.'
+  };
+  var MADE_ALL = [
+    'What we do not know is left open or marked. It is not made up.',
+    'Where scholars, schools or traditions differ, we aim to show each view with who holds it. We prefer none.',
+    'Prophets and Companions are never shown in pictures.',
+    'Much of this was gathered, linked or written with AI help and can contain mistakes. Check what matters to you against the source. To tell us about a mistake: TOOLS → Report a problem (sign-in needed).'
+  ];
+  function _madeHtml(key){
+    var li = (MADE[key] ? [MADE[key]] : []).concat(MADE_ALL);
+    return '<div class="info-made"><h3>' + _esc(_t('How this page is made')) + '</h3><ul>' +
+      li.map(function(x){ return '<li>' + _esc(_t(x)) + '</li>'; }).join('') + '</ul></div>';
+  }
+  // Numbers inside a view's text: <span data-info-count="figures">…</span>, counted when the page opens.
+  function _fillCounts(){
+    _content.querySelectorAll('[data-info-count]').forEach(function(el){
+      var k = el.getAttribute('data-info-count');
+      if(!COUNTS[k]) return;
+      _count(k).then(function(n){ el.textContent = (n == null) ? _t('unavailable') : _num(n); });
+    });
+  }
+
   // ── View pages ───────────────────────────────────────────
   function _renderView(key){
     var seq = _renderSeq;
@@ -159,7 +208,9 @@ window.InformationPanel = (function(){
       catch(e){ console.warn('[info] infoHtml failed for', key, e); }
       _content.innerHTML = '<h2>' + _esc(_t(key)) + '</h2>' +
         (html ? '<div class="info-view-body">' + html + '</div>'
-              : '<p class="info-lede">' + _esc(_t('No information page for this view yet.')) + '</p>');
+              : '<p class="info-lede">' + _esc(_t('No information page for this view yet.')) + '</p>') +
+        _madeHtml(key);
+      _fillCounts();
     });
   }
 

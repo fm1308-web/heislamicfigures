@@ -5694,17 +5694,20 @@ window.StartView = (function(){
       'DIVE opens scholastic mode (word-by-word, tafsir, multiple translations).\n\n' +
       'Zone D PLAY SURAH plays the full surah with the chosen reciter.\n\n' +
       'CONCEPT TAGS ON VERSES\n\n' +
-      'Each verse may show one or more concept chips. These link the verse to one of 475 Islamic concepts in our catalogue. ' +
-      'Tags were built in three steps:\n' +
+      'Each verse may show one or more concept chips. These link the verse to an Islamic concept in our catalogue. ' +
+      'A chip with a number (1 to 5) was built in three steps:\n' +
       '1. Each concept has a written summary (Level 1).\n' +
       '2. The Quran is filtered to verses where the concept\'s Arabic root word appears (Level 2 — root match).\n' +
       '3. An AI (Claude Haiku) reads each candidate verse against the concept summary and keeps only verses that truly teach the concept (Level 3 — meaning check).\n\n' +
-      'Result: 4,311 verse links across 205 concepts. Every chip survived all three filters.\n\n' +
+      'Result: [[verseLinks]] verse links across [[verseLinkConcepts]] concepts.\n\n' +
+      'A chip without a number comes from an older word match. Its meaning was not checked, so treat it as a hint only.\n\n' +
       'IMPORTANT LIMIT\n\n' +
       'The method is anchored on the concept\'s Arabic root word. If a verse teaches a concept without using its specific root, it will not appear here — even if the verse is widely understood to teach that concept. Example: Surah Ikhlas (112) teaches tawhid clearly but its Arabic text does not contain the root و-ح-د, so it shows no tawhid chip. This is the deliberate limit of a defensible method. We chose narrow and provable over wide and loose. Use the chips as a starting point for study, not as a complete index.\n\n' +
-      'Every chip carries the confidence stamp medium_ai — AI judged YES under a clear rule, human review in progress. Use feedback to flag wrong matches.\n\n' +
+      'Every chip with a number carries the confidence stamp medium_ai — AI judged YES under a clear rule, human review in progress. Use feedback to flag wrong matches.\n\n' +
       'Sources: tanzil.net · Saheeh International · qurancomplex.gov.sa';
-    return '<div style="white-space:pre-wrap">' + String(body).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;') + '</div>';
+    // [[name]] = a number that information.js counts from the data when the page opens
+    return '<div style="white-space:pre-wrap">' + String(body).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;')
+      .replace(/\[\[(\w+)\]\]/g, '<span data-info-count="$1">…</span>') + '</div>';
   }
 
   var _mounted = false;
