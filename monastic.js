@@ -210,10 +210,10 @@ function _xrefSlotFor(h, colKey, num){
 }
 
 var MON_PERIODS = [
-  {id:'early_makkan', label:'Early Makkan',  years:'610\u2013622 CE', span:12, color:'#8B6F47', rgb:'139,111,71'},
+  {id:'early_makkan', label:'Makkan',        years:'610\u2013622 CE', span:12, color:'#8B6F47', rgb:'139,111,71'},
   {id:'madinan',      label:'Madinan',       years:'622\u2013632 CE', span:10, color:'#D4AF37', rgb:'212,175,55'},
   {id:'post_prophet', label:'Post-Prophet',  years:'632\u2013661 CE', span:29, color:'#6B8E6B', rgb:'107,142,107'},
-  {id:'successor',    label:'Successor Era', years:'661\u2013700 CE', span:39, color:'#5C7A8C', rgb:'92,122,140'}
+  {id:'successor',    label:'Successor Era', years:'from 661 CE', span:39, color:'#5C7A8C', rgb:'92,122,140'}
 ];
 
 var CONF_STYLES = {
@@ -2702,7 +2702,7 @@ function _monInfoHtml(){
         P(B('clue') + G('4,292 (5.6%).') + ' No speaker window. The range comes only from a clue in the text: a Maghazi or Revelation chapter, a named companion, a Madinah/Ansar place word, or a surah cited. Weakest real evidence.') +
         P(B('none') + G('16,247 (21.1%).') + ' No real evidence. We show no range, only “written down by” the year the compiler died — the latest date the hadith must have existed by.') +
       '</div>' +
-      P('The era tag on a row (Early Makkan, Madinan, Post-Prophet, Successor Era) and the Period filter come from the book data. On a NOT DATED hadith the row says \u201cera tag only\u201d: it is a broad placement, not a date.') +
+      P('The era tag on a row (Makkan, Madinan, Post-Prophet, Successor Era) and the Period filter come from the book data. On a NOT DATED hadith the row says \u201cera tag only\u201d: it is a broad placement, not a date.') +
       P('Range width is a separate thing. A narrow range only means the clues overlap tightly; it is not proof. In DRILL, tiers T1–T4 sort by width (3 years or less, 4–10, 11–25, over 25). T5 holds every hadith that is NOT DATED; if you switch T5 on, they are laid out by their broad placement window, which is not a date.') +
 
       H3('WHAT WE LEAVE OUT, AND WHY') +

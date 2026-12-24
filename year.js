@@ -6,8 +6,8 @@ window.YearView = (function(){
     {name:'Rashidun',          start:632,   end:661,  rgb:'60,160,90'},
     {name:'Umayyad',           start:661,   end:750,  rgb:'50,180,180'},
     {name:'Abbasid Golden Age',start:750,   end:1258, rgb:'70,130,210'},
-    {name:'Post-Mongol',       start:1258,  end:1500, rgb:'180,60,60'},
-    {name:'Gunpowder Empires', start:1500,  end:1800, rgb:'50,140,90'},
+    {name:'Post-Mongol',       start:1258,  end:1501, rgb:'180,60,60'},
+    {name:'Gunpowder Empires', start:1501,  end:1800, rgb:'50,140,90'},
     {name:'Colonial & Reform', start:1800,  end:1950, rgb:'200,150,60'},
     {name:'Contemporary',      start:1950,  end:2025, rgb:'80,160,200'}
   ];

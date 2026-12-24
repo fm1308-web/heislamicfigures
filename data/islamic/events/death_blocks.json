@@ -2870,16 +2870,11 @@
     "year": 663,
     "title": "Deaths in 663 CE",
     "category": "Death — Sahaba",
-    "description": "Notable deaths recorded in 663 CE: Abd Allah ibn Salam — Companion of the Prophet (Jewish Rabbi Who Recognized the Prophet) in Medina, Arabia; Usamah ibn Zayd — Companion of the Prophet (Born Muslim — First Generation Born into Islam) in Makkah / Medinah.",
+    "description": "Notable deaths recorded in 663 CE: Abd Allah ibn Salam — Companion of the Prophet (Jewish Rabbi Who Recognized the Prophet) in Medina, Arabia.",
     "figures": [
       {
         "name": "Abd Allah ibn Salam",
         "slug": "F0023",
-        "role": "Companion of the Prophet"
-      },
-      {
-        "name": "Usamah ibn Zayd",
-        "slug": "F1614",
         "role": "Companion of the Prophet"
       }
     ],
@@ -2887,7 +2882,7 @@
     "sources": [
       "core.json"
     ],
-    "outcome": "2 notable figures died this year.",
+    "outcome": "1 notable figure died this year.",
     "tags": [
       "death-block",
       "auto-generated"
@@ -2996,34 +2991,11 @@
     ]
   },
   {
-    "id": "D669",
-    "year": 669,
-    "title": "Deaths in 669 CE",
-    "category": "Death — Scholar",
-    "description": "Notable deaths recorded in 669 CE: Hasan ibn Ali — scholar (al-Mujtaba — The Chosen One; Second Shia Imam) in Medina, Arabia.",
-    "figures": [
-      {
-        "name": "Hasan ibn Ali",
-        "slug": "F0667",
-        "role": "scholar"
-      }
-    ],
-    "location": {},
-    "sources": [
-      "core.json"
-    ],
-    "outcome": "1 notable figure died this year.",
-    "tags": [
-      "death-block",
-      "auto-generated"
-    ]
-  },
-  {
     "id": "D670",
     "year": 670,
     "title": "Deaths in 670 CE",
     "category": "Death",
-    "description": "Notable deaths recorded in 670 CE: Al-Mughira ibn Shu'ba — Companion of the Prophet (Shrewd Diplomat and Administrator of the Caliphate) in Kufa / Basra, Iraq; Fadalah wife of 'Abdullah bin 'Unays — Female Companion (Female Narrator (Rawyya) of Hadith) in Medinah; Ka'b ibn Malik — Companion of the Prophet (Poet-Companion Who Repented from Tabuk Absence) in Medina, Arabia; Saalam bin 'Umayr — Companion of the Prophet (Companion of Badr) in Medinah / Medina; Safiyya bint Huyayy — Female Companion (Safiyya bint Huyayy — From the Tribe of Aaron and Moses) in Medinah; Suraqa bin Ka'b bin 'Amr — Companion of the Prophet (Companion of Badr) in Medinah / Medina.",
+    "description": "Notable deaths recorded in 670 CE: Al-Mughira ibn Shu'ba — Companion of the Prophet (Shrewd Diplomat and Administrator of the Caliphate) in Kufa / Basra, Iraq; Fadalah wife of 'Abdullah bin 'Unays — Female Companion (Female Narrator (Rawyya) of Hadith) in Medinah; Hasan ibn Ali — scholar (al-Mujtaba — The Chosen One; Second Shia Imam) in Medina, Arabia; Ka'b ibn Malik — Companion of the Prophet (Poet-Companion Who Repented from Tabuk Absence) in Medina, Arabia; Saalam bin 'Umayr — Companion of the Prophet (Companion of Badr) in Medinah / Medina; Safiyya bint Huyayy — Female Companion (Safiyya bint Huyayy — From the Tribe of Aaron and Moses) in Medinah; Suraqa bin Ka'b bin 'Amr — Companion of the Prophet (Companion of Badr) in Medinah / Medina.",
     "figures": [
       {
         "name": "Al-Mughira ibn Shu'ba",
@@ -3034,6 +3006,11 @@
         "name": "Fadalah wife of 'Abdullah bin 'Unays",
         "slug": "F0570",
         "role": "Female Companion"
+      },
+      {
+        "name": "Hasan ibn Ali",
+        "slug": "F0667",
+        "role": "scholar"
       },
       {
         "name": "Ka'b ibn Malik",
@@ -3060,7 +3037,7 @@
     "sources": [
       "core.json"
     ],
-    "outcome": "6 notable figures died this year.",
+    "outcome": "7 notable figures died this year.",
     "tags": [
       "death-block",
       "auto-generated"
@@ -3132,7 +3109,7 @@
     "year": 674,
     "title": "Deaths in 674 CE",
     "category": "Death — Sahaba",
-    "description": "Notable deaths recorded in 674 CE: Abd Allah ibn Unays — Companion of the Prophet (Companion and Assassin of the Prophet's Enemy) in Medina / Egypt; Abdullah bin 'Unays al-Juhani — Companion of the Prophet (Companion of the Second Pledge of Aqabah) in Medinah / Syria; Abu Ayyub al-Ansari — Companion of the Prophet (Host of the Prophet — Martyr before Constantinople) in Medina, Arabia / Constantinople; Abu Qatada al-Ansari — Companion of the Prophet (Faris Rasul Allah — Cavalry Commander of the Prophet) in Medina, Arabia; Sa'd ibn Abi Waqqas — Companion of the Prophet (Faris al-Islam — Knight of Islam; Conqueror of Persia) in Mecca / Medina / Kufa, Iraq.",
+    "description": "Notable deaths recorded in 674 CE: Abd Allah ibn Unays — Companion of the Prophet (Companion and Assassin of the Prophet's Enemy) in Medina / Egypt; Abdullah bin 'Unays al-Juhani — Companion of the Prophet (Companion of the Second Pledge of Aqabah) in Medinah / Syria; Abu Ayyub al-Ansari — Companion of the Prophet (Host of the Prophet — Martyr before Constantinople) in Medina, Arabia / Constantinople; Abu Qatada al-Ansari — Companion of the Prophet (Faris Rasul Allah — Cavalry Commander of the Prophet) in Medina, Arabia; Sa'd ibn Abi Waqqas — Companion of the Prophet (Faris al-Islam — Knight of Islam; Conqueror of Persia) in Mecca / Medina / Kufa, Iraq; Usamah ibn Zayd — Companion of the Prophet (Born Muslim — First Generation Born into Islam) in Makkah / Medinah.",
     "figures": [
       {
         "name": "Abd Allah ibn Unays",
@@ -3158,13 +3135,18 @@
         "name": "Sa'd ibn Abi Waqqas",
         "slug": "F1202",
         "role": "Companion of the Prophet"
+      },
+      {
+        "name": "Usamah ibn Zayd",
+        "slug": "F1614",
+        "role": "Companion of the Prophet"
       }
     ],
     "location": {},
     "sources": [
       "core.json"
     ],
-    "outcome": "5 notable figures died this year.",
+    "outcome": "6 notable figures died this year.",
     "tags": [
       "death-block",
       "auto-generated"
@@ -9212,29 +9194,6 @@
     ]
   },
   {
-    "id": "D1207",
-    "year": 1207,
-    "title": "Deaths in 1207 CE",
-    "category": "Death — Mystic",
-    "description": "Notable deaths recorded in 1207 CE: Usman Harooni — Sufi mystic (Chishti Sufi master and teacher of Moinuddin Chishti) in Nishapur.",
-    "figures": [
-      {
-        "name": "Usman Harooni",
-        "slug": "F1969",
-        "role": "Sufi mystic"
-      }
-    ],
-    "location": {},
-    "sources": [
-      "core.json"
-    ],
-    "outcome": "1 notable figure died this year.",
-    "tags": [
-      "death-block",
-      "auto-generated"
-    ]
-  },
-  {
     "id": "D1209",
     "year": 1209,
     "title": "Deaths in 1209 CE",
@@ -9278,6 +9237,29 @@
         "name": "Ibn Jubayr",
         "slug": "F0740",
         "role": "historian"
+      }
+    ],
+    "location": {},
+    "sources": [
+      "core.json"
+    ],
+    "outcome": "1 notable figure died this year.",
+    "tags": [
+      "death-block",
+      "auto-generated"
+    ]
+  },
+  {
+    "id": "D1220",
+    "year": 1220,
+    "title": "Deaths in 1220 CE",
+    "category": "Death — Mystic",
+    "description": "Notable deaths recorded in 1220 CE: Usman Harooni — Sufi mystic (Chishti Sufi master and teacher of Moinuddin Chishti) in Mecca.",
+    "figures": [
+      {
+        "name": "Usman Harooni",
+        "slug": "F1969",
+        "role": "Sufi mystic"
       }
     ],
     "location": {},

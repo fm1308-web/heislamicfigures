@@ -191,8 +191,8 @@ window.FinanceView = (function(){
     {name:'Rashidun',           start:632,   end:661,  dates:'632–661 CE',   glow:'60,160,90'},
     {name:'Umayyad',            start:661,   end:750,  dates:'661–750 CE',   glow:'50,180,180'},
     {name:'Abbasid Golden Age', start:750,   end:1258, dates:'750–1258 CE',  glow:'70,130,210'},
-    {name:'Post-Mongol',        start:1258,  end:1500, dates:'1258–1500 CE', glow:'180,60,60'},
-    {name:'Gunpowder Empires',  start:1500,  end:1800, dates:'1500–1800 CE', glow:'50,140,90'},
+    {name:'Post-Mongol',        start:1258,  end:1501, dates:'1258–1501 CE', glow:'180,60,60'},
+    {name:'Gunpowder Empires',  start:1501,  end:1800, dates:'1501–1800 CE', glow:'50,140,90'},
     {name:'Colonial & Reform',  start:1800,  end:1950, dates:'1800–1950 CE', glow:'200,150,60'},
     {name:'Contemporary',       start:1950,  end:2025, dates:'1950–Present', glow:'80,160,200'}
   ];

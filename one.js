@@ -143,8 +143,8 @@ var _ERA_DEFS=[
   {label:'Rashidun (632–661)',   min:632, max:661},
   {label:'Umayyad (661–750)',    min:661, max:750},
   {label:'Abbasid Golden Age (750–1258)', min:750, max:1258},
-  {label:'Post-Mongol (1258–1500)',       min:1258, max:1500},
-  {label:'Gunpowder Empires (1500–1800)', min:1500, max:1800},
+  {label:'Post-Mongol (1258–1501)',       min:1258, max:1501},
+  {label:'Gunpowder Empires (1501–1800)', min:1501, max:1800},
   {label:'Colonial & Reform (1800–1950)', min:1800, max:1950},
   {label:'Contemporary (1950–2025)',      min:1950, max:2025}
 ];

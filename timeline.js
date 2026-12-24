@@ -1936,8 +1936,8 @@ const _ERA_BANDS=[
   {min:632,      max:661,  name:'Rashidun',            dates:'632\u2013661 CE',  bg:'rgba(45,90,61,0.10)',  border:'rgb(45,90,61)'},
   {min:661,      max:750,  name:'Umayyad',             dates:'661\u2013750 CE',  bg:'rgba(90,61,45,0.10)',  border:'rgb(90,61,45)'},
   {min:750,      max:1258, name:'Abbasid Golden Age',  dates:'750\u20131258 CE', bg:'rgba(45,61,90,0.10)',  border:'rgb(45,61,90)'},
-  {min:1258,     max:1500, name:'Post-Mongol',         dates:'1258\u20131500 CE',bg:'rgba(74,45,74,0.10)',  border:'rgb(74,45,74)'},
-  {min:1500,     max:1800, name:'Gunpowder Empires',   dates:'1500\u20131800 CE',bg:'rgba(61,74,45,0.10)',  border:'rgb(61,74,45)'},
+  {min:1258,     max:1501, name:'Post-Mongol',         dates:'1258\u20131501 CE',bg:'rgba(74,45,74,0.10)',  border:'rgb(74,45,74)'},
+  {min:1501,     max:1800, name:'Gunpowder Empires',   dates:'1501\u20131800 CE',bg:'rgba(61,74,45,0.10)',  border:'rgb(61,74,45)'},
   {min:1800,     max:1950, name:'Colonial & Reform',   dates:'1800\u20131950 CE',bg:'rgba(90,74,45,0.10)',  border:'rgb(90,74,45)'},
   {min:1950,     max:Infinity,name:'Contemporary',     dates:'1950\u2013Present',bg:'rgba(45,74,74,0.10)',  border:'rgb(45,74,74)'}
 ];
