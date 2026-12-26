@@ -325,7 +325,7 @@
    "timeline_year": 687,
    "timeline_year_end": null,
    "timeline_year_basis": "Death of Ibn Abbas, to whom the work is attributed",
-   "display_note": "",
+   "display_note": "attribution disputed",
    "entity_type": "scholar",
    "name": "Ibn Abbas (attrib., Tanwir al-Miqbas)",
    "app_figure_slug": "F0078",
@@ -339,7 +339,7 @@
    "type_app": "Sahaba",
    "role": "originator",
    "position": "defined",
-   "confidence": "high",
+   "confidence": "low",
    "crosstag": {
     "quran_verses": [
      "28:26"
@@ -353,12 +353,13 @@
    },
    "hadith_meta": null,
    "work_title": "Tanwir al-Miqbas (attrib. Ibn Abbas)",
-   "detail": "The earliest attributed gloss on 28:26 — 'Hire him! the best you can hire is the strong, the trustworthy.'",
-   "detail_long": "Who: Abd Allah ibn Abbas (618-686) was a cousin of the Prophet Muhammad, remembered as the 'Scholar of the Umma' and highly regarded for his knowledge of traditions and his interpretation of the Qur'an. The commentary Tanwir al-Miqbas is attributed to him by tradition; the attribution is traditional, not critical, which is why the work is marked 'attrib.' What: Tanwir al-Miqbas on the Moses hiring verse: the strong 'who can bear a heavy load', the trustworthy 'regarding that with which you entrust him'. The Qur'an's own two-line job specification — competence plus integrity — glossed at the very start of the tafsir tradition. Attribution traditional, not critical — hence 'attrib.' Why here: 'Qur'an commentary (tafsir)' rung of the Ijarah ladder; shown at 687 (death of Ibn Abbas, to whom the work is attributed). Source: Tanwir al-Miqbas (attrib. Ibn Abbas), on Q28:26.",
+   "detail": "A gloss attributed to Ibn Abbas on 28:26 — 'Hire him! the best you can hire is the strong, the trustworthy.'",
+   "detail_long": "Who: Abd Allah ibn Abbas (618-686) was a cousin of the Prophet Muhammad, remembered as the 'Scholar of the Umma' and highly regarded for his knowledge of traditions and his interpretation of the Qur'an. The commentary Tanwir al-Miqbas is attributed to him by tradition; its English translator, Mokrane Guezzou, writes that it is not the work of Ibn Abbas and that whoever wrote it lived many centuries after him. The real author is not settled, which is why the work is marked 'attrib.' What: Tanwir al-Miqbas on the Moses hiring verse: the strong 'who can bear a heavy load', the trustworthy 'regarding that with which you entrust him'. The Qur'an's own two-line job specification — competence plus integrity. Attribution traditional, not critical — hence 'attrib.' Why here: 'Qur'an commentary (tafsir)' rung of the Ijarah ladder; shown at 687 (death of Ibn Abbas, to whom the work is attributed). Source: Tanwir al-Miqbas (attrib. Ibn Abbas), on Q28:26.",
    "source_link": "",
    "evidence_display": "Tanwir al-Miqbas (attrib. Ibn Abbas), on Q28:26",
-   "internal_ref": "Passage read verbatim from app tafsir file (batch3_source_extract.json, 2026-07-14) | moved from reader text: TK_TAFSIRS | narrative built 2026-11-26 from the row's own text and the Gold Ark figure record",
-   "assurance": "verified"
+   "internal_ref": "Passage read verbatim from app tafsir file (batch3_source_extract.json, 2026-07-14) | moved from reader text: TK_TAFSIRS | narrative built 2026-11-26 from the row's own text and the Gold Ark figure record | 2026-12-26: attribution re-checked in Guezzou's translator's introduction (archive.org, TanwirAl-MiqbasMinTafsirIbnAbbasEng): 'There is no doubt that this commentary is not the work of Ibn 'Abbas'; also d. 68/687",
+   "assurance": "plausible",
+   "timeline_year_ah": 68
   },
   {
    "id": "IJ008",
@@ -445,7 +446,8 @@
    "internal_ref": "saa.pdf p.4; figure + book confirmed in app | chapter text read 2026-11-26 at https://shamela.ws/book/21739/693 (Ibn Rushd, Bidayat al-Mujtahid wa Nihayat al-Muqtasid; دار الحديث - القاهرة، ١٤٢٥ هـ - ٢٠٠٤ م، عدد الأجزاء: ٤ (shamela.ws book 21739; card says: ترقيم الكتاب موافق للمطبوع); 4:5); heading: [كِتَابُ الْإِجَارَاتِ] [الْقِسْمُ الْأَوَّلُ فِي أَنْوَاعِ الْإِجَارَاتِ وَشُرُوطِ الصِّحَّةِ وَالْفَسَادِ]; Arabic opening: إِنَّ الْإِجَارَةَ جَائِزَةٌ عِنْدَ جَمِيعِ فُقَهَاءِ الْأَمْصَارِ، وَالصَّدْرِ الْأَوَّلِ. وَحُكِيَ عَنِ الْأَصَمِّ، وَابْنِ عُلَيَّةَ مَنْعُهَا.; reader's note: The chapter's very first sentence on the page is: وَالنَّظَرُ فِي هَذَا الْكِتَابِ شَبِيهٌ بِالنَّظَرِ فِي الْبُيُوعِ (\"the examination in this book is similar to the examination in sales\"). No definition of ijara is printed on this page; the opening recorded is the first ruling. Point 3 is the view the author attributes to those who forbade it, not his own view. | moved from reader text: F0751-B51, core.json | narrative built 2026-11-26 from the row's own text and the Gold Ark figure record",
    "assurance": "verified",
    "timeline_year_end": null,
-   "book_id": "B008"
+   "book_id": "B008",
+   "timeline_year_ah": 595
   },
   {
    "id": "IJ010",

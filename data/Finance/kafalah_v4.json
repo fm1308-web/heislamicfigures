@@ -520,7 +520,7 @@
    "type_app": "Sahaba",
    "role": "originator",
    "position": "defined",
-   "confidence": "high",
+   "confidence": "low",
    "crosstag": {
     "quran_verses": [
      "12:72"
@@ -532,12 +532,14 @@
    },
    "hadith_meta": null,
    "work_title": "Tanwir al-Miqbas (attrib. Ibn Abbas)",
-   "detail": "The earliest attributed reading: za'im in 12:72 glossed as 'I guarantee a camel-load for him' — spoken by the youth Yusuf sent.",
-   "detail_long": "Who: Abd Allah ibn Abbas (618-686) was a cousin of the Prophet Muhammad, remembered as the 'Scholar of the Umma' and highly regarded for his knowledge of traditions and his interpretation of the Qur'an. The commentary Tanwir al-Miqbas is attributed to him by tradition; the attribution is traditional, not critical, which is why the work is marked 'attrib.' What: Tanwir al-Miqbas renders the verse: 'he who brings it shall have a camel load, and I am answerable for it — I guarantee a camel load for him.' The companion-attributed gloss that makes za'im = guarantor, the seed of the whole kafalah lineage. Attribution of this tafsir to Ibn Abbas is traditional, not critical — hence the work is 'attrib.' Why here: 'Qur'an commentary (tafsir)' rung of the Kafalah ladder; shown at 687 (death of Ibn Abbas, to whom the work is attributed). Source: Tanwir al-Miqbas (attrib. Ibn Abbas), on Q12:72.",
+   "detail": "A reading attributed to Ibn Abbas: za'im in 12:72 glossed as 'I guarantee a camel-load for him' — spoken by the youth Yusuf sent.",
+   "detail_long": "Who: Abd Allah ibn Abbas (618-686) was a cousin of the Prophet Muhammad, remembered as the 'Scholar of the Umma' and highly regarded for his knowledge of traditions and his interpretation of the Qur'an. The commentary Tanwir al-Miqbas is attributed to him by tradition; its English translator, Mokrane Guezzou, writes that it is not the work of Ibn Abbas and that whoever wrote it lived many centuries after him. The real author is not settled, which is why the work is marked 'attrib.' What: Tanwir al-Miqbas renders the verse: 'he who brings it shall have a camel load, and I am answerable for it — I guarantee a camel load for him.' The companion-attributed gloss that makes za'im = guarantor. Attribution of this tafsir to Ibn Abbas is traditional, not critical — hence the work is 'attrib.' Why here: 'Qur'an commentary (tafsir)' rung of the Kafalah ladder; shown at 687 (death of Ibn Abbas, to whom the work is attributed). Source: Tanwir al-Miqbas (attrib. Ibn Abbas), on Q12:72.",
    "evidence_display": "Tanwir al-Miqbas (attrib. Ibn Abbas), on Q12:72",
-   "internal_ref": "Passage read verbatim this session from app file en-tafsir-ibn-abbas/surah-012.json (kafalah_source_extract.json) | moved from reader text: TK_TAFSIRS | narrative built 2026-11-26 from the row's own text and the Gold Ark figure record",
-   "assurance": "verified",
-   "timeline_order": 1
+   "internal_ref": "Passage read verbatim this session from app file en-tafsir-ibn-abbas/surah-012.json (kafalah_source_extract.json) | moved from reader text: TK_TAFSIRS | narrative built 2026-11-26 from the row's own text and the Gold Ark figure record | 2026-12-26: attribution re-checked in Guezzou's translator's introduction (archive.org, TanwirAl-MiqbasMinTafsirIbnAbbasEng): 'There is no doubt that this commentary is not the work of Ibn 'Abbas'; also d. 68/687",
+   "assurance": "plausible",
+   "timeline_order": 1,
+   "timeline_year_ah": 68,
+   "display_note": "attribution disputed"
   },
   {
    "id": "K012",

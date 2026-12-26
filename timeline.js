@@ -1918,8 +1918,9 @@ function _tlSyncScroll(){
     _tlTitlePending = true;
     requestAnimationFrame(() => {
       _tlTitlePending = false;
-      _tlUpdateEraTitleOnScroll();
+      // The centre is drawn first (it sets the heading for the top of the list), then the heading follows the scroll.
       if(window._tlVisibleCache) _tlRenderCenter(window._tlVisibleCache);
+      _tlUpdateEraTitleOnScroll();
     });
   });
 

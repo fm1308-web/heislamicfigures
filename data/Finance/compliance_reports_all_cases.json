@@ -2,12 +2,11 @@
  "_meta": {
   "type": "compliance_reports_multi_case",
   "generated": "2026-07-09",
-  "banner": "ILLUSTRATIVE - private preview. Demonstration mapping, not a ruling, not scholar-certified.",
-  "supersedes": "compliance_report_FAB_demo.json (that file was one combined report; this file gives each document its own full-depth 12-item report as a separate case).",
+  "banner": "ILLUSTRATIVE - open test version. Demonstration mapping, not a ruling, not scholar-certified.",
   "jurisdiction": "United Arab Emirates",
   "jurisdiction_filter_note": "UAE -> only AAOIFI + CBUAE families apply. IFSB/BNM/SAMA/SC are out of scope for a UAE filing (grey them out).",
   "scope_standard_set_in_scope": "All AAOIFI standards (SS/FAS/GS) + all CBUAE HSA standards/resolutions = 140 standards (matches the app's '140 of 211' scope line).",
-  "reviewer_role": "Financier / Bank (FAB-ISD)",
+  "reviewer_role": "Financier / Bank",
   "workflow_applied": "1) Jurisdiction filter. 2) Reviewer role = financier. 3) word-level vet. 4) sentence-level vet. 5) terms/concepts vs each in-scope standard's parameters. 6) per-document report.",
   "tag_policy": "Document text = verified-to-source. Standard clause refs marked verified were confirmed from ss1/ss2/ss3.txt (esp. SS 5, SS 19); others marked plausible pending processing of the SS PDFs. Issue summaries = analyst reasoned view (plausible).",
   "scholar_box_note": "Every open item has an empty scholar_determination object for BV to render as an editable ACCEPT/HOLD/REFER-BACK box with rationale + signature. Nothing pre-filled.",
@@ -16,13 +15,13 @@
  },
  "reports": [
   {
-   "report_id": "DEMO-FAB-1050",
-   "case": "Facility Offer Letter - LME Murabaha (FAB Islamic Banking)",
-   "exhibit": "10.50",
-   "source_url": "https://www.sec.gov/Archives/edgar/data/1774983/000121390019019088/ff42019ex10-50_broogehold.htm",
+   "report_id": "DEMO-CASE-1",
+   "case": "Facility Offer Letter - LME Murabaha",
+   "exhibit": "Demo 1",
+   "source_url": "",
    "jurisdiction": "United Arab Emirates",
    "scope": "AAOIFI + CBUAE (UAE-adopted standards)",
-   "reviewer_role": "Financier / Bank (First Abu Dhabi Bank PJSC - Islamic Banking Division)",
+   "reviewer_role": "Financier / Bank",
    "applied_standards": [
     "SS 27",
     "SS 8",
@@ -47,11 +46,11 @@
     {
      "id": "OI-1",
      "severity": "high",
-     "title": "Profit priced off a conventional interest index (EBOR) with a stated floor",
+     "title": "Profit priced off a conventional interest index (EBOR)",
      "from_document": {
-      "case": "Facility Offer Letter (Ex 10.50)",
-      "clause_ref": "Schedule A - Pricing; Part I pricing amendment",
-      "quoted_text": "LME Murabaha ... Pricing: 1M EBOR + 2.0% per annum. ... Existing pricing (i.e. 3M EBOR + 3.5% p.a. minimum 5.5% pm.) has been changed to 3M EBOR + 3.0% p.a."
+      "case": "Facility Offer Letter (Demo 1)",
+      "clause_ref": "Schedule A - Pricing",
+      "quoted_text": "LME Murabaha ... Pricing: 1M EBOR + 2.0% per annum."
      },
      "affected_standards": [
       {
@@ -66,11 +65,11 @@
       }
      ],
      "principle": {
-      "text": "AAOIFI permits a conventional interest index to serve only as a one-time REFERENCE for a Murabaha profit that is itself fixed and known when the contract is struck (SS 27; SS 8 requires the profit be a known amount or percentage agreed at contract). A profit that floats with the index over the term, or that carries a minimum floor, leaves the debt unfixed (gharar) and makes the price track interest (tashabbuh bi'l-riba).",
+      "text": "AAOIFI permits a conventional interest index to serve only as a one-time REFERENCE for a Murabaha profit that is itself fixed and known when the contract is struck (SS 27; SS 8 requires the profit be a known amount or percentage agreed at contract). A profit that floats with the index over the term leaves the debt unfixed (gharar) and makes the price track interest (tashabbuh bi'l-riba).",
       "clause_ref": "SS 27 (Indices as benchmark only); SS 8 (Murabaha profit fixed/known at contract)",
       "tag": "plausible"
      },
-     "issue_summary": "The pricing is a floating interest index plus a spread, with a 5.5% floor on one leg. A floor effectively guarantees a minimum interest-like return. Scholar to confirm the Murabaha profit is locked at inception (EBOR used once as reference) rather than resetting, and whether the floor is acceptable.",
+     "issue_summary": "The pricing is a floating interest index plus a spread. Scholar to confirm the Murabaha profit is locked at inception (EBOR used once as reference) rather than resetting.",
      "scholar_determination": {
       "stance": "",
       "rationale": "",
@@ -83,7 +82,7 @@
      "severity": "high",
      "title": "Facility purpose is to settle profit already accrued on existing facilities",
      "from_document": {
-      "case": "Facility Offer Letter (Ex 10.50)",
+      "case": "Facility Offer Letter (Demo 1)",
       "clause_ref": "Schedule A - Purpose",
       "quoted_text": "Purpose: To settle the accrued profit on existing facilities."
      },
@@ -117,7 +116,7 @@
      "severity": "medium",
      "title": "Early-settlement charge of 1.0% of outstanding",
      "from_document": {
-      "case": "Facility Offer Letter (Ex 10.50)",
+      "case": "Facility Offer Letter (Demo 1)",
       "clause_ref": "Schedule A - Conditions, item 4",
       "quoted_text": "Early settlement charge at 1.0% of the total outstanding to be paid, in case of early settlement of the facility."
      },
@@ -146,9 +145,9 @@
      "severity": "medium",
      "title": "Late-payment charge of 10% p.a. (donated to charity)",
      "from_document": {
-      "case": "Facility Offer Letter (Ex 10.50)",
+      "case": "Facility Offer Letter (Demo 1)",
       "clause_ref": "Conditions, item 10",
-      "quoted_text": "to donate to charity an amount ... calculated for the delay period on the basis of 10.0% p.a. of the overdue amount ... FAB-ISD shall not retain such amount nor account for it in its profits."
+      "quoted_text": "to donate to charity an amount ... calculated for the delay period on the basis of 10.0% p.a. of the overdue amount ... [the Bank] shall not retain such amount nor account for it in its profits."
      },
      "affected_standards": [
       {
@@ -180,7 +179,7 @@
      "severity": "low",
      "title": "Delay 'deemed procrastination unless proven otherwise'",
      "from_document": {
-      "case": "Facility Offer Letter (Ex 10.50)",
+      "case": "Facility Offer Letter (Demo 1)",
       "clause_ref": "Conditions, item 10",
       "quoted_text": "Any delay in payment from your side shall be deemed as procrastination unless proven otherwise."
      },
@@ -209,7 +208,7 @@
      "severity": "medium",
      "title": "Customer undertaking to cover any shortfall from other income",
      "from_document": {
-      "case": "Facility Offer Letter (Ex 10.50)",
+      "case": "Facility Offer Letter (Demo 1)",
       "clause_ref": "Schedule A - Support, item 2",
       "quoted_text": "Undertaking to cover the default or shortfall, if any, in finance payment arrangement from your other sources of income."
      },
@@ -244,9 +243,9 @@
      "severity": "low",
      "title": "Debt Service Reserve Account (DSRA) - possible interest on reserves",
      "from_document": {
-      "case": "Facility Offer Letter (Ex 10.50)",
+      "case": "Facility Offer Letter (Demo 1)",
       "clause_ref": "Securities/Support (DSRA references)",
-      "quoted_text": "Debt Service Reserve Account (DSRA) in the name of the Customer to maintained with the FAB-ISD ... equal to one (1) quarterly installment of the facility limit."
+      "quoted_text": "Debt Service Reserve Account (DSRA) in the name of the Customer to maintained with [the Bank] ... equal to one (1) quarterly installment of the facility limit."
      },
      "affected_standards": [
       {
@@ -262,10 +261,10 @@
      ],
      "principle": {
       "text": "A mandatory cash reserve held at the bank must not itself generate interest, and if the balance is treated as a deposit it is, under AAOIFI, a qard (loan) on which no benefit may be stipulated (SS 19, 10/1/1 - current accounts are loans; 4/1 - no stipulated benefit on a loan).",
-      "clause_ref": "SS 19, 10/1/1 (accounts are loans) and 4/1 (no benefit on a loan) - VERIFIED",
+      "clause_ref": "SS 19, 10/1/1 (accounts are loans) and 4/1 (no benefit on a loan) - SOURCE-CHECKED",
       "tag": "verified"
      },
-     "issue_summary": "If the DSRA earns any return or profit-share, that return is a benefit on a loan (riba). Scholar to confirm the reserve is non-profit-bearing.",
+     "issue_summary": "If the DSRA earns any return or profit-share, that return may be a benefit on a loan (riba). Scholar to confirm the reserve is non-profit-bearing.",
      "scholar_determination": {
       "stance": "",
       "rationale": "",
@@ -278,7 +277,7 @@
      "severity": "low",
      "title": "Cross-collateralisation with existing Istisna'/Ijarah facilities",
      "from_document": {
-      "case": "Facility Offer Letter (Ex 10.50)",
+      "case": "Facility Offer Letter (Demo 1)",
       "clause_ref": "Securities, item 4",
       "quoted_text": "All the relevant securities ... covering the aforementioned Contracts for work & forward lease facilities ... shall continue and remain unchanged, and the same shall also be treated as securities ... for the above mentioned LME Murabaha facility."
      },
@@ -313,7 +312,7 @@
      "severity": "medium",
      "title": "Binding offer to enter Murabaha before the commodity is owned (wa'd sequencing)",
      "from_document": {
-      "case": "Facility Offer Letter (Ex 10.50)",
+      "case": "Facility Offer Letter (Demo 1)",
       "clause_ref": "Opening paragraph + Conditions items 7-8",
       "quoted_text": "pleased to offer you the Islamic banking facilities ... subject to the terms hereinafter and the terms of the documentation to be concluded ... This Offer is part of the documentation to be executed in respect of the Facility."
      },
@@ -347,9 +346,9 @@
      "severity": "low",
      "title": "Governing law and documentation to be concluded later",
      "from_document": {
-      "case": "Facility Offer Letter (Ex 10.50)",
+      "case": "Facility Offer Letter (Demo 1)",
       "clause_ref": "Conditions items 7-9",
-      "quoted_text": "this Offer shall not be binding on FAB-ISD unless documentation and formalities are completed and executed to the entire satisfaction of FAB-ISD ... FAB-ISD may revoke this offer letter at its sole discretion."
+      "quoted_text": "this Offer shall not be binding on [the Bank] unless documentation and formalities are completed and executed to the entire satisfaction of [the Bank] ... [the Bank] may revoke this offer letter at its sole discretion."
      },
      "affected_standards": [
       {
@@ -382,7 +381,7 @@
      "severity": "medium",
      "title": "Cash sweep / acceleration tied to the debt",
      "from_document": {
-      "case": "Facility Offer Letter (Ex 10.50)",
+      "case": "Facility Offer Letter (Demo 1)",
       "clause_ref": "Additional Terms items - cash sweep & DSCR",
       "quoted_text": "Cash sweep to the extent of 50% of the excess cash to service the debt in inverse order of maturity ... Minimum Debt Service Cover Ratio (DSCR) of 150% ... if DSCR reaches 120% or less it must be triggered as an event of default."
      },
@@ -416,7 +415,7 @@
      "severity": "low",
      "title": "Facility described as 'Islamic banking facilities' pending Shari'ah contract execution",
      "from_document": {
-      "case": "Facility Offer Letter (Ex 10.50)",
+      "case": "Facility Offer Letter (Demo 1)",
       "clause_ref": "Existing-facilities table",
       "quoted_text": "This new Facility is in addition to your existing facilities ... Contracts for work & forward lease ... Approved Limit (AED) / Principal Outstanding (AED)."
      },
@@ -445,16 +444,17 @@
       "date": ""
      }
     }
-   ]
+   ],
+   "institution": "Name removed. \"[the Bank]\" in a quote marks our replacement."
   },
   {
-   "report_id": "DEMO-FAB-1051",
+   "report_id": "DEMO-CASE-2",
    "case": "Murabaha Agreement for Sale & Purchase of Commodities",
-   "exhibit": "10.51",
-   "source_url": "https://www.sec.gov/Archives/edgar/data/1774983/000121390019019088/ff42019ex10-51_broogehold.htm",
+   "exhibit": "Demo 2",
+   "source_url": "",
    "jurisdiction": "United Arab Emirates",
    "scope": "AAOIFI + CBUAE (UAE-adopted standards)",
-   "reviewer_role": "Financier / Bank (First Abu Dhabi Bank PJSC - Islamic Banking Division)",
+   "reviewer_role": "Financier / Bank",
    "applied_standards": [
     "SS 30",
     "SS 25",
@@ -481,7 +481,7 @@
      "severity": "high",
      "title": "Organised tawarruq - Bank arranges both the purchase and the same-day resale",
      "from_document": {
-      "case": "Murabaha Agreement (Ex 10.51)",
+      "case": "Murabaha Agreement (Demo 2)",
       "clause_ref": "Clauses 5.4-5.6",
       "quoted_text": "the Purchaser shall be entitled (but not obligated) to appoint the Seller as the Purchaser's messenger ... to send to Third Party Purchaser the Offer to Sell ... on the same day ... at no less than the Cost Price ... The Seller shall not be entitled to a fee ... as messenger."
      },
@@ -515,7 +515,7 @@
      "severity": "medium",
      "title": "Constructive-only possession (qabd) before resale",
      "from_document": {
-      "case": "Murabaha Agreement (Ex 10.51)",
+      "case": "Murabaha Agreement (Demo 2)",
       "clause_ref": "Clause 4.2",
       "quoted_text": "the Seller shall purchase the Commodities from the Supplier ... and shall take delivery of the Commodities physically or constructively."
      },
@@ -549,7 +549,7 @@
      "severity": "medium",
      "title": "Bank disclaims all warranties / defect liability as seller",
      "from_document": {
-      "case": "Murabaha Agreement (Ex 10.51)",
+      "case": "Murabaha Agreement (Demo 2)",
       "clause_ref": "Clause 5.2",
       "quoted_text": "The Seller shall not be deemed to give to the Purchaser any warranty or representation whatsoever relating to the Commodities ... expressly excluded to the extent permitted by law and sanctioned by the Sharia'."
      },
@@ -578,7 +578,7 @@
      "severity": "medium",
      "title": "'Islamically acceptable commodities' - no explicit ribawi safeguard",
      "from_document": {
-      "case": "Murabaha Agreement (Ex 10.51)",
+      "case": "Murabaha Agreement (Demo 2)",
       "clause_ref": "Interpretation - definition of 'Commodities'",
       "quoted_text": "'Commodities': Islamically acceptable commodities comprised or intended to be comprised in Murabaha Contract."
      },
@@ -612,7 +612,7 @@
      "severity": "medium",
      "title": "Binding customer promise to purchase (wa'd) and damages for non-purchase",
      "from_document": {
-      "case": "Murabaha Agreement (Ex 10.51)",
+      "case": "Murabaha Agreement (Demo 2)",
       "clause_ref": "Clauses 4.3 and 4.6",
       "quoted_text": "the Purchaser shall ... promise the Seller to immediately purchase the Commodities from the Seller ... In the event of the Purchaser's failure to purchase ... the Purchaser shall compensate the Seller ... including the difference between the Cost Price and the sale price of the Commodities to a third party."
      },
@@ -646,7 +646,7 @@
      "severity": "medium",
      "title": "Pooled commodity buying across a group of clients",
      "from_document": {
-      "case": "Murabaha Agreement (Ex 10.51)",
+      "case": "Murabaha Agreement (Demo 2)",
       "clause_ref": "Clause 5.7",
       "quoted_text": "The Seller may purchase the Commodities from Suppliers within transactions related to several transactions for a group of the Seller's clients including the Purchaser."
      },
@@ -680,7 +680,7 @@
      "severity": "medium",
      "title": "Late-payment charge of 10% p.a. (donated to charity)",
      "from_document": {
-      "case": "Murabaha Agreement (Ex 10.51)",
+      "case": "Murabaha Agreement (Demo 2)",
       "clause_ref": "Clause 8.4",
       "quoted_text": "the Purchaser hereby undertakes to donate to charity an amount at the rate of 10% per annum of the overdue amount ... after deducting all actual claims, costs and expenses ... Any delay in payment shall be deemed procrastination unless proven otherwise."
      },
@@ -714,7 +714,7 @@
      "severity": "low",
      "title": "Cross-currency set-off / conversion",
      "from_document": {
-      "case": "Murabaha Agreement (Ex 10.51)",
+      "case": "Murabaha Agreement (Demo 2)",
       "clause_ref": "Clauses 5.8 and 8.8",
       "quoted_text": "the Seller is authorised to purchase with the monies standing to the credit of any such account such other currencies as may be necessary to effect such application."
      },
@@ -748,7 +748,7 @@
      "severity": "low",
      "title": "Conditions and discretions run one-way to the Seller",
      "from_document": {
-      "case": "Murabaha Agreement (Ex 10.51)",
+      "case": "Murabaha Agreement (Demo 2)",
       "clause_ref": "Clauses 3.1, 3.8",
       "quoted_text": "The Seller shall not be obliged to issue any Offer Notice ... is subject to absolute discretion of the Seller. ... The conditions inserted in the Fourth Schedule (if any) are for the benefit of the Seller and the Seller may waive or defer ..."
      },
@@ -782,7 +782,7 @@
      "severity": "medium",
      "title": "Third-party guarantees / securities defined and required",
      "from_document": {
-      "case": "Murabaha Agreement (Ex 10.51)",
+      "case": "Murabaha Agreement (Demo 2)",
       "clause_ref": "Interpretation ('Guarantee(s)', 'Securities') + Clause 3.6",
       "quoted_text": "'Guarantee(s)': the guarantee(s) specified in the Third Schedule (if any) ... guaranteeing the Purchaser's payment obligations. ... The Purchaser undertakes to provide the Seller with the Securities."
      },
@@ -795,8 +795,8 @@
       }
      ],
      "principle": {
-      "text": "A third-party guarantee (kafalah) of the customer's Murabaha debt is permissible, but the guarantor may charge no fee for giving the guarantee - only recovery of actual expenses (SS 5, 3/1/5 - no remuneration for a personal guarantee, expenses only; VERIFIED from text).",
-      "clause_ref": "SS 5, 3/1/5 (no fee for a guarantee, expenses only) - VERIFIED",
+      "text": "A third-party guarantee (kafalah) of the customer's Murabaha debt is permissible, but the guarantor may charge no fee for giving the guarantee - only recovery of actual expenses (SS 5, 3/1/5 - no remuneration for a personal guarantee, expenses only; SOURCE-CHECKED from text).",
+      "clause_ref": "SS 5, 3/1/5 (no fee for a guarantee, expenses only) - SOURCE-CHECKED",
       "tag": "verified"
      },
      "issue_summary": "Guarantees of the payment obligation are allowed, but scholar to confirm no guarantee fee/commission is charged to the customer for procuring any third-party guarantee - only actual expenses may be passed on.",
@@ -812,7 +812,7 @@
      "severity": "low",
      "title": "Governing law - Shari'ah prevails on conflict, board's determination binding",
      "from_document": {
-      "case": "Murabaha Agreement (Ex 10.51)",
+      "case": "Murabaha Agreement (Demo 2)",
       "clause_ref": "Clause 9.1",
       "quoted_text": "governed ... in accordance with the laws of the United Arab Emirates save to the extent these conflict with the rules and principles of the Islamic Sharia', when the latter shall prevail. The parties ... agree to be bound by the exclusive determination of the Sharia' Fatwa and Supervisory Board of the Seller."
      },
@@ -847,7 +847,7 @@
      "severity": "low",
      "title": "Interest expressly rejected - confirm the carve-out is not merely cosmetic",
      "from_document": {
-      "case": "Murabaha Agreement (Ex 10.51)",
+      "case": "Murabaha Agreement (Demo 2)",
       "clause_ref": "Clause 9.2",
       "quoted_text": "the principle of the payment of interest is repugnant to the Sharia' and accordingly ... the parties hereby irrevocably and unconditionally expressly waive and reject any entitlement to recover interest from each other."
      },
@@ -871,16 +871,17 @@
       "date": ""
      }
     }
-   ]
+   ],
+   "institution": "Name removed. \"[the Bank]\" in a quote marks our replacement."
   },
   {
-   "report_id": "DEMO-FAB-1060",
-   "case": "Indemnity Undertaking (FAB as Investment Agent)",
-   "exhibit": "10.60",
-   "source_url": "https://www.sec.gov/Archives/edgar/data/1774983/000121390019019088/ff42019ex10-60_broogehold.htm",
+   "report_id": "DEMO-CASE-3",
+   "case": "Indemnity Undertaking (bank as Investment Agent)",
+   "exhibit": "Demo 3",
+   "source_url": "",
    "jurisdiction": "United Arab Emirates",
    "scope": "AAOIFI + CBUAE (UAE-adopted standards)",
-   "reviewer_role": "Financier / Bank (First Abu Dhabi Bank PJSC - Islamic Banking Division)",
+   "reviewer_role": "Financier / Bank",
    "applied_standards": [
     "SS 5",
     "SS 46",
@@ -906,7 +907,7 @@
      "severity": "high",
      "title": "Indemnity guarantees the Exercise Price to the Investment Agent (capital guarantee in a fiduciary structure)",
      "from_document": {
-      "case": "Indemnity Undertaking (Ex 10.60)",
+      "case": "Indemnity Undertaking (Demo 3)",
       "clause_ref": "Clauses 2.2(ii) and 2.3",
       "quoted_text": "as an independent obligation, to indemnify the Investment Agent against any actual cost, loss or liability incurred by it ... including, but not limited to, the payment of any Exercise Price. ... the amount payable under any such indemnity will equal the Exercise Price."
      },
@@ -929,11 +930,11 @@
       }
      ],
      "principle": {
-      "text": "AAOIFI SS 5 prohibits building a guarantee into trust/fiduciary contracts: an agent, mudarib or investment manager may NOT guarantee the capital or a fixed return; a guarantee bites only for the manager's own negligence, misconduct or breach - not ordinary loss (SS 5, 2/2/1, VERIFIED). SS 46 and SS 13 carry the same rule. An indemnity making the customer pay the Investment Agent a fixed Exercise Price regardless of performance can amount to a guaranteed return to the financier.",
-      "clause_ref": "SS 5, 2/2/1 (no guarantee in trust contracts except negligence/breach) - VERIFIED; SS 46; SS 13",
+      "text": "AAOIFI SS 5 prohibits building a guarantee into trust/fiduciary contracts: an agent, mudarib or investment manager may NOT guarantee the capital or a fixed return; a guarantee bites only for the manager's own negligence, misconduct or breach - not ordinary loss (SS 5, 2/2/1, SOURCE-CHECKED). SS 46 and SS 13 carry the same rule. An indemnity making the customer pay the Investment Agent a fixed Exercise Price regardless of performance can amount to a guaranteed return to the financier.",
+      "clause_ref": "SS 5, 2/2/1 (no guarantee in trust contracts except negligence/breach) - SOURCE-CHECKED; SS 46; SS 13",
       "tag": "verified"
      },
-     "issue_summary": "The most serious item. If FAB is Investment Agent (a fiduciary) yet the customer must indemnify it for the full Exercise Price on ANY ineffectiveness, the arrangement may deliver a guaranteed principal-plus-profit return, which SS 5 forbids in fiduciary contracts except for negligence/breach. Scholar to determine whether this crosses into a prohibited capital/return guarantee and should be limited to the customer's own default/misconduct.",
+     "issue_summary": "The most serious item. If the bank is Investment Agent (a fiduciary) yet the customer must indemnify it for the full Exercise Price on ANY ineffectiveness, the arrangement may deliver a guaranteed principal-plus-profit return, which SS 5 forbids in fiduciary contracts except for negligence/breach. Scholar to determine whether this crosses into a prohibited capital/return guarantee and should be limited to the customer's own default/misconduct.",
      "scholar_determination": {
       "stance": "",
       "rationale": "",
@@ -946,7 +947,7 @@
      "severity": "high",
      "title": "Indemnity extends to ALL ineffectiveness, not only negligence or breach",
      "from_document": {
-      "case": "Indemnity Undertaking (Ex 10.60)",
+      "case": "Indemnity Undertaking (Demo 3)",
       "clause_ref": "Clause 2.2 (Affected Obligation)",
       "quoted_text": "To the extent that ... any other term of any Finance Document ... is not effective in any jurisdiction for any reason (an Affected Obligation), the Company hereby agrees ... to indemnify the Investment Agent against any actual cost, loss or liability incurred by it or any other Secured Party as a result of such ineffectiveness."
      },
@@ -964,8 +965,8 @@
       }
      ],
      "principle": {
-      "text": "Under SS 5 (2/2/1, VERIFIED) a fiduciary's exposure to loss may be shifted to it only where the loss arises from its negligence, misconduct or breach. Extending the customer's indemnity to cover ANY ineffectiveness 'for any reason' - including legal invalidity outside the customer's fault - re-imports the very capital guarantee the standard removes.",
-      "clause_ref": "SS 5, 2/2/1 (loss-shifting only for negligence/breach) - VERIFIED; SS 46",
+      "text": "Under SS 5 (2/2/1, SOURCE-CHECKED) a fiduciary's exposure to loss may be shifted to it only where the loss arises from its negligence, misconduct or breach. Extending the customer's indemnity to cover ANY ineffectiveness 'for any reason' - including legal invalidity outside the customer's fault - re-imports the very capital guarantee the standard removes.",
+      "clause_ref": "SS 5, 2/2/1 (loss-shifting only for negligence/breach) - SOURCE-CHECKED; SS 46",
       "tag": "verified"
      },
      "issue_summary": "The indemnity is triggered by ineffectiveness 'for any reason', catching events wholly outside the customer's conduct. Scholar to require the trigger be narrowed to the customer's own negligence, misconduct or breach - otherwise it is a disguised guarantee of the Agent's capital.",
@@ -981,7 +982,7 @@
      "severity": "medium",
      "title": "Indemnity triggered if the customer disputes the Agent's rights",
      "from_document": {
-      "case": "Indemnity Undertaking (Ex 10.60)",
+      "case": "Indemnity Undertaking (Demo 3)",
       "clause_ref": "Clause 2.3",
       "quoted_text": "if it or any other person disputes or challenges the rights, interests, benefits and entitlements of the Investment Agent under the Finance Documents, the Company shall fully indemnify the Investment Agent within five Business Days of demand ... equal to the Exercise Price."
      },
@@ -1016,7 +1017,7 @@
      "severity": "medium",
      "title": "Gross-up increasing the indemnity beyond actual loss",
      "from_document": {
-      "case": "Indemnity Undertaking (Ex 10.60)",
+      "case": "Indemnity Undertaking (Demo 3)",
       "clause_ref": "Clause 2.3 (Relevant Amount)",
       "quoted_text": "If any amount of the Exercise Price ... is or may in any way be subject to any steps, action or proceedings by any person to recover or turnover such Relevant Amount, then the relevant amount payable under this Clause ... shall be increased by the Relevant Amount."
      },
@@ -1046,7 +1047,7 @@
      "severity": "medium",
      "title": "Exercise Price / Purchase Undertaking mechanics (wa'd)",
      "from_document": {
-      "case": "Indemnity Undertaking (Ex 10.60)",
+      "case": "Indemnity Undertaking (Demo 3)",
       "clause_ref": "Recitals A; Clause 1.1.2",
       "quoted_text": "Exercise Price means an amount equal to the amount calculated under paragraph (a) of the definition 'Exercise Price' in the Purchase Undertaking. ... The Common Terms Agreement, Master Forward Lease Agreement, Master Istisna' Agreement and other Finance Documents are being entered into ..."
      },
@@ -1080,7 +1081,7 @@
      "severity": "medium",
      "title": "Governing law is English law, with Shari'ah only a narrow carve-out",
      "from_document": {
-      "case": "Indemnity Undertaking (Ex 10.60)",
+      "case": "Indemnity Undertaking (Demo 3)",
       "clause_ref": "Clauses 6.1, 6.2 and 7",
       "quoted_text": "this Undertaking ... shall be governed by, and construed in accordance with, English law. ... the creation and transfer of any proprietary rights ... in relation to the Istisna' Asset shall be governed by ... the laws of Fujairah and the federal laws of the UAE. ... [cl.7] the principle of the payment of interest is prohibited under Shari'ah ..."
      },
@@ -1115,7 +1116,7 @@
      "severity": "medium",
      "title": "Investment Agent's claim ranks pari passu as an unsecured creditor (debt characterisation)",
      "from_document": {
-      "case": "Indemnity Undertaking (Ex 10.60)",
+      "case": "Indemnity Undertaking (Demo 3)",
       "clause_ref": "Clause 3.2",
       "quoted_text": "The Company shall ensure that at all times any unsecured and unsubordinated claims of the Investment Agent against the Company under this Undertaking rank in right of priority and payment with the claims of all the Company's other unsecured and unsubordinated creditors."
      },
@@ -1134,7 +1135,7 @@
      ],
      "principle": {
       "text": "In a genuine investment agency the provider bears investment risk and does not hold a fixed creditor 'claim' for its capital; framing the Agent's entitlement as a ranked unsecured CLAIM reinforces that the arrangement treats the Agent's money as a guaranteed debt rather than at-risk capital (SS 46 - agent bears investment risk; SS 5 - no capital guarantee to a fiduciary).",
-      "clause_ref": "SS 46 (investment risk on the capital provider); SS 5, 2/2/1 - VERIFIED",
+      "clause_ref": "SS 46 (investment risk on the capital provider); SS 5, 2/2/1 - SOURCE-CHECKED",
       "tag": "verified"
      },
      "issue_summary": "Describing the Agent's entitlement as a pari-passu unsecured claim treats its capital as debt, dovetailing with the guarantee concern in OI-1/OI-2. Scholar to assess whether the Agent's return is genuinely at risk or has been converted into a ranked debt claim.",
@@ -1150,7 +1151,7 @@
      "severity": "low",
      "title": "Waiver of sovereign/other immunity",
      "from_document": {
-      "case": "Indemnity Undertaking (Ex 10.60)",
+      "case": "Indemnity Undertaking (Demo 3)",
       "clause_ref": "Clause 5",
       "quoted_text": "The Company irrevocably and unconditionally waives any rights of immunity which it or its assets now has or may subsequently acquire in connection with any legal proceedings ... and consents ... to the ... enforcement or execution against any assets whatsoever."
      },
@@ -1179,7 +1180,7 @@
      "severity": "medium",
      "title": "Core terms incorporated by reference from the Common Terms Agreement (not supplied)",
      "from_document": {
-      "case": "Indemnity Undertaking (Ex 10.60)",
+      "case": "Indemnity Undertaking (Demo 3)",
       "clause_ref": "Clauses 1.4 and 4",
       "quoted_text": "This Undertaking and the rights and obligations of the Parties hereunder are subject to the provisions of the Common Terms Agreement. ... Clauses 12 (Amendments), 23 (Costs and expenses), 26 (Changes), 29 (Notices) and 32 (Partial invalidity) of the Common Terms Agreement shall apply ... In the event of a conflict ... the terms of the Common Terms Agreement shall prevail."
      },
@@ -1213,7 +1214,7 @@
      "severity": "low",
      "title": "'Costs and expenses' incorporated - confirm no interest-equivalent charges",
      "from_document": {
-      "case": "Indemnity Undertaking (Ex 10.60)",
+      "case": "Indemnity Undertaking (Demo 3)",
       "clause_ref": "Clause 4 (incorporating CTA clause 23)",
       "quoted_text": "Clauses ... 23 (Costs and expenses) ... of the Common Terms Agreement shall apply to this Undertaking, mutatis mutandis ..."
      },
@@ -1231,8 +1232,8 @@
       }
      ],
      "principle": {
-      "text": "Recoverable costs must be genuine, actual expenses; a 'costs and expenses' clause must not become a channel for time-based or margin-style charges that recover an interest-equivalent (SS 5, 3/1/5 - only actual expenses recoverable on a guarantee, VERIFIED; SS 19, 9/1 - service charges limited to actual direct cost).",
-      "clause_ref": "SS 5, 3/1/5 and SS 19, 9/1 (actual direct expenses only) - VERIFIED",
+      "text": "Recoverable costs must be genuine, actual expenses; a 'costs and expenses' clause must not become a channel for time-based or margin-style charges that recover an interest-equivalent (SS 5, 3/1/5 - only actual expenses recoverable on a guarantee, SOURCE-CHECKED; SS 19, 9/1 - service charges limited to actual direct cost).",
+      "clause_ref": "SS 5, 3/1/5 and SS 19, 9/1 (actual direct expenses only) - SOURCE-CHECKED",
       "tag": "verified"
      },
      "issue_summary": "Scholar to review the incorporated CTA costs clause to confirm recoverable amounts are actual, direct expenses only, not disguised interest or margin.",
@@ -1248,7 +1249,7 @@
      "severity": "low",
      "title": "Executed as a deed under English-law formalities",
      "from_document": {
-      "case": "Indemnity Undertaking (Ex 10.60)",
+      "case": "Indemnity Undertaking (Demo 3)",
       "clause_ref": "Execution page",
       "quoted_text": "This Undertaking is executed by the Company as a deed and delivered on the date specified at the beginning of this Undertaking."
      },
@@ -1277,7 +1278,7 @@
      "severity": "medium",
      "title": "Split governing law between English law and UAE federal law for the Istisna' Asset",
      "from_document": {
-      "case": "Indemnity Undertaking (Ex 10.60)",
+      "case": "Indemnity Undertaking (Demo 3)",
       "clause_ref": "Clauses 6.2 and 6.4",
       "quoted_text": "the creation and transfer of any proprietary rights of the Parties in relation to the Istisna' Asset shall be governed by ... the laws of Fujairah and the federal laws of the UAE ... the UAE federal courts shall have exclusive jurisdiction to settle any dispute arising out of or in connection with the proprietary rights ... in relation to the Istisna' Asset."
      },
@@ -1306,7 +1307,8 @@
       "date": ""
      }
     }
-   ]
+   ],
+   "institution": "Name removed. \"[the Bank]\" in a quote marks our replacement."
   }
  ]
 }

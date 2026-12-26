@@ -12,8 +12,8 @@
 <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700;900&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400;1,700&family=Source+Sans+3:wght@300;400;600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="shell.css?v=8">
 <link rel="stylesheet" href="finance-shim.css?v=1">
-<link rel="stylesheet" href="finance.css?v=27">
-<script src="config.js?v=17"></script>
+<link rel="stylesheet" href="finance.css?v=30">
+<script src="config.js?v=20"></script>
 <!-- Shared Gold Ark account system — same Firebase auth + tester gating -->
 <script type="module" src="auth.js"></script>
 <script src="gate.js"></script>
@@ -110,6 +110,26 @@ body.usul-standalone{
 #usul-hub-drag:hover::after, #usul-hub-drag.on::after{ background:#1B4F72; }
 body.usul-dragging{ cursor:col-resize !important; user-select:none !important; }
 #usul-leave .usul-stay{ background:transparent; color:#3E5C76; border:1px solid #9FB3C8; border-radius:18px; padding:8px 22px; font-size:12px; cursor:pointer; }
+/* USUL is not part of the subscription: the shared account menu's Subscribe item is hidden on this page only. */
+#gaMenuSubscribe{ display:none !important; }
+/* Sign-in box in USUL's own logo and blues, on this page only (the box itself is built by gate.js, untouched). */
+body.usul-standalone #gaAuthModal .ga-auth-box{ background:#FFFFFF; border-color:#2E86C1; box-shadow:0 12px 50px rgba(16,42,67,0.45); }
+body.usul-standalone #gaAuthModal .ga-auth-title img{ display:block; width:min(270px,80%); height:auto; margin:0 auto; mix-blend-mode:multiply; }
+body.usul-standalone #gaAuthModal .ga-auth-sub{ color:#26415C; }
+body.usul-standalone #gaAuthModal .ga-auth-close{ color:#3E5C76; }
+body.usul-standalone #gaAuthModal .ga-auth-close:hover{ color:#1B4F72; }
+body.usul-standalone #gaAuthModal .ga-auth-tabs{ border-bottom-color:#C9D6E2; }
+body.usul-standalone #gaAuthModal .ga-auth-tab{ color:#3E5C76; }
+body.usul-standalone #gaAuthModal .ga-auth-tab.active{ color:#1B4F72; border-bottom-color:#2E86C1; font-weight:700; }
+body.usul-standalone #gaAuthModal .ga-auth-google{ border:1px solid #9FB3C8; }
+body.usul-standalone #gaAuthModal .ga-auth-or::before{ background:#C9D6E2; }
+body.usul-standalone #gaAuthModal .ga-auth-or span{ background:#FFFFFF; color:#3E5C76; }
+body.usul-standalone #gaAuthModal .ga-auth-input{ background:#F3F7FB; color:#102A43; border-color:#9FB3C8; }
+body.usul-standalone #gaAuthModal .ga-auth-input::placeholder{ color:#5B7590; opacity:1; }
+body.usul-standalone #gaAuthModal .ga-auth-input:focus{ border-color:#2E86C1; }
+body.usul-standalone #gaAuthModal .ga-auth-submit{ background:linear-gradient(90deg,#2E86C1,#1B4F72); color:#FFFFFF; }
+body.usul-standalone #gaAuthModal .ga-auth-submit:hover{ filter:brightness(1.1); }
+body.usul-standalone #gaAuthModal .ga-auth-error{ color:#B03030; }
 </style>
 </head>
 <body class="usul-standalone" data-active-tab="FINANCE">
@@ -131,6 +151,8 @@ body.usul-dragging{ cursor:col-resize !important; user-select:none !important; }
     USUL is <b>not part of the Hooman Library subscription</b>.
     Sign-in is required. Content is AI-generated demonstration data —
     not scholar-certified — independently verify.<br><br>
+    <b>Without a key:</b> open the three saved demo reports and all the reference pages.<br>
+    <b>With your own AI key:</b> run a live review on your own PDF.<br><br>
     Links marked ↗ leave USUL and open the Gold Ark Library in a new tab.
   </div>
   <button class="usul-enter" id="usul-enter-btn" type="button">ENTER USUL</button>
@@ -166,6 +188,17 @@ window.USUL_LIBRARY_URL = window.USUL_LIBRARY_URL || 'https://www.hoomanlibrary.
 
 (function(){
 'use strict';
+// The shared sign-in box is headed "Gold Ark"; on this page its heading becomes the USUL logo as soon as it opens.
+new MutationObserver(function(){
+  var t = document.querySelector('#gaAuthModal .ga-auth-title');
+  if(!t || t.textContent !== 'Gold Ark') return;
+  t.textContent = '';
+  var im = document.createElement('img');
+  im.alt = 'USUL';
+  im.onerror = function(){ t.textContent = 'USUL'; t.style.color = '#1B4F72'; };
+  im.src = 'assets/Usul-Eng-Logo - Full.png';
+  t.appendChild(im);
+}).observe(document.body, { childList:true });
 var _leaveUrl = null;
 
 function leaveTo(url){
@@ -268,6 +301,6 @@ document.getElementById('usul-enter-btn').addEventListener('click', function(){
 });
 })();
 </script>
-<script src="finance.js?v=69"></script>
+<script src="finance.js?v=72"></script>
 </body>
 </html>

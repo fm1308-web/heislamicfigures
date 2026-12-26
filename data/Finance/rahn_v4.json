@@ -288,7 +288,7 @@
    "timeline_year": 687,
    "timeline_year_end": null,
    "timeline_year_basis": "Death of Ibn Abbas, to whom the work is attributed",
-   "display_note": "",
+   "display_note": "attribution disputed",
    "entity_type": "scholar",
    "name": "Ibn Abbas (attrib., Tanwir al-Miqbas)",
    "app_figure_slug": "F0078",
@@ -302,7 +302,7 @@
    "type_app": "Sahaba",
    "role": "originator",
    "position": "defined",
-   "confidence": "high",
+   "confidence": "low",
    "crosstag": {
     "quran_verses": [
      "2:283"
@@ -316,12 +316,13 @@
    },
    "hadith_meta": null,
    "work_title": "Tanwir al-Miqbas (attrib. Ibn Abbas)",
-   "detail": "The earliest attributed gloss on 2:283: on a journey with no scribe, 'let the creditor take from the indebted person a security for his loan' — and trust without security binds the debtor's conscience.",
-   "detail_long": "Who: Abd Allah ibn Abbas (618-686) was a cousin of the Prophet Muhammad, remembered as the 'Scholar of the Umma' and highly regarded for his knowledge of traditions and his interpretation of the Qur'an. The commentary Tanwir al-Miqbas is attributed to him by tradition; the attribution is traditional, not critical, which is why the work is marked 'attrib.' What: Tanwir al-Miqbas on 2:283: the pledge-in-hand substitutes for the written record when writing is unavailable; and where a loan is extended on pure trust, the trusted party must 'deliver up that which is entrusted to him' and fear Allah in repayment. Security and conscience presented as the verse's two enforcement tracks. Attribution traditional, not critical — hence 'attrib.' Why here: 'Qur'an commentary (tafsir)' rung of the Rahn ladder; shown at 687 (death of Ibn Abbas, to whom the work is attributed). Source: Tanwir al-Miqbas (attrib. Ibn Abbas), on Q2:283.",
+   "detail": "A gloss attributed to Ibn Abbas on 2:283: on a journey with no scribe, 'let the creditor take from the indebted person a security for his loan' — and trust without security binds the debtor's conscience.",
+   "detail_long": "Who: Abd Allah ibn Abbas (618-686) was a cousin of the Prophet Muhammad, remembered as the 'Scholar of the Umma' and highly regarded for his knowledge of traditions and his interpretation of the Qur'an. The commentary Tanwir al-Miqbas is attributed to him by tradition; its English translator, Mokrane Guezzou, writes that it is not the work of Ibn Abbas and that whoever wrote it lived many centuries after him. The real author is not settled, which is why the work is marked 'attrib.' What: Tanwir al-Miqbas on 2:283: the pledge-in-hand substitutes for the written record when writing is unavailable; and where a loan is extended on pure trust, the trusted party must 'deliver up that which is entrusted to him' and fear Allah in repayment. Security and conscience presented as the verse's two enforcement tracks. Attribution traditional, not critical — hence 'attrib.' Why here: 'Qur'an commentary (tafsir)' rung of the Rahn ladder; shown at 687 (death of Ibn Abbas, to whom the work is attributed). Source: Tanwir al-Miqbas (attrib. Ibn Abbas), on Q2:283.",
    "source_link": "",
    "evidence_display": "Tanwir al-Miqbas (attrib. Ibn Abbas), on Q2:283",
-   "internal_ref": "Passage read verbatim from app tafsir file (batch4_source_extract.json, 2026-07-14) | moved from reader text: TK_TAFSIRS | narrative built 2026-11-26 from the row's own text and the Gold Ark figure record",
-   "assurance": "verified"
+   "internal_ref": "Passage read verbatim from app tafsir file (batch4_source_extract.json, 2026-07-14) | moved from reader text: TK_TAFSIRS | narrative built 2026-11-26 from the row's own text and the Gold Ark figure record | 2026-12-26: attribution re-checked in Guezzou's translator's introduction (archive.org, TanwirAl-MiqbasMinTafsirIbnAbbasEng): 'There is no doubt that this commentary is not the work of Ibn 'Abbas'; also d. 68/687",
+   "assurance": "plausible",
+   "timeline_year_ah": 68
   },
   {
    "id": "RH007",
@@ -582,7 +583,8 @@
    "internal_ref": "Muwatta, English text at aishabewley.org/muw13, Book 36, section 36.10, no. 13. Text read 2026-11-26 and re-checked on the page by a second, independent read. | moved from reader text: F0778, core.json | narrative built 2026-11-26 from the row's own text and the Gold Ark figure record",
    "assurance": "verified",
    "timeline_year_end": null,
-   "book_id": "B001"
+   "book_id": "B001",
+   "timeline_year_ah": 179
   },
   {
    "id": "RH015",
@@ -624,7 +626,8 @@
    "internal_ref": "Minhaj et Talibin, English by E. C. Howard from L. W. C. van den Berg's French edition (London: W. Thacker & Co.; year not legible in the scan text), Book 11, about p. 152 (wording as corrected from the OCR text). Text read 2026-11-26 and re-checked on the page by a second, independent read. | moved from reader text: F1648, core.json | narrative built 2026-11-26 from the row's own text and the Gold Ark figure record",
    "assurance": "verified",
    "timeline_year_end": null,
-   "book_id": "B073"
+   "book_id": "B073",
+   "timeline_year_ah": 676
   },
   {
    "id": "RH011",

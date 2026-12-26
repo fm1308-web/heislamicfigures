@@ -5,8 +5,8 @@
    Demonstration-grade, UNVERIFIED data loaded verbatim from
    bv-app/data/Finance/. Nothing here is added, corrected, or
    re-sourced. Confidence badges map the data's assurance field:
-     verified    -> Established (green)
-     plausible   -> Illustrative (amber)
+     verified    -> Our entry: firm (green)
+     plausible   -> Our entry: not re-checked (amber)
      needs_check -> Placeholder (grey)
    The word "verified" is never printed anywhere in the UI.
 
@@ -33,12 +33,14 @@ window.FinanceView = (function(){
 
   // ── Confidence mapping — NEVER print the raw assurance word ──
   var CONF = {
-    verified:    { key:'est', label:'Established',  color:'#2ECC71' },
-    plausible:   { key:'ill', label:'Illustrative', color:'#F59E0B' },
-    needs_check: { key:'plc', label:'Placeholder',  color:'#8A94A2' }
+    verified:    { key:'est', label:'Our entry: firm',  color:'#2ECC71' },
+    plausible:   { key:'ill', label:'Our entry: not re-checked', color:'#F59E0B' },
+    needs_check: { key:'plc', label:'Our entry: incomplete',  color:'#8A94A2' }
   };
   function _conf(a){ return CONF[a] || CONF.needs_check; }
-  var CONF_LABELS = ['Established','Illustrative','Placeholder'];
+  var CONF_LABELS = ['Our entry: firm','Our entry: not re-checked','Our entry: incomplete'];
+  // Beside the Qur'an the tag rates OUR LINK to the verse, never the Qur'an (Adam, 26 Dec 2026).
+  function _linkBadge(a){ var c = _conf(a); return '<span class="fin-badge fin-badge-'+c.key+'">'+c.label.replace('Our entry', 'Our link')+'</span>'; }
 
   var SECTS   = ['Sunni','Shia'];
   // Apostrophes here are ASCII (') to match the data's tradition_tags exactly.
@@ -114,7 +116,9 @@ window.FinanceView = (function(){
       // record codes: drop brackets holding only codes, then turn any other code into its name (exact lookup only)
       .replace(/\s*\((?:links\s+)?(?:[BSET]\d{3}|C\d{2}|F\d{4})(?:(?:,\s*|\s+|\s*\/\s*)(?:[BSET]\d{3}|C\d{2}|F\d{4}))*\)/g,'')
       .replace(/\b(?:[BSET]\d{3}|C\d{2})\b/g, function(m){ return _idName(m) || m; })
-      .replace(/\s{2,}/g,' ').replace(/\s+([,.;:])/g,'$1').trim();
+      .replace(/\s{2,}/g,' ').replace(/\s+([,.;:])/g,'$1')
+      // a removed web address or date must not leave its comma behind
+      .replace(/,\s*;/g,';').replace(/\b(Source|note):\s*[,;]\s*/g,'$1: ').replace(/^\s*[,;]\s*(\S)/,function(m,c){ return c.toUpperCase(); }).trim();
   }
   function _idName(id){
     try {
@@ -182,7 +186,7 @@ window.FinanceView = (function(){
     });
   }
 
-  var NOTICE = 'Private preview — demonstration data. Nothing here is independently checked. '
+  var NOTICE = 'Open test version — demonstration data. Nothing here is independently checked. '
              + 'Illustrative only. Qualified Shariah-scholar review is a separate, later stage. Not certified.';
 
   // Era bands (same set THINK/BOOKS use); local copy so FINANCE is standalone.
@@ -568,6 +572,12 @@ window.FinanceView = (function(){
   function _du(p){ return p; }
   function _py(v){ if(v==null) return null; var m = String(v).match(/-?\d{1,4}/); return m ? parseInt(m[0],10) : null; }
   function _ceToHijri(ce){ return Math.round((ce-622)*33/32); }
+  // A CE year overlaps two Hijri years, so the sum above can be one year out. Where a row carries the
+  // Hijri year of the death itself (timeline_year_ah), that one is shown.
+  function _rowsHijri(rows, ce){
+    for(var i=0;i<rows.length;i++){ if(rows[i].ah) return rows[i].ah; if(rows[i].timeline_year_ah) return rows[i].timeline_year_ah; }
+    return _ceToHijri(ce);
+  }
   function _anyIn(set, tags){ if(!set.size) return true; for(var i=0;i<tags.length;i++){ if(set.has(tags[i])) return true; } return false; }
 
   // Parse a term's earliest_date_ce ("~1600s", "7th c.", "c.610 CE", "795").
@@ -705,7 +715,6 @@ window.FinanceView = (function(){
                          movement:r.movement||'', tradition_app:r.tradition_app||'', tag:r.tag||'' };
     });
     console.log('[finance] tradition tags loaded: ' + Object.keys(D.tradById).length);
-    D.stdFiles = out.standards_files || {};   // standard code -> Standards/<path> for the full-text reader
     // PEOPLE page: Gold Ark records (word-for-word copies) of the people the ladders name by slug.
     D.peopleGold = {};
     (((out.people_goldark || {}).rows) || []).forEach(function(p){ if(p && p.slug) D.peopleGold[p.slug] = p; });
@@ -1088,9 +1097,13 @@ window.FinanceView = (function(){
     return true;
   }
   // Concise one-line meta: plain-language stage + evidence citation + (hadith) grading + period note.
+  function _stageLbl(r){
+    if(r.stage === 'current_status' && r.timeline_year != null) return 'Market practice, as entered for ' + r.timeline_year;
+    return r.stage_label || _stageName(r.stage);
+  }
   function _linMeta(r){
     var parts = [];
-    var lbl = r.stage_label || _stageName(r.stage);
+    var lbl = _stageLbl(r);
     if(lbl) parts.push(lbl);
     if(r.evidence_display) parts.push(_clip(r.evidence_display, 72));
     if(r.stage === 'hadith' && r.hadith_meta && r.hadith_meta.grading_app) parts.push('grading ' + r.hadith_meta.grading_app);
@@ -1103,7 +1116,7 @@ window.FinanceView = (function(){
     return { kind:'lineage', id:r.id, yr:(typeof r.timeline_year === 'number' ? r.timeline_year : null),
              yr_end:(r.timeline_year_end != null ? r.timeline_year_end : null),
              title:(r.contract_name ? r.contract_name + ' · ' : '') + _nm,   // "{contract_name} · {name}"
-             meta:_linMeta(r), conf:_conf(r.assurance), stage:r.stage,
+             meta:_linMeta(r), conf:_conf(r.assurance), stage:r.stage, ah:(r.timeline_year_ah || null),
              note:(r.display_note || ''), tradState:_tradState('lineage', r.id) };   // substantive note; NOT the dating fallback
   }
   // Dated lineage rows (timeline_order 1, real integer year). `taken` = title@year keys already on the
@@ -1433,7 +1446,7 @@ window.FinanceView = (function(){
     Object.keys(shown).forEach(function(yr){
       var info = shown[yr], n = Number(yr), multi = info.count>1 ? ' year-multi' : '';
       html += '<div class="fin-yr-mark'+multi+'" style="top:'+info.midY+'px;'+(_showCE?'':'display:none')+'">'+Math.abs(n)+'<span class="year-era">'+(n<0?'BCE':'CE')+'</span></div>';
-      var hij = _ceToHijri(n);
+      var hij = _rowsHijri(entries.filter(function(en){ return en.yr === n; }), n);
       html += '<div class="fin-hij-mark'+multi+'" style="top:'+info.midY+'px;'+(_showHijri?'':'display:none')+'">'+(hij<0?Math.abs(hij)+'<span class="year-era">ق.هـ</span>':hij+'<span class="year-era">هـ</span>')+'</div>';
     });
 
@@ -1465,7 +1478,7 @@ window.FinanceView = (function(){
       var _tdim = (en.tradState === 'off') ? ' fin-row-tdim' : '';
       var _utag = (en.tradState === 'untagged') ? '<span class="fin-tag fin-tag-untagged">untagged</span>' : '';
       html += '<div class="fin-row fin-row-1l'+_tdim+'" data-kind="'+en.kind+'" data-id="'+_esc(en.id)+'"'+(en.kind==='lineage' ? ' data-stage="'+_esc(en.stage||'')+'"' : '')+' data-y="'+midY+'" style="top:'+en.y+'px;height:'+ROW_H+'px">';
-      html += '<div class="fin-row-title">'+_esc(en.title)+'<span class="fin-badge fin-badge-'+en.conf.key+'">'+en.conf.label+'</span>'+(en.note && en.note.length <= 30 ? '<span class="fin-tag">'+_esc(en.note)+'</span>' : '')+_utag+'</div>';
+      html += '<div class="fin-row-title fin-row-title-fx"><span class="fin-row-nm" title="'+_esc(en.title)+'">'+_esc(en.title)+'</span><span class="fin-badge fin-badge-'+en.conf.key+'">'+en.conf.label+'</span>'+(en.note && en.note.length <= 30 && en.note !== 'attribution disputed' ? '<span class="fin-tag">'+_esc(en.note)+'</span>' : '')+_utag+'</div>';
       html += '</div>';
       html += '<div class="fin-conf-dot'+_tdim+'" data-id="'+_esc(en.id)+'" style="top:'+midY+'px;background:'+en.conf.color+'"></div>';
     });
@@ -1984,7 +1997,7 @@ window.FinanceView = (function(){
       }
       if(r.detail)      h += '<p class="fin-lec-body">'+_esc(_pubClean(r.detail))+'</p>';
       if(r.detail_long) h += _paras(r.detail_long, 'fin-lec-body') + _srcBtns(r.internal_ref, r.detail, r.detail_long, r.evidence_display);
-      h += '<div class="fin-lec-badgeline">'+_lecBadge(r.assurance)+'</div>';
+      h += '<div class="fin-lec-badgeline">'+_linkBadge(r.assurance)+'</div>';
       h += _lecMeta(r);
     });
     return h;
@@ -2154,7 +2167,7 @@ window.FinanceView = (function(){
            + '<h3 class="fin-wl-h3">'+_esc(v.ref)+'<span class="fin-wl-surah" data-wl-surah></span>'+_finVerseTag(v.ref)+'</h3>'
            + '<div class="fin-wl-ayat"><div class="fin-wl-loading">Loading the verse…</div></div>';
         var g = _wlText(v.gist);
-        if(g) h += '<p class="fin-wl-p fin-wl-gist"><span class="fin-wl-label">In short</span> '+_esc(g)+' '+_lecBadge(v.tag)+'</p>';
+        if(g) h += '<p class="fin-wl-p fin-wl-gist"><span class="fin-wl-label">In short</span> '+_esc(g)+' '+_linkBadge(v.tag)+'</p>';
         h += '</div>';
       });
     } else {
@@ -2253,12 +2266,15 @@ window.FinanceView = (function(){
   // ── STANDARDS mode — AAOIFI coverage board (D.tracker) + deep notes (D.kb) ──
   var STD_STATUS = {
     processed_deep_note:     { color:'#2ECC71', word:'Deep note ready',                 strike:false },
-    pdf_on_disk_unprocessed: { color:'#F59E0B', word:'PDF on disk — not yet processed', strike:false },
+    pdf_on_disk_unprocessed: { color:'#F59E0B', word:'Not yet processed in full', strike:false },
     missing:                 { color:'#C36A6A', word:'Not yet acquired',                strike:false },
     superseded:              { color:'#8A94A2', word:'Superseded',                       strike:true  }
   };
   function _stdStatus(s){ return STD_STATUS[s] || { color:'#8A94A2', word:String(s || ''), strike:false }; }
   // Name-check glyph by name_tag (raw tag word never shown — the mapped word rides the title attribute).
+  // Plain words for the jurisdiction tiers in the data.
+  var JX_TIER_WORDS = { baseline:'baseline', mandatory:'mandatory', own_regime:'own rules', mandatory_adapted:'adapted', basis:'basis', voluntary:'voluntary' };
+  function _jxTierWord(t){ return JX_TIER_WORDS[t] || String(t || '').replace(/_/g, ' '); }
   var STD_GLYPH = { verified:'●', plausible:'◐', needs_check:'○' };
   // Flatten a KB array element to display text: strings verbatim; objects → their string values, verbatim, joined.
   function _kbFlat(x){
@@ -2377,12 +2393,12 @@ window.FinanceView = (function(){
     // counts under counts.by_status / counts.by_family; fall back to the old flat shape.
     var bs = counts.by_status || counts;
     var famCount = counts.by_family ? Object.keys(counts.by_family).length : famsAll.length;
-    // Truthful labels: green = full text held (opens in the reader); red = no text held yet.
+    // Truthful labels: green = we hold the text in our own files (never shown in the app); red = no text held yet.
     var _held = 0, _noText = 0;
     rows.forEach(function(r){ if(r.light === 'green') _held++; else if(r.light === 'red') _noText++; });
     var totals = [
       (counts.total_rows || rows.length) + ' standards',
-      _held + ' full text held',
+      _held + ' text held, not shown',
       _noText + ' no text yet',
       (bs.superseded || 0) + ' superseded',
       famCount + ' families'
@@ -2422,7 +2438,7 @@ window.FinanceView = (function(){
        +   '<input type="text" id="fin-api-model-custom" class="fin-api-input" placeholder="or type a model id" autocomplete="off" spellcheck="false">'
        + '</div>'
        + '<div class="fin-api-status grey" id="fin-api-status">not connected</div>'
-       + '<div class="fin-api-note">Key stays in this browser. Do not use on a public site.</div>'
+       + '<div class="fin-api-note">Your key stays in this browser. Use it only on your own device.</div>'
        + '</div>';
     // ── Read-only Standards coverage lights (additive; independent of the AAOIFI coverage board below) ──
     h += '<div class="fin-std-head"><div class="fin-std-title">Standards coverage</div>'
@@ -2448,7 +2464,7 @@ window.FinanceView = (function(){
       var muted = (j.tag === 'plausible') ? ' muted' : '';
       h += '<span class="fin-vet-chip'+(JURIS.has(j.id) ? ' sel' : '')+muted+'" data-juris="'+_esc(j.id)+'">'
          + _esc(j.name)
-         + ' <span class="fin-jx-tier">'+_esc(j.tier)+'</span></span>';
+         + ' <span class="fin-jx-tier">'+_esc(_jxTierWord(j.tier))+'</span></span>';
     });
     h += '</div>';
     h += '<div class="fin-vet-picker"><span class="fin-vet-plabel">Tradition</span>'
@@ -2459,8 +2475,8 @@ window.FinanceView = (function(){
          + (o.count != null ? ' <span class="fin-vet-chip-n">'+o.count+'</span>' : '')+'</span>';
     });
     h += '</div>';
-    var CONFOPTS = [['all','All'],['est_ill','Established + Illustrative'],['est','Established only']];
-    h += '<div class="fin-vet-picker"><span class="fin-vet-plabel">Confidence</span>';
+    var CONFOPTS = [['all','All'],['est_ill','Firm + not re-checked'],['est','Firm only']];
+    h += '<div class="fin-vet-picker"><span class="fin-vet-plabel">Our entries</span>';
     CONFOPTS.forEach(function(c){ h += '<span class="fin-vet-chip'+(VET.confidence === c[0] ? ' sel' : '')+'" data-conf="'+c[0]+'">'+_esc(c[1])+'</span>'; });
     h += '</div></div>';
     h += '<div class="fin-vet-note">These selections define the ruleset the demonstration report is vetted against.</div>';
@@ -2724,42 +2740,20 @@ window.FinanceView = (function(){
     try { localStorage.setItem('usul_rdr_fs', String(_stdRdrFsVal)); } catch(e){}
     try { document.documentElement.style.setProperty('--usul-rdr-fs', _stdRdrFsVal + 'px'); } catch(e){}
   }
-  var _stdRdrEsc = function(e){ if(e.key === 'Escape') _closeStandardText(); };
-  function _openStandardText(code){
-    _closeStandardText();
-    var rel = (D.stdFiles || {})[code];
-    var r = _idx.standard[code];
-    var title = (r && r.title) || '';
-    var ov = document.createElement('div'); ov.className = 'fin-rdr'; ov.id = 'fin-rdr';
-    ov.innerHTML = '<div class="fin-rdr-box">'
-      + '<div class="fin-rdr-head"><span class="fin-rdr-code">' + _esc(code) + '</span>'
-      + '<span class="fin-rdr-title">' + _esc(title) + '</span>'
-      + '<button type="button" class="fin-rdr-x" id="fin-rdr-fm" title="Smaller text" style="width:auto;padding:0 10px">A−</button>'
-      + '<button type="button" class="fin-rdr-x" id="fin-rdr-fp" title="Larger text" style="width:auto;padding:0 10px">A+</button>'
-      + '<button type="button" class="fin-rdr-x" id="fin-rdr-x">&#10005;</button></div>'
-      + '<div class="fin-rdr-body" id="fin-rdr-body">Loading…</div></div>';
-    document.body.appendChild(ov);
-    ov.addEventListener('click', function(e){ if(e.target === ov) _closeStandardText(); });
-    document.getElementById('fin-rdr-x').addEventListener('click', _closeStandardText);
-    _stdRdrFsSet(_stdRdrFs());
-    document.getElementById('fin-rdr-fm').addEventListener('click', function(){ _stdRdrFsSet(_stdRdrFs() - 1); });
-    document.getElementById('fin-rdr-fp').addEventListener('click', function(){ _stdRdrFsSet(_stdRdrFs() + 1); });
-    document.addEventListener('keydown', _stdRdrEsc);
-    var body = document.getElementById('fin-rdr-body');
-    if(!rel){ body.textContent = 'Full text not held for this standard yet.'; return; }
-    fetch('data/Finance/Standards/' + rel.split('/').map(encodeURIComponent).join('/'))
-      .then(function(x){ if(!x.ok) throw new Error('HTTP ' + x.status); return x.text(); })
-      .then(function(t){ var b = document.getElementById('fin-rdr-body'); if(b) b.textContent = _stdTxtClean(t); })
-      .catch(function(e){ var b = document.getElementById('fin-rdr-body'); if(b) b.textContent = 'Could not load the file (' + e.message + ').'; });
-  }
-  function _closeStandardText(){ document.removeEventListener('keydown', _stdRdrEsc); var o = document.getElementById('fin-rdr'); if(o) o.remove(); }
+    // Copyright: the reader shows code, title and at most STD_EXTRACT_N short clause extracts, never a full text (26 Dec 2026).
+    var STD_EXTRACT_N = 5, STD_EXTRACT_CH = 200;
+    function _stdExtracts(code){
+      var n = _cgNormCode(code || ''); if(!n) return [];
+      return _fix4AllRules().filter(function(x){ return _cgNormCode(x.code) === n; });
+    }
     function _renderStandardsReader(){
       var canvas = document.getElementById('finance-canvas'); if(!canvas) return;
       var codes = Object.keys(_idx.standard || {}).sort(function(a,b){ return a.localeCompare(b, undefined, {numeric:true}); });
       var opts = '<option value="">— choose a standard —</option>';
+      var _exCodes = {}; _fix4AllRules().forEach(function(x){ _exCodes[_cgNormCode(x.code)] = 1; });
       codes.forEach(function(c){
-        var r = _idx.standard[c] || {}; var has = !!(D.stdFiles||{})[c];
-        opts += '<option value="'+_esc(c)+'">'+_esc(c)+' — '+_esc(r.title||'')+(has?'':' (no text yet)')+'</option>';
+        var r = _idx.standard[c] || {}; var has = !!_exCodes[_cgNormCode(c)];
+        opts += '<option value="'+_esc(c)+'">'+_esc(c)+' — '+_esc(r.title||'')+(has?'':' (no extract yet)')+'</option>';
       });
       canvas.innerHTML =
         '<div class="fin-reader-page">'
@@ -2769,7 +2763,7 @@ window.FinanceView = (function(){
         +   '<select id="fin-reader-sel" class="fin-reader-sel">'+opts+'</select>'
         +   '<button type="button" id="fin-reader-fm" class="fin-reader-back" title="Smaller text">A−</button>'
         +   '<button type="button" id="fin-reader-fp" class="fin-reader-back" title="Larger text">A+</button></div>'
-        + '<div class="fin-reader-body" id="fin-reader-body"><div class="fin-reader-empty">Choose a standard above to read its full text.</div></div>'
+        + '<div class="fin-reader-body" id="fin-reader-body"><div class="fin-reader-empty">Choose a standard above to see its title and short extracts.</div></div>'
         + '</div>';
       var sel = document.getElementById('fin-reader-sel');
       sel.addEventListener('change', function(){ _readerLoad(this.value); });
@@ -2787,14 +2781,15 @@ window.FinanceView = (function(){
       _readerCode = code || '';
       var body = document.getElementById('fin-reader-body'); if(!body) return;
       var r = _idx.standard[code] || {};
-      if(!code){ body.innerHTML = '<div class="fin-reader-empty">Choose a standard above to read its full text.</div>'; return; }
-      var rel = (D.stdFiles || {})[code];
-      if(!rel){ body.innerHTML = '<div class="fin-reader-ttl">'+_esc(code)+' — '+_esc(r.title||'')+'</div><div class="fin-reader-empty">Full text not held for this standard yet.</div>'; return; }
-      body.innerHTML = '<div class="fin-reader-ttl">'+_esc(code)+' — '+_esc(r.title||'')+'</div><pre class="fin-reader-text" id="fin-reader-text">Loading…</pre>';
-      fetch('data/Finance/Standards/' + rel.split('/').map(encodeURIComponent).join('/'))
-        .then(function(x){ if(!x.ok) throw new Error('HTTP '+x.status); return x.text(); })
-        .then(function(t){ var b=document.getElementById('fin-reader-text'); if(b) b.textContent = _stdTxtClean(t); })
-        .catch(function(e){ var b=document.getElementById('fin-reader-text'); if(b) b.textContent = 'Could not load the file ('+e.message+').'; });
+      if(!code){ body.innerHTML = '<div class="fin-reader-empty">Choose a standard above to see its title and short extracts.</div>'; return; }
+      var ex = _stdExtracts(code);
+      var rh = '<div class="fin-reader-ttl">'+_esc(code)+' — '+_esc(r.title||'')+'</div>'
+        + '<div class="fin-reader-empty">Short extracts only. The full text is not shown here unless the body that issued it gives permission.</div>';
+      if(!ex.length) rh += '<div class="fin-reader-text" id="fin-reader-text">No extract held for this standard yet.</div>';
+      else rh += '<div class="fin-reader-text" id="fin-reader-text">' + ex.slice(0, STD_EXTRACT_N).map(function(x){
+        return '<p><b>Clause '+_esc(x.clause)+'</b> — '+_esc(x.quote.length > STD_EXTRACT_CH ? x.quote.slice(0, STD_EXTRACT_CH).replace(/\s+\S*$/, '') + ' …' : x.quote)+'</p>';
+      }).join('') + '</div>';
+      body.innerHTML = rh;
     }
     function openReader(code){
       _readerCode = code || '';
@@ -3070,7 +3065,21 @@ window.FinanceView = (function(){
         var ni = box.querySelector('[data-fab-name]');
         var cur = _schUpdate(id, { rationale:this.value, scholar_name: ni ? ni.value : '' });
         var ds = box.querySelector('.fin-fab-date'); if(ds) ds.textContent = cur.date ? ('Date: ' + cur.date) : '';
+        _signSync();
       });
+    });
+    // While typing: save, and keep the SIGN OFF button in step (a disabled button cannot take the first click).
+    canvas.querySelectorAll('[data-fab-rationale],[data-fab-name]').forEach(function(el){
+      el.addEventListener('input', function(){
+        var box = this.closest('.fin-fab-det'); if(!box) return;
+        var ta = box.querySelector('[data-fab-rationale]'), ni = box.querySelector('[data-fab-name]');
+        _schUpdate(box.getAttribute('data-fabid'), { rationale: ta ? ta.value : '', scholar_name: ni ? ni.value : '' });
+        _signSync();
+      });
+    });
+    canvas.querySelectorAll('[data-rep-name]').forEach(function(ni){
+      ni.addEventListener('click', function(e){ e.stopPropagation(); });
+      ni.addEventListener('input', function(){ _schUpdate(SCH_REPORT, { scholar_name:this.value }); _signSync(); });
     });
     canvas.querySelectorAll('[data-fab-name]').forEach(function(ni){
       ni.addEventListener('click', function(e){ e.stopPropagation(); });
@@ -3090,9 +3099,9 @@ window.FinanceView = (function(){
   // Fixed dropdown label for a FAB per-document report (same source of truth the selector uses).
   function _fabReportLabel(i){
     var LBL = [
-      '10.50 · Facility Offer Letter — LME Murabaha',
-      '10.51 · Murabaha Agreement — Sale & Purchase of Commodities',
-      '10.60 · Indemnity Undertaking (FAB as Investment Agent)'
+      'Demo 1 · Facility Offer Letter — LME Murabaha',
+      'Demo 2 · Murabaha Agreement — Sale & Purchase of Commodities',
+      'Demo 3 · Indemnity Undertaking (bank as Investment Agent)'
     ];
     var rep = (D.compliance_reports || [])[i];
     return LBL[i] || (rep && rep.exhibit ? (rep.exhibit + ' · ' + (rep.case || '')) : ('Report ' + (i+1)));
@@ -3156,6 +3165,8 @@ window.FinanceView = (function(){
   // Snapshot the live report sheet into the archive: strip controls, freeze traffic lights to static dots.
   function _archiveCurrentReport(canvas){
     var sheet = canvas.querySelector('.fin-report'); if(!sheet) return;
+    var _sign = _signState();
+    if(_sign.missing.length){ _signSync(); return; }   // nothing is filed unsigned
     var clone = sheet.cloneNode(true);
     var isFab = (_repFabIdx !== null), isLive = (_repFabIdx === 'live');
     // Drop the controls from the frozen copy. The per-item status dot (.fin-oi-dot) is already static — keep as-is.
@@ -3206,6 +3217,7 @@ window.FinanceView = (function(){
     _archive.push({
       id:      String(Date.now()),
       savedAt: savedAt,
+      signed:  _sign.signed,   // who signed, and how many were accepted / held / referred back
       title:   isLive ? _liveLabel() : (isFab ? _fabReportLabel(_repFabIdx) : (titleEl ? titleEl.textContent : '')),
       meta:    isLive ? ('LIVE review · ' + liveN + ' open items') : (metaEl ? metaEl.textContent : ''),
       html:    clone.innerHTML,
@@ -3264,7 +3276,7 @@ window.FinanceView = (function(){
     if(!_confIn(assurance)) return false;
     return true;
   }
-  function _confLabel(){ return { all:'All', est_ill:'Established + Illustrative', est:'Established only' }[VET.confidence] || 'All'; }
+  function _confLabel(){ return { all:'All', est_ill:'Firm + not re-checked', est:'Firm only' }[VET.confidence] || 'All'; }
 
   // Honest status of every cited record (computed) — each carries its cited code + assurance for scoping.
   function _reportUsedRecords(){
@@ -3326,6 +3338,9 @@ window.FinanceView = (function(){
     ex.report_id = 'LIVE-REPORT-ID';
     ex.case = '';
     ex.provenance_statement = '';
+    // Shape only: nothing of the saved case's own scope or standards may steer the live run.
+    var _ls = _liveScope();
+    ex.jurisdiction = _ls.jurisdiction; ex.scope = _ls.frameworks; ex.exhibit = ''; ex.institution = ''; ex.source_url = ''; ex.applied_standards = [];
     // Keep ONE stripped open item as the shape guide (all text fields blanked; tag fixed to plausible).
     ex.open_items = [{
       id: 'OI-1', severity: 'high|medium|low', title: '',
@@ -3337,11 +3352,17 @@ window.FinanceView = (function(){
     }];
     return ex;
   }
+  var LIVE_MAX_CHARS = 100000;   // only this much of a document is sent to the AI
+  function _longDocNote(n, done){
+    n = Number(n) || 0; if(n <= LIVE_MAX_CHARS) return '';
+    var f = function(x){ return x.toLocaleString('en-US'); };
+    return '<div class="fin-long-note"><b>Long document.</b> It has ' + f(n) + ' characters. The live review ' + (done ? 'read' : 'reads')
+         + ' only the first ' + f(LIVE_MAX_CHARS) + '. The last ' + f(n - LIVE_MAX_CHARS) + ' characters ' + (done ? 'were' : 'are') + ' not reviewed.</div>';
+  }
   function _buildLivePrompt(){
     var content =
       'You are a Shari\'ah compliance analyst. Review the DOCUMENT provided below.\n'
-    + 'Scope: AAOIFI + CBUAE standards as adopted in the United Arab Emirates. Tradition: Sunni. School: Maliki. '
-    + 'You are reviewing from the perspective of the financing bank (the financier).\n'
+    + _liveScope().lines.join('\n') + '\n'
     + 'Produce between 6 and 9 open items (potential Shari\'ah issues).\n'
     + 'CRITICAL RULES:\n'
     + '- EVERY from_document.quoted_text MUST be copied VERBATIM (character-for-character) from the DOCUMENT text below. Never paraphrase, never summarise, never invent a quote.\n'
@@ -3352,9 +3373,9 @@ window.FinanceView = (function(){
     + 'The JSON MUST match EXACTLY this shape (same keys). open_items is an array of 6 to 9 items, each shaped like the single example item shown:\n'
     + JSON.stringify(_liveExample()) + '\n'
     + '=== DOCUMENT START ===\n'
-    + String((_liveDoc && _liveDoc.text) || '').slice(0, 100000) + '\n'
+    + String((_liveDoc && _liveDoc.text) || '').slice(0, LIVE_MAX_CHARS) + '\n'
     + '=== DOCUMENT END ===';
-    return { model: _apiModelGet(), max_tokens: 50000, temperature: 0, system: RECIPE_SYSTEM, messages: [{ role: 'user', content: content }] };
+    return { model: _apiModelGet(), max_tokens: 50000, temperature: 0, system: _recipeSystem(), messages: [{ role: 'user', content: content }] };
   }
   // Strip accidental ``` fences / prose, then JSON.parse. Returns object or null.
   function _parseLiveJson(txt){
@@ -3389,14 +3410,38 @@ window.FinanceView = (function(){
   function _liveNumStr(i){ return '10.' + (70 + i); }
   // The live case's full label used in the dropdown / header: "10.70 · <filename>".
   function _liveLabel(){ return _liveCase ? (_liveCase._liveNum + ' · ' + (_liveCase._liveName || 'document')) : ''; }
-  // True only when a live case exists and EVERY open item carries a saved scholar stance.
-  // Zero open items is a valid review result (a fully compliant document), and there is nothing
-  // to decide — so it counts as decided and the report can be signed off straight away.
-  function _liveAllDecided(){
-    var rep = _liveCase; if(!rep) return false;
-    var items = rep.open_items || [];
-    if(!items.length) return true;
-    return items.every(function(it){ var d = _schGet(it.id); return !!(d && d.stance); });
+  // SIGN-OFF RULE (saved and live reports alike): a scholar name is typed, every open item has a stance,
+  // every HOLD and REFER BACK has a written reason. Returns { missing:[plain words], signed:{…} }.
+  // A report with no open items has no scholar box, so its name is typed beside the button (SCH_REPORT).
+  var SCH_REPORT = '__report__';
+  function _signState(){
+    var rep = _fabActiveReport(), items = (rep && rep.open_items) || [];
+    var names = [], undecided = [], noReason = [], n = { accept:0, hold:0, refer:0 };
+    function addName(d){ var v = String((d && d.scholar_name) || '').trim(); if(v && names.indexOf(v) === -1) names.push(v); }
+    items.forEach(function(it){
+      var d = _schGet(it.id) || {};
+      addName(d);
+      if(!d.stance){ undecided.push(it.id); return; }
+      if(n[d.stance] != null) n[d.stance]++;
+      if((d.stance === 'hold' || d.stance === 'refer') && !String(d.rationale || '').trim()) noReason.push(it.id);
+    });
+    if(!items.length) addName(_schGet(SCH_REPORT));
+    function list(a){ return a.length > 4 ? (a.length + ' open items') : a.join(', '); }
+    var missing = [];
+    if(!rep) missing.push('open a report');
+    if(!names.length) missing.push('type the scholar name');
+    if(undecided.length) missing.push('decide ' + list(undecided));
+    if(noReason.length) missing.push('write a reason for ' + list(noReason) + ' (HOLD or REFER BACK)');
+    return { missing: missing, signed: { names: names, accepted: n.accept, held: n.hold, referred: n.refer } };
+  }
+  function _signHintText(st){ return st.missing.length ? ('To sign off: ' + st.missing.join(' · ')) : ''; }
+  // Bring the button and the hint in step with what is typed, without redrawing the report.
+  function _signSync(){
+    var btn = document.getElementById('fin-rep-archive'); if(!btn) return;
+    var st = _signState();
+    btn.disabled = !!st.missing.length;
+    var hint = document.querySelector('#finance-canvas .fin-rep-signoff-hint');
+    if(hint){ hint.textContent = _signHintText(st); hint.style.display = st.missing.length ? '' : 'none'; }
   }
   // Grey cost/usage line for a completed live run (empty until usage is recorded).
   // Uses the single price table above; carried verbatim into the archived copy as static text.
@@ -3501,6 +3546,7 @@ window.FinanceView = (function(){
     }
     if(report._liveUsage) report._liveTokens = (report._liveUsage.input_tokens || 0) + (report._liveUsage.output_tokens || 0);
     if(_liveDoc){ report._livePages = _liveDoc.pages; report._liveChars = (_liveDoc.text || '').length; }
+    _recheckQuotes(report);
     report._live = true;
     _liveCase = report;           // replaces any previous live case
     _liveSave();                  // …and the stored copy (survives a refresh until archived)
@@ -3985,7 +4031,7 @@ window.FinanceView = (function(){
       '- issue_summary must be at most 60 words.'
     ];
     function _join(parts){ return parts.join('\n'); }
-    function _doc(text){ return '=== DOCUMENT START ===\n' + String(text || '').slice(0, 100000) + '\n=== DOCUMENT END ==='; }
+    function _doc(text){ return '=== DOCUMENT START ===\n' + String(text || '').slice(0, LIVE_MAX_CHARS) + '\n=== DOCUMENT END ==='; }
     function _terms(list){ return '=== FLAGGED TERMS (from Tier 1) ===\n' + list + '\n=== END TERMS ==='; }
     // Serialise the Tier-2 clauses (drop no_clause / empty) for the Tier-3 prompt, carrying the verbatim status.
     function _clauseBlock(clauses){
@@ -4031,13 +4077,14 @@ window.FinanceView = (function(){
     };
   })();
 
-  var RECIPE_SYSTEM = 'You are a Shari\'ah compliance analyst. NEVER INVENT: every quote must be copied character-for-character from the provided DOCUMENT; every claim must trace to the DOCUMENT, the provided clauses, or the named standards. If unsure, mark it uncertain rather than guess. Scope: AAOIFI + CBUAE standards as adopted in the UAE. Tradition: Sunni. School: Maliki. Perspective: the financing bank. Respond with ONLY raw JSON matching the requested shape.';
+  // The scope in this instruction is always the one chosen in SETTINGS (_liveScope), never a fixed one.
+  function _recipeSystem(){ return 'You are a Shari\'ah compliance analyst. NEVER INVENT: every quote must be copied character-for-character from the provided DOCUMENT; every claim must trace to the DOCUMENT, the provided clauses, or the named standards. If unsure, mark it uncertain rather than guess. ' + _liveScope().lines.join(' ') + ' Respond with ONLY raw JSON matching the requested shape.'; }
 
   // One browser-direct POST to the chosen provider (via _aiCall); resolves { status, j }. Rejects { reason } on network failure.
   function _pipeApiCall(key, model, promptText, maxTokens, tools, toolChoice){
     var system = tools
-      ? RECIPE_SYSTEM.replace('Respond with ONLY raw JSON matching the requested shape.', 'Return your answer through the provided tool, matching its schema exactly.')
-      : RECIPE_SYSTEM;
+      ? _recipeSystem().replace('Respond with ONLY raw JSON matching the requested shape.', 'Return your answer through the provided tool, matching its schema exactly.')
+      : _recipeSystem();
     return _aiCall(_apiProviderGet(), key, model, { system: system, user: promptText, maxTokens: maxTokens, tools: tools, toolChoice: toolChoice });
   }
   function _pipeReason(err){
@@ -4056,6 +4103,28 @@ window.FinanceView = (function(){
   // ellipsis (… or "..") or quote marks the model may have added around the span.
   function _normQuote(s){
     return _normText(s).replace(/^(?:["'…\s]|\.{2,})+/, '').replace(/(?:["'…\s]|\.{2,})+$/, '').trim();
+  }
+  // Looser quote check (used only when the exact one fails): drop soft hyphens, join words split by a hyphen at a
+  // line break, then compare letters and digits only. Shared by Tier 2 and the final check of the report.
+  function _loosePrep(s){ return _normText(String(s || '').replace(/\u00AD/g, '').replace(/-[ \t]*\r?\n[ \t]*/g, '')); }
+  function _looseStrip(s){ var out = '', map = []; for(var i = 0; i < s.length; i++){ var ch = s.charAt(i); if(/[\p{L}\p{N}]/u.test(ch)){ out += ch; map.push(i); } } return { s: out, map: map }; }
+  // Final check: every quote on the finished report is compared again with the document. Sets unverified_quote.
+  function _recheckQuotes(report){
+    var text = (_liveDoc && _liveDoc.text) || ''; if(!text) return;
+    var normDoc = _normText(text), loose = null;
+    function found(q){
+      var c = _normQuote(q); if(!c) return false;
+      if(normDoc.indexOf(c) !== -1) return true;
+      var l = _looseStrip(_loosePrep(q)).s; if(l.length < 20) return false;
+      if(loose === null) loose = _looseStrip(_loosePrep(text)).s;
+      return loose.indexOf(l) !== -1;
+    }
+    (report.open_items || []).forEach(function(it){ var fd = it.from_document; if(fd && fd.quoted_text) fd.unverified_quote = !found(fd.quoted_text); });
+    (report.rules_verdicts || []).forEach(function(r){ if(r && r.document_quote) r.unverified_quote = !found(r.document_quote); });
+    (report._manualRef || []).forEach(function(m){ if(m && m.quoted_text) m.unverified_quote = !found(m.quoted_text); });
+  }
+  function _unvTag(flag, long){
+    return flag ? '<div class="fin-unv-quote">unverified quote' + (long ? ' — these exact words were not found in the document' : '') + '</div>' : '';
   }
   // Tier-1 UI line for the deterministic pre-scan. States what CODE found, not what the AI chose.
   function _tsScanCount(pipe){
@@ -4218,11 +4287,8 @@ window.FinanceView = (function(){
         throw { reason: 'the clause response could not be read' };
       }
       var normDoc = _normText((_liveDoc && _liveDoc.text) || '');
-      // Second, looser pass (only when the verbatim pass fails): drop soft hyphens, join words split by a hyphen
-      // at a line break, straighten quotes, then keep letters/digits only — on BOTH sides. `map` points back into
+      // Second, looser pass (only when the verbatim pass fails): _loosePrep / _looseStrip above. `map` points back into
       // the prepared document text so the console can show what was matched.
-      var _loosePrep = function(s){ return _normText(String(s || '').replace(/­/g, '').replace(/-[ \t]*\r?\n[ \t]*/g, '')); };
-      var _looseStrip = function(s){ var out = '', map = []; for(var i = 0; i < s.length; i++){ var ch = s.charAt(i); if(/[\p{L}\p{N}]/u.test(ch)){ out += ch; map.push(i); } } return { s: out, map: map }; };
       var _looseDocText = null, _looseDoc = null;
       var _looseFind = function(rawQuote){
         var q = _looseStrip(_loosePrep(rawQuote)).s;
@@ -4741,21 +4807,23 @@ window.FinanceView = (function(){
     // land on top of each other. The row now lays them out with real spacing and wraps to a second
     // line when the sheet is narrow, instead of overlapping. All three are print-hidden as before.
     // Shown for every selected case (saved + live); hidden only in the blank-start state.
-    // On a LIVE case SIGN OFF stays disabled (with a grey hint) until every open item has a stance.
+    // SIGN OFF stays disabled (with a grey hint) until name, stances and reasons are in (_signState).
     var _actH = '', _cselH = '';
     if(_repFabIdx !== null){
       var isLiveRep  = (_repFabIdx === 'live');
-      var allDecided = isLiveRep ? _liveAllDecided() : true;
+      var _signSt = _signState();
       _actH += '<div class="fin-rep-actions">';
       _actH += '<button type="button" id="fin-rep-archive" class="fin-rep-print"'
-         + ((isLiveRep && !allDecided) ? ' disabled' : '') + '>SIGN OFF &amp; ARCHIVE</button>';
+         + (_signSt.missing.length ? ' disabled' : '') + '>SIGN OFF &amp; ARCHIVE</button>';
       // FIX-6 — EXPORT: opens the report ALONE in a clean window and calls the print dialog,
       // so the user can "Save as PDF". Self-contained: no server, no library, no network.
       _actH += '<button type="button" id="fin-rep-export" class="fin-rep-print">EXPORT</button>';
       _actH += '<button type="button" id="fin-rep-print" class="fin-rep-print">PRINT</button>';
       // Hint / confirmation lines take their own full-width line beneath the buttons.
+      if(!((_fabActiveReport() || {}).open_items || []).length)
+        _actH += '<input type="text" class="fin-fab-name" data-rep-name placeholder="Scholar name" value="'+_esc((_schGet(SCH_REPORT) || {}).scholar_name || '')+'">';
+      _actH += '<span class="fin-rep-signoff-hint"'+(_signSt.missing.length ? '' : ' style="display:none"')+'>'+_esc(_signHintText(_signSt))+'</span>';
       if(isLiveRep){
-        if(!allDecided) _actH += '<span class="fin-rep-signoff-hint">Decide all open items to sign off</span>';
         _actH += '<span id="fin-rep-signedoff" class="fin-rep-signedoff" style="display:none">Signed off — stored in ARCHIVE</span>';
       } else {
         _actH += '<span id="fin-rep-archived" class="fin-rep-archived" style="display:none">Archived &#10003;</span>';
@@ -4777,6 +4845,7 @@ window.FinanceView = (function(){
          + (hasKey ? '' : '<span class="fin-live-hint">Connect your API key in SETTINGS first</span>')
          + '<span class="fin-live-status" id="fin-live-status">'+_pipeStripHtml(_pipe)+'</span>'
          + '<span id="fin-run-timer" class="'+_runTimerClass(_pipe)+'">'+_esc(_runTimerText(_pipe))+'</span>'
+         + (_repFabIdx === 'live' ? '' : _longDocNote((_liveDoc.text || '').length))
          + '</div>';
       // Tiered-pipeline extra block — Tier-1 term chips + "next build step" note, painted from _pipe.
       h += '<div class="fin-pipe-extra" id="fin-pipe-extra">'+_pipeExtraHtml(_pipe)+'</div>';
@@ -4789,9 +4858,9 @@ window.FinanceView = (function(){
     // CASE selector — REPORT lists ONLY the three rich compliance reports (the five demo cases are unreachable here).
     // Fixed labels for the 3 FAB per-document compliance reports (order matches D.compliance_reports).
     var fabLabels = [
-      '10.50 · Facility Offer Letter — LME Murabaha',
-      '10.51 · Murabaha Agreement — Sale & Purchase of Commodities',
-      '10.60 · Indemnity Undertaking (FAB as Investment Agent)'
+      'Demo 1 · Facility Offer Letter — LME Murabaha',
+      'Demo 2 · Murabaha Agreement — Sale & Purchase of Commodities',
+      'Demo 3 · Indemnity Undertaking (bank as Investment Agent)'
     ];
     var freports = D.compliance_reports || [];
     if(freports.length || _liveCase || liveBlank){
@@ -4858,6 +4927,7 @@ window.FinanceView = (function(){
       h += '<div class="fin-live-banner">AI-GENERATED — UNVERIFIED. '
          + (isLive ? ('Produced live by ' + _esc(_apiProviderLabel(fab._liveProvider || 'anthropic')) + '.') : 'Demonstration mapping.')
          + ' Not reviewed, not a ruling, not scholar-certified.</div>';
+      h += _repKeyHtml();
       // RUN SUMMARY — measured values stored on the live report (time, provider-reported tokens, price-table cost, pages).
       if(isLive && typeof fab._liveSeconds === 'number'){
         var _n = function(x){ return Number(x || 0).toLocaleString('en-US'); };
@@ -4876,13 +4946,14 @@ window.FinanceView = (function(){
              + (fab._liveTiers || 3) + ' tiers · ' + _n(_tin) + ' in + ' + _n(_tout) + ' out tokens') + '</div>'
            + '</div>';
       }
+      if(isLive) h += _longDocNote(fab._liveChars, true);
       h += '</section>';   // close ZONE 1 — APP
       // ZONE 2 — COMPLIANCE FRAMEWORK (case box, title, Provenance)
       h += '<section class="fin-zone fin-zone-fw"><span class="fin-zone-tag">Compliance framework</span>';
       // Business-case header — case, exhibit reference, institution (— when unnamed). source_url on its own line.
       h += '<div class="fin-rep-casebox">'
          + '<div class="fin-rep-caserow"><span class="fin-rep-casek">Business case</span><span class="fin-rep-casev">'+_esc(_repCaseName(fab))+'</span></div>'
-         + '<div class="fin-rep-caserow"><span class="fin-rep-casek">Exhibit reference</span><span class="fin-rep-casev">'+_esc(fab.exhibit || '—')+'</span></div>'
+         + '<div class="fin-rep-caserow"><span class="fin-rep-casek">Case reference</span><span class="fin-rep-casev">'+_esc(fab.exhibit || '—')+'</span></div>'
          + '<div class="fin-rep-caserow"><span class="fin-rep-casek">Institution</span><span class="fin-rep-casev">'+_esc(fab.institution || '—')+'</span></div>'
          + '</div>';
       if(fab.source_url){
@@ -4921,15 +4992,15 @@ window.FinanceView = (function(){
           var tone = (st === 'accept') ? 'green' : (st === 'hold') ? 'orange' : (st === 'refer') ? 'red' : 'hollow';
           h += '<li class="fin-fab-item'+((_fabSel === i) ? ' sel' : '')+'" data-fabidx="'+i+'" data-fabid="'+_esc(item.id)+'">'
              + '<span class="fin-rep-oinum">'+_esc(item.id)+'</span> — <span class="fin-fab-title">'+_esc(item.title)+'</span> '
-             + _fabSevChip(item.severity)
-             + '<span class="fin-oi-dot '+tone+'" title="Scholar stance"></span>'
+             + '<span class="fin-oi-marks">' + _unvTag((item.from_document || {}).unverified_quote) + _fabSevChip(item.severity)
+             + '<span class="fin-oi-dot '+tone+'" title="Scholar stance"></span></span>'
              + '</li>';
         });
         h += '</ul>';
       } else {
         // Zero open items is a real result, not a blank section — say so plainly, and keep the
         // same UNVERIFIED caveat that applies to every other live finding.
-        h += '<div class="fin-rep-open-none">This review found no open items — no clause in the document raised a Shari\'ah issue against the standards in scope. Not a certification of compliance; the review itself is unverified.</div>';
+        h += '<div class="fin-rep-open-none">AI review found no open items — not a ruling. A scholar must still read the document; the review itself is unverified.</div>';
       }
       // FIX-3 — dropping is never silent: findings the citation guard removed are listed for manual reference.
       // Not open items: no determination box, not counted in "N open items". Inside .fin-report, so the archive keeps it.
@@ -4948,8 +5019,8 @@ window.FinanceView = (function(){
           if(hit === -1 && !fab._manualRef.some(function(m){ return m.rule_id === r.rule_id; })){
             var fr = _fixedById[r.rule_id] || {};
             fab._manualRef.push({ rule_id: r.rule_id, title: r.rule_id + ' — ' + (fr.gloss || fr.standard || r.code || ''),
-                                  quoted_text: r.document_quote || '', clause_ref: '', cited: r.code ? [r.code] : [],
-                                  reason: 'rule marked NON-COMPLIANT by the review; no open item raised' });
+                                  quoted_text: r.document_quote || '', clause_ref: '', cited: r.code ? [r.code] : [], unverified_quote: !!r.unverified_quote,
+                                  reason: 'the AI read this rule as "appears not to meet"; no open item raised' });
           }
         });
       }
@@ -4960,13 +5031,14 @@ window.FinanceView = (function(){
           if(/^no standard citation/i.test(r)) return 'no standard cited';
           if(/^cited standard not in the loaded standards/i.test(r)) return 'standard not loaded in this app';
           if(/^quoted standard text found nowhere/i.test(r)) return 'quoted standard text not found in the loaded standards';
+          if(/^rule marked NON-COMPLIANT/i.test(r)) return 'the AI read this rule as "appears not to meet"; no open item raised';   // reports kept from before 26 Dec
           return r;
         };
         h += '<div class="fin-rep-manual"><h2 class="fin-rep-h2 fin-rep-manual-title">Needs manual reference ('+_mr.length+')</h2>'
-           + '<div class="fin-rep-meta">A scholar must look these up by hand. Each one either cites a standard this app has not loaded, or is a rule the review marked non-compliant without raising an open item.</div>';
+           + '<div class="fin-rep-meta">A scholar must look these up by hand. Each one either cites a standard this app has not loaded, or is a rule the AI read as "appears not to meet" without raising an open item.</div>';
         _mr.forEach(function(m){
           h += '<div class="fin-rep-manual-row"><div class="fin-fab-title">'+_esc(m.title || '(untitled finding)')+'</div>'
-             + (m.quoted_text ? '<div class="fin-rep-quote">'+_esc(m.quoted_text)+'</div>' : '')
+             + (m.quoted_text ? '<div class="fin-rep-quote">'+_esc(m.quoted_text)+'</div>' + _unvTag(m.unverified_quote, true) : '')
              + '<div class="fin-fab-sub">'+(m.clause_ref ? _esc(m.clause_ref)+' · ' : '')+'cites: '+_esc((m.cited && m.cited.length) ? m.cited.join(', ') : 'none')+' · '+_esc(_mrWhy(m.reason))+'</div></div>';
         });
         h += '</div>';
@@ -4984,9 +5056,10 @@ window.FinanceView = (function(){
         _rules.forEach(function(r){ if(_rc[r.verdict] != null) _rc[r.verdict]++; });
         h += '<div class="fin-rep-sec-rules"><h2 class="fin-rep-h2">Rule checklist</h2>';
         h += '<div class="fin-rep-meta">'+_rules.length+' fixed rules tested · '
-           + _rc.COMPLIANT+' compliant · '+_rc.NON_COMPLIANT+' non-compliant · '+_rc.UNCERTAIN+' uncertain'
+           + _rc.COMPLIANT+' appear to meet · '+_rc.NON_COMPLIANT+' appear not to meet · '+_rc.UNCERTAIN+' unclear'
            + (_rc.NOT_APPLICABLE ? ' · '+_rc.NOT_APPLICABLE+' not applicable' : '')
-           + ' · rules built in code from clause-verified standards</div>';
+           + ' · rules built in code from clause-verified standards</div>'
+           + '<div class="fin-rep-rule-note">'+AI_READING+'</div>';
         var _nt = Number(fab._rulesNotTested || 0), _rd = Number(fab._rulesDropped || 0);
         if(_nt > 0) h += '<div class="fin-rep-rule-note">'+_nt+' further rule'+(_nt === 1 ? '' : 's')+' in scope were not tested this run (the AI did not answer for them — run again).</div>';
         if(_rd > 0) h += '<div class="fin-rep-rule-note">'+_rd+' verdict'+(_rd === 1 ? '' : 's')+' dropped — cited a rule id that is not in the fixed list.</div>';
@@ -5016,7 +5089,7 @@ window.FinanceView = (function(){
       var _oiN = fitems.length;
       var _oiBadge = _oiN
         ? '<span class="fin-rep-status fin-fab-badge-amber">REVIEWED — '+_oiN+' OPEN ITEM'+(_oiN === 1 ? '' : 'S')+' RAISED</span>'
-        : '<span class="fin-rep-status fin-rep-ok">REVIEWED — NO OPEN ITEMS</span>';
+        : '<span class="fin-rep-status fin-rep-ok">AI REVIEW FOUND NO OPEN ITEMS — NOT A RULING</span>';
       h += '<tr class="fin-rep-row"><td class="fin-rep-num">'+fRow+'</td>'
          + '<td class="fin-rep-check">'+(applied.length ? applied.map(function(c){ return _esc(c); }).join(', ') : '—')+'</td>'
          + '<td class="fin-rep-stat">'+_oiBadge+'</td></tr>';
@@ -5032,7 +5105,7 @@ window.FinanceView = (function(){
       remOrder.forEach(function(s){
         fRow++;
         var ok = (s === 'processed_deep_note');
-        var word = ok ? 'Full text held' : _stdStatus(s).word;
+        var word = ok ? 'Text held, not shown' : _stdStatus(s).word;
         h += '<tr class="fin-rep-row"><td class="fin-rep-num">'+fRow+'</td>'
            + '<td class="fin-rep-check"><strong>'+_esc(_sc.frameworks)+'</strong> — '+remMap[s]+' standard'+(remMap[s] === 1 ? '' : 's')+'</td>'
            + '<td class="fin-rep-stat"><span class="fin-rep-status'+(ok ? ' fin-rep-ok' : '')+'">'+_esc(word)+'</span></td></tr>';
@@ -5064,7 +5137,7 @@ window.FinanceView = (function(){
       canvas.innerHTML = h;
       _wireReport(canvas);
       _renderHub();
-      if(ro) ro.textContent = (fab.exhibit ? ('Ex ' + fab.exhibit + ' · ') : '') + fitems.length + ' open items';
+      if(ro) ro.textContent = (fab.exhibit ? (fab.exhibit + ' · ') : '') + fitems.length + ' open items';
       return;
     }
 
@@ -5099,7 +5172,7 @@ window.FinanceView = (function(){
     // Meta "Traditions:" shows the case's single tradition when present, else the VET traditions list.
     var tradNames = (ac && ac.tradition) ? ac.tradition : (VET.traditions.size ? Array.from(VET.traditions).join(', ') : 'All');
     h += '<div class="fin-rep-meta">Ruleset: '+scopeN+' of '+totalStd+' standards &nbsp;·&nbsp; Traditions: '+_esc(tradNames)
-       + ' &nbsp;·&nbsp; Confidence: '+_esc(_confLabel())+' &nbsp;·&nbsp; '+_esc(dateStr)+' &nbsp;·&nbsp; Prepared for scholar review</div>';
+       + ' &nbsp;·&nbsp; Our entries: '+_esc(_confLabel())+' &nbsp;·&nbsp; '+_esc(dateStr)+' &nbsp;·&nbsp; Prepared for scholar review</div>';
 
     // Section 1 — Provenance (a written paragraph built ONLY from runtime scope values; no chips, no links)
     h += '<h2 class="fin-rep-h2">1 · Provenance</h2>';
@@ -5318,7 +5391,7 @@ window.FinanceView = (function(){
       + '<h1 class="fin-upload-h1">UPLOAD A BUSINESS CASE</h1>'
       + '<div class="fin-upload-drop" id="fin-upload-drop">'
       +   '<div class="fin-upload-drop-main">Drop a PDF here, or click to choose a file</div>'
-      +   '<div class="fin-upload-drop-sub">PDF only — read in your browser, never uploaded</div>'
+      +   '<div class="fin-upload-drop-sub">PDF only — read in your browser. Text is sent to your chosen AI provider only when you run a live review.</div>'
       + '</div>'
       + '<input type="file" id="fin-upload-file" accept="application/pdf,.pdf" style="display:none">'
       + '<div class="fin-upload-status '+(doc ? 'green' : 'grey')+'" id="fin-upload-status">'
@@ -5330,6 +5403,7 @@ window.FinanceView = (function(){
          +   ' &nbsp;·&nbsp; <span class="fin-upload-metak">Pages</span> '+doc.pages
          +   ' &nbsp;·&nbsp; <span class="fin-upload-metak">Characters</span> '+chars
          + '</div>'
+         + _longDocNote(chars)
          + '<div class="fin-upload-prevlbl">FULL DOCUMENT — extracted text (scroll to read all)</div>'
          + '<div class="fin-upload-preview">'+_docPreviewHtml(doc.text)+'</div>';
     }
@@ -5366,6 +5440,14 @@ window.FinanceView = (function(){
     if(ro) ro.textContent = '';
   }
 
+  // One line per archive entry: who signed, when, and the count of decisions. Entries filed before
+  // 26 Dec 2026 hold no such record, and the line says so.
+  function _archSignLine(en){
+    var s = en.signed, d = en.savedAt || '';
+    if(!s) return d + ' · name and decisions not recorded';
+    return 'Signed off by ' + ((s.names || []).join(', ') || 'name not recorded') + ' · ' + d + ' · '
+         + s.accepted + ' accepted · ' + s.held + ' held · ' + s.referred + ' referred back';
+  }
   // ── ARCHIVE mode — signed-off report snapshots stored in localStorage (read-only) ──
   function _renderArchive(){
     var canvas = document.getElementById('finance-canvas'); if(!canvas) return;
@@ -5384,7 +5466,7 @@ window.FinanceView = (function(){
     } else {
       // LIST all entries.
       h = '<div class="fin-report fin-arch-listpage">'
-        + '<h1 class="fin-rep-h1">ARCHIVED REPORTS &#8212; SCHOLAR SIGNED</h1>';
+        + '<h1 class="fin-rep-h1">ARCHIVED REPORTS</h1>';
       if(!_archive.length){
         h += '<div class="fin-arch-empty">No archived reports yet. Sign off a report to store it here.</div>';
       } else {
@@ -5394,7 +5476,7 @@ window.FinanceView = (function(){
              + '<div class="fin-arch-info">'
              +   '<div class="fin-arch-title">'+_esc(en.title)+'</div>'
              +   '<div class="fin-arch-metaline">'+_esc(en.meta)+'</div>'
-             +   '<div class="fin-arch-date">'+_esc(en.savedAt)+'</div>'
+             +   '<div class="fin-arch-date">'+_esc(_archSignLine(en))+'</div>'
              + '</div>'
              + '<div class="fin-arch-actions">'
              +   '<button type="button" class="fin-arch-open-btn" data-arch-open="'+_esc(en.id)+'">OPEN</button>'
@@ -5448,7 +5530,7 @@ window.FinanceView = (function(){
       var notSourceable = (p.sourcing === 'not_sourceable');
       var tagHtml = '';
       if(!pend && !notSourceable){
-        tagHtml = '<span class="fin-badge fin-badge-est">verified</span>';
+        tagHtml = '<span class="fin-badge fin-badge-est">source-checked</span>';
       } else if(notSourceable){
         tagHtml = '<span class="fin-tag" style="background:#E5E7EB;color:#374151;border:1px solid #D1D5DB">not sourceable</span>';
       } else {
@@ -5472,7 +5554,7 @@ window.FinanceView = (function(){
     var h = '<div class="fin-prism">'
           + '<h1 class="fin-prism-h1">PRISM &#8212; where the traditions differ</h1>'
           + '<p class="fin-prism-intro">One question, seen through every authority and school. '
-          + 'Positions are shown word-for-word. Greyed positions are pending a direct citation &#8212; never filled in.</p>';
+          + 'Positions are our short summaries, not quotations. Greyed positions are pending a direct citation &#8212; never filled in.</p>';
     if(!topics.length){
       h += '<div class="fin-prism-empty">No comparison topics loaded yet.</div>';
     } else {
@@ -5486,7 +5568,7 @@ window.FinanceView = (function(){
         h += '<section class="fin-prism-topic" data-prism-topic="'+_esc(t.topic_id||'')+'">'
            + '<div class="fin-prism-q">'+_esc(t.topic || t.topic_id || '')+'</div>'
            + (t.why_it_matters ? '<div class="fin-prism-why">'+_esc(_pubClean(t.why_it_matters))+'</div>' : '')
-           + '<div class="fin-prism-summary">'+_poss.length+' positions &#183; '+_ver+' verified &#183; '+(_poss.length-_ver)+' pending citation</div>'
+           + '<div class="fin-prism-summary">'+_poss.length+' positions &#183; '+_ver+' source-checked &#183; '+(_poss.length-_ver)+' not yet checked</div>'
            + '<div class="fin-prism-refs">'
            +   (t.contract ? '<span class="fin-prism-ref fin-prism-cx" data-prism-c="'+_esc(t.contract)+'">&#8594; '+_esc(_cName || t.contract)+'</span>' : '')
            +   (t.standard_refs||[]).map(function(s){ return '<span class="fin-prism-ref">'+_linkifyStandards(s)+'</span>'; }).join('')
@@ -5981,7 +6063,7 @@ window.FinanceView = (function(){
           ? '<div class="fin-hub-field"><a class="fin-read-pill" href="'+_esc(b.public_url)+'" target="_blank" rel="noopener">READ</a></div>'
           : '<div class="fin-hub-none">No free copy found yet.</div>');
     var conf = _conf(b.assurance);
-    h += '<div class="fin-hub-sec">Confidence</div><div class="fin-hub-chips"><span class="fin-badge fin-badge-'+conf.key+'">'+conf.label+'</span></div>';
+    h += '<div class="fin-hub-sec">Our entry</div><div class="fin-hub-chips"><span class="fin-badge fin-badge-'+conf.key+'">'+conf.label+'</span></div>';
     return h;
   }
 
@@ -6044,6 +6126,18 @@ window.FinanceView = (function(){
   }
   // The journey card for one selected term — full-width layout: a compact top row (TODAY +
   // PARENT CONTRACT + scholars-differ), then STANDARDS grid, DATED HISTORY, QUR'ANIC ORIGIN grid.
+  // "source-checked 14 July 2026" — the date only, never our file name.
+  function _stdCheckedLine(v){
+    var m = String(v || '').match(/(\d{4})-(\d{2})-(\d{2})/);
+    if(!m) return 'source-checked (date not recorded)';
+    var MON = ['January','February','March','April','May','June','July','August','September','October','November','December'];
+    return 'source-checked ' + Number(m[3]) + ' ' + MON[Number(m[2]) - 1] + ' ' + m[1];
+  }
+  function _firstRec(v){   // "14th c. (earlier use reported)" -> "14th c. CE (earlier use reported)"
+    if(v == null) return '—';
+    var m = String(v).match(/^(.*?\d.*?)(\s*\([^)]*\))$/);
+    return m ? m[1] + ' CE' + m[2] : v + ' CE';
+  }
   function _traceJourneyHtml(t){
     var conf = _conf(t.assurance);
     var pc = String(t.parent_contract||'');
@@ -6060,14 +6154,15 @@ window.FinanceView = (function(){
        +   (t.term_arabic ? '<span class="fin-trace-term-ar">'+_esc(t.term_arabic)+'</span>' : '')
        +   '<span class="fin-badge fin-badge-'+conf.key+'">'+conf.label+'</span>'
        + '</div>'
-       + '<div class="fin-trace-first">first recorded: '+_esc(t.earliest_date_ce==null?'—':t.earliest_date_ce)+' CE</div>'
+       + '<div class="fin-trace-first">first recorded: '+(_isUnresolved(t.earliest_date_ce) ? 'not yet verified' : _esc(_firstRec(t.earliest_date_ce)))+'</div>'
        + ((t.earliest_source && !_isUnresolved(t.earliest_source)) ? '<div class="fin-trace-src">'+_esc(_pubClean(t.earliest_source))+'</div>' : '')
        + '</section>';
     // 3) PARENT CONTRACT — parse a C## out of the (messy) parent_contract string.
     h += '<section class="fin-trace-sec fin-trace-parent"><div class="fin-trace-sec-h">PARENT CONTRACT</div>';
     if(cc){
       var cname = (_idx.contract[cc]||{}).name || cc;
-      h += '<div class="fin-hub-chips">'+_selChips([{kind:'contract', id:cc, label:cname}])+'</div>';
+      h += '<div class="fin-hub-chips">'+_selChips([{kind:'contract', id:cc, label:cname}])
+         + (_idx.contract[cc] ? '<button type="button" class="fin-trace-ladder" data-trace-ladder="'+_esc(cc)+'">OPEN LADDER</button>' : '')+'</div>';
     } else {
       h += '<div class="fin-trace-src">'+_esc(pc||'—')+'</div>';
     }
@@ -6106,7 +6201,7 @@ window.FinanceView = (function(){
            + (_inScope ? '' : '<span class="fin-tag fin-trace-std-outchip">outside selected jurisdiction</span>')
            + '</div>';
         (sr.clauses||[]).forEach(function(cl){ h += '<div class="fin-term-std-clause">'+_esc(cl)+'</div>'; });
-        if(sr.verified) h += '<div class="fin-term-std-ver">verified: '+_esc(sr.verified)+'</div>';
+        if(sr.verified) h += '<div class="fin-term-std-ver">'+_esc(_stdCheckedLine(sr.verified))+'</div>';
         h += '</div>';
       });
       h += '</div>';
@@ -6327,6 +6422,12 @@ window.FinanceView = (function(){
     box.querySelectorAll('[data-sel-kind]').forEach(function(el){
       el.addEventListener('click', function(e){ e.stopPropagation(); _select(el.getAttribute('data-sel-kind'), el.getAttribute('data-sel-id')); });
     });
+    // OPEN LADDER → the LADDER page with this contract selected.
+    box.querySelectorAll('[data-trace-ladder]').forEach(function(el){
+      el.addEventListener('click', function(e){ e.stopPropagation();
+        F.contract = new Set([el.getAttribute('data-trace-ladder')]); _syncAllDD(); _setMode('ladder');
+      });
+    });
     // READ pills → open the verse in START (mirrors the contract panel's behaviour).
     box.querySelectorAll('.fin-q-read').forEach(function(a){
       if(!a.hasAttribute('data-s')) return;
@@ -6432,15 +6533,17 @@ window.FinanceView = (function(){
       return;
     }
 
+    var _nQ = words.filter(function(w){ return (w.verse_refs || []).length; }).length, _nH = words.length - _nQ;   // words with no verse come from hadith
     var h = '<div class="fin-home">';
     // Page header — no years, ever, on this page.
     h += '<div class="fin-home-head">'
-       + '<div class="fin-home-title">Financial words of the Qur\'an</div>'
+       + '<div class="fin-home-title">Financial words of the Qur\'an and hadith</div>'
        + '<div class="fin-home-sub">The undated ceiling — every trace starts here.</div>'
        + '</div>';
     var _nC = (D.contracts||[]).length, _nT = (D.terms||[]).length, _nS = (D.tracker && D.tracker.counts && D.tracker.counts.total_rows) || 0;
     h += '<div class="fin-home-stats">'
-       + '<span class="fin-home-stat"><b>'+words.length+'</b> Qur\'an terms</span>'
+       + '<span class="fin-home-stat"><b>'+_nQ+'</b> Qur\'an words</span>'
+       + '<span class="fin-home-stat"><b>'+_nH+'</b> hadith words</span>'
        + '<span class="fin-home-stat"><b>'+_nC+'</b> contracts</span>'
        + '<span class="fin-home-stat"><b>'+_nT+'</b> fiqh terms</span>'
        + '<span class="fin-home-stat"><b>'+_nS+'</b> standards mapped</span>'
@@ -6520,7 +6623,7 @@ window.FinanceView = (function(){
     });
 
     _renderHub();
-    if(ro) ro.textContent = words.length + ' Qur\'an terms';
+    if(ro) ro.textContent = _nQ + ' Qur\'an words · ' + _nH + ' hadith words';
   }
   function _selectQWord(qid){
     _qSel = qid;
@@ -6544,9 +6647,8 @@ window.FinanceView = (function(){
     h += '<div class="fin-hub-sec">Verses (undated)</div>';
     if(vr.length){
       vr.forEach(function(v){
-        var cf = _conf(v.tag);
         h += '<div class="fin-q-card">'
-           + '<div class="fin-q-ref">'+_esc(v.ref)+'<span class="fin-badge fin-badge-'+cf.key+'">'+cf.label+'</span>'+_finVerseTag(v.ref)+'</div>'
+           + '<div class="fin-q-ref">'+_esc(v.ref)+_linkBadge(v.tag)+_finVerseTag(v.ref)+'</div>'
            + '<div class="fin-q-cited">'+_esc(_pubLong(v.gist))+'</div></div>';
       });
     } else {
@@ -6637,7 +6739,7 @@ window.FinanceView = (function(){
   }
   function _ladderNodeHtml(r, labelStyle){
     var sc = STAGE_COLORS[r.stage] || '#D4AF37', conf = _conf(r.assurance);
-    var lbl = r.stage_label || _stageName(r.stage);   // plain-language label, never the raw key
+    var lbl = _stageLbl(r);   // plain-language label, never the raw key
     var title = (r.name && String(r.name).trim()) ? r.name : lbl;
     var etag = _entityLabel(r.entity_type);
     var selCls = (_ladSel === r.id) ? ' sel' : '';
@@ -6650,12 +6752,12 @@ window.FinanceView = (function(){
     h += '<div class="fin-ladder-node-label'+selCls+' fin-trad-'+tradCat+'" data-lid="'+_esc(r.id)+'" style="top:'+r.__y+'px;border-left:4px solid '+tradColor+';'+(labelStyle||'')+'">';
     h += '<div class="fin-ladder-node-title">'+_esc(title) + _cchip
        + (etag ? '<span class="fin-tag">'+etag+'</span>' : '')
-       + '<span class="fin-badge fin-badge-'+conf.key+'">'+conf.label+'</span>'
-       + (r.stage === 'current_status' ? '<span class="fin-ladder-today">Today</span>' : '')
+       + (r.display_note === 'attribution disputed' ? '<span class="fin-tag">attribution disputed</span>' : '')
+       + (r.stage === 'quran' ? '' : '<span class="fin-badge fin-badge-'+conf.key+'">'+conf.label+'</span>')
        + (r.stage === 'hadith' ? '<span class="fin-read-pill" data-read-hadith="'+_esc(r.id)+'">READ</span>' : '')
        + '</div>';
-    var meta = [_esc(lbl)];
-    if(r.timeline_year != null) meta.push(_esc(String(r.timeline_year)));
+    var meta = [r.stage === 'quran' ? (r.evidence_display ? _esc(r.evidence_display) + ' ' : '') + _linkBadge(r.assurance) : _esc(lbl)];
+    if(r.timeline_year != null && r.stage !== 'current_status') meta.push(_esc(String(r.timeline_year)));
     var trad = [r.sect, r.school, r.movement].filter(Boolean).join(' · ');
     if(trad) meta.push(_esc(trad));
     h += '<div class="fin-ladder-node-meta">'+meta.join(' • ')+'</div></div>';
@@ -6664,8 +6766,8 @@ window.FinanceView = (function(){
   function _renderLadderHub(r){
     var hub = document.getElementById('finance-hub'); if(!hub) return;
     var conf = _conf(r.assurance), sc = STAGE_COLORS[r.stage] || '#D4AF37';
-    var lbl = r.stage_label || _stageName(r.stage);
-    var title = _esc(lbl) + (r.timeline_year != null ? ' · '+_esc(String(r.timeline_year)) : '');
+    var lbl = _stageLbl(r);
+    var title = _esc(lbl) + (r.timeline_year != null && r.stage !== 'current_status' ? ' · '+_esc(String(r.timeline_year)) : '');
 
     // Header (no badge here — confidence badge is placed near the end per spec order).
     var h = '<div class="fin-hub-head"><span class="fin-hub-swatch" style="background:'+sc+'"></span>'
@@ -6725,8 +6827,9 @@ window.FinanceView = (function(){
     if(_ev && !_evRepeat) h += '<div class="fin-hub-field"><span class="fin-hub-k">Evidence</span><span class="fin-hub-v" style="font-style:italic">'+_linkifyStandards(_ev)+'</span></div>';
 
     // Confidence — assurance badge + the raw confidence grade (high/medium/low/period_only)
-    h += '<div class="fin-hub-sec">Confidence</div><div class="fin-hub-chips"><span class="fin-badge fin-badge-'+conf.key+'">'+conf.label+'</span>'
-       + (r.confidence ? ' <span class="fin-hub-chip">'+_esc(r.confidence)+'</span>' : '') + '</div>';
+    h += '<div class="fin-hub-sec">'+(r.stage === 'quran' ? 'Our link to the Qur\'an' : 'Our entry')+'</div><div class="fin-hub-chips">'
+       + (r.stage === 'quran' ? _linkBadge(r.assurance) : '<span class="fin-badge fin-badge-'+conf.key+'">'+conf.label+'</span>')
+       + (r.confidence && r.stage !== 'quran' ? ' <span class="fin-hub-chip">'+_esc(r.confidence)+'</span>' : '') + '</div>';
 
     // Links — v4 sources only: crosstag.quran_verses, finance_scholar_id, source_link.
     var linkChips = [];
@@ -6796,7 +6899,7 @@ window.FinanceView = (function(){
       verses.forEach(function(v){
         h += '<div class="fin-hub-field"><span class="fin-hub-v" style="font-weight:600">'+_esc(v)+_finVerseTag(v)+'</span></div>';
         var g = _qlayerVerse(v);
-        if(g && g.gist) h += '<div class="fin-hub-field"><span class="fin-hub-v">'+_esc(g.gist)+' '+_lecBadge(g.tag)+'</span></div>';
+        if(g && g.gist) h += '<div class="fin-hub-field"><span class="fin-hub-v">'+_esc(g.gist)+' '+_linkBadge(g.tag)+'</span></div>';
       });
     } else {
       h += '<div class="fin-hub-none">No verses recorded for this row.</div>';
@@ -7066,7 +7169,7 @@ window.FinanceView = (function(){
     allDated.forEach(function(r){
       if(r.__yr === _lastYrLabel) return;
       _lastYrLabel = r.__yr;
-      var yv = r.__yr, hij = _ceToHijri(yv);
+      var yv = r.__yr, hij = _rowsHijri(allDated.filter(function(x){ return x.__yr === yv; }), yv);
       html += '<div class="fin-yr-mark" style="left:'+yrX+'px;top:'+r.__y+'px;'+(_showCE?'':'display:none')+'">'+Math.abs(yv)+'<span class="year-era">'+(yv<0?'BCE':'CE')+'</span></div>';
       html += '<div class="fin-hij-mark fin-ladder-hij" style="left:'+hijX+'px;top:'+r.__y+'px;'+(_showHijri?'':'display:none')+'">'+(hij<0?Math.abs(hij)+'<span class="year-era">ق.هـ</span>':hij+'<span class="year-era">هـ</span>')+'</div>';
     });
@@ -7398,7 +7501,7 @@ window.FinanceView = (function(){
       srefs.forEach(function(sr){
         h += '<div class="fin-term-std-name">'+_esc(sr.standard||'')+'</div>';
         (sr.clauses||[]).forEach(function(cl){ h += '<div class="fin-term-std-clause">'+_esc(cl)+'</div>'; });
-        if(sr.verified) h += '<div class="fin-term-std-ver">verified: '+_esc(sr.verified)+'</div>';
+        if(sr.verified) h += '<div class="fin-term-std-ver">'+_esc(_stdCheckedLine(sr.verified))+'</div>';
       });
     }
     return h;
@@ -7814,7 +7917,8 @@ window.FinanceView = (function(){
        + '<button type="button" class="fin-oi-dbtn green'+(act === 'accept' ? ' chosen' : '')+'" data-oi-act="accept">ACCEPT</button>'
        + '<button type="button" class="fin-oi-dbtn orange'+(act === 'hold' ? ' chosen' : '')+'" data-oi-act="hold">HOLD</button>'
        + '<button type="button" class="fin-oi-dbtn red'+(act === 'refer' ? ' chosen' : '')+'" data-oi-act="refer">REFER BACK</button>'
-       + '</div>';
+       + '</div>'
+       + '<div class="fin-accept-note">'+ACCEPT_MEANS+'</div>';
     return h;
   }
   // FAB severity chip (high=red, medium=amber, low=grey) and principle confidence chip (verified=green, plausible=amber).
@@ -7822,9 +7926,17 @@ window.FinanceView = (function(){
     var c = (sev === 'high') ? 'high' : (sev === 'medium') ? 'med' : 'low';
     return '<span class="fin-fab-sev '+c+'">'+_esc(sev || '')+'</span>';
   }
+  var ACCEPT_MEANS = '<b>ACCEPT</b> = you agree with the point the software raised. It does not approve the clause.';
+  function _repKeyHtml(){
+    return '<div class="fin-rep-key"><div class="fin-rep-key-h">What the tags mean</div><ul>'
+      + '<li><b>HIGH / MEDIUM / LOW</b> = the order the software suggests for review. Not a ruling.</li>'
+      + '<li><b>SOURCE-CHECKED</b> = our team compared the clause named on the card with the text of the standard. No scholar has checked it, and the finding itself is still unverified.</li>'
+      + '<li><b>PLAUSIBLE</b> = the clause has not been source-checked.</li>'
+      + '<li>' + ACCEPT_MEANS + '</li></ul></div>';
+  }
   function _fabConfChip(tag){
     var c = (tag === 'verified') ? 'green' : (tag === 'plausible') ? 'amber' : 'grey';
-    return '<span class="fin-fab-conf '+c+'">'+_esc(tag || '')+'</span>';
+    return '<span class="fin-fab-conf '+c+'">'+_esc(tag === 'verified' ? 'source-checked' : (tag || ''))+'</span>';
   }
   // FAB open-item panel — three labelled blocks, affected-standards chips, then the persisted scholar box.
   function _fabHubCard(item, idx){
@@ -7839,11 +7951,12 @@ window.FinanceView = (function(){
       if(_liveDoc && _liveDoc.text) h += '<div class="fin-rep-quote fin-rep-quote-jump" data-q="'+_esc(fd.quoted_text)+'">'+_esc(fd.quoted_text)+'<span class="fin-doc-jump-tag">→ open in document</span></div>';
       else    h += '<div class="fin-rep-quote">'+_esc(fd.quoted_text)+'</div>';
     }
+    h += _unvTag(fd.unverified_quote, true);
     h += '<div class="fin-fab-sub">'+_esc((fd.case || '') + ' · ' + (fd.clause_ref || ''))+'</div>';
 
     // b) THE STANDARD SAYS — principle text, clause_ref bold tag, confidence chip.
     var pr = item.principle || {};
-    h += '<div class="fin-hub-sec">The standard says</div>';
+    h += '<div class="fin-hub-sec">Standard referred to</div>';
     if(pr.text)       h += '<div class="fin-hub-field"><span class="fin-hub-v">'+_esc(pr.text)+'</span></div>';
     if(pr.clause_ref) h += '<div class="fin-fab-clausetag">'+_esc(pr.clause_ref)+'</div>';
     // Guardrail: live (AI-generated) items always show PLAUSIBLE, never a stronger tag.
@@ -7863,7 +7976,9 @@ window.FinanceView = (function(){
       if(a.status === 'processed_deep_note' && _idx.standard[code]){
         h += '<span class="fin-std-link fin-hub-chip" data-std="'+_esc(code)+'">'+label+'</span>';
       } else {
-        var stlabel = (a.status === 'pdf_on_disk_unprocessed') ? 'pdf on disk / not processed' : _esc(a.status || '');
+        // SOURCE-CHECKED covers only the clause named with it, so the chip says so for that standard.
+        var _chk = pr.tag === 'verified' && String(pr.clause_ref || '').split(';').some(function(s){ return /SOURCE-CHECKED/.test(s) && (s + ' ').indexOf((a.code || '?') + ',') !== -1; });
+        var stlabel = (a.status === 'pdf_on_disk_unprocessed') ? (_chk ? 'named clause checked, rest not yet processed' : 'not yet processed') : _esc(a.status || '');
         h += '<span class="fin-hub-chip fin-fab-stdchip fin-std-link" data-std="'+_esc(code)+'">'+label+' <span class="fin-fab-stdstatus">'+stlabel+'</span></span>';
       }
     });
@@ -7878,6 +7993,7 @@ window.FinanceView = (function(){
        +   '<button type="button" class="fin-oi-dbtn orange'+(det.stance === 'hold' ? ' chosen' : '')+'" data-fab-stance="hold">HOLD</button>'
        +   '<button type="button" class="fin-oi-dbtn red'+(det.stance === 'refer' ? ' chosen' : '')+'" data-fab-stance="refer">REFER BACK</button>'
        + '</div>'
+       + '<div class="fin-accept-note">'+ACCEPT_MEANS+'</div>'
        + '<textarea class="fin-fab-rationale" data-fab-rationale rows="4" placeholder="Scholar\'s reasoning, conditions, or required amendment...">'+_esc(det.rationale || '')+'</textarea>'
        + '<div class="fin-fab-signrow"><span class="fin-fab-signk">Signed:</span>'
        +   '<input type="text" class="fin-fab-name" data-fab-name placeholder="Scholar name" value="'+_esc(det.scholar_name || '')+'">'
@@ -7886,10 +8002,11 @@ window.FinanceView = (function(){
     return h;
   }
   // ── Rule checklist helpers ──
+  var AI_READING = 'These results are an AI reading. The scholar decides. Not a ruling.';
   function _ruleVerdictChip(v){
-    return (v === 'COMPLIANT') ? { cls:'fin-rep-ok', word:'COMPLIANT' }
-         : (v === 'NON_COMPLIANT') ? { cls:'fin-fab-badge-amber', word:'NON-COMPLIANT' }
-         : (v === 'NOT_APPLICABLE') ? { cls:'fin-fab-badge-grey', word:'NOT APPLICABLE' } : { cls:'fin-fab-badge-grey', word:'UNCERTAIN' };
+    return (v === 'COMPLIANT') ? { cls:'fin-rep-ok', word:'APPEARS TO MEET' }
+         : (v === 'NON_COMPLIANT') ? { cls:'fin-fab-badge-amber', word:'APPEARS NOT TO MEET' }
+         : (v === 'NOT_APPLICABLE') ? { cls:'fin-fab-badge-grey', word:'NOT APPLICABLE' } : { cls:'fin-fab-badge-grey', word:'UNCLEAR' };
   }
   // A rule's standard code written exactly as the loaded standard id reads ("SS3" → "SS 3"); unchanged when not loaded.
   function _stdLoadedId(code){
@@ -7917,8 +8034,9 @@ window.FinanceView = (function(){
     var sid = _stdLoadedId(r.code), srow = _idx.standard[sid] || {};
     var stdTitle = srow.title || srow.name || (fixed && fixed.standard) || '';
     var h = '<div class="fin-hub-head"><span class="fin-hub-title">RULE '+_esc(r.rule_id)+' · <span class="fin-rep-status '+rv.cls+'">'+rv.word+'</span></span></div>';
+    h += '<div class="fin-accept-note">'+AI_READING+'</div>';
     h += '<div class="fin-hub-sec">Standard</div><div class="fin-hub-field"><span class="fin-hub-v">'+_esc(sid)+(stdTitle ? ' — '+_esc(stdTitle) : '')+'</span></div>';
-    h += '<div class="fin-hub-sec">The standard says</div>';
+    h += '<div class="fin-hub-sec">Standard referred to</div>';
     var rt = r.rule_text || (fixed && fixed.quote) || '';
     h += rt ? '<div class="fin-hub-field"><span class="fin-hub-v">'+_esc(rt)+'</span></div>' : '<div class="fin-hub-hint">No rule text in the fixed rule list.</div>';
     if(r.clause) h += '<div class="fin-fab-clausetag">'+_esc(sid)+' clause '+_esc(r.clause)+'</div>';
@@ -7927,6 +8045,7 @@ window.FinanceView = (function(){
       var found = (_liveDoc && _liveDoc.text) ? _docFindRange(_liveDoc.text, r.document_quote) : null;
       if(found) h += '<div class="fin-rep-quote fin-rep-quote-jump" data-q="'+_esc(r.document_quote)+'">'+_esc(r.document_quote)+'<span class="fin-doc-jump-tag">→ open in document</span></div>';
       else      h += '<div class="fin-rep-quote">'+_esc(r.document_quote)+'</div>';
+      h += _unvTag(r.unverified_quote, true);
     } else h += '<div class="fin-hub-hint">No document quote for this rule</div>';
     var oi = _ruleMatchItem(r, items);
     if(oi !== -1) h += '<div style="margin-top:10px"><span class="fin-rule-oi-link" data-goto-oi="'+oi+'">→ open item '+_esc((items[oi] && items[oi].id) || ('OI-' + (oi + 1)))+'</span></div>';
@@ -7941,7 +8060,7 @@ window.FinanceView = (function(){
       if(_repFabIdx !== null){
         var frep = _fabActiveReport();
         var fitems = (frep && frep.open_items) || [];
-        var flabel = (_repFabIdx === 'live') ? ((frep && frep._liveNum) ? frep._liveNum : 'LIVE') : (frep && frep.exhibit ? ('Ex ' + frep.exhibit) : 'FAB report');
+        var flabel = (_repFabIdx === 'live') ? ((frep && frep._liveNum) ? frep._liveNum : 'LIVE') : ((frep && frep.exhibit) || 'Demo report');
         var frh;
         var _selRule = _ruleSel ? (((frep && frep.rules_verdicts) || []).filter(function(r){ return r && r.rule_id === _ruleSel; })[0] || null) : null;
         if(_selRule){
@@ -8246,7 +8365,7 @@ window.FinanceView = (function(){
       + '<li style="margin:0 0 7px"><span style="color:#2ECC71;font-weight:700;margin-right:8px">✓</span>LIVE demo runs execute the three-tier pipeline in real time: Tier 1 scans the document\'s finance terms, Tier 2 extracts the operative clauses verbatim (each quote machine-checked against the document), Tier 3 tests them against the stated scope and assembles the report. If a response comes back unusable, the pipeline retries itself automatically (up to 3 attempts) before reporting a failure. Findings are marked PLAUSIBLE — the model reasons from the stated scope, not yet from the loaded standard texts — and remain unverified until scholar review.</li>'
       + '<li style="margin:0 0 7px"><span style="color:#2ECC71;font-weight:700;margin-right:8px">✓</span>Tier 1 — Word-level vetting: individual contract terms checked against the loaded standards vocabulary.</li>'
       + '<li style="margin:0 0 7px"><span style="color:#2ECC71;font-weight:700;margin-right:8px">✓</span>Tier 2 — Sentence-level vetting: each clause sentence read against the applicable standard\'s parameters.</li>'
-      + '<li style="margin:0 0 7px"><span style="color:#2ECC71;font-weight:700;margin-right:8px">✓</span>Tier 3 — Concept/standard-level vetting: main terms and structures tested against each in-scope standard (AAOIFI + CBUAE for UAE cases).</li>'
+      + '<li style="margin:0 0 7px"><span style="color:#2ECC71;font-weight:700;margin-right:8px">✓</span>Tier 3 — Concept/standard-level vetting: main terms and structures tested against each in-scope standard (live runs use the standards chosen in SETTINGS; the three saved demo reports use AAOIFI + CBUAE).</li>'
       + '<li style="margin:0 0 7px"><span style="color:#2ECC71;font-weight:700;margin-right:8px">✓</span>Reviewer role declared: the review reads the document from the financier/bank side.</li>'
       + '<li style="margin:0 0 7px"><span style="color:#2ECC71;font-weight:700;margin-right:8px">✓</span>Human scholar layer: every open item carries an empty SCHOLAR DETERMINATION box — no stance is pre-filled; certification requires a qualified Shari\'ah board.</li>'
       + '<li style="margin:0 0 7px"><span style="color:#2ECC71;font-weight:700;margin-right:8px">✓</span>Nothing here is a ruling. Demonstration mapping only.</li>'
@@ -8254,15 +8373,15 @@ window.FinanceView = (function(){
       + '<p style="color:#ccc;font-size:13px;line-height:1.6;margin:6px 0 10px">'+_esc('Family trees of the contracts: AI readers (Claude by Anthropic) traced how each of the ten contracts split into versions, from the Qur\'an word to today\'s banking forms. Every sentence comes from a web page that was opened and quoted word for word; the quote and link are shown under each step. Where no page gave an answer we write "not found". A second AI reader opened the pages again: all 80 quotes it checked were on their pages, and after a full sentence-by-sentence re-check, 59 of 60 sampled sentences were fully backed by their quotes (the last one was corrected). Compliance standards (such as AAOIFI) are not part of these trees.')+'</p>'
       + '<h3 style="color:#D4AF37;font-size:13px;margin:18px 0 6px;font-family:\'Cinzel\',serif;letter-spacing:.04em">THE PAGES</h3>'
       + '<ul style="color:#ccc;font-size:13px;line-height:1.7;padding-left:18px;margin:6px 0 10px">'
-      + '<li><b>HOME</b> — the 24 financial words of the Qur\'an, in three tiers; every trace starts here. READ opens the verses.</li>'
-      + '<li><b>TRACE</b> — search any of the 214 modern terms and follow it back to its Qur\'anic origin: today\'s usage, parent contract, standards, dated history, and (where cited) the exact row where the term was born. All 214 terms are routed to the 24 words.</li>'
+      + '<li><b>HOME</b> — 24 financial words, 22 from the Qur\'an and 2 from hadith, in three tiers; every trace starts here. READ opens the verses.</li>'
+      + '<li><b>TRACE</b> — search any of the 214 modern terms and follow it back to its Qur\'anic origin: today\'s usage, parent contract, standards, dated history, and (where cited) the exact row where the term was born. 164 terms link to the 24 words directly; the others are followed through their parent contract, where they have one.</li>'
       + '<li><b>TIMELINE</b> — the full evidence spine per contract: Qur\'an at top, hadith, tafsir, law schools, modern standards; term tiles and lifelines to the right.</li>'
       + '<li><b>LADDER</b> — one contract\'s chain as a single climbing lifeline with READ links into Gold Ark.</li>'
-      + '<li><b>PRISM</b> — where the traditions differ: 18 comparison topics, each showing every authority\'s and school\'s position verbatim, tagged verified / plausible / pending citation. Amber ⚖ chips elsewhere jump here.</li>'
-      + '<li><b>STANDARDS</b> — full-text reader for the standards held on disk; every standard code shown anywhere is one click from its text.</li>'
+      + '<li><b>PRISM</b> — where the traditions differ: 18 comparison topics, each showing every authority\'s and school\'s position in our own summary, tagged source-checked / plausible / not yet checked. Amber ⚖ chips elsewhere jump here.</li>'
+      + '<li><b>STANDARDS</b> — each standard\'s code, title and short clause extracts. Full texts are not shown. Every standard code shown anywhere opens this page.</li>'
       + '<li><b>LECTURE</b> — the master course: read a topic top-to-bottom as a document.</li>'
       + '<li><b>UPLOAD</b> — load your own PDF for a live three-tier review.</li>'
-      + '<li><b>SETTINGS</b> — API key + model for live runs, and the report vetting scope: jurisdiction, tradition, confidence, and the standards board (✓ ALL chips select or clear a whole group; filled = fully selected).</li>'
+      + '<li><b>SETTINGS</b> — API key + model for live runs, and the report vetting scope: jurisdiction, tradition, our entries, and the standards board (✓ ALL chips select or clear a whole group; filled = fully selected).</li>'
       + '<li><b>REPORT</b> — the assembled review: provenance, open items ranked HIGH / MEDIUM / LOW, checklist, scholar boxes.</li>'
       + '<li><b>ARCHIVE</b> — signed-off reports, read-only, reopenable and printable.</li>'
       + '</ul>'
@@ -8273,26 +8392,26 @@ window.FinanceView = (function(){
       + '<li>SETTINGS — confirm the vetting scope: jurisdiction, tradition, standards.</li>'
       + '<li>RUN LIVE REVIEW — Tier 1 → Tier 2 → Tier 3; progress shows per tier.</li>'
       + '<li>REPORT — read Provenance, the standards applied, and the open items.</li>'
-      + '<li>Click an open item — see three blocks: what the document says, what the standard says, the potential issue. Standard codes open the full text; cited verses open the Qur\'an reader.</li>'
-      + '<li>SCHOLAR DETERMINATION — a scholar records ACCEPT / HOLD / REFER BACK with reasoning; inputs are saved on this device.</li>'
+      + '<li>Click an open item — see three blocks: what the document says, what the standard says, the potential issue. Standard codes open the title and short extracts; cited verses open the Qur\'an reader.</li>'
+      + '<li>SCHOLAR DETERMINATION — a scholar records ACCEPT / HOLD / REFER BACK with reasoning; inputs are saved on this device. ACCEPT = the scholar agrees with the point the software raised; it does not approve the clause.</li>'
       + '<li>SIGN OFF &amp; ARCHIVE — the report is stored read-only and can be reopened or printed.</li>'
       + '</ol>'
       + '<h3 style="color:#D4AF37;font-size:13px;margin:18px 0 6px;font-family:\'Cinzel\',serif;letter-spacing:.04em">THE COLOUR CODE</h3>'
-      + '<p style="color:#ccc;font-size:13px;line-height:1.6;margin:0 0 10px"><b>Gold is reserved for the Qur\'an</b> — the spine, the Qur\'an pill and verse READ controls, and nothing else. Amber with the ⚖ symbol always means "scholars differ" and opens PRISM. Teal marks things you can press. Green tags mean source-verified; grey/amber tags mean pending.</p>'
+      + '<p style="color:#ccc;font-size:13px;line-height:1.6;margin:0 0 10px"><b>Gold is reserved for the Qur\'an</b> — the spine, the Qur\'an pill and verse READ controls, and nothing else. Amber with the ⚖ symbol always means "scholars differ" and opens PRISM. Teal marks things you can press. Green tags mean source-checked; grey/amber tags mean pending.</p>'
       + '<h3 style="color:#D4AF37;font-size:13px;margin:18px 0 6px;font-family:\'Cinzel\',serif;letter-spacing:.04em">What this is</h3>'
-      + '<p style="color:#ccc;font-size:13px;line-height:1.6;margin:0 0 10px">A private research/demo timeline tracing Islamic-finance contracts, terms, scholars, books and events back toward their classical origins. It is an investor/scholar demonstration and a seed for a later compliance tool. It is <b>not public and not certified</b>.</p>'
+      + '<p style="color:#ccc;font-size:13px;line-height:1.6;margin:0 0 10px">An open test version of a research timeline tracing Islamic-finance contracts, terms, scholars, books and events back toward their classical origins. It is an investor/scholar demonstration and a seed for a later compliance tool. It is <b>not certified</b>.</p>'
       + '<h3 style="color:#D4AF37;font-size:13px;margin:18px 0 6px;font-family:\'Cinzel\',serif;letter-spacing:.04em">The data</h3>'
       + '<p style="color:#ccc;font-size:13px;line-height:1.6;margin:0 0 10px">The rows are real finance vocabulary, people, books and events that were assembled for this demo. They are loaded exactly as delivered — nothing here has been independently checked. Treat every row as a starting point, not settled fact. A qualified Shariah scholar has not signed any of it off.</p>'
-      + '<h3 style="color:#D4AF37;font-size:13px;margin:18px 0 6px;font-family:\'Cinzel\',serif;letter-spacing:.04em">Confidence badges</h3>'
-      + '<p style="color:#ccc;font-size:13px;line-height:1.6;margin:0 0 6px">Every fact-bearing row carries one badge, showing how firm that row is:</p>'
+      + '<h3 style="color:#D4AF37;font-size:13px;margin:18px 0 6px;font-family:\'Cinzel\',serif;letter-spacing:.04em">Tags on our entries</h3>'
+      + '<p style="color:#ccc;font-size:13px;line-height:1.6;margin:0 0 6px">Every fact-bearing row carries one tag. It rates our entry, never the person, the body or the book. Beside the Qur\'an it says "Our link" and rates only the link we made to the verse:</p>'
       + '<ul style="color:#ccc;font-size:13px;line-height:1.7;padding-left:18px;margin:6px 0 10px">'
-      + '<li>'+badge('est','Established')+' — strongest of the three tiers in this demo set.</li>'
-      + '<li>'+badge('ill','Illustrative')+' — a real, well-known entity, shown for illustration and not individually re-checked.</li>'
-      + '<li>'+badge('plc','Placeholder')+' — condensed or incomplete; must look provisional, never settled.</li>'
+      + '<li>'+badge('est','Our entry: firm')+' — strongest of the three tiers in this demo set.</li>'
+      + '<li>'+badge('ill','Our entry: not re-checked')+' — a real, well-known entity, shown for illustration and not individually re-checked.</li>'
+      + '<li>'+badge('plc','Our entry: incomplete')+' — condensed or incomplete; must look provisional, never settled.</li>'
       + '</ul>'
-      + '<p style="color:#ccc;font-size:13px;line-height:1.6;margin:0 0 10px">Other tags you will meet: <b>CITED</b> (green, on a TRACE lineage row) — the exact source clause is quoted; <b>needs verification</b> — no source states the link yet, said plainly. PRISM positions carry <b>VERIFIED</b> (read on an official source), <b>plausible</b> (reliable secondary source, upgrade path noted), or <b>needs check</b> (no source read — never silently filled). On HOME, <b>TRACED / PARTIAL</b> shows how far a Qur\'anic word\'s chain to today is complete.</p>'
+      + '<p style="color:#ccc;font-size:13px;line-height:1.6;margin:0 0 10px">Other tags you will meet: <b>CITED</b> (green, on a TRACE lineage row) — the exact source clause is quoted; <b>needs verification</b> — no source states the link yet, said plainly. PRISM positions carry <b>SOURCE-CHECKED</b> (the team read the cited clause or source; it does not mean a scholar verified it), <b>plausible</b> (reliable secondary source, upgrade path noted), or <b>needs check</b> (no source read — never silently filled). On HOME, <b>TRACED / PARTIAL</b> shows how far a Qur\'anic word\'s chain to today is complete.</p>'
       + '<h3 style="color:#D4AF37;font-size:13px;margin:18px 0 6px;font-family:\'Cinzel\',serif;letter-spacing:.04em">Tracing a term (TRACE)</h3>'
-      + '<p style="color:#ccc;font-size:13px;line-height:1.6;margin:0 0 10px">Type any modern term — tawarruq, sukuk, urf. The page shows: TODAY (what the term is now, with its first-recorded date and source), an amber ⚖ bar if scholars differ on it (click → PRISM), STANDARDS TODAY (the clauses that govern it, jurisdiction-scoped, each verified date shown), the DATED HISTORY down the page, and QUR\'ANIC ORIGIN at the bottom — the gold READ pill opens the verses. The right panel holds the term\'s full details: its Qur\'an words, contracts, concept family, clause-verified standards, connections, and — where a source states it — the cited row where the term was born. Narrow everything with the TRADITION, SCHOOL and JURISDICTION dropdowns.</p>'
+      + '<p style="color:#ccc;font-size:13px;line-height:1.6;margin:0 0 10px">Type any modern term — tawarruq, sukuk, urf. The page shows: TODAY (what the term is now, with its first-recorded date and source), an amber ⚖ bar if scholars differ on it (click → PRISM), STANDARDS TODAY (the clauses that govern it, jurisdiction-scoped, each source-checked date shown), the DATED HISTORY down the page, and QUR\'ANIC ORIGIN at the bottom — the gold READ pill opens the verses. The right panel holds the term\'s full details: its Qur\'an words, contracts, concept family, clause-verified standards, connections, and — where a source states it — the cited row where the term was born. Narrow everything with the TRADITION, SCHOOL and JURISDICTION dropdowns.</p>'
       + '<h3 style="color:#D4AF37;font-size:13px;margin:18px 0 6px;font-family:\'Cinzel\',serif;letter-spacing:.04em">Tradition tags</h3>'
       + '<p style="color:#ccc;font-size:13px;line-height:1.6;margin:0 0 10px">Scholars carry tradition tags (sect, school of law, and movements such as Deobandi or Azhari). On TIMELINE, the single TRADITION dropdown merges sect + school + movement, with coverage counts per option; rows that do not match are greyed — never hidden — and untagged rows are marked as untagged. Standards are never filtered by madhhab (locked rule): jurisdiction and regulator only.</p>'
       + '<h3 style="color:#D4AF37;font-size:13px;margin:18px 0 6px;font-family:\'Cinzel\',serif;letter-spacing:.04em">Concept families</h3>'
@@ -8820,7 +8939,7 @@ window.FinanceView = (function(){
        + '<ul class="fin-reli-defs-list">'
        + '<li><b>Finding overlap</b> &#8212; when the same document is checked twice, how many findings the two reports share.</li>'
        + '<li><b>Severity agreement</b> &#8212; of the shared findings, how many received the same high / medium / low rating.</li>'
-       + '<li><b>Quote verification</b> &#8212; every quote must exist word-for-word in the document; fake quotes are rejected automatically.</li>'
+       + '<li><b>Quote verification</b> &#8212; fixed code looks for every quote in the document; a quote it cannot find is marked "unverified quote" on the report.</li>'
        + '<li><b>Citation grounding</b> &#8212; every finding must point to a real paragraph in the loaded standards, or it is dropped.</li>'
        + '<li><b>Term-scan determinism</b> &#8212; the term search is done by fixed code, not AI, so it finds the same terms every time.</li>'
        + '<li><b>Ultimate goal</b> &#8212; same document + same standards + same AI model = the same report, every run.</li>'
@@ -8837,7 +8956,7 @@ window.FinanceView = (function(){
       var fmt = function(n){ return (n == null) ? '—' : Number(n).toLocaleString('en-US'); };
       h += '<div class="fin-reli-tablewrap"><table class="fin-reli-table"><thead><tr>'
          + '<th>date</th><th>document</th><th>model</th><th>time</th><th>tokens</th><th>cost</th>'
-         + '<th>rules tested</th><th>compliant / non / uncertain / n.a.</th><th>open items (H/M/L)</th><th>scope</th>'
+         + '<th>rules tested</th><th>appears to meet / not to meet / unclear / n.a.</th><th>open items (H/M/L)</th><th>scope</th>'
          + '</tr></thead><tbody>';
       RH.forEach(function(r){
         var d = new Date(r.savedAt); var ds = isNaN(d) ? String(r.savedAt) : d.toLocaleString();
@@ -8869,7 +8988,7 @@ window.FinanceView = (function(){
         h += '<tr>'
            + '<td class="fin-reli-num">' + (i + 1) + '</td>'
            + '<td>' + _esc(_reliCell(r.date)) + '</td>'
-           + '<td>' + _esc(_reliCell(r.document)) + '</td>'
+           + '<td>' + _esc(/\bPJSC\b|Murahab/i.test(String(r.document || '')) ? 'Bank document (name removed)' : _reliCell(r.document)) + '</td>'
            + '<td>' + _esc(_reliCell(r.model_a)) + '</td>'
            + '<td>' + _esc(_reliCell(r.model_b)) + '</td>'
            + '<td class="fin-reli-num">' + _esc(_reliCell(fa) + ' / ' + _reliCell(fb)) + '</td>'
@@ -8917,7 +9036,7 @@ window.FinanceView = (function(){
     var notice = document.getElementById('finance-notice');
     // Slim one-line banner. Long NOTICE string stays for the How-this-works overlay only.
     notice.innerHTML = '<img id="usul-fs-logo" src="assets/Usul-Eng-Logo.png" alt="Usul" onerror="this.style.display=\'none\'">'
-      + '<span class="fin-notice-text">Private preview — demonstration data. Not scholar-certified.</span>';
+      + '<span class="fin-notice-text">Open test version — demonstration data. Not certified.</span>';
     // HOW THIS WORKS now lives in the mode row (see _buildToolbar), not the banner.
 
     // Info hub starts in its "nothing selected" state.

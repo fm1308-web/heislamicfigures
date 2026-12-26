@@ -3685,3 +3685,32 @@ body.fin-fullscreen #usul-fs-logo{
 #finance-view .fin-lv-course .fin-crs-tbl th{ background:var(--lv-bg); color:var(--lv) !important; }
 #finance-view .fin-lv-basics .fin-wl-toc{ border-left-color:var(--lv); }
 #finance-view .fin-lv-basics .fin-wl-toc-h{ color:var(--lv) !important; }
+
+/* ── 26 Dec 2026: REPORT side panel — quote, clause lines and chips start where the paragraphs start (16px) ── */
+#finance-view[data-mode="report"] #finance-hub .fin-rep-quote{ margin-left:16px; margin-right:16px; }
+#finance-view[data-mode="report"] #finance-hub .fin-fab-sub,
+#finance-view[data-mode="report"] #finance-hub .fin-fab-clausetag{ margin-left:16px; margin-right:16px; }
+#finance-view[data-mode="report"] #finance-hub .fin-fab-conf,
+#finance-view[data-mode="report"] #finance-hub .fin-fab-sev{ margin-left:16px; }
+#finance-view[data-mode="report"] #finance-hub .fin-hub-chips{ padding-left:16px; padding-right:16px; }
+#finance-view[data-mode="report"] #finance-hub .fin-fab-det{ margin-left:16px; margin-right:16px; }
+/* list of open items: the rating chip and the stance dot stay together on one line */
+.fin-oi-marks{ white-space:nowrap; }
+/* TRACE: OPEN LADDER button beside the parent contract chip (teal = press) */
+#finance-view .fin-trace-ladder{ margin-left:8px; padding:3px 12px; border:1px solid #0E6B63; border-radius:12px; background:#FFFFFF; color:#0E6B63;
+  font-family:'Source Sans 3',sans-serif; font-size:12px; font-weight:700; letter-spacing:.04em; cursor:pointer; }
+#finance-view .fin-trace-ladder:hover{ background:#E8F3F1; }
+/* REPORT: what the tags mean (26 Dec 2026) */
+#finance-view .fin-rep-key{ margin:10px 0 14px; padding:10px 14px; border:1px solid #C9D1DA; border-radius:6px; background:#F7F9FB; color:#1A2432;
+  font-family:'Source Sans 3',sans-serif; font-size:14px; line-height:1.5; }
+#finance-view .fin-rep-key-h{ font-weight:700; margin-bottom:4px; }
+#finance-view .fin-rep-key ul{ margin:0; padding-left:18px; }
+#finance-view .fin-unv-quote, .fin-report .fin-unv-quote{ display:inline-block; margin:4px 6px 4px 0; padding:1px 8px; border:1px solid #B03030; border-radius:4px; background:#FFF5F5; color:#B03030; font-family:'Source Sans 3',sans-serif; font-size:13px; font-weight:600; }
+#finance-view #finance-hub .fin-unv-quote{ margin:6px 16px; }
+#finance-view .fin-long-note, .fin-report .fin-long-note{ flex-basis:100%; margin:10px 0; padding:9px 13px; border:1px solid #C77700; border-radius:6px; background:#FFF8EC; color:#1A2432; font-family:'Source Sans 3',sans-serif; font-size:14px; line-height:1.45; }
+#finance-view .fin-reader-text p{ margin:0 0 10px; }
+#finance-view .fin-accept-note{ margin:8px 0; color:#1A2432; font-family:'Source Sans 3',sans-serif; font-size:14px; line-height:1.45; }
+/* TIMELINE rows: a long name shortens, the tag always shows whole */
+#finance-view .fin-row-title-fx{ display:flex; justify-content:flex-end; align-items:center; }
+#finance-view .fin-row-title-fx .fin-row-nm{ min-width:0; overflow:hidden; text-overflow:ellipsis; white-space:nowrap; }
+#finance-view .fin-row-title-fx > .fin-badge, #finance-view .fin-row-title-fx > .fin-tag{ flex:0 0 auto; }

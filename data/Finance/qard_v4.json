@@ -240,7 +240,7 @@
    "timeline_year": 687,
    "timeline_year_end": null,
    "timeline_year_basis": "Death of Ibn Abbas, to whom the work is attributed",
-   "display_note": "",
+   "display_note": "attribution disputed",
    "entity_type": "scholar",
    "name": "Ibn Abbas (attrib., Tanwir al-Miqbas)",
    "app_figure_slug": "F0078",
@@ -254,7 +254,7 @@
    "type_app": "Sahaba",
    "role": "originator",
    "position": "defined",
-   "confidence": "high",
+   "confidence": "low",
    "crosstag": {
     "quran_verses": [
      "2:245"
@@ -268,12 +268,13 @@
    },
    "hadith_meta": null,
    "work_title": "Tanwir al-Miqbas (attrib. Ibn Abbas)",
-   "detail": "The earliest attributed gloss on 2:245: the 'goodly loan' as sincere charity, revealed about Abu'l-Dahdah of the Ansar.",
-   "detail_long": "Who: Abd Allah ibn Abbas (618-686) was a cousin of the Prophet Muhammad, remembered as the 'Scholar of the Umma' and highly regarded for his knowledge of traditions and his interpretation of the Qur'an. The commentary Tanwir al-Miqbas is attributed to him by tradition; the attribution is traditional, not critical, which is why the work is marked 'attrib.' What: Tanwir al-Miqbas on 2:245: lending to Allah = giving 'in charity sincerely wanting nothing but the sake of Allah', rewarded 'a thousand times', with the revelation-occasion naming Abu'l-Dahdah of the Helpers. The word qard enters the tradition wearing its benevolence meaning first. Attribution traditional, not critical — hence 'attrib.' Why here: 'Qur'an commentary (tafsir)' rung of the Qard ladder; shown at 687 (death of Ibn Abbas, to whom the work is attributed). Source: Tanwir al-Miqbas (attrib. Ibn Abbas), on Q2:245.",
+   "detail": "A gloss attributed to Ibn Abbas on 2:245: the 'goodly loan' as sincere charity, revealed about Abu'l-Dahdah of the Ansar.",
+   "detail_long": "Who: Abd Allah ibn Abbas (618-686) was a cousin of the Prophet Muhammad, remembered as the 'Scholar of the Umma' and highly regarded for his knowledge of traditions and his interpretation of the Qur'an. The commentary Tanwir al-Miqbas is attributed to him by tradition; its English translator, Mokrane Guezzou, writes that it is not the work of Ibn Abbas and that whoever wrote it lived many centuries after him. The real author is not settled, which is why the work is marked 'attrib.' What: Tanwir al-Miqbas on 2:245: lending to Allah = giving 'in charity sincerely wanting nothing but the sake of Allah', rewarded 'a thousand times', with the revelation-occasion naming Abu'l-Dahdah of the Helpers. Here the word qard carries its benevolence meaning. Attribution traditional, not critical — hence 'attrib.' Why here: 'Qur'an commentary (tafsir)' rung of the Qard ladder; shown at 687 (death of Ibn Abbas, to whom the work is attributed). Source: Tanwir al-Miqbas (attrib. Ibn Abbas), on Q2:245.",
    "source_link": "",
    "evidence_display": "Tanwir al-Miqbas (attrib. Ibn Abbas), on Q2:245",
-   "internal_ref": "Passage read verbatim from app file en-tafsir-ibn-abbas/surah-002.json (batch1_source_extract2.json, 2026-07-14) | moved from reader text: TK_TAFSIRS | narrative built 2026-11-26 from the row's own text and the Gold Ark figure record",
-   "assurance": "verified"
+   "internal_ref": "Passage read verbatim from app file en-tafsir-ibn-abbas/surah-002.json (batch1_source_extract2.json, 2026-07-14) | moved from reader text: TK_TAFSIRS | narrative built 2026-11-26 from the row's own text and the Gold Ark figure record | 2026-12-26: attribution re-checked in Guezzou's translator's introduction (archive.org, TanwirAl-MiqbasMinTafsirIbnAbbasEng): 'There is no doubt that this commentary is not the work of Ibn 'Abbas'; also d. 68/687",
+   "assurance": "plausible",
+   "timeline_year_ah": 68
   },
   {
    "id": "QR006",

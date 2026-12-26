@@ -535,7 +535,8 @@
    "internal_ref": "saa.pdf p.3; figure + book confirmed in app | Muwatta 1452/1453/1455 read verbatim (batch2_source_extract_new.json, 2026-07-14) | moved from reader text: F0778-B01, core.json | narrative built 2026-11-26 from the row's own text and the Gold Ark figure record",
    "assurance": "verified",
    "timeline_year_end": null,
-   "book_id": "B001"
+   "book_id": "B001",
+   "timeline_year_ah": 179
   },
   {
    "id": "MD011",
@@ -703,7 +704,8 @@
    "internal_ref": "Minhaj et Talibin, English by E. C. Howard from L. W. C. van den Berg's French edition (London: W. Thacker & Co.; year not legible in the scan text), Book 19, Section 1, about p. 210. Text read 2026-11-26 and re-checked on the page by a second, independent read. | moved from reader text: F1648, core.json | narrative built 2026-11-26 from the row's own text and the Gold Ark figure record",
    "assurance": "verified",
    "timeline_year_end": null,
-   "book_id": "B073"
+   "book_id": "B073",
+   "timeline_year_ah": 676
   },
   {
    "id": "MD014",

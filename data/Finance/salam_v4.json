@@ -365,7 +365,8 @@
    "internal_ref": "saa.pdf p.4; figure + book confirmed in app | chapter text read 2026-11-26 at https://shamela.ws/book/1699/1820 (Malik ibn Anas, al-Muwatta (riwaya of Yahya); صححه ورقمه وخرج أحاديثه وعلق عليه: محمد فؤاد عبد الباقي؛ دار إحياء التراث العربي، بيروت - لبنان، ١٤٠٦ هـ - ١٩٨٥ م (shamela.ws book 1699; card says: ترقيم الكتاب موافق للمطبوع); 2:644); heading: بَابُ السُّلْفَةِ فِي الطَّعَامِ; Arabic opening: حَدَّثَنِي يَحْيَى، عَنْ مَالِكٍ عَنْ نَافِعٍ، عَنْ عَبْدِ اللَّهِ بْنِ عُمَرَ أَنَّهُ قَالَ: «لَا بَأْسَ بِأَنْ يُسَلِّفَ الرَّجُلُ الرَّجُلَ فِي الطَّعَامِ الْمَوْصُوفِ بِسِعْرٍ مَعْلُومٍ إِلَى أَجَلٍ مُسَمًّى، مَا لَمْ يَكُنْ فِي زَرْعٍ لَمْ يَبْدُ صَلَاحُهُ، أَوْ تَمْرٍ لَمْ يَبْدُ صَلَاحُهُ»; 1 passage(s) left out of the reader text because a word in the translation is uncertain; reader's note: Book 31, Kitab al-Buyu' (begins 2:609, https://shamela.ws/book/1699/1743). On shamela the bab heading is its own page (https://shamela.ws/book/1699/1819) and the text is the next page (hadith no. 49 of the book, URL above). The term printed is salaf/sulfa (سلّف، السلفة), not salam. Two further chapter headings were seen: بَابُ السَّلَفِ وَبَيْعِ الْعُرُوضِ بَعْضِهَا بِبَعْضٍ (2:657, https://shamela.ws/book/1699/1846; heading seen with vowels stripped, text not read) and بَابُ السُّلْفَةِ فِي الْعُرُوضِ (2:659, https://shamela.ws/book/1699/1848), from which point 3 is taken. | moved from reader text: F0778-B01, core.json | narrative built 2026-11-26 from the row's own text and the Gold Ark figure record",
    "assurance": "verified",
    "timeline_year_end": null,
-   "book_id": "B001"
+   "book_id": "B001",
+   "timeline_year_ah": 179
   },
   {
    "id": "SL010",
@@ -448,7 +449,8 @@
    "internal_ref": "Minhaj et Talibin, English by E. C. Howard from L. W. C. van den Berg's French edition (London: W. Thacker & Co.; year not legible in the scan text), Book 10, Section 1, about p. 147 (wording as corrected from the OCR text). Text read 2026-11-26 and re-checked on the page by a second, independent read. | moved from reader text: F1648, core.json | narrative built 2026-11-26 from the row's own text and the Gold Ark figure record",
    "assurance": "verified",
    "timeline_year_end": null,
-   "book_id": "B073"
+   "book_id": "B073",
+   "timeline_year_ah": 676
   },
   {
    "id": "SL012",

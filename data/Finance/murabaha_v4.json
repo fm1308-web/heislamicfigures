@@ -179,7 +179,7 @@
    "timeline_year": 687,
    "timeline_year_end": null,
    "timeline_year_basis": "Death of Ibn Abbas, to whom the work is attributed",
-   "display_note": "",
+   "display_note": "attribution disputed",
    "entity_type": "scholar",
    "name": "Ibn Abbas (attrib., Tanwir al-Miqbas)",
    "app_figure_slug": "F0078",
@@ -193,7 +193,7 @@
    "type_app": "Sahaba",
    "role": "originator",
    "position": "defined",
-   "confidence": "high",
+   "confidence": "low",
    "crosstag": {
     "quran_verses": [
      "2:275"
@@ -207,12 +207,13 @@
    },
    "hadith_meta": null,
    "work_title": "Tanwir al-Miqbas (attrib. Ibn Abbas)",
-   "detail": "The earliest attributed gloss on 2:275: deferred-sale increase is permitted trade; increase on a due debt is the forbidden riba.",
-   "detail_long": "Who: Abd Allah ibn Abbas (618-686) was a cousin of the Prophet Muhammad, remembered as the 'Scholar of the Umma' and highly regarded for his knowledge of traditions and his interpretation of the Qur'an. The commentary Tanwir al-Miqbas is attributed to him by tradition; the attribution is traditional, not critical, which is why the work is marked 'attrib.' What: Tanwir al-Miqbas on 2:275 reads the deniers' claim 'trade is just like usury' as equating increase at the START of a deferred sale with increase when the term FALLS DUE — and the verse's answer: Allah permits the former (trading) and forbids the latter (usury). The exact line every cost-plus (murabaha) structure stands on. Attribution to Ibn Abbas is traditional, not critical — hence 'attrib.' Why here: 'Qur'an commentary (tafsir)' rung of the Murabaha ladder; shown at 687 (death of Ibn Abbas, to whom the work is attributed). Source: Tanwir al-Miqbas (attrib. Ibn Abbas), on Q2:275.",
+   "detail": "A gloss attributed to Ibn Abbas on 2:275: deferred-sale increase is permitted trade; increase on a due debt is the forbidden riba.",
+   "detail_long": "Who: Abd Allah ibn Abbas (618-686) was a cousin of the Prophet Muhammad, remembered as the 'Scholar of the Umma' and highly regarded for his knowledge of traditions and his interpretation of the Qur'an. The commentary Tanwir al-Miqbas is attributed to him by tradition; its English translator, Mokrane Guezzou, writes that it is not the work of Ibn Abbas and that whoever wrote it lived many centuries after him. The real author is not settled, which is why the work is marked 'attrib.' What: Tanwir al-Miqbas on 2:275 reads the deniers' claim 'trade is just like usury' as equating increase at the START of a deferred sale with increase when the term FALLS DUE — and the verse's answer: Allah permits the former (trading) and forbids the latter (usury). The exact line every cost-plus (murabaha) structure stands on. Attribution to Ibn Abbas is traditional, not critical — hence 'attrib.' Why here: 'Qur'an commentary (tafsir)' rung of the Murabaha ladder; shown at 687 (death of Ibn Abbas, to whom the work is attributed). Source: Tanwir al-Miqbas (attrib. Ibn Abbas), on Q2:275.",
    "source_link": "",
    "evidence_display": "Tanwir al-Miqbas (attrib. Ibn Abbas), on Q2:275",
-   "internal_ref": "Passage read verbatim from app file en-tafsir-ibn-abbas/surah-002.json (batch1_source_extract2.json, 2026-07-14) | moved from reader text: TK_TAFSIRS | narrative built 2026-11-26 from the row's own text and the Gold Ark figure record",
-   "assurance": "verified"
+   "internal_ref": "Passage read verbatim from app file en-tafsir-ibn-abbas/surah-002.json (batch1_source_extract2.json, 2026-07-14) | moved from reader text: TK_TAFSIRS | narrative built 2026-11-26 from the row's own text and the Gold Ark figure record | 2026-12-26: attribution re-checked in Guezzou's translator's introduction (archive.org, TanwirAl-MiqbasMinTafsirIbnAbbasEng): 'There is no doubt that this commentary is not the work of Ibn 'Abbas'; also d. 68/687",
+   "assurance": "plausible",
+   "timeline_year_ah": 68
   },
   {
    "id": "MB006",
@@ -435,7 +436,8 @@
    "evidence_display": "Al-Muwatta 1425, Business Transactions",
    "internal_ref": "Record read verbatim from app file muwatta-malik.json (batch1_source_extract.json, 2026-07-14) | moved from reader text: F0778, core.json | narrative built 2026-11-26 from the row's own text and the Gold Ark figure record",
    "assurance": "verified",
-   "book_id": "B001"
+   "book_id": "B001",
+   "timeline_year_ah": 179
   },
   {
    "id": "MB011",
@@ -802,11 +804,11 @@
    },
    "hadith_meta": null,
    "work_title": "",
-   "detail": "Murabaha dominates bank financing — 80-90% of some banks' operations, >55% GCC average (2016) — and is the most criticized structure.",
-   "detail_long": "Who: This rung is a snapshot of how the contract is used in the market today. It is a description of practice, not a ruling. What: Estimates put murabaha at over half of all Islamic financing. Abdullah Saeed and others criticize it as economically replicating interest; defenders answer that ownership risk and asset-backing distinguish it. Not found: No primary source page was found or opened that prints '80-90% of some banks' operations' or '>55% GCC average (2016)'. Why here: 'Today' rung of the Murabaha ladder; shown at 2024 (current practice window). Source: Industry practice / IFSB data.",
+   "detail": "Murabaha dominates bank financing and is the most criticized structure.",
+   "detail_long": "Who: This rung is a snapshot of how the contract is used in the market today. It is a description of practice, not a ruling. What: A 2020 study of 18 Islamic banks in the GCC countries (Miah and Suzuki) found about 90 per cent of their total financing concentrated on murabaha. Abdullah Saeed and others criticize it as economically replicating interest; defenders answer that ownership risk and asset-backing distinguish it. Why here: 'Today' rung of the Murabaha ladder; shown at 2024 (current practice window). Source: Miah and Suzuki (2020), summary page.",
    "source_link": "",
-   "evidence_display": "Industry practice / IFSB data",
-   "internal_ref": "saa.pdf | searched 2026-11-26: ; notes: Not found. Only related primary wording seen: IIFA Resolution 40-41 (1988), https://iifa-aifi.org/en/32332.html - 'most Islamic banks devote most of their business to financing through Murabahah to the purchase orderer' (no percentage). IFSB reports for 2016/2017 exist as PDFs only - not opened. | moved from reader text: S028 | narrative built 2026-11-26 from the row's own text and the Gold Ark figure record",
+   "evidence_display": "Miah and Suzuki (2020), summary page",
+   "internal_ref": "saa.pdf | searched 2026-11-26: ; notes: Not found. Only related primary wording seen: IIFA Resolution 40-41 (1988), https://iifa-aifi.org/en/32332.html - 'most Islamic banks devote most of their business to financing through Murabahah to the purchase orderer' (no percentage). IFSB reports for 2016/2017 exist as PDFs only - not opened. | moved from reader text: S028 | narrative built 2026-11-26 from the row's own text and the Gold Ark figure record | Miah and Suzuki 2020, summary page opened 2026-12-26: https://www.emerald.com/jiabr/article/11/7/1363/208698/Murabaha-syndrome-of-Islamic-banks-a-paradox-or",
    "assurance": "plausible",
    "timeline_year_end": null
   }

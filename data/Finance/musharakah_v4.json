@@ -283,7 +283,7 @@
    "timeline_year": 687,
    "timeline_year_end": null,
    "timeline_year_basis": "Death of Ibn Abbas, to whom the work is attributed",
-   "display_note": "",
+   "display_note": "attribution disputed",
    "entity_type": "scholar",
    "name": "Ibn Abbas (attrib., Tanwir al-Miqbas)",
    "app_figure_slug": "F0078",
@@ -297,7 +297,7 @@
    "type_app": "Sahaba",
    "role": "originator",
    "position": "defined",
-   "confidence": "high",
+   "confidence": "low",
    "crosstag": {
     "quran_verses": [
      "38:24"
@@ -311,12 +311,13 @@
    },
    "hadith_meta": null,
    "work_title": "Tanwir al-Miqbas (attrib. Ibn Abbas)",
-   "detail": "The earliest attributed gloss on 38:24: 'many partners oppress one another — save those who believe and do good, and they are few.'",
-   "detail_long": "Who: Abd Allah ibn Abbas (618-686) was a cousin of the Prophet Muhammad, remembered as the 'Scholar of the Umma' and highly regarded for his knowledge of traditions and his interpretation of the Qur'an. The commentary Tanwir al-Miqbas is attributed to him by tradition; the attribution is traditional, not critical, which is why the work is marked 'attrib.' What: Tanwir al-Miqbas on the Dawud verse reads khulata' as partners 'and brothers' who 'transgress against one another', excepting the believers who deal rightly — 'those who do not transgress' being few. The Qur'an's own risk warning about partnership, and its exception clause. Attribution traditional, not critical — hence 'attrib.' Why here: 'Qur'an commentary (tafsir)' rung of the Musharakah ladder; shown at 687 (death of Ibn Abbas, to whom the work is attributed). Source: Tanwir al-Miqbas (attrib. Ibn Abbas), on Q38:24.",
+   "detail": "A gloss attributed to Ibn Abbas on 38:24: 'many partners oppress one another — save those who believe and do good, and they are few.'",
+   "detail_long": "Who: Abd Allah ibn Abbas (618-686) was a cousin of the Prophet Muhammad, remembered as the 'Scholar of the Umma' and highly regarded for his knowledge of traditions and his interpretation of the Qur'an. The commentary Tanwir al-Miqbas is attributed to him by tradition; its English translator, Mokrane Guezzou, writes that it is not the work of Ibn Abbas and that whoever wrote it lived many centuries after him. The real author is not settled, which is why the work is marked 'attrib.' What: Tanwir al-Miqbas on the Dawud verse reads khulata' as partners 'and brothers' who 'transgress against one another', excepting the believers who deal rightly — 'those who do not transgress' being few. The Qur'an's own risk warning about partnership, and its exception clause. Attribution traditional, not critical — hence 'attrib.' Why here: 'Qur'an commentary (tafsir)' rung of the Musharakah ladder; shown at 687 (death of Ibn Abbas, to whom the work is attributed). Source: Tanwir al-Miqbas (attrib. Ibn Abbas), on Q38:24.",
    "source_link": "",
    "evidence_display": "Tanwir al-Miqbas (attrib. Ibn Abbas), on Q38:24",
-   "internal_ref": "Passage read verbatim from app tafsir file (batch2_source_extract_new.json, 2026-07-14) | moved from reader text: TK_TAFSIRS | narrative built 2026-11-26 from the row's own text and the Gold Ark figure record",
-   "assurance": "verified"
+   "internal_ref": "Passage read verbatim from app tafsir file (batch2_source_extract_new.json, 2026-07-14) | moved from reader text: TK_TAFSIRS | narrative built 2026-11-26 from the row's own text and the Gold Ark figure record | 2026-12-26: attribution re-checked in Guezzou's translator's introduction (archive.org, TanwirAl-MiqbasMinTafsirIbnAbbasEng): 'There is no doubt that this commentary is not the work of Ibn 'Abbas'; also d. 68/687",
+   "assurance": "plausible",
+   "timeline_year_ah": 68
   },
   {
    "id": "MS007",
@@ -534,7 +535,8 @@
    "internal_ref": "saa.pdf p.3; figure + book confirmed in app | chapter text read 2026-11-26 at https://shamela.ws/book/21739/723 (Ibn Rushd, Bidayat al-Mujtahid wa Nihayat al-Muqtasid; دار الحديث - القاهرة، ١٤٢٥ هـ - ٢٠٠٤ م، عدد الأجزاء: ٤ (shamela.ws book 21739); 4:35); heading: [كِتَابُ الشَّرِكَةِ] [الرُّكْنُ الْأَوَّلُ مَحِل شركة العنان مِنَ الْأَمْوَالِ]; Arabic opening: وَالشَّرِكَةُ بِالْجُمْلَةِ عِنْدَ فُقَهَاءِ الْأَمْصَارِ عَلَى أَرْبَعَةِ أَنْوَاعٍ: شَرِكَةُ الْعِنَانِ، وَشَرِكَةُ الْأَبْدَانِ، وَشَرِكَةُ الْمُفَاوَضَةِ، وَشَرِكَةُ الْوُجُوهِ. وَاحِدَةٌ مِنْهَا مُتَّفَقٌ عَلَيْهَا، وَهِيَ شَرِكَةُ الْعِنَانِ; reader's note: No definition of sharika and no verse or hadith is printed on this page. The first sentence is: وَالنَّظَرُ فِي الشَّرِكَةِ: فِي أَنْوَاعِهَا، وَفِي أَرْكَانِهَا الْمُوجِبَةِ لِلصِّحَّةِ فِي الْأَحْكَامِ. | moved from reader text: F0751-B51, core.json | narrative built 2026-11-26 from the row's own text and the Gold Ark figure record",
    "assurance": "verified",
    "timeline_year_end": null,
-   "book_id": "B008"
+   "book_id": "B008",
+   "timeline_year_ah": 595
   },
   {
    "id": "MS015",
@@ -576,7 +578,8 @@
    "internal_ref": "Minhaj et Talibin, English by E. C. Howard from L. W. C. van den Berg's French edition (London: W. Thacker & Co.; year not legible in the scan text), Book 13, about p. 179. Text read 2026-11-26 and re-checked on the page by a second, independent read. | moved from reader text: F1648, core.json | narrative built 2026-11-26 from the row's own text and the Gold Ark figure record",
    "assurance": "verified",
    "timeline_year_end": null,
-   "book_id": "B073"
+   "book_id": "B073",
+   "timeline_year_ah": 676
   },
   {
    "id": "MS016",
