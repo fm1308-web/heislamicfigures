@@ -278,7 +278,7 @@ function initStart(){
 function _stBuildDOM(container){
   container.innerHTML=
     '<div id="st-topbar">'+
-      '<div id="st-l1"><span>Read the Quran</span><span class="st-src">tanzil.net \u00B7 Saheeh International \u00B7 qurancomplex.gov.sa</span></div>'+
+      '<div id="st-l1"><span>Read the Quran</span><span class="st-src">Quran Foundation (quran.com) \u00B7 tanzil.net \u00B7 Saheeh International \u00B7 qurancomplex.gov.sa</span></div>'+
       '<div id="st-l2">'+
         '<div class="st-dd-wrap">'+
           '<button class="st-dd-btn" id="st-btn-surah" onclick="_stToggleDD(\'surah\',event)"><span id="st-surah-label">Surah</span> <span class="st-dd-caret">\u25BE</span></button>'+
@@ -366,6 +366,7 @@ function _stLoadData(cb){
       ['rub','rub_al_hizb.json'],
       ['ruku','ruku_placeholder.json'],
       ['sajdah_pos','sajdah_positions.json'],
+      ['sajdah_places','sajdah_places.json'],
       ['rub_pos','rub_al_hizb_positions.json'],
       ['waqf','waqf_marks.json']
     ];
@@ -463,6 +464,11 @@ function _stLoadData(cb){
       var _stMultiRaw = localStorage.getItem('gold-ark-st-trans-multi');
       if(_stMultiRaw){
         var _stMultiArr = JSON.parse(_stMultiRaw);
+        // A saved choice that is no longer in the list (repeats cut 28 Dec 2026) is dropped, not shown as an empty line.
+        if(Array.isArray(_stMultiArr) && _stTransIndex.length){
+          var _stKnown = {}; _stTransIndex.forEach(function(t){ _stKnown[t.slug] = 1; });
+          _stMultiArr = _stMultiArr.filter(function(s){ return _stKnown[s]; });
+        }
         if(Array.isArray(_stMultiArr) && _stMultiArr.length){
           _stTrans = {};
           _stMultiArr.forEach(function(s){ _stTrans[s] = true; });
@@ -697,7 +703,7 @@ function _stBuildTransDD(){
   // Source credit (Tanzil Project)
   var credit=document.createElement('div');
   credit.style.cssText='padding:8px 12px;font-size:10.5px;color:#7a7a7a;border-top:1px solid rgba(212,175,55,0.18);font-style:italic';
-  credit.textContent='Source: tanzil.net (Tanzil Project)';
+  credit.innerHTML='Source: <a href="https://tanzil.net" target="_blank" rel="noopener" style="color:inherit;text-decoration:underline">tanzil.net</a> (Tanzil Project)';
   panel.appendChild(credit);
 
   _stUpdateTransLabel();
@@ -1175,6 +1181,10 @@ function _stRenderSurah(){
         window.GoldArkConcepts.loadQuranTags(function(){ if(typeof _stRenderSurah === 'function') _stRenderSurah(); });
       }
     } catch(e){}
+    // Prostration places (all schools' positions). Shown on the 15 printed-sign verses and on the
+    // other places the books name; the panel gives every holder and source.
+    var _sjr=_stSajdahRow(_stSurah,v.id);
+    if(_sjr) _vlnk+='<span class="st-sajdah-chip" onclick="_stSajdahOpen('+_stSurah+','+v.id+',event)" title="'+_stEsc(_sjr.reader_text).replace(/"/g,"&quot;")+'">Prostration</span>';
     _vlnk+='<button class="st-play-btn" data-surah="'+_stSurah+'" data-ayah="'+v.id+'" onclick="_stPlayClick('+_stSurah+','+v.id+',event)" title="Play verse">\u25B6</button>';
     h+='<div class="st-vlink">'+_vlnk+'</div>';
     h+='<div class="st-vtr">';
@@ -1187,6 +1197,10 @@ function _stRenderSurah(){
       } else {
         h+='<div class="st-lang-'+k+'"'+dirCss+'>'+_stEsc(vtxt)+'</div>';
       }
+      // Translator shown in small text below each translation (one-column layout, 28 Dec 2026).
+      // The built-in English is not in the translation list; its name is the one in the credit line below.
+      var _byName=(k==='eng_saheeh')?'Saheeh International':((k==='transliteration')?'Transliteration':_stTransLabel(k));
+      h+='<div class="st-vtr-by'+(dir==='rtl'?' st-vtr-by-rtl':'')+'">\u2014 '+_stEsc(_byName)+'</div>';
     });
     h+='</div>';
     h+='<div class="st-vcenter"><span data-bmk-verse="'+v.id+'">'+v.id+'</span></div>';
@@ -1202,9 +1216,15 @@ function _stRenderSurah(){
       var marks = _stExtractMarks(v.ar);
       if(!marks.length) return '';
       var defs = window._stMarkDefs || {};
+      // Each sign is listed once per verse, even when the verse has it twice (Adam, 28 Dec 2026).
+      var _seen = {};
+      marks = marks.filter(function(c){ if(_seen[c]) return false; _seen[c] = 1; return true; });
       return marks.map(function(c){
-        var meaning = defs[c] || 'Quranic mark';
-        return '<span class="qmark qmark-gutter" data-mark="'+c+'" title="'+meaning.replace(/"/g,'&quot;')+'">'+c+'</span>';
+        var meaning = _stMarkDefFor(c, _stSurah, v.id) || defs[c] || 'Quranic mark';
+        // Signs that are written above or below a letter are drawn tiny when they stand alone.
+        // Give them an empty base so they draw at full size.
+        var comb = /[\u06D6-\u06DC\u06E4\u06ED\u0615]/.test(c);
+        return '<span class="qmark qmark-gutter'+(comb?' qmark-comb':'')+((c==='ۥ'||c==='ۦ')?' qmark-let':'')+'" data-mark="'+c+'" data-def="'+meaning.replace(/"/g,'&quot;')+'" title="'+meaning.replace(/"/g,'&quot;')+'">'+(comb?'\u00A0':'')+c+'</span>';
       }).join('');
     })()+'</div>';
     if(window._stDive && typeof _dvRenderCard === "function"){
@@ -1219,7 +1239,7 @@ function _stRenderSurah(){
   // Bottom nav (uses prevBtnHtml/nextBtnHtml from above)
   h+='<div class="st-nav">'+prevBtnHtml+nextBtnHtml+'</div>';
 
-  h+='<div class="st-source-credit">Translation: Saheeh International \u00B7 Source: quran-json (MIT)</div>';
+  h+='<div class="st-source-credit">Arabic text: Quran Foundation (<a href="https://quran.com" target="_blank" rel="noopener">quran.com</a>), Hafs text of the King Fahd Complex \u00B7 Quran fonts provided by Quran Foundation \u00B7 Translations: <a href="https://tanzil.net" target="_blank" rel="noopener">tanzil.net</a> (Tanzil Project) and the translator named under each text \u00B7 Translation: Saheeh International \u00B7 Source: quran-json (MIT)</div>';
 
   reader.innerHTML=h;
   reader.className='st-mode-'+_stMode;
@@ -2404,40 +2424,104 @@ function _stLoadWbw(surah, lang){
 /* Single source of truth for Quranic mark meanings used by both the
    rendered <span title="..."> fallback and the JS hover tooltip. */
 window._stMarkDefs = window._stMarkDefs || {
-  'ۖ': 'Preferred to stop',
-  'ۗ': 'Compulsory stop',
-  'ۘ': 'Madda — elongation',
-  'ۙ': 'Lam-Alef ligature',
-  'ۚ': 'Permissible stop',
-  'ۛ': 'Stop at one of two points (whichever is taken, do not stop at the other)',
-  'ۜ': 'Brief pause without breaking breath',
+  /* Pause signs: wording from the key printed in the Madinah mushaf (King Fahd Complex, 1441 AH print),
+     research of 28 Dec 2026, checked by the Factory at the page. The key has no "la" sign and the
+     reader text has none; that line is left as it was. */
+  'ۖ': 'You may stop; continuing is better',
+  'ۗ': 'You may continue; stopping is better',
+  'ۘ': 'A stop is required here',
+  'ۙ': 'Do not stop here',
+  'ۚ': 'Stop or continue; both are equal',
+  'ۛ': 'If you stop at one, skip the other',
+  'ۜ': 'Short silence without taking a breath',
   '۝': 'End of verse',
   '۞': 'Rub el Hizb (quarter Hizb marker)',
-  '۩': 'Sajdah (prostration required)',
-  'ۭ': 'Small low meem — silent meem',
+  '۩': 'Place of prostration (schools differ on the ruling)',
+  'ۭ': 'Say the n-sound as m here',
   'ؕ': 'Brief pause without breaking breath',
   'ﷲ': 'Allah',
   '﷽': 'Bismillah',
   'ۥ': 'Small waw',
-  'ۦ': 'Small ya',
-  'ۤ': 'Small high madda'
+  'ۦ': 'Small ya'
+  /* U+06E4 had the wording 'Small high madda'. Taken out 28 Dec 2026: in this text it is the line over the
+     words of prostration. Its meaning is not yet confirmed from the Madinah key, so it has no wording. */
 };
+
+/* The small seen (U+06DC) has three meanings in the Madinah key, by place:
+   over the letter sad at 2:245 and 7:69; under the letter sad at 52:37; elsewhere the short silence. */
+function _stMarkDefFor(c, surah, verse){
+  if(c === '\u06DC'){
+    if((surah === 2 && verse === 245) || (surah === 7 && verse === 69)) return 'Read this letter as seen, not sad';
+    if(surah === 52 && verse === 37) return 'Reading it as sad is better known';
+  }
+  return (window._stMarkDefs || {})[c] || '';
+}
+
+/* Prostration places: every school's position, from data/islamic/quran/divisions/sajdah_places.json */
+function _stSajdahRow(surah, verse){
+  var d = window._stDivisions && window._stDivisions.sajdah_places;
+  if(!d || !d.rows) return null;
+  for(var i = 0; i < d.rows.length; i++){
+    if(d.rows[i].surah === surah && d.rows[i].verse === verse) return d.rows[i];
+  }
+  return null;
+}
+function _stSajdahOpen(surah, verse, ev){
+  if(ev) ev.stopPropagation();
+  var row = _stSajdahRow(surah, verse);
+  if(!row) return;
+  var old = document.getElementById('st-sajdah-popup'); if(old) old.remove();
+  function item(p){
+    var s = '<li>' + _stEsc(p.position) + ' <span class="sj-src">\u2014 ' + _stEsc(p.holder) + '</span>';
+    if(p.quote_ar) s += '<div class="sj-ar">' + _stEsc(p.quote_ar) + '</div>';
+    s += '<div class="sj-src">' + _stEsc(p.source) + (p.where ? ', ' + _stEsc(p.where) : '');
+    if(p.address) s += ' \u00B7 <a href="' + _stEsc(p.address).replace(/"/g,"%22") + '" target="_blank" rel="noopener">source</a>';
+    return s + '</div></li>';
+  }
+  var h = '<button class="sj-x" onclick="document.getElementById(\'st-sajdah-popup\').remove()">\u00D7</button>';
+  h += '<h3>Prostration \u00B7 ' + surah + ':' + verse + '</h3>';
+  h += '<div class="sj-kind">' + _stEsc(row.kind_label) + '</div>';
+  h += '<p class="sj-lead">' + _stEsc(row.reader_text) + '</p>';
+  (row.schools || []).forEach(function(sc){
+    h += '<div class="sj-school"><div class="sj-school-h">' + _stEsc(sc.name) +
+         '<span class="sj-tag">Counts it here: ' + _stEsc(sc.counts_it) + ' \u00B7 Ruling: ' + _stEsc(sc.ruling) + '</span></div>';
+    if(sc.ruling_note) h += '<div class="sj-src">' + _stEsc(sc.ruling_note) + '</div>';
+    if(sc.positions && sc.positions.length) h += '<ul>' + sc.positions.map(item).join('') + '</ul>';
+    if(sc.rulings && sc.rulings.length) h += '<div class="sj-src" style="margin-top:6px">On the ruling:</div><ul>' + sc.rulings.map(item).join('') + '</ul>';
+    h += '</div>';
+  });
+  if(row.other_holders && row.other_holders.length){
+    h += '<div class="sj-school"><div class="sj-school-h">Early authorities named in the books</div><ul>' + row.other_holders.map(item).join('') + '</ul></div>';
+  }
+  h += '<div class="sj-foot">The order of schools and positions is not a ranking.</div>';
+  var ov = document.createElement('div'); ov.id = 'st-sajdah-popup';
+  ov.style.cssText = 'position:fixed;inset:0;background:rgba(0,0,0,.75);z-index:9999;display:flex;align-items:center;justify-content:center;padding:20px';
+  var box = document.createElement('div'); box.className = 'sj-box'; box.innerHTML = h;
+  ov.appendChild(box); document.body.appendChild(ov);
+  ov.addEventListener('click', function(e){ if(e.target === ov) ov.remove(); });
+  document.addEventListener('keydown', function _esc(e){ if(e.key === 'Escape'){ ov.remove(); document.removeEventListener('keydown', _esc); } });
+}
+window._stSajdahOpen = _stSajdahOpen;
 
 function _stExtractMarks(s){
   if(!s) return [];
-  var m = String(s).match(/[ۖ-۝۞۩ۭؕﷲ﷽ۤ-ۦ]/g);
+  var m = String(s).match(/[ۖ-۝۞۩ۭؕﷲ﷽ۥ-ۦ]/g);
+  // U+06E4 is NOT listed in the border: in this text it is the line drawn over the words of prostration
+  // (15 verses), not a madda. It stays in the verse, over its word, as in the print. (28 Dec 2026)
   return m || [];
 }
 
 function _stWrapWords(s, surah, verse){
   if(!s) return s;
-  var tokens = String(s).split(/(\s+)/);
+  // Split on the plain space only. The source text joins the quarter-hizb sign to its word
+  // with a no-break space; that pair is ONE word and must not shift the word count.
+  var tokens = String(s).split(/( +)/);
   var wIdx = 0;
   return tokens.map(function(tok){
     if(!tok) return tok;
-    if(/^\s+$/.test(tok)) return tok;
+    if(/^ +$/.test(tok)) return tok;
     wIdx++;
-    var marked = _stWrapMarks(tok);
+    var marked = _stWrapMarks(tok, surah, verse);
     return '<span class="qword" data-s="'+surah+'" data-v="'+verse+'" data-w="'+wIdx+'">'+marked+'</span>';
   }).join('');
 }
@@ -2487,11 +2571,15 @@ function _stInitWbwTooltip(){
 
 // Wrap inline waqf / sajdah / rub marks in Arabic verse text with .qmark spans
 // so hover can surface their definition. Other diacritics and letters untouched.
-function _stWrapMarks(s){
+function _stWrapMarks(s, surah, verse){
   if(!s)return s;
   return String(s).replace(/[\u06D6-\u06DC\u06DE\u06E9\u06ED]/g,function(c){
-    return '<span class="qmark" data-mark="'+c+'">'+c+'</span>';
-  });
+    var def = (c === '\u06DC' && surah) ? _stMarkDefFor(c, surah, verse) : '';
+    return '<span class="qmark" data-mark="'+c+'"'+(def?' data-def="'+def.replace(/"/g,'&quot;')+'"':'')+'>'+c+'</span>';
+  })
+  // Small waw and small ya are also listed in the border column, so they are tinted gold inside the verse too
+  // (Adam, 28 Dec 2026). They stay part of the word: class qlet is colour only, never hidden, never moved.
+  .replace(/[\u06E5\u06E6]/g,function(c){ return '<span class="qlet" data-mark="'+c+'">'+c+'</span>'; });
 }
 
 // Delegated hover tooltip for in-text waqf/sajdah/rub marks.
@@ -2518,7 +2606,7 @@ function _stInitQmarkTooltip(){
     var t=findMark(ev.target); if(!t)return;
     var mark=t.getAttribute('data-mark');
     var defs = window._stMarkDefs || {};
-    var meaning = defs[mark] || (window._stWaqfLookup && window._stWaqfLookup[mark] && window._stWaqfLookup[mark].hover_def);
+    var meaning = t.getAttribute('data-def') || defs[mark] || (window._stWaqfLookup && window._stWaqfLookup[mark] && window._stWaqfLookup[mark].hover_def);
     if(!meaning) return;
     tip.textContent = mark + ' \u2014 ' + meaning;
     tip.style.display='block';
@@ -3507,6 +3595,24 @@ function _stRenderRichTrans(el, opts){
         + '<div style="color:#c9a961;font-weight:700;font-size:13px">Selected: '+picked+' <span style="color:#9aa3b2;font-weight:400">/ '+validList.length+'</span></div>'
         + '<button class="strt-clear" type="button" style="background:transparent;color:#9aa3b2;border:1px solid rgba(154,163,178,0.5);border-radius:14px;padding:5px 12px;cursor:pointer;font-family:Lato,sans-serif;font-size:12px">✕ Clear All</button>'
         + '</div>';
+      // Selected translations pinned at the top of the menu, so one click switches each off (Adam, 28 Dec 2026).
+      if(picked){
+        hi = hi.replace('margin-bottom:12px;padding:10px 12px;background:rgba(212,175,55,0.10)', 'margin-bottom:0;padding:10px 12px;background:#1d2330');
+        var _selRows = '';
+        sel.forEach(function(sg){
+          var _t = null;
+          for(var _i=0;_i<validList.length;_i++){ if((validList[_i].id||validList[_i].slug) === sg){ _t = validList[_i]; break; } }
+          var _lb = _t ? ((_t.translator || _t.title || sg) + ' \u00B7 ' + langName(_t))
+                       : (sg === 'eng_saheeh' ? 'Saheeh International \u00B7 English' : (sg === 'transliteration' ? 'Transliteration' : sg));
+          _selRows += '<label class="strt-row" style="display:flex;align-items:center;gap:8px;padding:5px 6px;border-radius:3px;cursor:pointer;line-height:1.35;font-size:13px">'
+              + '<input type="checkbox" data-slug="'+esc(sg)+'" checked style="accent-color:#c9a961;flex:0 0 auto">'
+              + '<span style="color:#c9a961">'+esc(_lb)+'</span></label>';
+        });
+        hi = '<div style="position:sticky;top:0;z-index:5;background:#141a26;margin-bottom:12px">'
+           + hi.replace('position:sticky;top:0;z-index:5', '')
+           + '<div style="max-height:150px;overflow-y:auto;padding:6px 8px;border:1px solid rgba(212,175,55,0.30);border-top:none;border-radius:0 0 6px 6px;background:#1d2330">'
+           + _selRows + '</div></div>';
+      }
       hi += '<div style="display:flex;gap:6px;margin-bottom:12px;align-items:center;flex-wrap:wrap">'
         + '<span style="color:#9aa3b2;margin-right:4px;font-size:12px">Script:</span>'
         + fbtn('all','All',validList.length, scriptFilter==='all')
@@ -5704,7 +5810,7 @@ window.StartView = (function(){
       'IMPORTANT LIMIT\n\n' +
       'The method is anchored on the concept\'s Arabic root word. If a verse teaches a concept without using its specific root, it will not appear here — even if the verse is widely understood to teach that concept. Example: Surah Ikhlas (112) teaches tawhid clearly but its Arabic text does not contain the root و-ح-د, so it shows no tawhid chip. This is the deliberate limit of a defensible method. We chose narrow and provable over wide and loose. Use the chips as a starting point for study, not as a complete index.\n\n' +
       'Every chip with a number carries the confidence stamp medium_ai — AI judged YES under a clear rule, human review in progress. Use feedback to flag wrong matches.\n\n' +
-      'Sources: tanzil.net · Saheeh International · qurancomplex.gov.sa';
+      'Sources: Quran Foundation (quran.com) · tanzil.net · Saheeh International · qurancomplex.gov.sa';
     // [[name]] = a number that information.js counts from the data when the page opens
     return '<div style="white-space:pre-wrap">' + String(body).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;')
       .replace(/\[\[(\w+)\]\]/g, '<span data-info-count="$1">…</span>') + '</div>';

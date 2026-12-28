@@ -1826,3 +1826,243 @@ body.st-mode-translation.st-trans-rtl #st-fixed-cols .st-h-mark  { grid-column: 
   opacity: 0.001;
 }
 
+/* ═══════════════════════════════════════════════════════════
+   ONE-COLUMN READER (Adam, 28 Dec 2026). Normal view and READ view
+   (READ moves #st-body, so the same rules apply there).
+   Each verse:  row 1 = highlight band: ARABIC · VERSE NUMBER · SIGNS
+                row 2 = translations, translator name small below each
+                row 3 = app tags (concepts, hadith, tafsir, play, bookmark)
+   The verse number moved from the centre spine to the right of the band
+   (Adam lifted the centre-spine rule for START on 28 Dec 2026).
+   The right 96px stays free for the juz / hizb / manzil lines.
+   MY VIEW keeps its own layout (not touched).
+   ═══════════════════════════════════════════════════════════ */
+@font-face {
+  font-family: 'UthmanicHafs';
+  src: url('https://verses.quran.foundation/fonts/quran/hafs/uthmanic_hafs/UthmanicHafs1Ver18.woff2') format('woff2'),
+       url('https://verses.quran.foundation/fonts/quran/hafs/uthmanic_hafs/UthmanicHafs1Ver18.ttf') format('truetype');
+  font-display: swap;
+}
+
+html body:not(.st-myview-active) #st-fixed-cols .st-col-hdr {
+  grid-template-columns: minmax(0,1fr) 56px 96px !important;
+}
+html body:not(.st-myview-active) #st-fixed-cols .st-col-hdr > .st-h-links,
+html body:not(.st-myview-active) #st-fixed-cols .st-col-hdr > .st-h-tr,
+html body:not(.st-myview-active) #st-fixed-cols .st-col-hdr > .st-h-leg { display: none !important; }
+html body:not(.st-myview-active) #st-fixed-cols .st-col-hdr > .st-h-var   { grid-column: 1 !important; display: block !important; }
+html body:not(.st-myview-active) #st-fixed-cols .st-col-hdr > .st-h-verse { grid-column: 2 !important; display: block !important; }
+html body:not(.st-myview-active) #st-fixed-cols .st-col-hdr > .st-h-mark  { grid-column: 3 !important; display: block !important; }
+html body:not(.st-myview-active) #st-fixed-cols .st-col-hdr > * { grid-row: 1 !important; align-self: center !important; }
+
+html body:not(.st-myview-active) #st-body .st-verses-list > .st-verse {
+  display: grid !important;
+  grid-template-columns: minmax(0,1fr) 56px 96px !important;
+  grid-template-areas: "ar num mark" "tr tr ." "lnk lnk ." !important;
+  align-items: start !important;
+  row-gap: 0 !important;
+  padding: 14px 0 14px 0 !important;
+  border-bottom: 1px solid rgba(110,160,220,0.30) !important;
+  background: none !important;
+}
+html body.st-mode-arabic:not(.st-myview-active) #st-body .st-verses-list > .st-verse {
+  grid-template-areas: "ar num mark" "lnk lnk ." !important;
+}
+html body.st-mode-translation:not(.st-myview-active) #st-body .st-verses-list > .st-verse {
+  grid-template-areas: "tr num mark" "lnk lnk ." !important;
+}
+
+/* The highlight band behind the Arabic, its number and its signs */
+html body:not(.st-myview-active) #st-body .st-verses-list > .st-verse::before {
+  content: "";
+  grid-row: 1;
+  grid-column: 1 / -1;
+  align-self: stretch;
+  background: rgba(110,160,220,0.09);
+  border-radius: 6px;
+  pointer-events: none;
+}
+html body.st-mode-translation:not(.st-myview-active) #st-body .st-verses-list > .st-verse::before { display: none; }
+
+html body:not(.st-myview-active) #st-body .st-verses-list > .st-verse > .st-var {
+  grid-area: ar !important; grid-column: auto; display: block !important;
+  font-family: 'UthmanicHafs', 'Noto Naskh Arabic', 'Amiri', serif !important;
+  font-size: calc(var(--st-font, 20px) * 1.5) !important;
+  font-weight: 400 !important;
+  line-height: 2.15 !important;
+  word-spacing: .12em;
+  padding: 10px 14px 10px 18px !important;
+  text-align: right; direction: rtl;
+}
+html body:not(.st-myview-active) #st-body .st-verses-list > .st-verse > .st-vcenter {
+  grid-area: num !important; display: block !important;
+  border: none !important;
+  padding-top: 18px !important;
+  text-align: center !important;
+}
+html body:not(.st-myview-active) #st-body .st-verses-list > .st-verse > .st-vcenter span { background: transparent !important; }
+html body:not(.st-myview-active) #st-body .st-verses-list > .st-verse > .st-vmark {
+  grid-area: mark !important; display: block !important;
+  padding-top: 12px !important;
+}
+html body:not(.st-myview-active) #st-body .st-verses-list > .st-verse > .st-vtr {
+  grid-area: tr !important; display: block !important;
+  font-family: 'Quicksand', 'Source Sans 3', 'Lato', sans-serif !important;
+  font-weight: 400;
+  line-height: 1.75 !important;
+  padding: 14px 14px 4px 6px !important;
+  text-align: left;
+}
+html body:not(.st-myview-active) #st-body .st-verses-list > .st-verse > .st-vlink {
+  grid-area: lnk !important;
+  display: flex !important;
+  flex-direction: row !important;
+  flex-wrap: wrap !important;
+  align-items: center !important;
+  gap: 8px 10px !important;
+  padding: 8px 14px 0 6px !important;
+}
+html body.st-mode-arabic:not(.st-myview-active) #st-body .st-verses-list > .st-verse > .st-vtr,
+html body.st-mode-translation:not(.st-myview-active) #st-body .st-verses-list > .st-verse > .st-var,
+html body:not(.st-myview-active) #st-body .st-verses-list > .st-verse > .st-vleg { display: none !important; }
+html body:not(.st-myview-active) #st-body .st-verses-list > .st-verse > .dv-card { grid-column: 1 / 3 !important; }
+
+/* Each translation, then its translator in small text below it */
+#st-body .st-vtr .st-vtr-block { margin-bottom: 0 !important; }
+#st-body .st-vtr .st-vtr-by {
+  font-family: 'Quicksand', 'Source Sans 3', sans-serif;
+  font-size: 12px;
+  line-height: 1.4;
+  letter-spacing: .02em;
+  color: var(--muted, #8a97a6);
+  margin: 2px 0 14px 0;
+  direction: ltr;
+}
+#st-body .st-vtr .st-vtr-by:last-child { margin-bottom: 0; }
+#st-body .st-vtr .st-vtr-by.st-vtr-by-rtl { text-align: right; }
+
+/* 28 Dec 2026, second pass (Adam): verse number sits to the RIGHT of the thin gold line;
+   the pause / sajdah signs take the narrow column to its left, still inside the band. */
+html body:not(.st-myview-active) #st-body .st-verses-list > .st-verse {
+  grid-template-columns: minmax(0,1fr) 44px 96px !important;
+  grid-template-areas: "ar mark num" "tr tr ." "lnk lnk ." !important;
+}
+html body.st-mode-arabic:not(.st-myview-active) #st-body .st-verses-list > .st-verse {
+  grid-template-areas: "ar mark num" "lnk lnk ." !important;
+}
+html body.st-mode-translation:not(.st-myview-active) #st-body .st-verses-list > .st-verse {
+  grid-template-areas: "tr mark num" "lnk lnk ." !important;
+}
+html body:not(.st-myview-active) #st-body .st-verses-list > .st-verse > .st-vcenter {
+  padding-right: 58px !important;   /* keeps the number clear of the juz / hizb / manzil lines */
+  padding-left: 0 !important;
+}
+html body:not(.st-myview-active) #st-body .st-verses-list > .st-verse > .st-vcenter span {
+  padding: 4px 0 !important;
+  font-size: 17px !important;
+}
+html body:not(.st-myview-active) #st-fixed-cols .st-col-hdr { grid-template-columns: minmax(0,1fr) 44px 96px !important; }
+html body:not(.st-myview-active) #st-fixed-cols .st-col-hdr > .st-h-verse { grid-column: 3 !important; text-align: left !important; padding-left: 2px !important; visibility: hidden; }
+html body:not(.st-myview-active) #st-fixed-cols .st-col-hdr > .st-h-mark  { grid-column: 3 !important; text-align: right !important; }
+
+/* Chapter name in the frozen bar: bigger, Arabic and English */
+#st-fixed-hdr .st-shdr-ar { font-size: 30px !important; line-height: 1.3 !important; font-family: 'Amiri', serif; }
+#st-fixed-hdr .st-shdr-en { font-size: 24px !important; line-height: 1.3 !important; }
+#st-fixed-hdr .st-shdr-sep { font-size: 22px !important; }
+
+/* The old left rail marked the LINKS column, which no longer exists */
+html body:not(.st-myview-active) #st-body .st-verses-list::before { display: none !important; }
+
+
+/* 28 Dec 2026, third pass (Adam): ALL Quranic signs sit in the border column with the verse number,
+   UNDERNEATH the number, so the number stays on the same spot in every verse.
+   The number keeps its own box (.st-vcenter holds only the number); the signs (.st-vmark) share its column. */
+html body:not(.st-myview-active) #st-body .st-verses-list > .st-verse {
+  grid-template-columns: minmax(0,1fr) 96px !important;
+  grid-template-areas: "ar num" "tr ." "lnk ." !important;
+}
+html body.st-mode-arabic:not(.st-myview-active) #st-body .st-verses-list > .st-verse {
+  grid-template-areas: "ar num" "lnk ." !important;
+}
+html body.st-mode-translation:not(.st-myview-active) #st-body .st-verses-list > .st-verse {
+  grid-template-areas: "tr num" "lnk ." !important;
+}
+html body:not(.st-myview-active) #st-body .st-verses-list > .st-verse > .st-vcenter {
+  align-self: start !important;
+}
+html body:not(.st-myview-active) #st-body .st-verses-list > .st-verse > .st-vmark {
+  grid-area: num !important;
+  align-self: start !important;
+  display: flex !important;
+  flex-direction: column !important;
+  align-items: center !important;
+  justify-content: flex-start !important;
+  gap: 2px !important;
+  margin-top: 50px !important;          /* clears the verse number above */
+  padding: 0 58px 8px 0 !important;      /* same clear strip as the number: juz / hizb / manzil lines */
+}
+html body:not(.st-myview-active) #st-body .st-verses-list > .st-verse > .st-vmark .qmark-gutter {
+  font-size: 30px !important;
+  line-height: 1.15 !important;
+  padding: 0 !important;
+}
+html body:not(.st-myview-active) #st-fixed-cols .st-col-hdr { grid-template-columns: minmax(0,1fr) 96px !important; }
+html body:not(.st-myview-active) #st-fixed-cols .st-col-hdr > .st-h-verse,
+html body:not(.st-myview-active) #st-fixed-cols .st-col-hdr > .st-h-mark  { grid-column: 2 !important; }
+html body:not(.st-myview-active) #st-body .st-verses-list > .st-verse > .dv-card { grid-column: 1 / 2 !important; }
+
+/* Prostration chip and its panel (28 Dec 2026) */
+#st-body .st-sajdah-chip {
+  display: inline-block; cursor: pointer;
+  font-family: 'Quicksand', 'Lato', sans-serif; font-size: 13px; line-height: 1.2;
+  color: #c9a961; border: 1px solid rgba(201,169,97,0.55); border-radius: 12px;
+  padding: 2px 9px; background: transparent;
+}
+#st-body .st-sajdah-chip:hover { background: rgba(201,169,97,0.12); }
+#st-sajdah-popup .sj-box { background: #141a26; border: 1px solid #c9a961; border-radius: 8px; max-width: 760px; width: 94%; max-height: 86vh; overflow: auto; padding: 22px 24px; position: relative; font-family: 'Quicksand','Lato',sans-serif; color: #E5E7EB; font-size: 15px; line-height: 1.6; }
+#st-sajdah-popup h3 { color: #D4AF37; font-family: Cinzel, serif; font-size: 20px; margin: 0 0 4px; }
+#st-sajdah-popup .sj-kind { color: #8a97a6; font-size: 13px; margin-bottom: 10px; }
+#st-sajdah-popup .sj-lead { margin: 0 0 14px; }
+#st-sajdah-popup .sj-school { border-top: 1px solid rgba(110,160,220,0.25); padding: 10px 0; }
+#st-sajdah-popup .sj-school-h { color: #c9a961; font-weight: 600; }
+#st-sajdah-popup .sj-tag { color: #8a97a6; font-size: 13px; margin-left: 8px; font-weight: 400; }
+#st-sajdah-popup ul { margin: 6px 0 0 18px; padding: 0; }
+#st-sajdah-popup li { margin: 0 0 6px; }
+#st-sajdah-popup .sj-src { color: #8a97a6; font-size: 13px; }
+#st-sajdah-popup .sj-src a { color: #8fb4e0; }
+#st-sajdah-popup .sj-ar { font-family: 'Amiri', serif; font-size: 17px; direction: rtl; unicode-bidi: isolate; color: #cfd6df; }
+#st-sajdah-popup .sj-foot { color: #8a97a6; font-size: 13px; border-top: 1px solid rgba(110,160,220,0.25); padding-top: 10px; margin-top: 6px; }
+#st-sajdah-popup .sj-x { position: absolute; top: 8px; right: 12px; background: none; border: none; color: #888; font-size: 22px; cursor: pointer; }
+
+/* 28 Dec 2026, fourth pass (Adam): signs in the border column are as large as the Arabic text, so nobody has to guess. */
+html body:not(.st-myview-active) #st-body .st-verses-list > .st-verse > .st-vmark .qmark-gutter {
+  font-family: 'UthmanicHafs', 'Amiri', 'Scheherazade New', serif !important;
+  font-size: calc(var(--st-font, 20px) * 2) !important;
+  line-height: 1.15 !important;
+}
+html body:not(.st-myview-active) #st-body .st-verses-list > .st-verse > .st-vmark .qmark-gutter.qmark-comb {
+  font-size: calc(var(--st-font, 20px) * 2.4) !important;   /* marks written above a letter are drawn small by the font */
+  line-height: 1.05 !important;
+}
+
+/* 28 Dec 2026, fifth pass (Adam): the signs also show INSIDE the verse, at their own place, in the same gold.
+   (An older rule hid them there and showed them in the border column only.) */
+html body:not(.st-myview-active) #st-body .st-verses-list > .st-verse > .st-var .qmark {
+  display: inline-block !important;   /* its own box, so the gold applies to the sign and not the letter before it */
+  min-width: .42em;
+  text-align: center;
+  color: #c9a961 !important;
+  cursor: help;
+}
+
+/* 28 Dec 2026, sixth pass (Adam): small waw and small ya, listed in the border column, are gold inside the verse too. Colour only. */
+#st-body .st-var .qlet { color: #c9a961 !important; }
+
+/* 28 Dec 2026: the font draws small waw and small ya to the left of their own box (they hang after a letter).
+   In the border column they are nudged back under the verse number. */
+html body:not(.st-myview-active) #st-body .st-verses-list > .st-verse > .st-vmark .qmark-gutter.qmark-let {
+  transform: translateX(.45em);
+}
+
+/* 29 Dec 2026: links in the source credit line keep the line's own colour, underlined. */
+.st-source-credit a { color: inherit; text-decoration: underline; }

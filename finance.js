@@ -2073,11 +2073,32 @@ window.FinanceView = (function(){
   // ── Word lecture — from D.qlayer row (rebuilt 27 Nov 2026 as a lecture / manual: parts, headings,
   //    paragraphs, the verses in Arabic and English, no record codes or catalogue notes). ──
   var _wlSurah = {};   // surah number -> Promise of the Gold Ark Qur'an file
+  var _wlVetted = null;   // Promise of { surah number: { ayah number: Arabic } } from the vetted reader text
+  function _wlLoadVetted(){
+    if(!_wlVetted){
+      var u = 'data/islamic/quran/quran_text.json';
+      _wlVetted = fetch(window.dataUrl ? window.dataUrl(u) : u)
+        .then(function(r){ if(!r.ok) throw new Error('HTTP ' + r.status); return r.json(); })
+        .then(function(q){ var m = {}; (q || []).forEach(function(s){ var o = m[+s.id] = {}; (s.verses || []).forEach(function(v){ o[+v.id] = v.ar; }); }); return m; })
+        .catch(function(e){ console.warn('[USUL] vetted Arabic not loaded', e); _wlVetted = null; return null; });
+    }
+    return _wlVetted;
+  }
   function _wlLoadSurah(n){
     if(!_wlSurah[n]){
       var u = 'data/islamic/quran/surah-' + ('00' + n).slice(-3) + '.json';
-      _wlSurah[n] = fetch(window.dataUrl ? window.dataUrl(u) : u)
-        .then(function(r){ if(!r.ok) throw new Error('HTTP ' + r.status); return r.json(); })
+      // 29 Dec 2026: the Arabic shown is the vetted reader text (quran_text.json), never the older copy in the surah file.
+      // If the vetted text cannot be loaded, no verse is shown.
+      _wlSurah[n] = Promise.all([
+          fetch(window.dataUrl ? window.dataUrl(u) : u).then(function(r){ if(!r.ok) throw new Error('HTTP ' + r.status); return r.json(); }),
+          _wlLoadVetted()
+        ]).then(function(x){
+          var d = x[0], ar = x[1] && x[1][n];
+          if(!d || !ar) throw new Error('vetted Arabic not loaded');
+          d.verses = (d.verses || []).filter(function(v){ return typeof ar[+v.ayah] === 'string' && ar[+v.ayah]; });
+          d.verses.forEach(function(v){ v.arabic = ar[+v.ayah]; });
+          return d;
+        })
         .catch(function(e){ console.warn('[USUL] verse text not loaded', n, e); delete _wlSurah[n]; return null; });
     }
     return _wlSurah[n];

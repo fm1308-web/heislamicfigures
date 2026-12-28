@@ -26,7 +26,7 @@
 .fr-round:hover{ background:rgba(212,175,55,0.25); }
 #fr-title{
   flex:1; min-width:0; text-align:center;
-  font-family:Cinzel,serif; font-size:15px; letter-spacing:.08em;
+  font-family:Cinzel,'Amiri',serif; font-size:22px; letter-spacing:.08em;
   color:#D4AF37; text-transform:uppercase;
   white-space:nowrap; overflow:hidden; text-overflow:ellipsis;
 }

@@ -21,6 +21,10 @@ var VIEWS = {
       var el = document.getElementById('st-surah-label');
       var t = el ? (el.textContent || '').trim() : '';
       return (t && t.toLowerCase() !== 'surah') ? t : 'The Qur’an';
+    },
+    titleExtra: function(){
+      var a = document.querySelector('#st-fixed-hdr .st-shdr-ar');
+      return a ? (a.textContent || '').trim() : '';
     }
   },
   MONASTIC: {
@@ -373,7 +377,10 @@ function _refreshTitle(){
   var t = '';
   try { t = cfg.title() || ''; } catch(e){ t = ''; }
   var el = _overlay.querySelector('#fr-title');
-  if(el && el.textContent !== t) el.textContent = t;
+  // Shown title may add the Arabic chapter name; the bookmark key below keeps the plain title.
+  var shown = t;
+  try { if(cfg.titleExtra){ var x = cfg.titleExtra(); if(x) shown = t + ' \u00B7 ' + x; } } catch(e){}
+  if(el && el.textContent !== shown) el.textContent = shown;
   _bmkKey = _tab + '|' + t;
 }
 function _refreshBmk(){
