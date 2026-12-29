@@ -613,7 +613,9 @@
    ],
    "year_display": 729,
    "title_ar": "ترجمات صومالية",
-   "title_ur": "ترجمات صومالیہ"
+   "title_ur": "ترجمات صومالیہ",
+   "author_line": "Attributed to Ibn Sirin; disputed",
+   "card_note": "A Somali translation of the dream book printed under Ibn Sirin's name."
   },
   {
    "id": "F1138-B50",
@@ -628,10 +630,10 @@
     "Hadith Sciences",
     "Tabi'un"
    ],
-   "is_free": true,
+   "is_free": false,
    "harvested": true,
    "has_study": false,
-   "url": "https://archive.org/details/alnsikhwaalmansk00nasa",
+   "url": "",
    "priority": "LOW",
    "themes": [
     "Abrogation (naskh)",
@@ -658,10 +660,10 @@
     "Hadith Sciences",
     "Scholar"
    ],
-   "is_free": true,
+   "is_free": false,
    "harvested": true,
    "has_study": false,
-   "url": "https://archive.org/details/terjemah-fiqh-as-sirah-an-nabawiyyah-maa-mujaz-litarikh-al-khilafah",
+   "url": "",
    "priority": "LOW",
    "themes": [
     "Prophetic biography (sira)",
@@ -700,7 +702,11 @@
    ],
    "year_display": 767,
    "title_ar": "مسند أبي حنيفة",
-   "title_ur": "مسند ابی حنیفہ"
+   "title_ur": "مسند ابی حنیفہ",
+   "author_line": "Attributed to Abu Hanifa",
+   "card_note": "Hadiths narrated by Abu Hanifa. English and Arabic Wikipedia name Abu Hanifa as the author. Wikidata calls it a book attributed to Abu Hanifa. Arabic Wikipedia says Abu Nu'aym al-Isfahani arranged the hadiths in it; he died in 1038 (English Wikipedia).",
+   "date_text": "Author died 767",
+   "date_note": "We have not found a sourced publication year yet. The year shown is the year the author died."
   },
   {
    "id": "F0772-B51",
@@ -912,10 +918,10 @@
     "Islamic Jurisprudence",
     "Jurist"
    ],
-   "is_free": true,
+   "is_free": false,
    "harvested": true,
    "has_study": false,
-   "url": "https://archive.org/details/TOOBAA-muwatta-imam-malik-ka-kutub-ahadith-mein-maqam-aur-kitab-al-bayua-wa-al-qaraiz-k",
+   "url": "",
    "priority": "LOW",
    "themes": [
     "Substantive law (fiqh)",
@@ -1064,10 +1070,10 @@
     "Hadith Sciences",
     "Scholar"
    ],
-   "is_free": true,
+   "is_free": false,
    "harvested": true,
    "has_study": false,
-   "url": "https://archive.org/details/AzZuhdByIbnulQayyimAlJawzeeyah",
+   "url": "",
    "priority": "LOW",
    "themes": [
     "Asceticism and renunciation (zuhd)",
@@ -1126,10 +1132,10 @@
     "Islamic Sciences",
     "Scientist"
    ],
-   "is_free": true,
+   "is_free": false,
    "harvested": true,
    "has_study": false,
-   "url": "https://archive.org/details/george-ripley-compund-of-alchemy-liber-secretissimus-and-the-marrow-of-alchemy",
+   "url": "",
    "priority": "LOW",
    "themes": [
     "Alchemy and chemistry",
@@ -1348,10 +1354,10 @@
     "Islamic Jurisprudence",
     "Jurist"
    ],
-   "is_free": true,
+   "is_free": false,
    "harvested": true,
    "has_study": false,
-   "url": "https://archive.org/details/606HijriAlShafiAlMubarakIbnJawziFiSharhMusnadAlShafaiArabicJild1ByFactofislamsms",
+   "url": "",
    "priority": "LOW",
    "themes": [
     "Hadith compilation",
@@ -1418,10 +1424,10 @@
     "Islamic Philosophy",
     "Philosopher"
    ],
-   "is_free": true,
+   "is_free": false,
    "harvested": true,
    "has_study": false,
-   "url": "https://archive.org/details/bub_gb_agwrQMufx4sC",
+   "url": "",
    "priority": "LOW",
    "themes": [
     "Peripatetic philosophy",
@@ -1525,7 +1531,6 @@
     "Substantive law (fiqh)"
    ],
    "year_display": 855,
-   "free_url": "https://raw.githubusercontent.com/OpenITI/0600AH/master/data/0581AbuMusaMadini/0581AbuMusaMadini.KhasaisMusnadAhmad/0581AbuMusaMadini.KhasaisMusnadAhmad.JK000715-ara1",
    "free_source": "openiti",
    "title_ar": "مسند أحمد",
    "title_ur": "مسند احمد",
@@ -1646,10 +1651,10 @@
     "Baghdad School",
     "Scholar"
    ],
-   "is_free": true,
+   "is_free": false,
    "harvested": true,
    "has_study": false,
-   "url": "https://archive.org/details/BeliefInAllahInTheLightOfTheQurAnAndSunnah",
+   "url": "",
    "priority": "LOW",
    "themes": [
     "Quranic exegesis (tafsir)",
@@ -1739,10 +1744,10 @@
     "Islamic Philosophy",
     "Scholar"
    ],
-   "is_free": true,
+   "is_free": false,
    "harvested": true,
    "has_study": false,
-   "url": "https://archive.org/details/alwasilaladabyah00abyr",
+   "url": "",
    "priority": "LOW",
    "themes": [
     "Mu'tazilite rationalism",
@@ -1770,10 +1775,10 @@
     "Islamic Philosophy",
     "Scholar"
    ],
-   "is_free": false,
+   "is_free": true,
    "harvested": true,
    "has_study": false,
-   "url": "",
+   "url": "https://archive.org/details/0054207",
    "priority": "LOW",
    "themes": [
     "Rhetoric and eloquence (balagha)",
@@ -1833,10 +1838,10 @@
    "topics": [
     "Book of Roads and Kingdoms"
    ],
-   "is_free": false,
+   "is_free": true,
    "harvested": true,
    "has_study": false,
-   "url": "",
+   "url": "https://archive.org/details/in.ernet.dli.2015.323190",
    "priority": "LOW",
    "themes": [
     "Geography and cosmography",
@@ -1849,7 +1854,8 @@
    "title_ur": "کتاب الطرق والممالک",
    "date_text": "Author died about 912",
    "date_note": "We have not found a sourced publication year yet. The year shown is the year the author died.",
-   "edition_of": "F0745-B52"
+   "edition_of": "F0745-B52",
+   "card_note": "READ link: French translation by M. J. de Goeje, Leiden, 1889."
   },
   {
    "id": "F0774-B01",
@@ -3112,10 +3118,10 @@
     "Islamic Sciences",
     "Scientist"
    ],
-   "is_free": true,
+   "is_free": false,
    "harvested": true,
    "has_study": false,
-   "url": "https://archive.org/details/bub_gb_ukyxnOi_v6wC",
+   "url": "",
    "priority": "LOW",
    "themes": [
     "Astronomy and astrology",
@@ -3141,10 +3147,10 @@
     "Islamic Jurisprudence",
     "Scholar"
    ],
-   "is_free": true,
+   "is_free": false,
    "harvested": true,
    "has_study": false,
-   "url": "https://archive.org/details/SharhAl-aqeedahAt-tahawiyyah-Part1",
+   "url": "",
    "priority": "LOW",
    "themes": [
     "Divine unity (tawhid)",
@@ -3290,10 +3296,10 @@
     "Islamic Jurisprudence",
     "Scholar"
    ],
-   "is_free": true,
+   "is_free": false,
    "harvested": true,
    "has_study": false,
-   "url": "https://archive.org/details/SharhTahawi",
+   "url": "",
    "priority": "LOW",
    "themes": [
     "Substantive law (fiqh)",
@@ -3449,10 +3455,10 @@
    "topics": [
     "Philosopher"
    ],
-   "is_free": false,
+   "is_free": true,
    "harvested": true,
    "has_study": false,
-   "url": "",
+   "url": "https://archive.org/details/ar116relig07",
    "priority": "LOW",
    "themes": [
     "Ash'arite theology",
@@ -3493,10 +3499,10 @@
     "Islamic Theology",
     "Scholar"
    ],
-   "is_free": false,
+   "is_free": true,
    "harvested": true,
    "has_study": false,
-   "url": "",
+   "url": "https://archive.org/details/ebaaa",
    "priority": "LOW",
    "themes": [
     "Ash'arite theology",
@@ -3623,10 +3629,10 @@
     "Islamic Theology",
     "Scholar"
    ],
-   "is_free": false,
+   "is_free": true,
    "harvested": true,
    "has_study": false,
-   "url": "",
+   "url": "https://archive.org/details/ar116relig07",
    "priority": "LOW",
    "themes": [
     "Ash'arite theology",
@@ -4107,10 +4113,10 @@
    "topics": [
     "Book of Roads and Kingdoms"
    ],
-   "is_free": true,
+   "is_free": false,
    "harvested": true,
    "has_study": false,
-   "url": "https://archive.org/details/in.ernet.dli.2015.323190",
+   "url": "",
    "priority": "LOW",
    "themes": [
     "Geography and cosmography",
@@ -4233,10 +4239,10 @@
    "topics": [
     "Book of Roads and Kingdoms"
    ],
-   "is_free": false,
+   "is_free": true,
    "harvested": true,
    "has_study": false,
-   "url": "",
+   "url": "https://archive.org/details/viaeetregnadescr02ibnh",
    "priority": "LOW",
    "themes": [
     "Geography and cosmography",
@@ -4245,7 +4251,6 @@
     "Governance and administration"
    ],
    "year_display": 977,
-   "free_url": "https://raw.githubusercontent.com/OpenITI/0300AH/master/data/0300IbnKhurdadhbih/0300IbnKhurdadhbih.MasalikWaMamalik/0300IbnKhurdadhbih.MasalikWaMamalik.JK009210-ara1",
    "free_source": "openiti",
    "title_ar": "كتاب المسالك والممالك",
    "title_ur": "کتاب المسالک والممالک"
@@ -5225,10 +5230,10 @@
     "Islamic Philosophy",
     "Philosopher"
    ],
-   "is_free": true,
+   "is_free": false,
    "harvested": true,
    "has_study": false,
-   "url": "https://archive.org/details/AsnaAlMatalibFiNijatAbiTalib",
+   "url": "",
    "priority": "LOW",
    "themes": [
     "Peripatetic philosophy",
@@ -5495,8 +5500,8 @@
    "author_name": "Al-Biruni",
    "author_tradition": "Islamic Sciences",
    "author_type": "Scientist",
-   "year": 1048,
-   "year_source": "author_dod",
+   "year": 1029,
+   "year_source": "sourced",
    "topics": [
     "Islamic Sciences",
     "Scientist"
@@ -5513,11 +5518,14 @@
     "Cosmology and spheres",
     "Geography and cosmography"
    ],
-   "year_display": 1048,
+   "year_display": 1029,
    "title_ar": "التفهيم",
    "title_ur": "التفہیم",
-   "date_text": "Author died 1048",
-   "date_note": "We have not found a sourced publication year yet. The year shown is the year the author died."
+   "date_text": "written 1029",
+   "year_ref": {
+    "source": "Title page of the 1934 London edition (R. Ramsay Wright)",
+    "address": "https://archive.org/details/albirunibookofinstruction/page/n2/mode/1up"
+   }
   },
   {
    "id": "F0222-B52",
@@ -5849,10 +5857,10 @@
     "Islamic Jurisprudence",
     "Scholar"
    ],
-   "is_free": true,
+   "is_free": false,
    "harvested": true,
    "has_study": false,
-   "url": "https://archive.org/details/alnsikhwaalmansk00nasa",
+   "url": "",
    "priority": "LOW",
    "themes": [
     "Abrogation (naskh)",
@@ -6112,10 +6120,10 @@
     "Islamic Philosophy",
     "Philosopher"
    ],
-   "is_free": false,
+   "is_free": true,
    "harvested": true,
    "has_study": false,
-   "url": "",
+   "url": "https://archive.org/details/sefernamehrelati01nasiuoft",
    "priority": "LOW",
    "themes": [
     "Travel and exploration (rihla)",
@@ -6141,10 +6149,10 @@
    "topics": [
     "poetry"
    ],
-   "is_free": true,
+   "is_free": false,
    "harvested": true,
    "has_study": false,
-   "url": "https://archive.org/details/diwan2",
+   "url": "",
    "priority": "LOW",
    "themes": [
     "Ismaili thought and cosmology",
@@ -6237,10 +6245,10 @@
    "topics": [
     "Book of Roads and Kingdoms"
    ],
-   "is_free": false,
+   "is_free": true,
    "harvested": true,
    "has_study": false,
-   "url": "",
+   "url": "https://archive.org/details/fr103andalus05",
    "priority": "LOW",
    "themes": [
     "Geography and cosmography",
@@ -6251,7 +6259,8 @@
    "title_ar": "كتاب المسالك والممالك",
    "title_ur": "کتاب المسالک والممالک",
    "date_text": "Author died 1094",
-   "date_note": "We have not found a sourced publication year yet. The year shown is the year the author died."
+   "date_note": "We have not found a sourced publication year yet. The year shown is the year the author died.",
+   "card_note": "READ link: French translation by de Slane, Algiers, 1913, titled 'Description de l'Afrique septentrionale' (Description of North Africa)."
   },
   {
    "id": "F0215-B51",
@@ -6293,10 +6302,10 @@
    "topics": [
     "dialogue"
    ],
-   "is_free": false,
+   "is_free": true,
    "harvested": true,
    "has_study": false,
-   "url": "",
+   "url": "https://archive.org/details/averroes-tahafut-al-tahafut-the-incoherence-of-the-incoherence-volumes-i-and-ii",
    "priority": "LOW",
    "themes": [
     "Peripatetic philosophy",
@@ -7117,10 +7126,10 @@
     "Persian Poetry",
     "Poet"
    ],
-   "is_free": true,
+   "is_free": false,
    "harvested": true,
    "has_study": false,
-   "url": "https://archive.org/details/mysteryofcreatio0000leal",
+   "url": "",
    "priority": "LOW",
    "themes": [
     "Free will and predestination",
@@ -7149,10 +7158,10 @@
     "Persian Poetry",
     "Poet"
    ],
-   "is_free": true,
+   "is_free": false,
    "harvested": true,
    "has_study": false,
-   "url": "https://archive.org/details/harrypottergoble0000rowl_o3u1",
+   "url": "",
    "priority": "LOW",
    "themes": [
     "Lyric poetry (ghazal)",
@@ -7183,10 +7192,10 @@
     "Persian Poetry",
     "Poet"
    ],
-   "is_free": true,
+   "is_free": false,
    "harvested": true,
    "has_study": false,
-   "url": "https://archive.org/details/lapseoftime00wang",
+   "url": "",
    "priority": "LOW",
    "themes": [
     "Lyric poetry (ghazal)",
@@ -7485,10 +7494,10 @@
     "Islamic Jurisprudence",
     "Scholar"
    ],
-   "is_free": true,
+   "is_free": false,
    "harvested": true,
    "has_study": false,
-   "url": "https://archive.org/details/RuqyahFaisal",
+   "url": "",
    "priority": "LOW",
    "themes": [
     "Prophetic biography (sira)",
@@ -7584,10 +7593,10 @@
     "Islamic Jurisprudence",
     "Scholar"
    ],
-   "is_free": true,
+   "is_free": false,
    "harvested": true,
    "has_study": false,
-   "url": "https://archive.org/details/dli.ernet.246550",
+   "url": "",
    "priority": "LOW",
    "themes": [
     "Hadith compilation",
@@ -7832,10 +7841,10 @@
     "Qadiriyya",
     "Founder"
    ],
-   "is_free": true,
+   "is_free": false,
    "harvested": false,
    "has_study": false,
-   "url": "https://archive.org/details/bwb_KT-093-685",
+   "url": "",
    "priority": "HIGH",
    "themes": [
     "Sufi path (tariqa)",
@@ -7992,8 +8001,8 @@
    "title_ar": "خسرو وشيرين",
    "year": 1180,
    "wikidata_id": "Q61076",
-   "is_free": true,
-   "url": "https://archive.org/details/khosrow-shirin",
+   "is_free": false,
+   "url": "",
    "harvested": true,
    "is_scripture": false,
    "themes": [
@@ -8013,7 +8022,6 @@
     "mahabba",
     "adab"
    ],
-   "free_url": "https://raw.githubusercontent.com/OpenITI/1400AH/master/data/1387MuhammadFaridAbuHadid/1387MuhammadFaridAbuHadid.KhusrawWaShirin/1387MuhammadFaridAbuHadid.KhusrawWaShirin.Hindawi026915292-ara1",
    "free_source": "openiti",
    "title_ur": "خسرو اور شیرین",
    "year_source": "sourced",
@@ -8469,10 +8477,10 @@
     "Islamic Philosophy",
     "Philosopher"
    ],
-   "is_free": false,
+   "is_free": true,
    "harvested": false,
    "has_study": true,
-   "url": "",
+   "url": "https://archive.org/details/AAlexandrina-118679",
    "priority": "HIGH",
    "themes": [
     "Peripatetic philosophy",
@@ -8507,10 +8515,10 @@
     "Islamic Philosophy",
     "Philosopher"
    ],
-   "is_free": false,
+   "is_free": true,
    "harvested": false,
    "has_study": false,
-   "url": "",
+   "url": "https://archive.org/details/philosophytheolo00averuoft",
    "priority": "HIGH",
    "themes": [
     "Esoteric interpretation (ta'wil)",
@@ -8540,7 +8548,8 @@
    "year_ref": {
     "source": "Stanford Encyclopedia of Philosophy",
     "address": "https://plato.stanford.edu/entries/ibn-rushd/"
-   }
+   },
+   "card_note": "READ link: English translation by Mohammad Jamil-ur-Rehman, Baroda, 1921 (the first tract in the book)."
   },
   {
    "id": "F0751-B51",
@@ -8700,10 +8709,10 @@
     "Islamic Philosophy",
     "Philosopher"
    ],
-   "is_free": true,
+   "is_free": false,
    "harvested": true,
    "has_study": false,
-   "url": "https://archive.org/details/onunityofintel00thom",
+   "url": "",
    "priority": "LOW",
    "themes": [
     "Soul and intellect",
@@ -9392,10 +9401,10 @@
    "topics": [
     "poetry"
    ],
-   "is_free": false,
+   "is_free": true,
    "harvested": true,
    "has_study": false,
-   "url": "",
+   "url": "https://archive.org/details/dli.ernet.433168",
    "priority": "LOW",
    "themes": [
     "Epic and romance",
@@ -10015,10 +10024,10 @@
    "topics": [
     "fiqh"
    ],
-   "is_free": true,
+   "is_free": false,
    "harvested": true,
    "has_study": false,
-   "url": "https://archive.org/details/AlMuqniFiMarifatiMarsum",
+   "url": "",
    "priority": "LOW",
    "themes": [
     "Substantive law (fiqh)",
@@ -10048,10 +10057,10 @@
     "Islamic Jurisprudence",
     "Scholar"
    ],
-   "is_free": true,
+   "is_free": false,
    "harvested": true,
    "has_study": false,
-   "url": "https://archive.org/details/relianceoftravel0000ibna",
+   "url": "",
    "priority": "LOW",
    "themes": [
     "Substantive law (fiqh)",
@@ -10492,7 +10501,7 @@
   {
    "id": "F0728-B335",
    "slug": "F0728",
-   "title": "The detective's heart is a mirror",
+   "title": "قلب المحقق مرآة فمن نظرا",
    "author_name": "Ibn Arabi",
    "author_tradition": "Akbarian",
    "author_type": "Philosopher",
@@ -10521,8 +10530,12 @@
     "kashf",
     "qalb"
    ],
-   "title_ar": "قلب الحاكم مرآة",
-   "title_ur": "حاکم کا دل آئینہ ہے"
+   "title_ar": "قلب المحقق مرآة فمن نظرا",
+   "title_ur": "قلب المحقق مرآة فمن نظرا",
+   "book_kind": "Poem",
+   "card_note": "A poem of 8 lines from his Diwan.",
+   "date_text": "Author died 1240",
+   "date_note": "We have not found a sourced publication year yet. The year shown is the year the author died."
   },
   {
    "id": "F0814-B58",
@@ -10596,10 +10609,10 @@
     "Persian Poetry",
     "Poet"
    ],
-   "is_free": true,
+   "is_free": false,
    "harvested": true,
    "has_study": false,
-   "url": "https://archive.org/details/in.ernet.dli.2015.446341",
+   "url": "",
    "priority": "LOW",
    "themes": [
     "Adab (refined conduct)",
@@ -10726,10 +10739,10 @@
     "Bektashiyya",
     "Founder"
    ],
-   "is_free": true,
+   "is_free": false,
    "harvested": true,
    "has_study": false,
-   "url": "https://archive.org/details/citycountrybuild00lang",
+   "url": "",
    "priority": "LOW",
    "themes": [
     "Sufi path (tariqa)",
@@ -11088,10 +11101,10 @@
     "Mawlawiyya",
     "Founder"
    ],
-   "is_free": true,
+   "is_free": false,
    "harvested": true,
    "has_study": false,
-   "url": "https://archive.org/details/MaktubatMujaddidAlfThani-UrduTranslation",
+   "url": "",
    "priority": "LOW",
    "themes": [
     "Master-disciple relationship",
@@ -11414,10 +11427,10 @@
     "Hadith Sciences",
     "Scholar"
    ],
-   "is_free": true,
+   "is_free": false,
    "harvested": false,
    "has_study": false,
-   "url": "https://archive.org/details/CommentaryOnTheFortyHadithOfAlNawawi",
+   "url": "",
    "priority": "HIGH",
    "themes": [
     "Hadith compilation",
@@ -11824,10 +11837,10 @@
     "Mawlawiyya",
     "Poet"
    ],
-   "is_free": true,
+   "is_free": false,
    "harvested": false,
    "has_study": false,
-   "url": "https://archive.org/details/divineflashes00iraq",
+   "url": "",
    "priority": "MEDIUM",
    "themes": [
     "Intoxicated mysticism",
@@ -14315,7 +14328,7 @@
    "is_free": true,
    "harvested": true,
    "has_study": false,
-   "url": "https://archive.org/details/StoriesOfTheProphetsForChildren",
+   "url": "",
    "priority": "LOW",
    "themes": [
     "Quranic narrative",
@@ -14610,34 +14623,6 @@
    "date_text": "Collection, many years. The author died in 1390."
   },
   {
-   "id": "F0640-B51",
-   "slug": "F0640",
-   "title": "irony in Hafez poetry",
-   "author_name": "Hafez",
-   "author_tradition": "Persian Poetry",
-   "author_type": "Poet",
-   "year": 1390,
-   "year_source": "author_dod",
-   "topics": [
-    "Persian Poetry",
-    "Poet"
-   ],
-   "is_free": false,
-   "harvested": true,
-   "has_study": false,
-   "url": "",
-   "priority": "LOW",
-   "themes": [
-    "Lyric poetry (ghazal)",
-    "Spiritual poetry",
-    "Intoxicated mysticism",
-    "Love mysticism"
-   ],
-   "year_display": 1390,
-   "title_ar": "السخرية في شعر حافظ",
-   "title_ur": "طنز حافظ کی شاعری میں"
-  },
-  {
    "id": "F0640-B52",
    "slug": "F0640",
    "title": "Hafez, by Sayeh",
@@ -14645,7 +14630,7 @@
    "author_tradition": "Persian Poetry",
    "author_type": "Poet",
    "year": 1390,
-   "year_source": "author_dod",
+   "year_source": "collection_end",
    "topics": [
     "Persian Poetry",
     "Poet"
@@ -14664,7 +14649,10 @@
    ],
    "year_display": 1390,
    "title_ar": "حافظ لسايه",
-   "title_ur": "حافظ از سايہ"
+   "title_ur": "حافظ از سايہ",
+   "card_note": "Hafez's Divan in the edition of Hushang Ebtehaj (pen name Sayeh). Year of this edition: 1372 SH / 1993 (Encyclopaedia Iranica); 1994 (English Wikipedia).",
+   "edition_of": "F0640-B01",
+   "date_text": "Collection, many years. The author died in 1390."
   },
   {
    "id": "F0640-B53",
@@ -14898,10 +14886,10 @@
     "Hadith Sciences",
     "Historian"
    ],
-   "is_free": true,
+   "is_free": false,
    "harvested": true,
    "has_study": false,
-   "url": "https://archive.org/details/20230101_20230101_1040",
+   "url": "",
    "priority": "LOW",
    "themes": [
     "Hadith compilation",
@@ -15578,10 +15566,10 @@
     "Hadith Sciences",
     "Scholar"
    ],
-   "is_free": true,
+   "is_free": false,
    "harvested": true,
    "has_study": false,
-   "url": "https://archive.org/details/taqrbaltahdhb00ibna",
+   "url": "",
    "priority": "LOW",
    "themes": [
     "Hadith criticism",
@@ -15794,10 +15782,10 @@
     "Naqshbandiyya",
     "Poet"
    ],
-   "is_free": true,
+   "is_free": false,
    "harvested": true,
    "has_study": false,
-   "url": "https://archive.org/details/sultanibrahimmir00simp",
+   "url": "",
    "priority": "LOW",
    "themes": [
     "Spiritual poetry",
@@ -15826,10 +15814,10 @@
     "Naqshbandiyya",
     "Poet"
    ],
-   "is_free": false,
+   "is_free": true,
    "harvested": true,
    "has_study": false,
-   "url": "",
+   "url": "https://archive.org/details/MS.PERS.38",
    "priority": "LOW",
    "themes": [
     "Spiritual poetry",
@@ -16431,10 +16419,10 @@
    "topics": [
     "khamsa"
    ],
-   "is_free": false,
+   "is_free": true,
    "harvested": true,
    "has_study": false,
-   "url": "",
+   "url": "https://archive.org/details/KhamsaEAmirAliSherNavaiChaghataiTurki",
    "priority": "LOW",
    "themes": [
     "Spiritual poetry",
@@ -16465,10 +16453,10 @@
     "Yeseviyya",
     "Poet"
    ],
-   "is_free": true,
+   "is_free": false,
    "harvested": true,
    "has_study": false,
-   "url": "https://archive.org/details/unset0000unse_t1f3",
+   "url": "",
    "priority": "LOW",
    "themes": [
     "Epic and romance",
@@ -16778,10 +16766,10 @@
     "Persian Poetry",
     "Poet"
    ],
-   "is_free": true,
+   "is_free": false,
    "harvested": true,
    "has_study": false,
-   "url": "https://archive.org/details/onwinehashish00baud",
+   "url": "",
    "priority": "LOW",
    "themes": [
     "Spiritual poetry",
@@ -16806,10 +16794,10 @@
     "Islamic Sciences",
     "Scientist"
    ],
-   "is_free": true,
+   "is_free": false,
    "harvested": true,
    "has_study": false,
-   "url": "https://archive.org/details/gregory-c.-mc-intosh-the-piri-reis-map-of-1513",
+   "url": "",
    "priority": "LOW",
    "themes": [
     "Geography and cosmography",
@@ -17174,34 +17162,6 @@
    "date_note": "We have not found a sourced publication year yet. The year shown is the year the author died."
   },
   {
-   "id": "F1344-B53",
-   "slug": "F1344",
-   "title": "Letter of Suleiman the Magnificent to Ebussuud Efendi, 1566",
-   "author_name": "Suleiman the Magnificent",
-   "author_tradition": "Islamic History",
-   "author_type": "Ruler",
-   "year": 1566,
-   "year_source": "publication_date",
-   "topics": [
-    "Islamic History",
-    "Ruler"
-   ],
-   "is_free": false,
-   "harvested": true,
-   "has_study": false,
-   "url": "",
-   "priority": "LOW",
-   "themes": [
-    "Governance and administration",
-    "Political theory",
-    "Substantive law (fiqh)"
-   ],
-   "year_display": 1566,
-   "title_ar": "رسالة سليمان القانوني إلى أبي السعود أفندي، 1566",
-   "title_ur": "خط سلیمان شاہ تاریخ 1566",
-   "book_kind": "Letter"
-  },
-  {
    "id": "F0777-B50",
    "slug": "F0777",
    "title": "et-Tarikatü'l-Muhammediye",
@@ -17336,10 +17296,10 @@
     "Naqshbandiyya",
     "Poet"
    ],
-   "is_free": false,
+   "is_free": true,
    "harvested": true,
    "has_study": false,
-   "url": "",
+   "url": "https://archive.org/details/behristnabod00jamiuoft",
    "priority": "LOW",
    "themes": [
     "Sufi path (tariqa)",
@@ -17355,7 +17315,8 @@
    "title_ur": "بہارستان",
    "date_text": "Author died 1492",
    "date_note": "We have not found a sourced publication year yet. The year shown is the year the author died.",
-   "edition_of": "F0012-B51"
+   "edition_of": "F0012-B51",
+   "card_note": "READ link: English translation, 'The Beharistan (Abode of Spring)', Kama Shastra Society, 1887."
   },
   {
    "id": "F0572-B50",
@@ -17370,10 +17331,10 @@
     "Mughal",
     "Poet"
    ],
-   "is_free": true,
+   "is_free": false,
    "harvested": true,
    "has_study": false,
-   "url": "https://archive.org/details/nalaanddamayant00rudogoog",
+   "url": "",
    "priority": "LOW",
    "themes": [
     "Epic and romance",
@@ -17425,7 +17386,7 @@
    "title_ar": "كتاب الاقتراح في علم أصول النحو وجدله",
    "year": 1505,
    "wikidata_id": "Q126928659",
-   "is_free": true,
+   "is_free": false,
    "url": "",
    "harvested": true,
    "is_scripture": false,
@@ -17444,7 +17405,6 @@
     "sama-qiyas",
     "illa-nahwiyya"
    ],
-   "free_url": "https://raw.githubusercontent.com/OpenITI/0325AH/master/data/0316IbnSarrajNahwi/0316IbnSarrajNahwi.UsulFiNahw/0316IbnSarrajNahwi.UsulFiNahw.JK001130-ara1",
    "free_source": "openiti",
    "title_ur": "کتاب الاقتراح فی علم اصول النحو وجدلہ",
    "year_source": "author_dod",
@@ -17579,10 +17539,10 @@
     "Islamic Sciences",
     "Scientist"
    ],
-   "is_free": true,
+   "is_free": false,
    "harvested": true,
    "has_study": false,
-   "url": "https://archive.org/details/practicalmathema00palmiala",
+   "url": "",
    "priority": "LOW",
    "themes": [
     "Mathematics and arithmetic",
@@ -17853,10 +17813,10 @@
     "Mughal",
     "Scholar"
    ],
-   "is_free": false,
+   "is_free": true,
    "harvested": true,
    "has_study": false,
-   "url": "",
+   "url": "https://archive.org/details/in.ernet.dli.2015.62943",
    "priority": "LOW",
    "themes": [
     "Unity of being (wahdat al-wujud)",
@@ -17992,7 +17952,7 @@
    "is_free": true,
    "harvested": true,
    "has_study": false,
-   "url": "https://archive.org/details/in.ernet.dli.2015.488872",
+   "url": "",
    "priority": "LOW",
    "themes": [
     "Quranic exegesis (tafsir)",
@@ -18025,10 +17985,10 @@
     "Islamic Philosophy",
     "Scholar"
    ],
-   "is_free": true,
+   "is_free": false,
    "harvested": true,
    "has_study": false,
-   "url": "https://archive.org/details/AlWafi_201509",
+   "url": "",
    "priority": "LOW",
    "themes": [
     "Hadith compilation",
@@ -18079,7 +18039,7 @@
    "title_ar": "كتاب في أحكام النساء والمولودين",
    "year": 1111,
    "wikidata_id": "Q126927997",
-   "is_free": true,
+   "is_free": false,
    "url": "",
    "harvested": true,
    "is_scripture": false,
@@ -18100,7 +18060,6 @@
     "mahr",
     "hukm-shari"
    ],
-   "free_url": "https://raw.githubusercontent.com/OpenITI/0425AH/master/data/0413ShaykhMufid/0413ShaykhMufid.AhkamNisa/0413ShaykhMufid.AhkamNisa.Shia000005-ara1",
    "free_source": "openiti",
    "title_ur": "کتاب فی احکام النساء والمولودین",
    "year_source": "author_dod",
@@ -18408,10 +18367,10 @@
     "Naqshbandiyya",
     "Reformer"
    ],
-   "is_free": true,
+   "is_free": false,
    "harvested": true,
    "has_study": false,
-   "url": "https://archive.org/details/HujjatAllahAlBalighaByImamShahWaliullahMuhaddithDehlvi02",
+   "url": "",
    "priority": "LOW",
    "themes": [
     "Reformist and revivalist thought",
@@ -19343,7 +19302,7 @@
    "is_free": true,
    "harvested": true,
    "has_study": false,
-   "url": "https://archive.org/details/dli.ministry.27876",
+   "url": "https://archive.org/details/dli.bengal.10689.7917",
    "priority": "LOW",
    "themes": [
     "Spiritual poetry",
@@ -19353,34 +19312,9 @@
    ],
    "year_display": 1320,
    "title_ar": "بغباهر",
-   "title_ur": "باغ بہار"
-  },
-  {
-   "id": "F1780-B57",
-   "slug": "F0383",
-   "title": "Bagbahar",
-   "author_name": "Amir Khusrow",
-   "author_tradition": "",
-   "author_type": "Philosopher",
-   "year": 1879,
-   "year_source": "publication_date",
-   "topics": [
-    "Philosopher"
-   ],
-   "is_free": true,
-   "harvested": true,
-   "has_study": false,
-   "url": "https://archive.org/details/dli.ministry.27876",
-   "priority": "LOW",
-   "themes": [
-    "Lyric poetry (ghazal)",
-    "Spiritual poetry",
-    "Love mysticism",
-    "Prose adab (literary culture)"
-   ],
-   "year_display": 1320,
-   "title_ar": "باغ بهار",
-   "title_ur": "باغ بہار"
+   "title_ur": "باغ بہار",
+   "author_line": "Attributed to Amir Khusrow; disputed",
+   "card_note": "The Tale of the Four Dervishes in Bengali, translated by Kedarnath Mitra, Calcutta, 1879."
   },
   {
    "id": "F1101-B50",
@@ -19838,7 +19772,7 @@
    "topics": [
     "Philosopher"
    ],
-   "is_free": true,
+   "is_free": false,
    "harvested": true,
    "has_study": false,
    "url": "",
@@ -19851,7 +19785,6 @@
     "Governance and administration"
    ],
    "year_display": 1902,
-   "free_url": "https://raw.githubusercontent.com/OpenITI/0900AH/master/data/0885IbnFahd/0885IbnFahd.IthafWura/0885IbnFahd.IthafWura.Masaha004387Vols-ara1.completed",
    "free_source": "openiti",
    "title_ar": "أم القرى",
    "title_ur": "ام القریٰ",
@@ -19991,10 +19924,10 @@
     "Islamic Theology",
     "Scholar"
    ],
-   "is_free": true,
+   "is_free": false,
    "harvested": false,
    "has_study": false,
-   "url": "https://archive.org/details/unityofscienceth0000chan",
+   "url": "",
    "priority": "MEDIUM",
    "themes": [
     "Divine unity (tawhid)",
@@ -20512,10 +20445,10 @@
     "Shadhiliyya",
     "Philosopher"
    ],
-   "is_free": true,
+   "is_free": false,
    "harvested": true,
    "has_study": false,
-   "url": "https://archive.org/details/lotm-full-english-novel-translations",
+   "url": "",
    "priority": "LOW",
    "themes": [
     "Neoplatonism and emanation",
@@ -21041,10 +20974,10 @@
     "Islamic Philosophy",
     "Philosopher"
    ],
-   "is_free": true,
+   "is_free": false,
    "harvested": false,
    "has_study": false,
-   "url": "https://archive.org/details/magnetism1small",
+   "url": "",
    "priority": "HIGH",
    "themes": [
     "Islamic modernism",
@@ -21206,10 +21139,10 @@
     "Islamic Sciences",
     "Scholar"
    ],
-   "is_free": true,
+   "is_free": false,
    "harvested": true,
    "has_study": false,
-   "url": "https://archive.org/details/razia_jafri",
+   "url": "",
    "priority": "LOW",
    "themes": [
     "Geography and cosmography",
@@ -21233,10 +21166,10 @@
    "topics": [
     "Philosopher"
    ],
-   "is_free": true,
+   "is_free": false,
    "harvested": true,
    "has_study": false,
-   "url": "https://archive.org/details/crescent-city-1-sarah-j.-maas-house-of-earth-and-blood_202401",
+   "url": "",
    "priority": "LOW",
    "themes": [
     "modern Arabic fiction",
@@ -21367,10 +21300,10 @@
     "Islamic Theology",
     "Ruler"
    ],
-   "is_free": true,
+   "is_free": false,
    "harvested": true,
    "has_study": false,
-   "url": "https://archive.org/details/CommentaryOnTheFortyHadithOfAlNawawi",
+   "url": "",
    "priority": "LOW",
    "themes": [
     "Hadith compilation",
@@ -21408,10 +21341,10 @@
     "Persian Poetry",
     "Poet"
    ],
-   "is_free": true,
+   "is_free": false,
    "harvested": true,
    "has_study": false,
-   "url": "https://archive.org/details/gov.uscourts.nyed.239606",
+   "url": "",
    "priority": "LOW",
    "themes": [
     "Lyric poetry (ghazal)",
@@ -21466,10 +21399,10 @@
     "Islamic Theology",
     "Ruler"
    ],
-   "is_free": true,
+   "is_free": false,
    "harvested": true,
    "has_study": false,
-   "url": "https://archive.org/details/KashfUlAsrarAlManar",
+   "url": "",
    "priority": "LOW",
    "themes": [
     "Twelver Shi'ism",
@@ -22228,7 +22161,7 @@
    "title_ar": "التاريخ الكبير- البخاري (دائرة المعارف العثمانية، 1959)",
    "year": 870,
    "wikidata_id": "Q121085465",
-   "is_free": true,
+   "is_free": false,
    "url": "",
    "harvested": true,
    "is_scripture": false,
@@ -22249,7 +22182,6 @@
     "adab",
     "lugha"
    ],
-   "free_url": "https://raw.githubusercontent.com/OpenITI/0225AH/master/data/0220AbuJacfarIskafi/0220AbuJacfarIskafi.NaqdCuthmaniyya/0220AbuJacfarIskafi.NaqdCuthmaniyya.Shia003459BK2-ara1.mARkdown",
    "free_source": "openiti",
    "title_ur": "التاریخ الکبیر البخاری",
    "year_source": "author_dod",
@@ -22375,10 +22307,10 @@
     "Shadhiliyya",
     "Mystic"
    ],
-   "is_free": true,
+   "is_free": false,
    "harvested": true,
    "has_study": false,
-   "url": "https://archive.org/details/historyofislam0000ocon",
+   "url": "",
    "priority": "LOW",
    "themes": [
     "Divine unity (tawhid)",
@@ -22555,10 +22487,10 @@
     "Islamic Theology",
     "Scholar"
    ],
-   "is_free": true,
+   "is_free": false,
    "harvested": true,
    "has_study": false,
-   "url": "https://archive.org/details/ADiaryOfStHelena",
+   "url": "",
    "priority": "LOW",
    "themes": [
     "Reformist and revivalist thought",
@@ -23194,8 +23126,8 @@
    "author_name": "Sayyid Qutb",
    "author_tradition": "Islamic Theology",
    "author_type": "Scholar",
-   "year": 1966,
-   "year_source": "author_dod",
+   "year": 1930,
+   "year_source": "sourced",
    "topics": [
     "Islamic Theology",
     "Scholar"
@@ -23212,9 +23144,16 @@
     "Divine unity (tawhid)",
     "Political theory"
    ],
-   "year_display": 1966,
-   "title_ar": "العالم",
-   "title_ur": "دنیا"
+   "year_display": 1930,
+   "title_ar": "الدنيا",
+   "title_ur": "دنیا",
+   "book_kind": "Poem",
+   "card_note": "A poem of 3 lines from his collected poems.",
+   "date_text": "1930",
+   "year_ref": {
+    "source": "Diwan Sayyid Qutb (Dar al-Wafa, 1989), pages 20 and 108",
+    "address": "https://archive.org/details/AAlexandrina-101408/page/n109/mode/1up"
+   }
   },
   {
    "id": "F0344-B104",
@@ -23569,7 +23508,7 @@
    "title_ar": "الدرر الكامنة في أعيان المائة الثامنة (دائرة المعارف العثمانية، 1392 هـ)",
    "year": 1449,
    "wikidata_id": "Q116944989",
-   "is_free": true,
+   "is_free": false,
    "url": "",
    "harvested": true,
    "is_scripture": false,
@@ -23588,7 +23527,6 @@
     "adab",
     "silsila"
    ],
-   "free_url": "https://raw.githubusercontent.com/OpenITI/0225AH/master/data/0220AbuJacfarIskafi/0220AbuJacfarIskafi.NaqdCuthmaniyya/0220AbuJacfarIskafi.NaqdCuthmaniyya.Shia003459BK2-ara1.mARkdown",
    "free_source": "openiti",
    "title_ur": "الدرر الکامنۃ فی اعیان المائۃ الثامنۃ",
    "year_source": "author_dod",
@@ -23660,7 +23598,7 @@
    "title_ar": "طبقات المفسرين (مكتبة وهبة، 1396هـ)",
    "year": 1505,
    "wikidata_id": "Q121085859",
-   "is_free": true,
+   "is_free": false,
    "url": "",
    "harvested": true,
    "is_scripture": false,
@@ -23679,7 +23617,6 @@
     "adab",
     "silsila"
    ],
-   "free_url": "https://raw.githubusercontent.com/OpenITI/0950AH/master/data/0945ShamsDinDawudi/0945ShamsDinDawudi.TabaqatMufassirin/0945ShamsDinDawudi.TabaqatMufassirin.Shamela0027084-ara1.mARkdown",
    "free_source": "openiti",
    "title_ur": "طبقات المفسرین",
    "year_source": "author_dod",
@@ -23693,8 +23630,8 @@
    "title_ar": "السيرة النبوية (دار المعرفة، 1976)",
    "year": 1373,
    "wikidata_id": "Q125133819",
-   "is_free": false,
-   "url": "",
+   "is_free": true,
+   "url": "https://archive.org/details/0010169",
    "harvested": true,
    "is_scripture": false,
    "themes": [
@@ -23904,10 +23841,10 @@
     "Islamic Philosophy",
     "Scholar"
    ],
-   "is_free": true,
+   "is_free": false,
    "harvested": true,
    "has_study": false,
-   "url": "https://archive.org/details/SiavashGhomeishiShokoofehHayeKavirPersianMusic2Video.Ir",
+   "url": "",
    "priority": "LOW",
    "themes": [
     "Islamic modernism",
@@ -24829,8 +24766,8 @@
    "title_ar": "الاستقامة (جامعة الإمام محمد بن سعود الإسلامية، 1403هـ)",
    "year": 1328,
    "wikidata_id": "Q115800514",
-   "is_free": true,
-   "url": "https://archive.org/details/al-istiqamah-tariq-al-karamah_202205",
+   "is_free": false,
+   "url": "",
    "harvested": true,
    "is_scripture": false,
    "themes": [
@@ -25188,10 +25125,10 @@
    "topics": [
     "atlas"
    ],
-   "is_free": true,
+   "is_free": false,
    "harvested": true,
    "has_study": false,
-   "url": "https://archive.org/details/newculturalatlas0000unse",
+   "url": "",
    "priority": "LOW",
    "themes": [
     "Geography and cosmography",
@@ -25200,7 +25137,9 @@
    ],
    "year_display": 1986,
    "title_ar": "الأطلس الثقافي للإسلام",
-   "title_ur": "اسلام کا ثقافتی نقشہ"
+   "title_ur": "اسلام کا ثقافتی نقشہ",
+   "date_text": "1986",
+   "card_note": "Written with Lois Lamya al-Faruqi."
   },
   {
    "id": "F0227-B106",
@@ -25229,7 +25168,8 @@
     "silsila",
     "mutawatir"
    ],
-   "title_ur": "الأحاديث العوالي من جزء ابن عرفة العبدي (دار الكتب السلفية، 1407هـ)"
+   "title_ur": "الأحاديث العوالي من جزء ابن عرفة العبدي (دار الكتب السلفية، 1407هـ)",
+   "card_note": "Twelve hadiths from the Juz' of al-Hasan ibn 'Arafah al-'Abdi (150-257 AH), selected by al-Dhahabi from what he narrated from Ibn Taymiyya. Shamela lists Ibn Taymiyya as the author and al-Dhahabi as the selector; Wikidata lists both as authors; one OpenITI copy lists Ibn 'Arafah. This print: Dar al-Kutub al-Salafiyya, 1407 AH / 1987."
   },
   {
    "id": "F0755-B136",
@@ -25257,7 +25197,8 @@
     "silsila",
     "mutawatir"
    ],
-   "title_ur": "الأحاديث العوالي من جزء ابن عرفة العبدي (دار الكتب السلفية، 1407هـ)"
+   "title_ur": "الأحاديث العوالي من جزء ابن عرفة العبدي (دار الكتب السلفية، 1407هـ)",
+   "card_note": "Twelve hadiths from the Juz' of al-Hasan ibn 'Arafah al-'Abdi (150-257 AH), selected by al-Dhahabi from what he narrated from Ibn Taymiyya. Shamela lists Ibn Taymiyya as the author and al-Dhahabi as the selector; Wikidata lists both as authors; one OpenITI copy lists Ibn 'Arafah. This print: Dar al-Kutub al-Salafiyya, 1407 AH / 1987."
   },
   {
    "id": "F0755-B94",
@@ -25304,10 +25245,10 @@
    "topics": [
     "non-fiction"
    ],
-   "is_free": true,
+   "is_free": false,
    "harvested": true,
    "has_study": false,
-   "url": "https://archive.org/details/thislawofours0000fitz",
+   "url": "",
    "priority": "LOW",
    "themes": [
     "Legal theory (usul al-fiqh)",
@@ -25317,7 +25258,8 @@
    ],
    "year_display": 1987,
    "title_ar": "هذا القانون لنا",
-   "title_ur": "یہ ہمارا قانون ہے"
+   "title_ur": "یہ ہمارا قانون ہے",
+   "date_text": "1987"
   },
   {
    "id": "F0216-B53",
@@ -25459,7 +25401,7 @@
     "Islamic Philosophy",
     "Scholar"
    ],
-   "is_free": true,
+   "is_free": false,
    "harvested": true,
    "has_study": false,
    "url": "",
@@ -25471,7 +25413,6 @@
     "Imamate doctrine"
    ],
    "year_display": 1977,
-   "free_url": "https://islamicbulletin.org/en/ebooks/new_muslim/the_true_religion_of_god.pdf",
    "free_source": "islamicbulletin",
    "title_ar": "الدين مقابل الدين",
    "title_ur": "دین بمقابلہ دین",
@@ -25537,10 +25478,10 @@
     "Islamic Theology",
     "Ruler"
    ],
-   "is_free": true,
+   "is_free": false,
    "harvested": true,
    "has_study": false,
-   "url": "https://archive.org/details/WallStreetTheBolshevikRevolution",
+   "url": "",
    "priority": "LOW",
    "themes": [
     "Imamate doctrine",
@@ -25994,10 +25935,10 @@
     "Islamic Sciences",
     "Scholar"
    ],
-   "is_free": false,
+   "is_free": true,
    "harvested": true,
    "has_study": false,
-   "url": "",
+   "url": "https://archive.org/details/ar118hist27",
    "priority": "LOW",
    "themes": [
     "Geography and cosmography",
@@ -26005,7 +25946,6 @@
     "Dynastic chronicle"
    ],
    "year_display": 1094,
-   "free_url": "https://raw.githubusercontent.com/OpenITI/0300AH/master/data/0300IbnKhurdadhbih/0300IbnKhurdadhbih.MasalikWaMamalik/0300IbnKhurdadhbih.MasalikWaMamalik.JK009210-ara1",
    "free_source": "openiti",
    "title_ar": "المسالك والممالك",
    "title_ur": "المسالک والممالک",
@@ -26060,10 +26000,10 @@
     "Islamic Theology",
     "Scholar"
    ],
-   "is_free": true,
+   "is_free": false,
    "harvested": true,
    "has_study": false,
-   "url": "https://archive.org/details/10011333761-the-message-of-the-qur-an",
+   "url": "",
    "priority": "LOW",
    "themes": [
     "Quranic exegesis (tafsir)",
@@ -26094,10 +26034,10 @@
    "topics": [
     "religious text"
    ],
-   "is_free": true,
+   "is_free": false,
    "harvested": true,
    "has_study": false,
-   "url": "https://archive.org/details/SahihBukhariComplete",
+   "url": "",
    "priority": "LOW",
    "themes": [
     "Hadith compilation",
@@ -26282,7 +26222,7 @@
    "title_ar": "المجمع المؤسس للمعجم المفهرس (دار المعرفة، 1994م)",
    "year": 1449,
    "wikidata_id": "Q118220660",
-   "is_free": true,
+   "is_free": false,
    "url": "",
    "harvested": true,
    "is_scripture": false,
@@ -26302,7 +26242,6 @@
     "ijaza-sufiyya",
     "adab"
    ],
-   "free_url": "https://raw.githubusercontent.com/OpenITI/0875AH/master/data/0852IbnHajarCasqalani/0852IbnHajarCasqalani.MajmacMuassis/0852IbnHajarCasqalani.MajmacMuassis.Sham19Y0020861-ara1.completed",
    "free_source": "openiti",
    "title_ur": "المجمع المؤسس للمعجم المفهرس (دار المعرفة، 1994م)",
    "year_source": "author_dod",
@@ -26322,10 +26261,10 @@
     "Islamic Philosophy",
     "Scholar"
    ],
-   "is_free": true,
+   "is_free": false,
    "harvested": true,
    "has_study": false,
-   "url": "https://archive.org/details/isbn_9780860373803",
+   "url": "",
    "priority": "LOW",
    "themes": [
     "Islamic modernism",
@@ -26821,7 +26760,7 @@
    "title_ar": "الأربعون التيمية (مؤسسة الريان، 1418هـ)",
    "year": 1328,
    "wikidata_id": "Q115800086",
-   "is_free": true,
+   "is_free": false,
    "url": "",
    "harvested": true,
    "is_scripture": false,
@@ -26840,7 +26779,6 @@
     "adab",
     "iman-amal"
    ],
-   "free_url": "https://raw.githubusercontent.com/OpenITI/0250AH/master/data/0242IbnAslamTusi/0242IbnAslamTusi.Arbacun/0242IbnAslamTusi.Arbacun.Shamela0010620-ara1",
    "free_source": "openiti",
    "title_ur": "الأربعون التيمية",
    "year_source": "author_dod",
@@ -26854,7 +26792,7 @@
    "title_ar": "المستدرك على مجموع فتاوى شيخ الإسلام (1418هـ)",
    "year": 1328,
    "wikidata_id": "Q115910754",
-   "is_free": true,
+   "is_free": false,
    "url": "",
    "harvested": true,
    "is_scripture": false,
@@ -26876,7 +26814,6 @@
     "fitna",
     "takfir"
    ],
-   "free_url": "https://raw.githubusercontent.com/OpenITI/0425AH/master/data/0405HakimNaysaburi/0405HakimNaysaburi.Mustadrak/0405HakimNaysaburi.Mustadrak.Shia001750Vols-ara1",
    "free_source": "openiti",
    "title_ur": "المستدرك على مجموع فتاوى شيخ الإسلام",
    "year_source": "collection_end",
@@ -26960,10 +26897,10 @@
    "topics": [
     "non-fiction"
    ],
-   "is_free": true,
+   "is_free": false,
    "harvested": true,
    "has_study": false,
-   "url": "https://archive.org/details/KerugianDuniaKarenaKemunduranUmatIslamAbulHasanAliAlHasanyAnNadwy",
+   "url": "",
    "priority": "LOW",
    "themes": [
     "Universal history",
@@ -27016,7 +26953,7 @@
    "slug": "F0222",
    "title": "The Book of Instruction in the Elements of the Art of Astrology (1998)",
    "title_ar": "التفهيم لأوائل صناعة التنجيم",
-   "year": 1048,
+   "year": 1029,
    "wikidata_id": "Q112831309",
    "is_free": false,
    "url": "",
@@ -27032,7 +26969,7 @@
    "tags": [
     "harvested-wikidata"
    ],
-   "year_display": 1048,
+   "year_display": 1029,
    "concept_tags": [
     "hayaa",
     "astrology-ahkam",
@@ -27040,10 +26977,14 @@
     "astrolabe"
    ],
    "title_ur": "التفهيم لأوائل صناعة التنجيم",
-   "year_source": "author_dod",
-   "date_text": "Author died 1048",
-   "date_note": "We have not found a sourced publication year yet. The year shown is the year the author died.",
-   "edition_of": "F0222-B51"
+   "year_source": "sourced",
+   "date_text": "written 1029",
+   "edition_of": "F0222-B51",
+   "year_ref": {
+    "source": "Title page of the 1934 London edition (R. Ramsay Wright)",
+    "address": "https://archive.org/details/albirunibookofinstruction/page/n2/mode/1up"
+   },
+   "edition_printed": 1998
   },
   {
    "id": "F0314-B53",
@@ -27297,7 +27238,6 @@
     "taghallub",
     "fitna"
    ],
-   "free_url": "https://raw.githubusercontent.com/OpenITI/0725AH/master/data/0709IbnTiqtaqa/0709IbnTiqtaqa.FakhriFiAdab/0709IbnTiqtaqa.FakhriFiAdab.Shamela0012400-ara1.completed",
    "free_source": "openiti",
    "title_ur": "دول الإسلام",
    "year_source": "author_dod",
@@ -27418,7 +27358,7 @@
    "title_ar": "اقتضاء الصراط المستقيم (دار عالم الكتب، 1999)",
    "year": 1328,
    "wikidata_id": "Q115284371",
-   "is_free": true,
+   "is_free": false,
    "url": "",
    "harvested": true,
    "is_scripture": false,
@@ -27440,7 +27380,6 @@
     "fitra",
     "umma"
    ],
-   "free_url": "https://raw.githubusercontent.com/OpenITI/0900AH/master/data/0877CaliNabatiCamili/0877CaliNabatiCamili.SiratMustaqim/0877CaliNabatiCamili.SiratMustaqim.Shia001392Vols-ara1",
    "free_source": "openiti",
    "title_ur": "اقتضاء الصراط المستقيم",
    "year_source": "author_dod",
@@ -27454,7 +27393,7 @@
    "title_ar": "التسعينية (مكتبة المعارف - الرياض، 1420هـ)",
    "year": 1328,
    "wikidata_id": "Q115800771",
-   "is_free": true,
+   "is_free": false,
    "url": "",
    "harvested": true,
    "is_scripture": false,
@@ -27476,7 +27415,6 @@
     "khalq-al-quran",
     "tafkir-aqli"
    ],
-   "free_url": "https://raw.githubusercontent.com/OpenITI/0300AH/master/data/0276IbnQutaybaDinawari/0276IbnQutaybaDinawari.Macarif/0276IbnQutaybaDinawari.Macarif.JK001136-ara1",
    "free_source": "openiti",
    "title_ur": "التسعينية",
    "year_source": "author_dod",
@@ -27566,10 +27504,10 @@
     "Khorasan School",
     "Scholar"
    ],
-   "is_free": true,
+   "is_free": false,
    "harvested": true,
    "has_study": false,
-   "url": "https://archive.org/details/x-sufis",
+   "url": "",
    "priority": "LOW",
    "themes": [
     "Sufi path (tariqa)",
@@ -27667,7 +27605,7 @@
    "title_ar": "تفسير القرآن العظيم (الفاروق الحديثة، 2000)",
    "year": 1373,
    "wikidata_id": "Q110231210",
-   "is_free": true,
+   "is_free": false,
    "url": "",
    "harvested": true,
    "is_scripture": false,
@@ -27688,7 +27626,6 @@
     "tafsir-lughawi",
     "ijaz-al-quran"
    ],
-   "free_url": "https://raw.githubusercontent.com/OpenITI/0225AH/master/data/0211CabdRazzaqSancani/0211CabdRazzaqSancani.Tafsir/0211CabdRazzaqSancani.Tafsir.Shia002465Vols-ara1",
    "free_source": "openiti",
    "title_ur": "تفسير القرآن العظيم",
    "quranRefs": "all",
@@ -28086,7 +28023,7 @@
    "title_ar": "أسرار ترتيب القرآن (دار الفضيلة، 2002م)",
    "year": 1505,
    "wikidata_id": "Q115731931",
-   "is_free": true,
+   "is_free": false,
    "url": "",
    "harvested": true,
    "is_scripture": false,
@@ -28105,7 +28042,6 @@
     "nazm",
     "bayan"
    ],
-   "free_url": "https://raw.githubusercontent.com/OpenITI/0825AH/master/data/0817MajdDinFiruzabadi/0817MajdDinFiruzabadi.TanwirMiqbas/0817MajdDinFiruzabadi.TanwirMiqbas.Tafsir02010-ara1",
    "free_source": "openiti",
    "title_ur": "أسرار ترتيب القرآن",
    "quranRefs": "all",
@@ -28208,10 +28144,10 @@
     "Islamic Philosophy",
     "Scholar"
    ],
-   "is_free": false,
+   "is_free": true,
    "harvested": true,
    "has_study": false,
-   "url": "",
+   "url": "https://archive.org/details/hayawan-jahid",
    "priority": "LOW",
    "themes": [
     "Mu'tazilite rationalism",
@@ -28555,7 +28491,7 @@
    "title_ar": "شرح العقيدة الأصفهانية (المكتبة العصرية، 1425هـ)",
    "year": 1328,
    "wikidata_id": "Q115911456",
-   "is_free": true,
+   "is_free": false,
    "url": "",
    "harvested": true,
    "is_scripture": false,
@@ -28577,7 +28513,6 @@
     "qadar",
     "tafkir-aqli"
    ],
-   "free_url": "https://raw.githubusercontent.com/OpenITI/0525AH/master/data/0524IbnTumart/0524IbnTumart.Caqida/0524IbnTumart.Caqida.ALCorpus00028-ara1",
    "free_source": "openiti",
    "title_ur": "شرح العقيدة الأصفهانية",
    "quranRefs": [
@@ -28769,7 +28704,7 @@
    "title_ar": "الاستغاثة في الرد على البكري (مكتبة دار المنهاج، 1426هـ)",
    "year": 1328,
    "wikidata_id": "Q115800449",
-   "is_free": true,
+   "is_free": false,
    "url": "",
    "harvested": true,
    "is_scripture": false,
@@ -28790,7 +28725,6 @@
     "shafaa",
     "takfir"
    ],
-   "free_url": "https://raw.githubusercontent.com/OpenITI/0375AH/master/data/0352IbnAhmadKufi/0352IbnAhmadKufi.Istighatha/0352IbnAhmadKufi.Istighatha.Shia003684Vols-ara1",
    "free_source": "openiti",
    "title_ur": "الاستغاثة في الرد على البكري",
    "year_source": "author_dod",
@@ -28804,8 +28738,8 @@
    "title_ar": "العبودية (المكتب الإسلامي، 1426هـ)",
    "year": 1328,
    "wikidata_id": "Q115910683",
-   "is_free": false,
-   "url": "",
+   "is_free": true,
+   "url": "https://archive.org/details/20201231_20201231_1341",
    "harvested": true,
    "is_scripture": false,
    "themes": [
@@ -29077,33 +29011,6 @@
    "year_display": 2006,
    "title_ar": "الفلسفة الإسلامية من نشأتها إلى الآن: الفلسفة في أرض النبوة",
    "title_ur": "اسلامی فلسفہ اس کے آغاز سے اب تک"
-  },
-  {
-   "id": "F0187-B50",
-   "slug": "F0187",
-   "title": "el cel és massa baix",
-   "author_name": "Ahmad Ghazali",
-   "author_tradition": "Khorasan School",
-   "author_type": "Mystic",
-   "year": 2007,
-   "year_source": "publication_date",
-   "topics": [
-    "Khorasan School",
-    "Mystic"
-   ],
-   "is_free": false,
-   "harvested": true,
-   "has_study": false,
-   "url": "",
-   "priority": "LOW",
-   "themes": [
-    "Love mysticism",
-    "Intoxicated mysticism",
-    "Spiritual poetry"
-   ],
-   "year_display": 1118,
-   "title_ar": "السماء منخفضة جداً",
-   "title_ur": "آسمان بہت نیچا ہے"
   },
   {
    "id": "F0540-B50",
@@ -29425,7 +29332,7 @@
    "title_ar": "الإتقان في علوم القرآن (مجمع الملك فهد، 2011م)",
    "year": 1505,
    "wikidata_id": "Q115728454",
-   "is_free": true,
+   "is_free": false,
    "url": "",
    "harvested": true,
    "is_scripture": false,
@@ -29445,7 +29352,6 @@
     "naskh",
     "tajwid"
    ],
-   "free_url": "https://raw.githubusercontent.com/OpenITI/0825AH/master/data/0817MajdDinFiruzabadi/0817MajdDinFiruzabadi.TanwirMiqbas/0817MajdDinFiruzabadi.TanwirMiqbas.Tafsir02010-ara1",
    "free_source": "openiti",
    "title_ur": "الإتقان في علوم القرآن",
    "quranRefs": "all",
@@ -29557,40 +29463,6 @@
    "date_text": "Author died 1185",
    "date_note": "We have not found a sourced publication year yet. The year shown is the year the author died.",
    "edition_of": "F0756-B50"
-  },
-  {
-   "id": "F0168-B51",
-   "slug": "F0168",
-   "title": "Computers in information work",
-   "author_name": "Abu Yusuf",
-   "author_tradition": "Islamic Jurisprudence",
-   "author_type": "Jurist",
-   "year": 2012,
-   "year_source": "publication_date",
-   "topics": [
-    "Islamic Jurisprudence",
-    "Jurist"
-   ],
-   "is_free": true,
-   "harvested": true,
-   "has_study": false,
-   "url": "",
-   "priority": "LOW",
-   "themes": [
-    "legal administration",
-    "state finance",
-    "early Hanafi law",
-    "taxation systems"
-   ],
-   "year_display": 793,
-   "concept_tags": [
-    "hisba",
-    "siyasa-shariyya",
-    "zakat",
-    "hukm-shari"
-   ],
-   "title_ar": "أجهزة الحاسوب في العمل المعلوماتي",
-   "title_ur": "معلومات کے کام میں کمپیوٹر"
   },
   {
    "id": "F0722-B64",
@@ -29826,10 +29698,10 @@
    "topics": [
     "Philosopher"
    ],
-   "is_free": true,
+   "is_free": false,
    "harvested": true,
    "has_study": false,
-   "url": "https://archive.org/details/ibnrushdwafalsa00annf",
+   "url": "",
    "priority": "LOW",
    "themes": [
     "Peripatetic philosophy",
@@ -29959,10 +29831,10 @@
     "Islamic Jurisprudence",
     "Scholar"
    ],
-   "is_free": true,
+   "is_free": false,
    "harvested": true,
    "has_study": false,
-   "url": "https://archive.org/details/al-Saif-al-Mujalla-ala-al-Muhalla",
+   "url": "",
    "priority": "LOW",
    "themes": [
     "Legal theory (usul al-fiqh)",
@@ -29993,10 +29865,10 @@
    "topics": [
     "tafsir"
    ],
-   "is_free": true,
+   "is_free": false,
    "harvested": true,
    "has_study": false,
-   "url": "https://archive.org/details/hashiyatalatafsi00unse",
+   "url": "",
    "priority": "LOW",
    "themes": [
     "Quranic exegesis (tafsir)",
@@ -30175,8 +30047,8 @@
    "title_ar": "معاوية ابن أبي سفيان",
    "year": 1964,
    "wikidata_id": "Q135403528",
-   "is_free": true,
-   "url": "https://archive.org/details/muawiyah-bin-abu-sufyan-raziallahuanhuma",
+   "is_free": false,
+   "url": "",
    "harvested": true,
    "is_scripture": false,
    "themes": [
@@ -30393,7 +30265,7 @@
    "title_ar": "المرأة في القرآن",
    "year": 1964,
    "wikidata_id": "Q135405093",
-   "is_free": true,
+   "is_free": false,
    "url": "",
    "harvested": true,
    "is_scripture": false,
@@ -30412,7 +30284,6 @@
     "hukm-shari",
     "adab"
    ],
-   "free_url": "https://raw.githubusercontent.com/OpenITI/0825AH/master/data/0817MajdDinFiruzabadi/0817MajdDinFiruzabadi.TanwirMiqbas/0817MajdDinFiruzabadi.TanwirMiqbas.Tafsir02010-ara1",
    "free_source": "openiti",
    "title_ur": "المرأة في القرآن",
    "quranRefs": [
@@ -30656,7 +30527,7 @@
    "title_ar": "الإنسان في القرآن",
    "year": 1964,
    "wikidata_id": "Q135405100",
-   "is_free": true,
+   "is_free": false,
    "url": "",
    "harvested": true,
    "is_scripture": false,
@@ -30676,7 +30547,6 @@
     "taklif",
     "adab"
    ],
-   "free_url": "https://raw.githubusercontent.com/OpenITI/0825AH/master/data/0817MajdDinFiruzabadi/0817MajdDinFiruzabadi.TanwirMiqbas/0817MajdDinFiruzabadi.TanwirMiqbas.Tafsir02010-ara1",
    "free_source": "openiti",
    "title_ur": "قرآن میں انسان",
    "quranRefs": [
@@ -30729,8 +30599,8 @@
    "title_ar": "الصلاة (دار عطاءات العلم، 1440هـ)",
    "year": 1350,
    "wikidata_id": "Q115796412",
-   "is_free": true,
-   "url": "https://archive.org/details/worshipinislam0000ghaz",
+   "is_free": false,
+   "url": "",
    "harvested": true,
    "is_scripture": false,
    "themes": [
@@ -31271,8 +31141,8 @@
    "title_ar": "الفوائد (دار عطاءات العلم، 1440هـ)",
    "year": 1350,
    "wikidata_id": "Q115796498",
-   "is_free": false,
-   "url": "",
+   "is_free": true,
+   "url": "https://archive.org/details/alfawaidibnalqayyim_202101",
    "harvested": true,
    "is_scripture": false,
    "themes": [
@@ -31914,7 +31784,7 @@
    "title_ar": "الفلسفة القرآنية",
    "year": 1964,
    "wikidata_id": "Q135405095",
-   "is_free": true,
+   "is_free": false,
    "url": "",
    "harvested": true,
    "is_scripture": false,
@@ -31933,7 +31803,6 @@
     "burhan",
     "adab"
    ],
-   "free_url": "https://raw.githubusercontent.com/OpenITI/0825AH/master/data/0817MajdDinFiruzabadi/0817MajdDinFiruzabadi.TanwirMiqbas/0817MajdDinFiruzabadi.TanwirMiqbas.Tafsir02010-ara1",
    "free_source": "openiti",
    "title_ur": "الفلسفة القرآنية",
    "quranRefs": "all",
@@ -31948,8 +31817,8 @@
    "title_ar": "فلسفة الغزالي",
    "year": 1964,
    "wikidata_id": "Q135403532",
-   "is_free": true,
-   "url": "https://archive.org/details/AlGhazaliTheNinetyNineBeautifulNamesOfGod",
+   "is_free": false,
+   "url": "",
    "harvested": true,
    "is_scripture": false,
    "themes": [
@@ -32193,33 +32062,6 @@
    "date_note": "We have not found a sourced publication year yet. The year shown is the year the author died."
   },
   {
-   "id": "F0199-B50",
-   "slug": "F0199",
-   "title": "The Unforgettable Queens of Islam",
-   "author_name": "Aisha bint Abi Bakr",
-   "author_tradition": "Early Ascetics",
-   "author_type": "Sahaba",
-   "year": 2020,
-   "year_source": "publication_date",
-   "topics": [
-    "Early Ascetics",
-    "Sahaba"
-   ],
-   "is_free": false,
-   "harvested": true,
-   "has_study": false,
-   "url": "",
-   "priority": "LOW",
-   "themes": [
-    "Companions' lives (sahaba)",
-    "Prophetic biography (sira)",
-    "Universal history"
-   ],
-   "year_display": 673,
-   "title_ar": "ملكات الإسلام التي لن تنسى",
-   "title_ur": "اسلام کی ناقابل فراموش بیگمات"
-  },
-  {
    "id": "F0727-B122",
    "slug": "F0727",
    "title": "al-Ṣawāʻiq al-mursalah ʻalá al-Jahmīyah wa-al-Muʻaṭṭilah (Dār ʻaṭāʼāt al-ʻIlm, 1442h)",
@@ -32312,7 +32154,9 @@
    "year_display": 2021,
    "title_ar": "سيدة السماء",
    "title_ur": "سیدہ السماء",
-   "book_kind": "Film"
+   "book_kind": "Film",
+   "date_text": "2021",
+   "card_note": "A film; he wrote the screenplay."
   },
   {
    "id": "F1755-B50",
@@ -32326,10 +32170,10 @@
    "topics": [
     "Philosopher"
    ],
-   "is_free": true,
+   "is_free": false,
    "harvested": true,
    "has_study": false,
-   "url": "https://archive.org/details/cu31924029785445",
+   "url": "",
    "priority": "LOW",
    "themes": [
     "Sufi path (tariqa)",
@@ -32370,7 +32214,6 @@
     "Spiritual stations and states"
    ],
    "year_display": 1565,
-   "free_url": "https://raw.githubusercontent.com/OpenITI/0250AH/master/data/0230IbnSacd/0230IbnSacd.TabaqatKubra/0230IbnSacd.TabaqatKubra.JK000530-ara2",
    "free_source": "openiti",
    "title_ar": "الطبقات الكبرى",
    "title_ur": "الطبقات الكبریٰ",
@@ -32943,8 +32786,8 @@
    "title_ar": "تلخيص المستدرك",
    "year": 1348,
    "wikidata_id": "Q19485521",
-   "is_free": true,
-   "url": "https://archive.org/details/almustadrakimamhakimurdutranslationvolume6al-mustadrakalaas-saheehaynarabicormus",
+   "is_free": false,
+   "url": "",
    "harvested": true,
    "is_scripture": false,
    "themes": [
@@ -32962,7 +32805,6 @@
     "khabar-wahid",
     "takfir"
    ],
-   "free_url": "https://raw.githubusercontent.com/OpenITI/0425AH/master/data/0405HakimNaysaburi/0405HakimNaysaburi.Mustadrak/0405HakimNaysaburi.Mustadrak.Shia001750Vols-ara1",
    "free_source": "openiti",
    "title_ur": "تلخيص المستدرك",
    "year_source": "author_dod",
@@ -32976,7 +32818,7 @@
    "title_ar": "تذكرة الحفاظ",
    "year": 1348,
    "wikidata_id": "Q19471562",
-   "is_free": true,
+   "is_free": false,
    "url": "",
    "harvested": true,
    "is_scripture": false,
@@ -32996,7 +32838,6 @@
     "adab",
     "suhba"
    ],
-   "free_url": "https://raw.githubusercontent.com/OpenITI/0525AH/master/data/0507IbnQaysarani/0507IbnQaysarani.TadhkiratHuffaz/0507IbnQaysarani.TadhkiratHuffaz.Shamela0001578-ara1",
    "free_source": "openiti",
    "title_ur": "تذكرة الحفاظ",
    "year_source": "author_dod",
@@ -33218,7 +33059,7 @@
    "year": 1111,
    "wikidata_id": "Q12245808",
    "is_free": true,
-   "url": "https://archive.org/details/36-munajate-imam-zayn-al-abidin-alayhi-al-salam",
+   "url": "",
    "harvested": true,
    "is_scripture": false,
    "themes": [
@@ -33430,8 +33271,8 @@
    "title_ar": "في الجواهر الخمسة",
    "year": 873,
    "wikidata_id": "Q130321130",
-   "is_free": true,
-   "url": "https://archive.org/details/cooksownbookhous00leen",
+   "is_free": false,
+   "url": "",
    "harvested": true,
    "is_scripture": false,
    "themes": [
@@ -33482,7 +33323,6 @@
     "naskh",
     "tajwid"
    ],
-   "free_url": "https://raw.githubusercontent.com/OpenITI/0825AH/master/data/0817MajdDinFiruzabadi/0817MajdDinFiruzabadi.TanwirMiqbas/0817MajdDinFiruzabadi.TanwirMiqbas.Tafsir02010-ara1",
    "free_source": "openiti",
    "title_ur": "الإتقان في علوم القرآن",
    "quranRefs": "all",
@@ -33659,7 +33499,7 @@
    "title_ar": "المهذب فيما وقع في القرآن من المعرب (اللجنة المشتركة لنشر التراث الإسلامي)",
    "year": 1505,
    "wikidata_id": "Q125916031",
-   "is_free": true,
+   "is_free": false,
    "url": "",
    "harvested": true,
    "is_scripture": false,
@@ -33677,7 +33517,6 @@
     "lugha",
     "gharib-al-quran"
    ],
-   "free_url": "https://raw.githubusercontent.com/OpenITI/0500AH/master/data/0481IbnBarrajTarabulusi/0481IbnBarrajTarabulusi.Muhadhdhib/0481IbnBarrajTarabulusi.Muhadhdhib.Shia000043Vols-ara1",
    "free_source": "openiti",
    "title_ur": "المهذب فيما وقع في القرآن من المعرب",
    "quranRefs": "all",
@@ -33724,8 +33563,8 @@
    "title_ar": "الجامع الصغير",
    "year": 1505,
    "wikidata_id": "Q96371647",
-   "is_free": true,
-   "url": "https://archive.org/details/altaysirbisharha00unse",
+   "is_free": false,
+   "url": "",
    "harvested": true,
    "is_scripture": false,
    "themes": [
@@ -33887,8 +33726,8 @@
    "title_ar": "الأشباه والنظائر في النحو",
    "year": 1505,
    "wikidata_id": "Q19452212",
-   "is_free": true,
-   "url": "https://archive.org/details/SHARHUNNAZAIRURDU",
+   "is_free": false,
+   "url": "",
    "harvested": true,
    "is_scripture": false,
    "themes": [
@@ -33906,7 +33745,6 @@
     "sama-qiyas",
     "asl-far"
    ],
-   "free_url": "https://raw.githubusercontent.com/OpenITI/0775AH/master/data/0771TajDinSubki/0771TajDinSubki.AshbahWaNazair/0771TajDinSubki.AshbahWaNazair.Shamela0008634-ara1.completed",
    "free_source": "openiti",
    "title_ur": "الاشباہ والنظائر فی النحو",
    "year_source": "author_dod",
@@ -34018,7 +33856,7 @@
    "title_ar": "طبقات الحفاظ",
    "year": 1505,
    "wikidata_id": "Q19417387",
-   "is_free": true,
+   "is_free": false,
    "url": "",
    "harvested": true,
    "is_scripture": false,
@@ -34037,7 +33875,6 @@
     "adab",
     "silsila"
    ],
-   "free_url": "https://raw.githubusercontent.com/OpenITI/0750AH/master/data/0748Dhahabi/0748Dhahabi.ManzumatTabaqatHuffaz/0748Dhahabi.ManzumatTabaqatHuffaz.ShamAY0034579-ara1",
    "free_source": "openiti",
    "title_ur": "طبقات الحفاظ",
    "year_source": "author_dod",
@@ -34402,7 +34239,7 @@
    "title_ar": "تقويم اللسان",
    "year": 1201,
    "wikidata_id": "Q136804749",
-   "is_free": true,
+   "is_free": false,
    "url": "",
    "harvested": true,
    "is_scripture": false,
@@ -34422,7 +34259,6 @@
     "lugha",
     "nahw"
    ],
-   "free_url": "https://raw.githubusercontent.com/OpenITI/0600AH/master/data/0577IbnHishamLakhmi/0577IbnHishamLakhmi.Madkhal/0577IbnHishamLakhmi.Madkhal.Sham19Y0148096-ara1",
    "free_source": "openiti",
    "title_ur": "تقویم اللسان",
    "year_source": "author_dod",
@@ -34470,7 +34306,7 @@
    "title_ar": "الضعفاء والمتروكين",
    "year": 1201,
    "wikidata_id": "Q22685856",
-   "is_free": true,
+   "is_free": false,
    "url": "",
    "harvested": true,
    "is_scripture": false,
@@ -34488,7 +34324,6 @@
     "khabar-wahid",
     "adab"
    ],
-   "free_url": "https://raw.githubusercontent.com/OpenITI/0325AH/master/data/0303Nasai/0303Nasai.AshabAbiHanifa/0303Nasai.AshabAbiHanifa.JK000510BK4-ara2",
    "free_source": "openiti",
    "title_ur": "الضعفاء والمتروکون",
    "year_source": "author_dod",
@@ -34567,7 +34402,7 @@
    "title_ar": "الطب النبوي",
    "year": 1350,
    "wikidata_id": "Q29514003",
-   "is_free": true,
+   "is_free": false,
    "url": "",
    "harvested": true,
    "is_scripture": false,
@@ -34587,7 +34422,6 @@
     "nubuwwa",
     "ihsan"
    ],
-   "free_url": "https://raw.githubusercontent.com/OpenITI/0450AH/master/data/0430AbuNucaymIsbahani/0430AbuNucaymIsbahani.TibbNabawi/0430AbuNucaymIsbahani.TibbNabawi.Shamela0026429-ara1",
    "free_source": "openiti",
    "title_ur": "الطب النبوی",
    "year_source": "author_dod",
@@ -34771,7 +34605,7 @@
    "title_ar": "نزهة النظر شرح نخبة الفكر",
    "year": 1449,
    "wikidata_id": "Q20424605",
-   "is_free": true,
+   "is_free": false,
    "url": "",
    "harvested": true,
    "is_scripture": false,
@@ -34791,7 +34625,6 @@
     "mutawatir",
     "usul-al-fiqh"
    ],
-   "free_url": "https://raw.githubusercontent.com/OpenITI/0875AH/master/data/0852IbnHajarCasqalani/0852IbnHajarCasqalani.NukhbatFikar/0852IbnHajarCasqalani.NukhbatFikar.Shia002248-ara1",
    "free_source": "openiti",
    "title_ur": "نزہة النظر شرح نخبة الفکر",
    "year_source": "author_dod",
@@ -34805,7 +34638,7 @@
    "title_ar": "النكت على كتاب ابن الصلاح",
    "year": 1449,
    "wikidata_id": "Q136669499",
-   "is_free": true,
+   "is_free": false,
    "url": "",
    "harvested": true,
    "is_scripture": false,
@@ -34825,7 +34658,6 @@
     "mutawatir",
     "usul-al-fiqh"
    ],
-   "free_url": "https://raw.githubusercontent.com/OpenITI/0600AH/master/data/0586IbnMuhammadAbuNasrCattabi/0586IbnMuhammadAbuNasrCattabi.SharhNukat/0586IbnMuhammadAbuNasrCattabi.SharhNukat.JK000285-ara1",
    "free_source": "openiti",
    "title_ur": "النکات علی کتاب ابن الصلاح",
    "year_source": "author_dod",
@@ -34941,8 +34773,8 @@
    "title_ar": "العقيدة الواسطية",
    "year": 1328,
    "wikidata_id": "Q12190350",
-   "is_free": true,
-   "url": "https://archive.org/details/sharh-aqidah-al-wasitiyyah-english",
+   "is_free": false,
+   "url": "",
    "harvested": true,
    "is_scripture": false,
    "themes": [
@@ -34963,7 +34795,6 @@
     "istiwa",
     "iman-amal"
    ],
-   "free_url": "https://raw.githubusercontent.com/OpenITI/0525AH/master/data/0524IbnTumart/0524IbnTumart.Caqida/0524IbnTumart.Caqida.ALCorpus00028-ara1",
    "free_source": "openiti",
    "title_ur": "العقيدہ الواسطیہ",
    "year_source": "author_dod",
@@ -35084,7 +34915,7 @@
    "year": 1328,
    "wikidata_id": "Q12211525",
    "is_free": true,
-   "url": "https://archive.org/details/oapen-20.500.12657-37977",
+   "url": "",
    "harvested": true,
    "is_scripture": false,
    "themes": [
@@ -35259,8 +35090,8 @@
    "title_ar": "مخزن الأسرار",
    "year": 1163,
    "wikidata_id": "Q70427756",
-   "is_free": false,
-   "url": "",
+   "is_free": true,
+   "url": "https://archive.org/details/MakhzanUl-Asrar-NizamiGanjavi",
    "harvested": true,
    "is_scripture": false,
    "themes": [
@@ -35296,8 +35127,8 @@
    "title_ar": "هير رانجها",
    "year": 1798,
    "wikidata_id": "Q3631228",
-   "is_free": true,
-   "url": "https://archive.org/details/HeerRanjha",
+   "is_free": false,
+   "url": "",
    "harvested": true,
    "is_scripture": false,
    "themes": [
@@ -35399,7 +35230,7 @@
    "title_ar": "تقويم اللسان",
    "year": 1201,
    "wikidata_id": "Q136804749",
-   "is_free": true,
+   "is_free": false,
    "url": "",
    "harvested": true,
    "is_scripture": false,
@@ -35419,7 +35250,6 @@
     "lugha",
     "nahw"
    ],
-   "free_url": "https://raw.githubusercontent.com/OpenITI/0600AH/master/data/0577IbnHishamLakhmi/0577IbnHishamLakhmi.Madkhal/0577IbnHishamLakhmi.Madkhal.Sham19Y0148096-ara1",
    "free_source": "openiti",
    "title_ur": "تقويم اللسان",
    "year_source": "author_dod",
@@ -35469,7 +35299,7 @@
    "title_ar": "الضعفاء والمتروكين",
    "year": 1201,
    "wikidata_id": "Q22685856",
-   "is_free": true,
+   "is_free": false,
    "url": "",
    "harvested": true,
    "is_scripture": false,
@@ -35487,7 +35317,6 @@
     "khabar-wahid",
     "adab"
    ],
-   "free_url": "https://raw.githubusercontent.com/OpenITI/0325AH/master/data/0303Nasai/0303Nasai.AshabAbiHanifa/0303Nasai.AshabAbiHanifa.JK000510BK4-ara2",
    "free_source": "openiti",
    "title_ur": "الضعفاء والمتروکون",
    "year_source": "author_dod",

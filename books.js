@@ -59,7 +59,8 @@ function _bvFoldEditions(books){
   });
   // a main book without its own link takes the first link found among its editions
   mains.forEach(function(b){
-    if(b._eds && !(b.is_free && b.url)) b._eds.some(function(e){ if(!(e.is_free && e.url)) return false; b.url = e.url; b.is_free = true; return true; });
+    // 29 Dec 2026 (Adam: note yes): the note of that edition comes with its link, so the reader sees what the READ link opens
+    if(b._eds && !(b.is_free && b.url)) b._eds.some(function(e){ if(!(e.is_free && e.url)) return false; b.url = e.url; b.is_free = true; if(e.card_note && !b.card_note) b.card_note = e.card_note; return true; });
   });
   return mains;
 }
@@ -84,7 +85,8 @@ function _bvOpenAbout(btn){
     b._eds.forEach(function(e){
       var who = _bvHasLine(e) ? e.author_line : (e.author_hidden ? '' : e.author_name);
       h += row(_booksEscape(e.title) + (who && who !== own ? ' — ' + _booksEscape(who) : '') + (e.edition_printed ? ' — printed ' + _booksEscape(String(e.edition_printed)) : '') +
-        (e.is_free && e.url ? ' — <a href="' + _booksEscape(e.url) + '" target="_blank" rel="noopener" onclick="event.stopPropagation()">READ</a>' : ''));
+        (e.is_free && e.url ? ' — <a href="' + _booksEscape(e.url) + '" target="_blank" rel="noopener" onclick="event.stopPropagation()">READ</a>' : '') +
+        (e.card_note ? '<br><span style="opacity:.8">' + br(e.card_note) + '</span>' : ''));
     });
   }
   var pop = document.createElement('div');

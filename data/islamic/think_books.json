@@ -8,7 +8,7 @@
     "books_tagged": 967,
     "books_with_concepts": 813,
     "books_skipped_no_vocab": 134,
-    "total_assignments": 4277,
+    "total_assignments": 4260,
     "avg_books_per_concept": 11.75,
     "avg_concepts_per_book": 5.26
   },
@@ -943,7 +943,7 @@
         {
           "book_id": "F1279-B73",
           "title": "The World",
-          "year": 1966,
+          "year": 1930,
           "author_slug": "F1279",
           "author_name": "Sayyid Qutb",
           "author_dob": 1906,
@@ -10385,7 +10385,7 @@
         {
           "book_id": "F1279-B73",
           "title": "The World",
-          "year": 1966,
+          "year": 1930,
           "author_slug": "F1279",
           "author_name": "Sayyid Qutb",
           "author_dob": 1906,
@@ -13075,7 +13075,7 @@
         {
           "book_id": "F1279-B73",
           "title": "The World",
-          "year": 1966,
+          "year": 1930,
           "author_slug": "F1279",
           "author_name": "Sayyid Qutb",
           "author_dob": 1906,
@@ -15706,7 +15706,7 @@
         {
           "book_id": "F1279-B73",
           "title": "The World",
-          "year": 1966,
+          "year": 1930,
           "author_slug": "F1279",
           "author_name": "Sayyid Qutb",
           "author_dob": 1906,
@@ -30898,21 +30898,8 @@
         "Ibn Taymiyya",
         "Al-Wansharisi"
       ],
-      "book_count": 4,
+      "book_count": 3,
       "books": [
-        {
-          "book_id": "F1344-B53",
-          "title": "Letter of Suleiman the Magnificent to Ebussuud Efendi, 1566",
-          "year": 1566,
-          "author_slug": "F1344",
-          "author_name": "Suleiman the Magnificent",
-          "author_dob": 1494,
-          "author_dod": 1566,
-          "author_type": "Ruler",
-          "author_tradition": "Islamic History",
-          "confidence": "high",
-          "evidence": "Letter from sultan to chief jurist Ebussuud requesting legal opinion on governance."
-        },
         {
           "book_id": "F0777-B50",
           "title": "et-Tarikatü'l-Muhammediye",
@@ -31506,7 +31493,7 @@
         "Ibn al-Qayyim",
         "Al-Tarabulusi"
       ],
-      "book_count": 9,
+      "book_count": 8,
       "books": [
         {
           "book_id": "F0168-B50",
@@ -31559,19 +31546,6 @@
           "author_tradition": "Islamic Theology",
           "confidence": "medium",
           "evidence": "Addresses ruler's discretionary authority in administering non-Muslim subjects."
-        },
-        {
-          "book_id": "F1344-B53",
-          "title": "Letter of Suleiman the Magnificent to Ebussuud Efendi, 1566",
-          "year": 1566,
-          "author_slug": "F1344",
-          "author_name": "Suleiman the Magnificent",
-          "author_dob": 1494,
-          "author_dod": 1566,
-          "author_type": "Ruler",
-          "author_tradition": "Islamic History",
-          "confidence": "high",
-          "evidence": "Sultan consulting chief mufti on discretionary administrative authority matters."
         },
         {
           "book_id": "F0489-B50",
@@ -33598,7 +33572,7 @@
         "Al-Muhasibi",
         "Ibn al-Mubarak"
       ],
-      "book_count": 60,
+      "book_count": 59,
       "books": [
         {
           "book_id": "F0366-B50",
@@ -34093,19 +34067,6 @@
           "author_tradition": "Shadhiliyya",
           "confidence": "high",
           "evidence": "Worldly detachment as foundation of spiritual path is core teaching."
-        },
-        {
-          "book_id": "F0640-B51",
-          "title": "irony in Hafez poetry",
-          "year": 1390,
-          "author_slug": "F0640",
-          "author_name": "Hafez",
-          "author_dob": 1315,
-          "author_dod": 1390,
-          "author_type": "Poet",
-          "author_tradition": "Persian Poetry",
-          "confidence": "medium",
-          "evidence": "Hafez's poetry frequently satirizes conventional asceticism through ironic reversal."
         },
         {
           "book_id": "F0640-B52",
@@ -35403,7 +35364,7 @@
         "Ahmad al-Ghazali",
         "Ruzbihan Baqli"
       ],
-      "book_count": 70,
+      "book_count": 69,
       "books": [
         {
           "book_id": "F0737-B50",
@@ -36277,19 +36238,6 @@
           "evidence": "Love mysticism theme directly engages love of God as core concept."
         },
         {
-          "book_id": "F0187-B50",
-          "title": "el cel és massa baix",
-          "year": 2007,
-          "author_slug": "F0187",
-          "author_name": "Ahmad Ghazali",
-          "author_dob": 1061,
-          "author_dod": 1123,
-          "author_type": "Mystic",
-          "author_tradition": "Khorasan School",
-          "confidence": "medium",
-          "evidence": "Love mysticism as core theme requires treatment of divine love stations."
-        },
-        {
           "book_id": "F1751-B53",
           "title": "Tafsīr al-Qushayrī (Dār al-Kutub al-ʻIlmīyah, 1428h)",
           "year": 2007,
@@ -36331,7 +36279,7 @@
         "Ruzbihan Baqli",
         "Rumi"
       ],
-      "book_count": 97,
+      "book_count": 94,
       "books": [
         {
           "book_id": "F0241-B02",
@@ -36958,19 +36906,6 @@
           "evidence": "Hafiz's ghazals systematically develop intoxicating divine love as central mystical theme."
         },
         {
-          "book_id": "F0640-B51",
-          "title": "irony in Hafez poetry",
-          "year": 1390,
-          "author_slug": "F0640",
-          "author_name": "Hafez",
-          "author_dob": 1315,
-          "author_dod": 1390,
-          "author_type": "Poet",
-          "author_tradition": "Persian Poetry",
-          "confidence": "high",
-          "evidence": "Intoxicated love mysticism is central to Hafez's ghazals and their ironic treatment."
-        },
-        {
           "book_id": "F0640-B52",
           "title": "Hafez, by Sayeh",
           "year": 1390,
@@ -37374,19 +37309,6 @@
           "evidence": "Intense love mysticism pervades Khusrow's lyric poetry throughout."
         },
         {
-          "book_id": "F1780-B57",
-          "title": "Bagbahar",
-          "year": 1879,
-          "author_slug": "F0383",
-          "author_name": "Amir Khusrow",
-          "author_dob": 1253,
-          "author_dod": 1325,
-          "author_type": "Philosopher",
-          "author_tradition": "",
-          "confidence": "high",
-          "evidence": "Ghazal poetry centrally explores passionate divine love beyond ordinary mahabba."
-        },
-        {
           "book_id": "F0814-B57",
           "title": "The Mesnevi",
           "year": 1881,
@@ -37569,19 +37491,6 @@
           "evidence": "Iqbal's poetry centrally develops intense divine love as spiritual force."
         },
         {
-          "book_id": "F0187-B50",
-          "title": "el cel és massa baix",
-          "year": 2007,
-          "author_slug": "F0187",
-          "author_name": "Ahmad Ghazali",
-          "author_dob": 1061,
-          "author_dod": 1123,
-          "author_type": "Mystic",
-          "author_tradition": "Khorasan School",
-          "confidence": "high",
-          "evidence": "Title and themes directly indicate intoxicated divine love beyond rational bounds."
-        },
-        {
           "book_id": "F0540-B50",
           "title": "Kafian bullhe Shah",
           "year": 1757,
@@ -37609,7 +37518,7 @@
         "Al-Qushayri",
         "Ahmad al-Ghazali"
       ],
-      "book_count": 41,
+      "book_count": 40,
       "books": [
         {
           "book_id": "F1114-B01",
@@ -38054,19 +37963,6 @@
           "evidence": "Yearning for divine beloved expressed as core lyric state."
         },
         {
-          "book_id": "F1780-B57",
-          "title": "Bagbahar",
-          "year": 1879,
-          "author_slug": "F0383",
-          "author_name": "Amir Khusrow",
-          "author_dob": 1253,
-          "author_dod": 1325,
-          "author_type": "Philosopher",
-          "author_tradition": "",
-          "confidence": "high",
-          "evidence": "Lyric poetry systematically treats the lover's yearning for divine encounter."
-        },
-        {
           "book_id": "F1640-B50",
           "title": "Heer Waris Shah",
           "year": 1900,
@@ -38234,7 +38130,7 @@
         "Al-Junayd",
         "Ruzbihan Baqli"
       ],
-      "book_count": 47,
+      "book_count": 45,
       "books": [
         {
           "book_id": "F0167-B01",
@@ -38562,19 +38458,6 @@
           "evidence": "Intoxicated mysticism as identified theme addresses ecstasy vs sobriety debate."
         },
         {
-          "book_id": "F0640-B51",
-          "title": "irony in Hafez poetry",
-          "year": 1390,
-          "author_slug": "F0640",
-          "author_name": "Hafez",
-          "author_dob": 1315,
-          "author_dod": 1390,
-          "author_type": "Poet",
-          "author_tradition": "Persian Poetry",
-          "confidence": "high",
-          "evidence": "Irony in Hafez directly engages the tension between intoxicated and sober mystical expression."
-        },
-        {
           "book_id": "F0640-B52",
           "title": "Hafez, by Sayeh",
           "year": 1390,
@@ -38822,19 +38705,6 @@
           "evidence": "Intoxicated mysticism suggests engagement with ecstasy versus sobriety."
         },
         {
-          "book_id": "F0187-B50",
-          "title": "el cel és massa baix",
-          "year": 2007,
-          "author_slug": "F0187",
-          "author_name": "Ahmad Ghazali",
-          "author_dob": 1061,
-          "author_dod": 1123,
-          "author_type": "Mystic",
-          "author_tradition": "Khorasan School",
-          "confidence": "high",
-          "evidence": "Intoxicated mysticism theme points to ecstatic states versus sobriety."
-        },
-        {
           "book_id": "F0540-B50",
           "title": "Kafian bullhe Shah",
           "year": 1757,
@@ -38862,7 +38732,7 @@
         "Al-Hallaj",
         "Ruzbihan Baqli"
       ],
-      "book_count": 29,
+      "book_count": 26,
       "books": [
         {
           "book_id": "F0167-B01",
@@ -39060,19 +38930,6 @@
           "evidence": "Intoxicated mysticism naturally produces paradoxical theopathic utterance."
         },
         {
-          "book_id": "F0640-B51",
-          "title": "irony in Hafez poetry",
-          "year": 1390,
-          "author_slug": "F0640",
-          "author_name": "Hafez",
-          "author_dob": 1315,
-          "author_dod": 1390,
-          "author_type": "Poet",
-          "author_tradition": "Persian Poetry",
-          "confidence": "high",
-          "evidence": "Hafez's ironic discourse employs paradoxical utterances characteristic of intoxicated mystical speech."
-        },
-        {
           "book_id": "F0640-B52",
           "title": "Hafez, by Sayeh",
           "year": 1390,
@@ -39190,19 +39047,6 @@
           "evidence": "Ghalib employs paradoxical utterances characteristic of intoxicated mystical speech."
         },
         {
-          "book_id": "F1780-B57",
-          "title": "Bagbahar",
-          "year": 1879,
-          "author_slug": "F0383",
-          "author_name": "Amir Khusrow",
-          "author_dob": 1253,
-          "author_dod": 1325,
-          "author_type": "Philosopher",
-          "author_tradition": "",
-          "confidence": "medium",
-          "evidence": "Love mysticism poetry often employs paradoxical utterances of intoxicated love."
-        },
-        {
           "book_id": "F0814-B57",
           "title": "The Mesnevi",
           "year": 1881,
@@ -39214,19 +39058,6 @@
           "author_tradition": "Mawlawiyya",
           "confidence": "high",
           "evidence": "Paradoxical utterances characteristic of Rumi's intoxicated mystical expression."
-        },
-        {
-          "book_id": "F0187-B50",
-          "title": "el cel és massa baix",
-          "year": 2007,
-          "author_slug": "F0187",
-          "author_name": "Ahmad Ghazali",
-          "author_dob": 1061,
-          "author_dod": 1123,
-          "author_type": "Mystic",
-          "author_tradition": "Khorasan School",
-          "confidence": "medium",
-          "evidence": "Ahmad Ghazali known for paradoxical love mysticism utterances."
         },
         {
           "book_id": "F0540-B50",
@@ -40687,7 +40518,7 @@
         "Rumi",
         "Ibn Taymiyya"
       ],
-      "book_count": 17,
+      "book_count": 16,
       "books": [
         {
           "book_id": "F1114-B54",
@@ -40896,19 +40727,6 @@
           "author_tradition": "Chishti",
           "confidence": "medium",
           "evidence": "Lyric poetry tradition used in mystical assemblies for inducing states."
-        },
-        {
-          "book_id": "F1780-B57",
-          "title": "Bagbahar",
-          "year": 1879,
-          "author_slug": "F0383",
-          "author_name": "Amir Khusrow",
-          "author_dob": 1253,
-          "author_dod": 1325,
-          "author_type": "Philosopher",
-          "author_tradition": "",
-          "confidence": "medium",
-          "evidence": "Poetic compositions used in musical assemblies to induce mystical states."
         }
       ]
     },
@@ -47047,7 +46865,7 @@
         "Al-Ghazali",
         "Ibn al-Qayyim"
       ],
-      "book_count": 6,
+      "book_count": 5,
       "books": [
         {
           "book_id": "F0657-B52",
@@ -47113,19 +46931,6 @@
           "author_tradition": "Islamic Theology",
           "confidence": "high",
           "evidence": "Critiques performing worship for human regard as disease of the heart."
-        },
-        {
-          "book_id": "F0640-B51",
-          "title": "irony in Hafez poetry",
-          "year": 1390,
-          "author_slug": "F0640",
-          "author_name": "Hafez",
-          "author_dob": 1315,
-          "author_dod": 1390,
-          "author_type": "Poet",
-          "author_tradition": "Persian Poetry",
-          "confidence": "medium",
-          "evidence": "Irony serves to critique outward religious display versus inward sincerity in Hafez."
         }
       ]
     },
@@ -50080,7 +49885,7 @@
         "Ibn Taymiyya",
         "Al-Nawawi"
       ],
-      "book_count": 8,
+      "book_count": 7,
       "books": [
         {
           "book_id": "F0282-B52",
@@ -50133,19 +49938,6 @@
           "author_tradition": "Kubrawiyya",
           "confidence": "medium",
           "evidence": "Title 'Treasury of Kings' and political theory theme suggest advisory counsel to rulers."
-        },
-        {
-          "book_id": "F1344-B53",
-          "title": "Letter of Suleiman the Magnificent to Ebussuud Efendi, 1566",
-          "year": 1566,
-          "author_slug": "F1344",
-          "author_name": "Suleiman the Magnificent",
-          "author_dob": 1494,
-          "author_dod": 1566,
-          "author_type": "Ruler",
-          "author_tradition": "Islamic History",
-          "confidence": "medium",
-          "evidence": "Consultation format suggests advisory role of scholar to ruler."
         },
         {
           "book_id": "F1753-B53",
@@ -50202,7 +49994,7 @@
         "Shah Wali Allah",
         "Al-Afghani"
       ],
-      "book_count": 11,
+      "book_count": 10,
       "books": [
         {
           "book_id": "F1240-B01",
@@ -50229,19 +50021,6 @@
           "author_tradition": "Islamic History",
           "confidence": "high",
           "evidence": "Analyzes relationship between religious scholars and political authority."
-        },
-        {
-          "book_id": "F1344-B53",
-          "title": "Letter of Suleiman the Magnificent to Ebussuud Efendi, 1566",
-          "year": 1566,
-          "author_slug": "F1344",
-          "author_name": "Suleiman the Magnificent",
-          "author_dob": 1494,
-          "author_dod": 1566,
-          "author_type": "Ruler",
-          "author_tradition": "Islamic History",
-          "confidence": "high",
-          "evidence": "Direct correspondence between Suleiman and Ebussuud exemplifies ruler-scholar relation."
         },
         {
           "book_id": "F0032-B52",
@@ -51346,7 +51125,7 @@
         {
           "book_id": "F0222-B51",
           "title": "Al-Tafhim",
-          "year": 1048,
+          "year": 1029,
           "author_slug": "F0222",
           "author_name": "Al-Biruni",
           "author_dob": 973,
@@ -51832,7 +51611,7 @@
         {
           "book_id": "F0222-B51",
           "title": "Al-Tafhim",
-          "year": 1048,
+          "year": 1029,
           "author_slug": "F0222",
           "author_name": "Al-Biruni",
           "author_dob": 973,
@@ -52614,7 +52393,7 @@
         {
           "book_id": "F0222-B51",
           "title": "Al-Tafhim",
-          "year": 1048,
+          "year": 1029,
           "author_slug": "F0222",
           "author_name": "Al-Biruni",
           "author_dob": 973,
@@ -54938,7 +54717,7 @@
         {
           "book_id": "F0222-B51",
           "title": "Al-Tafhim",
-          "year": 1048,
+          "year": 1029,
           "author_slug": "F0222",
           "author_name": "Al-Biruni",
           "author_dob": 973,
@@ -56516,7 +56295,7 @@
         {
           "book_id": "F0222-B51",
           "title": "Al-Tafhim",
-          "year": 1048,
+          "year": 1029,
           "author_slug": "F0222",
           "author_name": "Al-Biruni",
           "author_dob": 973,
@@ -56742,7 +56521,7 @@
         {
           "book_id": "F0222-B51",
           "title": "Al-Tafhim",
-          "year": 1048,
+          "year": 1029,
           "author_slug": "F0222",
           "author_name": "Al-Biruni",
           "author_dob": 973,
@@ -60977,7 +60756,7 @@
         {
           "book_id": "F1279-B73",
           "title": "The World",
-          "year": 1966,
+          "year": 1930,
           "author_slug": "F1279",
           "author_name": "Sayyid Qutb",
           "author_dob": 1906,
