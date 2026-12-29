@@ -1,6 +1,6 @@
 {
-  "total": 542,
-  "with_links": 542,
+  "total": 520,
+  "with_links": 520,
   "books": [
     {
       "t": "The horses of the Sahara and the manners of the desert",
@@ -9,24 +9,6 @@
       "u": "https://archive.org/details/horsesofsahara00daum",
       "slug": "F0009",
       "book_id": "F0009-B01"
-    },
-    {
-      "t": "Baharestan",
-      "a": "Abd al-Rahman Jami",
-      "y": 1492,
-      "u": "https://archive.org/details/in.ernet.dli.2015.412722",
-      "slug": "F0012",
-      "book_id": "F0012-B01",
-      "date_text": "Author died 1492"
-    },
-    {
-      "t": "Baharistan (Garden of Spring)",
-      "a": "Abd al-Rahman Jami",
-      "y": 1492,
-      "u": "https://archive.org/details/baharistanghaybi031110mbp",
-      "slug": "F0012",
-      "book_id": "F0012-B02",
-      "date_text": "Author died 1492"
     },
     {
       "t": "Diwan-i-Jami",
@@ -182,39 +164,12 @@
       "date_text": "Author died 798"
     },
     {
-      "t": "Al-Ibana",
-      "a": "Al-Ash'ari",
-      "y": 936,
-      "u": "https://archive.org/details/ProblemsWithAlIbanaFiUsulAlDiyanaOfImamAlAsshari",
-      "slug": "F0209",
-      "book_id": "F0209-B01",
-      "date_text": "Author died 935 or 936"
-    },
-    {
-      "t": "Al-Luma",
-      "a": "Al-Ash'ari",
-      "y": 936,
-      "u": "https://archive.org/details/kitaballuma00sarruoft",
-      "slug": "F0209",
-      "book_id": "F0209-B03",
-      "date_text": "Author died 935 or 936"
-    },
-    {
       "t": "al-Masālik wa-al-mamālik (Dār al-Gharb al-Islāmī, 1992m)",
       "a": "Al-Bakri",
       "y": 1094,
       "u": "https://raw.githubusercontent.com/OpenITI/0300AH/master/data/0300IbnKhurdadhbih/0300IbnKhurdadhbih.MasalikWaMamalik/0300IbnKhurdadhbih.MasalikWaMamalik.JK009210-ara1",
       "slug": "F0215",
       "book_id": "F0215-B01",
-      "date_text": "Author died 1094"
-    },
-    {
-      "t": "Book of Roads and Kingdoms (al-Bakrī)",
-      "a": "Al-Bakri",
-      "y": 1094,
-      "u": "https://archive.org/details/newmapofgeorgiaw00mitc",
-      "slug": "F0215",
-      "book_id": "F0215-B02",
       "date_text": "Author died 1094"
     },
     {
@@ -269,15 +224,6 @@
       "u": "https://archive.org/details/kitabalqanunalma01biru",
       "slug": "F0222",
       "book_id": "F0222-B02",
-      "date_text": "Author died 1048"
-    },
-    {
-      "t": "Al-Tafhim",
-      "a": "Al-Biruni",
-      "y": 1048,
-      "u": "https://archive.org/details/Maududi-Tafhim-al-Quran-The_Meaning_of_the_Quran",
-      "slug": "F0222",
-      "book_id": "F0222-B03",
       "date_text": "Author died 1048"
     },
     {
@@ -622,30 +568,12 @@
       "date_text": "Collection, many years. The author died in 868."
     },
     {
-      "t": "al-Ḥayawān (Dār al-Kutub al-ʻIlmīyah, 1424h)",
-      "a": "Al-Jahiz",
-      "y": 868,
-      "u": "https://archive.org/details/b30093843",
-      "slug": "F0267",
-      "book_id": "F0267-B03",
-      "date_text": "Author died 868"
-    },
-    {
       "t": "Pros and Cons",
       "a": "Al-Jahiz",
       "y": 868,
       "u": "https://raw.githubusercontent.com/OpenITI/0275AH/master/data/0255Jahiz/0255Jahiz.MahasinWaAddad/0255Jahiz.MahasinWaAddad.JK009364-ara1.mARkdown",
       "slug": "F0267",
       "book_id": "F0267-B06",
-      "date_text": "Author died 868"
-    },
-    {
-      "t": "The Book of eloquence and demonstration",
-      "a": "Al-Jahiz",
-      "y": 868,
-      "u": "https://archive.org/details/babylongreatadi00mudigoog",
-      "slug": "F0267",
-      "book_id": "F0267-B07",
       "date_text": "Author died 868"
     },
     {
@@ -1194,15 +1122,6 @@
       "date_text": "Collection, many years. The author died in 1501."
     },
     {
-      "t": "Khamsa",
-      "a": "Ali Shir Nava'i",
-      "y": 1485,
-      "u": "https://archive.org/details/DarsENizamiDarjaKhamsa5thYear",
-      "slug": "F0371",
-      "book_id": "F0371-B04",
-      "date_text": "1483-85"
-    },
-    {
       "t": "Allahabad Address",
       "a": "Allama Iqbal",
       "y": 1930,
@@ -1289,15 +1208,6 @@
       "slug": "F0383",
       "book_id": "F0383-B04",
       "date_text": "about 1302; also given as 1298, with the set of five poems"
-    },
-    {
-      "t": "Khamsa",
-      "a": "Amir Khusrow",
-      "y": 1298,
-      "u": "https://archive.org/details/DarsENizamiDarjaKhamsa5thYear",
-      "slug": "F0383",
-      "book_id": "F0383-B06",
-      "date_text": "completed 1298; its last poem is also dated about 1302"
     },
     {
       "t": "Selected Poetry (Rekhta.org)",
@@ -1387,15 +1297,6 @@
       "slug": "F0540",
       "book_id": "F0540-B01",
       "date_text": "Collection, many years. The author died in 1757."
-    },
-    {
-      "t": "Majma-ul-Bahrain",
-      "a": "Dara Shikoh",
-      "y": 1655,
-      "u": "https://archive.org/details/MajmaUlBahrainUrduSharhAlTirmizi",
-      "slug": "F0549",
-      "book_id": "F0549-B02",
-      "date_text": "1065 AH / 1654-55"
     },
     {
       "t": "Sirr-i-Akbar",
@@ -1715,15 +1616,6 @@
       "u": "https://archive.org/details/al-fawaid_202007",
       "slug": "F0727",
       "book_id": "F0727-B03",
-      "date_text": "Collection, many years. The author died in 1350."
-    },
-    {
-      "t": "al-Fawāʼid (Dār ʻaṭāʼāt al-ʻIlm, 1440h)",
-      "a": "Ibn al-Qayyim",
-      "y": 1350,
-      "u": "https://archive.org/details/alsharalmawsmbia01jass",
-      "slug": "F0727",
-      "book_id": "F0727-B04",
       "date_text": "Collection, many years. The author died in 1350."
     },
     {
@@ -2086,15 +1978,6 @@
       "date_text": "Author died 1373"
     },
     {
-      "t": "al-Sīrah al-Nabawīyah (Dār al-Maʻrifah, 1976)",
-      "a": "Ibn Kathir",
-      "y": 1373,
-      "u": "https://archive.org/details/sharalsrahalnab1v2abdh",
-      "slug": "F0741",
-      "book_id": "F0741-B05",
-      "date_text": "Author died 1373"
-    },
-    {
       "t": "Stories of the Prophets",
       "a": "Ibn Kathir",
       "y": 1373,
@@ -2146,15 +2029,6 @@
       "u": "https://raw.githubusercontent.com/OpenITI/0300AH/master/data/0300IbnKhurdadhbih/0300IbnKhurdadhbih.MasalikWaMamalik/0300IbnKhurdadhbih.MasalikWaMamalik.JK009210-ara1",
       "slug": "F0745",
       "book_id": "F0745-B02",
-      "date_text": "Author died about 912"
-    },
-    {
-      "t": "Book of Roads and Kingdoms",
-      "a": "Ibn Khordadbeh",
-      "y": 912,
-      "u": "https://archive.org/details/newmapofgeorgiaw00mitc",
-      "slug": "F0745",
-      "book_id": "F0745-B03",
       "date_text": "Author died about 912"
     },
     {
@@ -2245,33 +2119,6 @@
       "u": "https://archive.org/details/colligetauerroi00zuhrgoog",
       "slug": "F0751",
       "book_id": "F0751-B03"
-    },
-    {
-      "t": "Tahafut al-Tahafut (Incoherence of the Incoherence)",
-      "a": "Ibn Rushd",
-      "y": 1181,
-      "u": "https://archive.org/details/TheIncoherenceOfThePhilosophersTahafutAlFalasifa",
-      "slug": "F0751",
-      "book_id": "F0751-B07",
-      "date_text": "1180/81"
-    },
-    {
-      "t": "The Decisive Treatise (Fasl al-Maqal)",
-      "a": "Ibn Rushd",
-      "y": 1179,
-      "u": "https://archive.org/details/treatiseonright00dailgoog",
-      "slug": "F0751",
-      "book_id": "F0751-B08",
-      "date_text": "1178/9"
-    },
-    {
-      "t": "The Incoherence of the Incoherence",
-      "a": "Ibn Rushd",
-      "y": 1181,
-      "u": "https://archive.org/details/the-incoherence-of-the-philosophers-2nd-edition-brigham-young-university-islamic",
-      "slug": "F0751",
-      "book_id": "F0751-B09",
-      "date_text": "1180/81"
     },
     {
       "t": "The Philosophy and Theology of Averroes",
@@ -3017,15 +2864,6 @@
       "date_text": "Collection, many years. The author died about 1088."
     },
     {
-      "t": "Safarnama",
-      "a": "Nasir Khusraw",
-      "y": 1088,
-      "u": "https://archive.org/details/SafarnamaEIbnEBatootaHissaEAwwalODuvumUrduTarjuma",
-      "slug": "F1104",
-      "book_id": "F1104-B03",
-      "date_text": "Author died about 1088"
-    },
-    {
       "t": "Siyasatnama (Book of Government)",
       "a": "Nizam al-Mulk",
       "y": 1092,
@@ -3033,15 +2871,6 @@
       "slug": "F1113",
       "book_id": "F1113-B01",
       "date_text": "Author died 1092"
-    },
-    {
-      "t": "Khamsa",
-      "a": "Nizami Ganjavi",
-      "y": 1202,
-      "u": "https://archive.org/details/DarsENizamiDarjaKhamsa5thYear",
-      "slug": "F1114",
-      "book_id": "F1114-B03",
-      "date_text": "five poems, 1163-1202"
     },
     {
       "t": "Khosrow and Shirin",
@@ -3060,15 +2889,6 @@
       "slug": "F1114",
       "book_id": "F1114-B06",
       "date_text": "1192"
-    },
-    {
-      "t": "Makhzan al-Asrar",
-      "a": "Nizami Ganjavi",
-      "y": 1163,
-      "u": "https://archive.org/details/MadanUlAnwarFiKashfulAsrarAlmaroofMakhzanUlSalatAlaNabiAlMukhtarVolume2",
-      "slug": "F1114",
-      "book_id": "F1114-B07",
-      "date_text": "1163; some date it 1176"
     },
     {
       "t": "Sikandar Nama (Book of Alexander)",
@@ -3709,15 +3529,6 @@
       "date_text": "Author died 935 or 936"
     },
     {
-      "t": "Al-Luma",
-      "a": "Al-Ash'ari",
-      "y": 936,
-      "u": "https://archive.org/details/kitaballuma00sarruoft",
-      "slug": "F0209",
-      "book_id": "F1762-B03",
-      "date_text": "Author died 935 or 936"
-    },
-    {
       "t": "al-Ḍuʻafāʼ wa-al-matrūkūn",
       "a": "",
       "y": 1201,
@@ -3859,15 +3670,6 @@
       "slug": "F0383",
       "book_id": "F1780-B04",
       "date_text": "about 1302; also given as 1298, with the set of five poems"
-    },
-    {
-      "t": "Khamsa",
-      "a": "Amir Khusrow",
-      "y": 1298,
-      "u": "https://archive.org/details/DarsENizamiDarjaKhamsa5thYear",
-      "slug": "F0383",
-      "book_id": "F1780-B06",
-      "date_text": "completed 1298; its last poem is also dated about 1302"
     },
     {
       "t": "Sejarah Umat Islam",
