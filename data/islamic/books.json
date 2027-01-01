@@ -4845,7 +4845,7 @@
    ],
    "is_free": true,
    "harvested": false,
-   "has_study": false,
+   "has_study": true,
    "url": "https://archive.org/details/shahnamehheroicp03fird",
    "priority": "HIGH",
    "themes": [
@@ -5401,7 +5401,7 @@
    ],
    "is_free": true,
    "harvested": false,
-   "has_study": false,
+   "has_study": true,
    "url": "https://archive.org/details/alberunisindiaac01biru",
    "priority": "HIGH",
    "themes": [
@@ -5768,7 +5768,7 @@
    ],
    "is_free": true,
    "harvested": false,
-   "has_study": false,
+   "has_study": true,
    "url": "https://archive.org/details/ringofdovetreati0000ibnh",
    "priority": "HIGH",
    "themes": [
@@ -6512,7 +6512,7 @@
    ],
    "is_free": true,
    "harvested": false,
-   "has_study": false,
+   "has_study": true,
    "url": "https://archive.org/details/confessionsofalg00ghaziala",
    "priority": "HIGH",
    "themes": [
@@ -6655,7 +6655,7 @@
    ],
    "is_free": false,
    "harvested": true,
-   "has_study": false,
+   "has_study": true,
    "url": "",
    "priority": "LOW",
    "themes": [
@@ -7227,7 +7227,7 @@
    ],
    "is_free": true,
    "harvested": false,
-   "has_study": false,
+   "has_study": true,
    "url": "https://archive.org/details/firstbookofhadiq00sanauoft",
    "priority": "MEDIUM",
    "themes": [
@@ -7843,7 +7843,7 @@
    ],
    "is_free": false,
    "harvested": false,
-   "has_study": false,
+   "has_study": true,
    "url": "",
    "priority": "HIGH",
    "themes": [
@@ -8258,7 +8258,7 @@
    ],
    "is_free": true,
    "harvested": true,
-   "has_study": false,
+   "has_study": true,
    "url": "https://archive.org/details/bim_eighteenth-century_hayy-ibn-yaqdhan-engli_abu-bakr-ibn-al-tufail-_1731",
    "priority": "LOW",
    "themes": [
@@ -8614,7 +8614,7 @@
    ],
    "is_free": true,
    "harvested": true,
-   "has_study": false,
+   "has_study": true,
    "url": "https://archive.org/details/philosophytheolo00averuoft",
    "priority": "LOW",
    "themes": [
@@ -10478,7 +10478,7 @@
    ],
    "is_free": true,
    "harvested": true,
-   "has_study": false,
+   "has_study": true,
    "url": "https://archive.org/details/TarjumanIbnAlArabiNicholson",
    "priority": "LOW",
    "themes": [
@@ -10904,7 +10904,7 @@
    ],
    "is_free": true,
    "harvested": false,
-   "has_study": false,
+   "has_study": true,
    "url": "https://archive.org/details/MasnaviByRumiEnglishTranslation",
    "priority": "HIGH",
    "themes": [
@@ -10973,7 +10973,7 @@
    ],
    "is_free": true,
    "harvested": false,
-   "has_study": false,
+   "has_study": true,
    "url": "https://www.gutenberg.org/ebooks/45159",
    "priority": "HIGH",
    "themes": [
@@ -11839,7 +11839,7 @@
    ],
    "is_free": false,
    "harvested": false,
-   "has_study": false,
+   "has_study": true,
    "url": "",
    "priority": "MEDIUM",
    "themes": [
@@ -11872,7 +11872,7 @@
    ],
    "is_free": true,
    "harvested": false,
-   "has_study": false,
+   "has_study": true,
    "url": "https://archive.org/details/gulistanrosegard00sadi",
    "priority": "HIGH",
    "themes": [
@@ -13089,7 +13089,7 @@
    ],
    "is_free": true,
    "harvested": false,
-   "has_study": false,
+   "has_study": true,
    "url": "",
    "priority": "HIGH",
    "themes": [
@@ -13615,7 +13615,7 @@
    ],
    "is_free": true,
    "harvested": false,
-   "has_study": true,
+   "has_study": false,
    "url": "https://archive.org/details/al-fawaid_202007",
    "priority": "HIGH",
    "themes": [
@@ -15074,7 +15074,7 @@
    ],
    "is_free": true,
    "harvested": false,
-   "has_study": false,
+   "has_study": true,
    "url": "https://archive.org/details/almuqaddimah00ibnk",
    "priority": "HIGH",
    "themes": [
@@ -15714,7 +15714,7 @@
    ],
    "is_free": true,
    "harvested": false,
-   "has_study": false,
+   "has_study": true,
    "url": "https://archive.org/details/lawaih00jaamuoft",
    "priority": "MEDIUM",
    "themes": [
@@ -15879,7 +15879,7 @@
    ],
    "is_free": true,
    "harvested": true,
-   "has_study": false,
+   "has_study": true,
    "url": "https://archive.org/details/LawaihVolXVI",
    "priority": "LOW",
    "themes": [
@@ -20184,6 +20184,7 @@
   },
   {
    "id": "F0222-B90",
+   "has_study": true,
    "slug": "F0222",
    "title": "Al-Āthār Al-Bāqiyah ʻan Al-Qurūn Al-Khāliyah (Deutsche Morgenl Gesellschaft edition)",
    "title_ar": "الآثار الباقية عن القرون الخالية (الجمعية الشرقية الألمانية، 1923)",
@@ -20976,7 +20977,7 @@
    ],
    "is_free": false,
    "harvested": false,
-   "has_study": false,
+   "has_study": true,
    "url": "",
    "priority": "HIGH",
    "themes": [
@@ -24277,6 +24278,31 @@
    "title_ur": "رابعہ کی اقوال",
    "date_text": "Author died 801",
    "date_note": "We have not found a sourced publication year yet. The year shown is the year the author died."
+  },
+  {
+   "id": "F1168-B02",
+   "slug": "F1168",
+   "title": "Rabi'a the Mystic and Her Fellow-Saints in Islam",
+   "author_name": "Rabia al-Basri",
+   "author_tradition": "Sufi",
+   "author_type": "Mystic",
+   "year": 1928,
+   "year_source": "publication_date",
+   "topics": [
+    "Mystic"
+   ],
+   "is_free": false,
+   "harvested": false,
+   "has_study": true,
+   "url": "",
+   "themes": [],
+   "year_display": 1928,
+   "date_text": "1928",
+   "author_line": "A study of Rabia al-Basri, by Margaret Smith",
+   "year_ref": {
+    "source": "Cambridge University Press",
+    "address": "https://www.cambridge.org/core/books/rabia-the-mystic-and-her-fellowsaints-in-islam/3437FA6178BD8D04A30C608D32BE00FC"
+   }
   },
   {
    "id": "F1790-B52",
@@ -33123,6 +33149,7 @@
   },
   {
    "id": "F0238-B94",
+   "has_study": true,
    "slug": "F0238",
    "title": "Mishkāt al-Anwār",
    "title_ar": "مشكاة الأنوار",

@@ -45,6 +45,7 @@ const _SR_SCHOLARS={
   'F0363': {name:'Ali al-Hujwiri',         death:'d. 1072 CE', dod:1072},
   'F0238': {name:'Al-Ghazali',             death:'d. 1111 CE', dod:1111},
   'F0031': {name:'Abdul Qadir al-Jilani',  death:'d. 1166 CE', dod:1166},
+  'F1266': {name:'Sana\'i of Ghazna',      death:'d. c. 1131 CE', dod:1131},
   'F0756': {name:'Ibn Tufayl',             death:'d. 1185 CE', dod:1185},
   'F0751': {name:'Ibn Rushd',              death:'d. 1198 CE', dod:1198},
   'F0580': {name:'Farid ud-Din Attar',     death:'d. 1221 CE', dod:1221},
@@ -55,7 +56,9 @@ const _SR_SCHOLARS={
   'F1217': {name:'Saadi Shirazi',           death:'d. 1291 CE', dod:1291},
   'F0755': {name:'Ibn Taymiyya',           death:'d. 1328 CE', dod:1328},
   'F0727': {name:'Ibn al-Qayyim',          death:'d. 1350 CE', dod:1350},
-  'F0743': {name:'Ibn Khaldun',            death:'d. 1406 CE', dod:1406}
+  'F0743': {name:'Ibn Khaldun',            death:'d. 1406 CE', dod:1406},
+  'F0012': {name:'Abd al-Rahman Jami',     death:'d. 1492 CE', dod:1492},
+  'F0373': {name:'Allama Iqbal',           death:'d. 1938 CE', dod:1938}
 };
 let _srActive=null;
 let _srOpenScholar=null;
@@ -417,8 +420,8 @@ function openStudyRoom(slug){
 }
 window.openStudyRoom = openStudyRoom;
 
-const _SR_BADGE_NAMES=new Set(['Al-Hallaj','Al-Farabi','Firdowsi','Al-Biruni','Ali al-Hujwiri','Ibn Arabi','Al-Qushayri','Al-Ghazali','Umar Ibn al-Farid','Ibn Rushd','Ibn Tufayl','Farid ud-Din Attar','Abdul Qadir al-Jilani','Fakhr al-Din Iraqi','Ibn Taymiyya','Ibn al-Qayyim','Ibn Hazm','Ibn Khaldun','Jalal ad-Din Rumi','Rabia al-Basri','Saadi Shirazi']);
-const _SR_SLUG_MAP={'Al-Hallaj':'F0241','Al-Farabi':'F0229','Firdowsi':'F0605','Al-Biruni':'F0222','Ali al-Hujwiri':'F0363','Ibn Arabi':'F0728','Al-Qushayri':'F0316','Al-Ghazali':'F0238','Umar Ibn al-Farid':'F1432','Ibn Rushd':'F0751','Ibn Tufayl':'F0756','Farid ud-Din Attar':'F0580','Abdul Qadir al-Jilani':'F0031','Fakhr al-Din Iraqi':'F0574','Ibn Taymiyya':'F0755','Ibn al-Qayyim':'F0727','Ibn Hazm':'F0737','Ibn Khaldun':'F0743','Jalal ad-Din Rumi':'F0814','Rabia al-Basri':'F1168','Saadi Shirazi':'F1217'};
+const _SR_BADGE_NAMES=new Set(['Al-Hallaj','Al-Farabi','Firdowsi','Al-Biruni','Ali al-Hujwiri','Ibn Arabi','Al-Qushayri','Al-Ghazali','Umar Ibn al-Farid','Ibn Rushd','Ibn Tufayl','Farid ud-Din Attar','Abdul Qadir al-Jilani','Fakhr al-Din Iraqi','Ibn Taymiyya','Ibn al-Qayyim','Ibn Hazm','Ibn Khaldun','Jalal ad-Din Rumi','Rabia al-Basri','Saadi Shirazi','Sana\'i of Ghazna','Abd al-Rahman Jami','Allama Iqbal']);
+const _SR_SLUG_MAP={'Al-Hallaj':'F0241','Al-Farabi':'F0229','Firdowsi':'F0605','Al-Biruni':'F0222','Ali al-Hujwiri':'F0363','Ibn Arabi':'F0728','Al-Qushayri':'F0316','Al-Ghazali':'F0238','Umar Ibn al-Farid':'F1432','Ibn Rushd':'F0751','Ibn Tufayl':'F0756','Farid ud-Din Attar':'F0580','Abdul Qadir al-Jilani':'F0031','Fakhr al-Din Iraqi':'F0574','Ibn Taymiyya':'F0755','Ibn al-Qayyim':'F0727','Ibn Hazm':'F0737','Ibn Khaldun':'F0743','Jalal ad-Din Rumi':'F0814','Rabia al-Basri':'F1168','Saadi Shirazi':'F1217','Sana\'i of Ghazna':'F1266','Abd al-Rahman Jami':'F0012','Allama Iqbal':'F0373'};
 window._SR_SLUG_MAP = _SR_SLUG_MAP;
 
 function _studyInfoHtml(){

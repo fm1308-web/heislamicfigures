@@ -89,3 +89,14 @@
 
 .sr-study-badge{font-size:var(--fs-2);color:#D4AF37;cursor:pointer;margin-left:5px;opacity:.85;transition:opacity .12s}
 .sr-study-badge:hover{opacity:1}
+
+/* Phone width (1 Jan 2027): the list sits on top, the book below it in full width. */
+@media(max-width:650px){
+  #zoneC #studyRoomView.active{display:flex;flex-direction:column}
+  #sr-left{flex:0 0 38%;min-height:0;border-right:none;border-bottom:1px solid var(--border)}
+  #sr-right{flex:1 1 auto;min-height:0;padding:12px}
+  #sr-heading{font-size:var(--fs-2);margin-bottom:8px}
+  #sr-body{margin-top:8px;min-height:0}
+  #sr-body div:not([data-expanded="1"])>iframe[webkitallowfullscreen]{height:280px!important}
+  #sr-body iframe[allow]{height:56vw!important}
+}

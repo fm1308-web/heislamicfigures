@@ -12,6 +12,7 @@ window.OneView = (function(){
   // stub: VIEW global
   var VIEW = 'one';
   window.VIEW = 'one';
+  var _oneStudyMarks = null;  // figure_badges.json: slug -> ['S','F','B','T']
   // stub: APP namespace + Favorites
   var APP = window.APP || { Favorites:null, filterFavsOnly:false, _lang:'en',
     getDisplayName: function(p){ return p ? (p.famous || '') : ''; } };
@@ -895,12 +896,15 @@ async function _renderPerson(p,container){
     h+=_sec('📍','Map & Place',0,mH,false);
   }
 
-  if(typeof window._SR_SLUG_MAP!=='undefined'&&window._SR_SLUG_MAP[p.famous]){
-    var slug=window._SR_SLUG_MAP[p.famous];
+  // 1 Jan 2027: also read the Study mark ('S') from figure_badges.json, so this block
+  // shows even when STUDY has not been opened yet.
+  var _srSlug=(window._SR_SLUG_MAP&&window._SR_SLUG_MAP[p.famous])||((_oneStudyMarks&&(_oneStudyMarks[p.slug]||[]).indexOf('S')!==-1)?p.slug:null);
+  if(_srSlug){
+    var slug=_srSlug;
     var srH='<div class="one-study-cards">'+
-      '<div class="one-study-card" onclick="if(typeof openStudyRoom===\'function\')openStudyRoom(\''+_e(slug)+'\');">📖 Slides</div>'+
-      '<div class="one-study-card" onclick="if(typeof openStudyRoom===\'function\')openStudyRoom(\''+_e(slug)+'\');setTimeout(function(){if(typeof selectStudyTab===\'function\')selectStudyTab(\'summary\');},100);">📄 Summary</div>'+
-      '<div class="one-study-card" onclick="if(typeof openStudyRoom===\'function\')openStudyRoom(\''+_e(slug)+'\');setTimeout(function(){if(typeof selectStudyTab===\'function\')selectStudyTab(\'video\');},100);">🎥 Video</div>'+
+      '<div class="one-study-card" onclick="_oneOpenStudy(\''+_e(slug)+'\',\'slides\');">📖 Slides</div>'+
+      '<div class="one-study-card" onclick="_oneOpenStudy(\''+_e(slug)+'\',\'summary\');">📄 Summary</div>'+
+      '<div class="one-study-card" onclick="_oneOpenStudy(\''+_e(slug)+'\',\'video\');">🎥 Video</div>'+
     '</div>';
     h+=_sec('📖','Study Room',0,srH,false);
   }
@@ -1379,6 +1383,24 @@ function _oneInfoHtml(){
     }, 8000);
   }
 
+  // Opens STUDY on a scholar, then on slides / summary / video. Waits for the
+  // STUDY list to be on screen: the view may still be loading.
+  window._oneOpenStudy = function(slug, type){
+    window.setView('studyroom');
+    var t = 0;
+    var iv = setInterval(function(){
+      t++;
+      var card = document.querySelector('#sr-left .sr-card[data-slug="'+slug+'"]');
+      if(card && typeof window.selectStudyScholar === 'function'){
+        clearInterval(iv);
+        window.selectStudyScholar(slug);
+        if(type && type !== 'slides') setTimeout(function(){ window.selectStudyTab(type); }, 100);
+        return;
+      }
+      if(t > 100) clearInterval(iv);
+    }, 80);
+  };
+
   function mount(zoneCEl, zoneBEl){
     if(_mounted) return;
     _mounted = true;
@@ -1405,7 +1427,14 @@ function _oneInfoHtml(){
     // ONE's _ensureDetails stub resolves to identity (TIMELINE will rehydrate
     // when the user navigates there). We don't refetch here — keep mount cheap.
 
-    Promise.all([p1, p2]).then(function(){
+    var p3 = _oneStudyMarks
+      ? Promise.resolve(_oneStudyMarks)
+      : fetch(dataUrl('data/islamic/figure_badges.json'))
+          .then(function(r){ return r.ok ? r.json() : null; })
+          .catch(function(){ return null; })
+          .then(function(obj){ _oneStudyMarks = obj; return obj; });
+
+    Promise.all([p1, p2, p3]).then(function(){
       PEOPLE = window.PEOPLE || [];
       initOne();
 
